@@ -1,0 +1,22 @@
+{
+  "id": "whitehead",
+  "name": "Whitehead",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Whitehead is a station on the Belfast to Larne line, serving the seaside town of Whitehead at the entrance to Belfast Lough. The town is home to the Railway Preservation Society of Ireland which operates steam excursions from its base here.",
+  "history": "Whitehead is notable as the home of the Railway Preservation Society of Ireland, which maintains a collection of historic locomotives and carriages at Whitehead Excursion Station. The RPSI operates steam-hauled special trains from Whitehead throughout the year, making it a place of pilgrimage for railway enthusiasts.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Home of the Railway Preservation Society of Ireland. Local bus services connect Whitehead to Carrickfergus and Larne.",
+  "address": "Whitehead, County Antrim",
+  "lat": 54.752181,
+  "lng": -5.7094669
+}

@@ -1,0 +1,22 @@
+{
+  "id": "greenisland",
+  "name": "Greenisland",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Greenisland is a station on the Belfast to Larne line, serving the village of Greenisland in County Antrim on the northern shore of Belfast Lough.",
+  "history": "Greenisland station serves the village that sits at the neck of the Islandmagee peninsula on the north shore of Belfast Lough. The area has been a commuter community for Belfast for many decades.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus services connect Greenisland to Carrickfergus and Newtownabbey.",
+  "address": "Station Road, Greenisland",
+  "lat": 54.7002769,
+  "lng": -5.8729098
+}

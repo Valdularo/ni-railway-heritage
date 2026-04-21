@@ -1,0 +1,22 @@
+{
+  "id": "holywood",
+  "name": "Holywood",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Holywood is a station serving the affluent town of Holywood in County Down, situated on the southern shore of Belfast Lough. The town is one of the most sought-after residential areas in Northern Ireland and the station is a busy commuter stop.",
+  "history": "Holywood was the original terminus of the Belfast & County Down Railway when it opened in 1848, before the line was extended to Bangor in 1865. The town has long been a popular residential area for Belfast commuters due to its attractive seafront setting.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": true,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus services connect Holywood to Belfast and Bangor. The town centre and seafront are a short walk from the station.",
+  "address": "Holywood Bypass, Holywood",
+  "lat": 54.6409881,
+  "lng": -5.8398138
+}

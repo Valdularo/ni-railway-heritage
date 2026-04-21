@@ -1,0 +1,22 @@
+{
+  "id": "helens-bay",
+  "name": "Helen's Bay",
+  "opened": 1865,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Helen's Bay is a station on the Belfast to Bangor line, serving the picturesque village of Helen's Bay in County Down. The station is notable for its Victorian architecture and is a popular destination for walkers and visitors to the nearby Crawfordsburn Country Park.",
+  "history": "Helen's Bay station was built by the Marquis of Dufferin and Ava in the 1860s to serve his estate at Clandeboye. The station building is a fine example of Victorian railway architecture and is a listed building. The nearby Crawfordsburn Country Park is one of the most popular in Northern Ireland.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": true,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Walking distance from Crawfordsburn Country Park and Helen's Bay beach. Local bus connections to Bangor and Holywood.",
+  "address": "Helen's Bay, County Down",
+  "lat": 54.6661927,
+  "lng": -5.7403108
+}

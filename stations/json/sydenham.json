@@ -1,0 +1,22 @@
+{
+  "id": "sydenham",
+  "name": "Sydenham",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Sydenham is a station on the Belfast to Bangor line, serving the east Belfast suburb of Sydenham close to Belfast City Airport. It is one of the closest stations to George Best Belfast City Airport.",
+  "history": "Sydenham station has served the eastern suburbs of Belfast since the opening of the line in 1848. The nearby airport has provided the station with additional traffic from air passengers in more recent decades.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Walking distance from George Best Belfast City Airport. Metro bus services serve the Sydenham area.",
+  "address": "Sydenham, Belfast",
+  "lat": 54.6093151,
+  "lng": -5.8773106
+}

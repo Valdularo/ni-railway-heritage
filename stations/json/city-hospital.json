@@ -1,0 +1,22 @@
+{
+  "id": "city-hospital",
+  "name": "City Hospital",
+  "opened": 1976,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor", "Belfast-Larne", "Belfast-L/Derry"],
+  "overview": "City Hospital is a station in south Belfast serving the Belfast City Hospital complex and the surrounding Donegall Road area. It sits on the cross-city line connecting Belfast Grand Central with the Bangor, Larne and L/Derry routes.",
+  "history": "City Hospital station was opened to serve the Belfast City Hospital, one of Northern Ireland's largest hospitals. It forms part of the cross-city link that allows services to run through Belfast city centre.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Close to Belfast City Hospital and the Donegall Road area. Metro bus services connect to the wider city.",
+  "address": "Donegall Road, Belfast",
+  "lat": 54.5886397,
+  "lng": -5.9398358
+}

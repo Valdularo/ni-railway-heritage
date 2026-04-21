@@ -1,0 +1,22 @@
+{
+  "id": "lurgan",
+  "name": "Lurgan",
+  "opened": 1841,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Lurgan is a major station on the Belfast to Newry line, serving one of the larger towns in County Armagh. The town sits on the southern shore of Lough Neagh and has strong industrial heritage particularly in the linen trade.",
+  "history": "Lurgan has been served by rail since the early 1840s as part of the Ulster Railway expansion. The town was an important centre of the linen industry and the railway played a key role in transporting goods to Belfast and beyond.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Translink bus services connect Lurgan to Portadown, Craigavon and surrounding areas.",
+  "address": "Lurgan, County Armagh",
+  "lat": 54.4672236,
+  "lng": -6.33812
+}

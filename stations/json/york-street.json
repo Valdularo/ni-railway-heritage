@@ -1,0 +1,22 @@
+{
+  "id": "york-street",
+  "name": "York Street",
+  "opened": 2024,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne", "Belfast-L/Derry"],
+  "overview": "York Street is a station in north Belfast serving the York Street and North Queen Street areas, providing rail access to the north of the city centre. The station was previously known as Yorkgate.",
+  "history": "The station was renamed from Yorkgate to York Street in recent years. It serves as the first stop north of Lanyon Place on both the Larne and L/Derry lines, providing a connection to the north Belfast area.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Metro bus services connect York Street to north Belfast, the city centre and surrounding areas. Close to the north Belfast bus interchange.",
+  "address": "York Street, Belfast",
+  "lat": 54.6102271,
+  "lng": -5.9222171
+}

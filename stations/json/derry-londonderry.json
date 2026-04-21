@@ -1,0 +1,22 @@
+{
+  "id": "derry-londonderry",
+  "name": "Derry~Londonderry",
+  "opened": 1855,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Derry~Londonderry station, also known as Waterside station, is the western terminus of the NI Railways network and serves the second largest city in Northern Ireland. The station sits on the eastern bank of the River Foyle in the Waterside area of the city.",
+  "history": "The station was originally known as Londonderry Waterside and has served the city since 1855. It sits on the eastern bank of the River Foyle, separated from the walled city by the river. The station was the terminus of lines from both Belfast and from Enniskillen via Omagh, the latter closing in 1965. The city's naming convention reflects its complex history, with the station officially using the combined name Derry~Londonderry.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": true
+  },
+  "connections": "Bus services connect Waterside to the city centre across the Foyle Bridge and Craigavon Bridge. Ulsterbus services connect to Letterkenny, Omagh and surrounding areas.",
+  "address": "Railway Road, Waterside, Derry~Londonderry",
+  "lat": 54.9930871,
+  "lng": -7.3128166
+}

@@ -1,0 +1,22 @@
+{
+  "id": "lisburn",
+  "name": "Lisburn",
+  "opened": 1839,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Lisburn is a major station on the Belfast to Newry line, serving Northern Ireland's second largest city. It is one of the busiest commuter stations on the network with frequent services to and from Belfast throughout the day.",
+  "history": "Lisburn was the first destination of the Ulster Railway when it opened in 1839, making it one of the oldest continuously served stations in Ireland. The city grew significantly as a railway town and later as a centre of the linen industry. The station was rebuilt and modernised in the late twentieth century.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": true,
+    "accessibility": true,
+    "toilets": true
+  },
+  "connections": "Translink bus services connect Lisburn to surrounding towns and villages. The station has a large Park and Ride facility.",
+  "address": "Bachelors Walk, Lisburn",
+  "lat": 54.5139104,
+  "lng": -6.0453218
+}

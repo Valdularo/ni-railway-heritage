@@ -1,0 +1,22 @@
+{
+  "id": "bangor",
+  "name": "Bangor",
+  "opened": 1865,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Bangor is the eastern terminus of the Belfast to Bangor line, situated in the heart of Bangor town centre in County Down. It is one of the busiest stations on the NI Railways network and serves a large commuter population as well as visitors to the seaside town.",
+  "history": "Bangor station was opened in 1865 when the Belfast & County Down Railway extended its line from Holywood. The town quickly became a popular seaside resort for Belfast day-trippers, and special excursion trains were a regular feature of summer Sundays. The line to Bangor was one of the few BCDR routes retained when the rest of the network closed in 1950.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": true,
+    "accessibility": true,
+    "toilets": true
+  },
+  "connections": "Bangor town centre is adjacent to the station. Bus services connect to Newtownards, Donaghadee and surrounding areas. The marina and seafront are a short walk away.",
+  "address": "Abbey Street, Bangor",
+  "lat": 54.6586507,
+  "lng": -5.6718411
+}

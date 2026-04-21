@@ -1,0 +1,22 @@
+{
+  "id": "larne-town",
+  "name": "Larne Town",
+  "opened": 1862,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Larne Town is the penultimate station on the Belfast to Larne line, serving the town centre of Larne in County Antrim. Most local services terminate here while some continue to Larne Harbour to connect with ferry services.",
+  "history": "Larne Town station serves the centre of Larne, one of the main towns on the Antrim coast. The town has been an important port since medieval times and was the landing point for the Ulster Volunteer Force gun-running in 1914.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": true
+  },
+  "connections": "Bus services connect Larne to Ballymena, Carrickfergus and surrounding areas. Larne town centre is adjacent.",
+  "address": "Circular Road, Larne",
+  "lat": 54.8499886,
+  "lng": -5.8138046
+}

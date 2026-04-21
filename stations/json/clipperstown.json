@@ -1,0 +1,22 @@
+{
+  "id": "clipperstown",
+  "name": "Clipperstown",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Clipperstown is a station on the Belfast to Larne line, situated between Troopers Lane and Carrickfergus on the Antrim coast.",
+  "history": "Clipperstown is a small halt on the Larne line serving the local community on the approach to Carrickfergus.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Limited local connections. Carrickfergus town centre is nearby.",
+  "address": "Ellis Street, Clipperstown",
+  "lat": 54.7175372,
+  "lng": -5.8183914
+}

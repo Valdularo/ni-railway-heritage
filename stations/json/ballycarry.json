@@ -1,0 +1,22 @@
+{
+  "id": "ballycarry",
+  "name": "Ballycarry",
+  "opened": 1862,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Ballycarry is a small station on the Belfast to Larne line, serving the village of Ballycarry in County Antrim on the Islandmagee peninsula.",
+  "history": "Ballycarry station serves the small village of the same name on the Antrim coast between Whitehead and Magheramorne. The village is close to the Islandmagee peninsula.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Limited local connections in the Ballycarry area.",
+  "address": "Lough Road, Ballycarry",
+  "lat": 54.77722,
+  "lng": -5.7256392
+}

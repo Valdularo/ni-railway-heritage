@@ -1,0 +1,22 @@
+{
+  "id": "seahill",
+  "name": "Seahill",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Seahill is a small station on the Belfast to Bangor line, serving the Seahill area between Cultra and Helen's Bay on the southern shore of Belfast Lough.",
+  "history": "Seahill is a small halt serving the residential community between Cultra and Helen's Bay along the shores of Belfast Lough.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Limited local connections in the Seahill area.",
+  "address": "Seahill, County Down",
+  "lat": 54.6608123,
+  "lng": -5.7682286
+}

@@ -1,0 +1,22 @@
+{
+  "id": "coleraine",
+  "name": "Coleraine",
+  "opened": 1855,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-L/Derry", "Coleraine-Portrush"],
+  "overview": "Coleraine is a major junction station on the NI Railways network, where the Belfast to L/Derry main line meets the branch to Portrush. It is one of the most important stations outside Belfast, serving a large catchment area in north County Londonderry.",
+  "history": "Coleraine has been a railway junction since the 1850s when both the main line from Belfast and the branch to Portrush opened. The town is one of the largest in Northern Ireland and home to Ulster University's main campus.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": true
+  },
+  "connections": "Bus services connect Coleraine to Portstewart, Portrush, Limavady, Ballymoney and surrounding areas. Ulster University Coleraine campus is nearby.",
+  "address": "Railway Place, Coleraine",
+  "lat": 55.1339557,
+  "lng": -6.6626658
+}

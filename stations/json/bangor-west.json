@@ -1,0 +1,22 @@
+{
+  "id": "bangor-west",
+  "name": "Bangor West",
+  "opened": 1865,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Bangor West is a station on the Belfast to Bangor line, serving the western suburbs of Bangor in County Down. It is the penultimate stop before the terminus at Bangor.",
+  "history": "Bangor West station serves the growing western residential areas of Bangor, providing a convenient stop for commuters who live on the western side of the town.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus services connect Bangor West to Bangor town centre and surrounding areas.",
+  "address": "Bangor West, County Down",
+  "lat": 54.659554,
+  "lng": -5.6929309
+}

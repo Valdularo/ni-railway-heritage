@@ -1,0 +1,22 @@
+{
+  "id": "finaghy",
+  "name": "Finaghy",
+  "opened": 1839,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Finaghy is a suburban station on the Belfast to Newry line, situated on Finaghy Road North in south Belfast. It serves the Finaghy and Musgrave Park area.",
+  "history": "The station has served the Finaghy area of south Belfast as part of the original Ulster Railway route out of Belfast heading south towards Lisburn and beyond.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Translink Metro bus services serve the Finaghy Road corridor.",
+  "address": "Finaghy Road North, Belfast",
+  "lat": 54.5640406,
+  "lng": -5.9858241
+}

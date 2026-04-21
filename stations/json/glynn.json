@@ -1,0 +1,22 @@
+{
+  "id": "glynn",
+  "name": "Glynn",
+  "opened": 1862,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Glynn is a small station on the Belfast to Larne line, serving the village of Glynn in County Antrim between Magheramorne and Larne Town.",
+  "history": "Glynn is a small village on the Antrim coast providing a stop on the approach to Larne from the south.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Limited local connections in the Glynn area.",
+  "address": "Glynn, County Antrim",
+  "lat": 54.827144,
+  "lng": -5.8070885
+}

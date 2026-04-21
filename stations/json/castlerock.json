@@ -1,0 +1,22 @@
+{
+  "id": "castlerock",
+  "name": "Castlerock",
+  "opened": 1855,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Castlerock is a station on the Belfast to L/Derry line, serving the seaside village of Castlerock on the north County Londonderry coast. The station is close to Castlerock beach and the Mussenden Temple at Downhill.",
+  "history": "Castlerock station serves one of the most scenic stretches of railway line in Ireland, with the track running close to the sea between Castlerock and Downhill with views across to Scotland on a clear day. The nearby Mussenden Temple perched on the clifftop at Downhill is one of Northern Ireland's most photographed landmarks.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Close to Castlerock beach and the Mussenden Temple at Downhill. Limited local bus connections.",
+  "address": "Sea Road, Castlerock",
+  "lat": 55.165303,
+  "lng": -6.7873526
+}

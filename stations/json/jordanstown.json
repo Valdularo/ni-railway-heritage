@@ -1,0 +1,22 @@
+{
+  "id": "jordanstown",
+  "name": "Jordanstown",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Jordanstown is a station on the Belfast to Larne line, serving the Jordanstown area of Newtownabbey in County Antrim. The station is close to the Ulster University Jordanstown campus.",
+  "history": "Jordanstown station serves the area around the Ulster University campus at Jordanstown, providing rail access for students and staff. The surrounding area is a largely residential suburb of Newtownabbey.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Close to Ulster University Jordanstown campus. Local bus services connect to Newtownabbey and Belfast.",
+  "address": "Jordanstown Road, Jordanstown",
+  "lat": 54.686973,
+  "lng": -5.8952955
+}

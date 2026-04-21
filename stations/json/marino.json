@@ -1,0 +1,22 @@
+{
+  "id": "marino",
+  "name": "Marino",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Marino is a small station on the Belfast to Bangor line, serving the Marino area between Holywood and Cultra on the southern shore of Belfast Lough.",
+  "history": "Marino station serves a small residential area between Holywood and Cultra on the shores of Belfast Lough. The station is a request stop serving the local community.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Limited local connections in the Marino area.",
+  "address": "Marino, County Down",
+  "lat": 54.6469655,
+  "lng": -5.8173462
+}

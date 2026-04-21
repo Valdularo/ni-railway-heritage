@@ -1,0 +1,22 @@
+{
+  "id": "downshire",
+  "name": "Downshire",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Downshire is a station on the Belfast to Larne line, serving the Downshire area of Carrickfergus on the Antrim coast north of the town centre.",
+  "history": "Downshire station serves the northern part of the Carrickfergus area as the line continues along the Antrim coast toward Whitehead.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus connections to Carrickfergus and Whitehead.",
+  "address": "Marine Highway, Carrickfergus",
+  "lat": 54.7209969,
+  "lng": -5.7903919
+}

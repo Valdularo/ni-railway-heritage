@@ -4,11 +4,11 @@
 
 const map = L.map('map', {
   maxBounds: [
-    [53.9, -8.2],
-    [55.4, -5.4]
+    [51.5, -11.0],
+    [59.0, -4.0]
   ],
   maxBoundsViscosity: 0.8,
-  minZoom: 7
+  minZoom: 6
 }).setView([54.7, -6.7], 8);
 
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -341,6 +341,15 @@ Promise.all([currentPromise, ...historicalPromises]).then(function() {
 function highlightLineOnLoad() {
   const params = new URLSearchParams(window.location.search);
   const highlightId = params.get('highlight');
+  const lat = params.get('lat');
+  const lng = params.get('lng');
+  const zoom = params.get('zoom');
+
+  // If just lat/lng/zoom with no line to highlight (e.g. from station page)
+  if (!highlightId && lat && lng) {
+    map.setView([parseFloat(lat), parseFloat(lng)], parseInt(zoom) || 15);
+    return;
+  }
 
   if (!highlightId) return;
 
@@ -348,8 +357,12 @@ function highlightLineOnLoad() {
   if (historicalLayers[highlightId]) {
     const layer = historicalLayers[highlightId];
     layer.addTo(map);
-    map.fitBounds(layer.getBounds(), { padding: [40, 40] });
     activateSidebarButton(highlightId);
+    if (lat && lng) {
+      map.setView([parseFloat(lat), parseFloat(lng)], parseInt(zoom) || 14);
+    } else {
+      map.fitBounds(layer.getBounds(), { padding: [40, 40] });
+    }
     return;
   }
 
@@ -361,8 +374,12 @@ function highlightLineOnLoad() {
   if (currentName && currentLayers[currentName]) {
     const layer = currentLayers[currentName];
     layer.addTo(map);
-    map.fitBounds(layer.getBounds(), { padding: [40, 40] });
     activateSidebarButton(highlightId);
+    if (lat && lng) {
+      map.setView([parseFloat(lat), parseFloat(lng)], parseInt(zoom) || 14);
+    } else {
+      map.fitBounds(layer.getBounds(), { padding: [40, 40] });
+    }
     return;
   }
 }

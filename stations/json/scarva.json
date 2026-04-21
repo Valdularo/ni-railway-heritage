@@ -1,0 +1,22 @@
+{
+  "id": "scarva",
+  "name": "Scarva",
+  "opened": 1859,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Scarva is a small station on the Belfast to Newry line, serving the village of Scarva in County Down between Portadown and Poyntzpass. The village is best known for the annual Sham Fight held on 13 July each year.",
+  "history": "Scarva station has served the village since 1859. The village is famous for the annual Sham Fight on 13 July, a colourful pageant re-enacting the Battle of the Boyne which attracts large crowds and has been held continuously since the eighteenth century.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Limited local connections in the Scarva area.",
+  "address": "Station Road, Scarva",
+  "lat": 54.3316331,
+  "lng": -6.3665647
+}

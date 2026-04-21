@@ -1,0 +1,22 @@
+{
+  "id": "moira",
+  "name": "Moira",
+  "opened": 1841,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Moira is a station on the Belfast to Newry line, serving the village of Moira in County Down. The village is known for its historic demesne and castle ruins and is a popular commuter village for Belfast and Lisburn.",
+  "history": "Moira station has served the village since the expansion of the Ulster Railway in the early 1840s. The village itself has historic connections to the Battle of Moira fought nearby in 637 AD.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus connections to Lisburn and Lurgan.",
+  "address": "Moira, County Down",
+  "lat": 54.4921069,
+  "lng": -6.2141498
+}

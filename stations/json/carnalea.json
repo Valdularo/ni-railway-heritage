@@ -1,0 +1,22 @@
+{
+  "id": "carnalea",
+  "name": "Carnalea",
+  "opened": 1865,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Carnalea is a station on the Belfast to Bangor line, serving the Carnalea area on the outskirts of Bangor in County Down.",
+  "history": "Carnalea station serves the residential area on the western outskirts of Bangor, providing a convenient stop for commuters before the line reaches Bangor West and Bangor.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus services connect Carnalea to Bangor town centre.",
+  "address": "Carnalea, Bangor",
+  "lat": 54.6660686,
+  "lng": -5.7056262
+}

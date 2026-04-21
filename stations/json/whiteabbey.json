@@ -1,0 +1,22 @@
+{
+  "id": "whiteabbey",
+  "name": "Whiteabbey",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Whiteabbey is a station on the Belfast to Larne line, serving the village of Whiteabbey on the northern shore of Belfast Lough in County Antrim.",
+  "history": "Whiteabbey station has served this north Belfast Lough community since the early days of the Belfast & Ballymena Railway. The area is known for Whiteabbey Hospital and the surrounding residential communities.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus services connect Whiteabbey to Newtownabbey and Belfast.",
+  "address": "Ypres Park, Whiteabbey",
+  "lat": 54.6721546,
+  "lng": -5.9045207
+}

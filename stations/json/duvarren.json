@@ -1,0 +1,22 @@
+{
+  "id": "duvarren",
+  "name": "Duvarren",
+  "opened": 1855,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Coleraine-Portrush"],
+  "overview": "Duvarren is a small station on the Coleraine to Portrush branch line, serving the area between University station and Portrush on the north Antrim coast.",
+  "history": "Duvarren station serves a small community on the outskirts of Portrush on the approach from Coleraine.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Limited local connections. Portrush town centre is nearby.",
+  "address": "Portrush, County Antrim",
+  "lat": 55.1962242,
+  "lng": -6.6611895
+}

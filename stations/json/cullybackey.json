@@ -1,0 +1,22 @@
+{
+  "id": "cullybackey",
+  "name": "Cullybackey",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Cullybackey is a station on the Belfast to L/Derry line, serving the village of Cullybackey in County Antrim between Ballymena and Ballymoney.",
+  "history": "Cullybackey is a small village in the Braid valley of County Antrim. The station has served the local community since the opening of the line through this part of Antrim.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus connections to Ballymena and Ballymoney.",
+  "address": "Station Road, Cullybackey",
+  "lat": 54.8881287,
+  "lng": -6.3445252
+}

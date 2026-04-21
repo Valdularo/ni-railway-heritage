@@ -1,0 +1,22 @@
+{
+  "id": "adelaide",
+  "name": "Adelaide",
+  "opened": 1839,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Adelaide is a suburban station on the Belfast to Newry line, situated in the south Belfast suburb of Adelaide close to the Lisburn Road. It is one of the first stops south of Belfast Grand Central on the Newry line.",
+  "history": "The station has served the south Belfast suburbs since the early days of the Ulster Railway. The surrounding area developed significantly during the twentieth century as Belfast expanded southward.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Translink Metro bus services serve the surrounding area along the Lisburn Road and Donegall Road corridors.",
+  "address": "Adelaide, Belfast",
+  "lat": 54.5784108,
+  "lng": -5.9550177
+}

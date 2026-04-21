@@ -1,0 +1,22 @@
+{
+  "id": "newry",
+  "name": "Newry",
+  "opened": 1852,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry", "Enterprise"],
+  "overview": "Newry is a major station on the NI Railways network, serving one of Northern Ireland's largest cities and an important stop on the Enterprise cross-border service between Belfast and Dublin. The city straddles the border between Counties Down and Armagh and is close to the Irish border.",
+  "history": "Newry has been served by rail since 1852 when the line from Belfast was completed. The station was formerly named Bessbrook. The city's position close to the Irish border made it an important junction on the cross-border Enterprise service. Newry has grown significantly in recent decades as a retail and commercial centre.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": true
+  },
+  "connections": "Translink bus services connect Newry to Armagh, Dundalk, Warrenpoint and surrounding areas. Cross-border bus services are also available.",
+  "address": "Newry, County Down",
+  "lat": 54.1887352,
+  "lng": -6.3628351
+}

@@ -1,0 +1,22 @@
+{
+  "id": "balmoral",
+  "name": "Balmoral",
+  "opened": 1839,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Balmoral is a suburban station on the Belfast to Newry line, serving the south Belfast suburb of Balmoral close to Stockman's Lane. The station sits near the Kings Hall exhibition centre site.",
+  "history": "Balmoral station has served the suburban communities of south Belfast for many decades. The nearby Kings Hall was one of Northern Ireland's most important exhibition and entertainment venues.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Translink Metro bus services connect to the surrounding south Belfast area.",
+  "address": "Stockman's Lane, Belfast",
+  "lat": 54.5686302,
+  "lng": -5.9685874
+}

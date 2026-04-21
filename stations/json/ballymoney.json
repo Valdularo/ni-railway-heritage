@@ -1,0 +1,22 @@
+{
+  "id": "ballymoney",
+  "name": "Ballymoney",
+  "opened": 1855,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Ballymoney is a station on the Belfast to L/Derry line, serving the market town of Ballymoney in County Antrim. The town was previously the junction for the narrow gauge Ballycastle Railway which closed in 1950.",
+  "history": "Ballymoney station was previously a junction where passengers could change to the narrow gauge Ballycastle Railway for services to the north Antrim coast. The Ballycastle line closed in 1950 leaving Ballymoney as a through station on the main line.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Bus services connect Ballymoney to Ballycastle, Coleraine and surrounding areas.",
+  "address": "Seymour Street, Ballymoney",
+  "lat": 55.066495,
+  "lng": -6.5138808
+}

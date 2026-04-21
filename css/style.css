@@ -234,6 +234,16 @@ nav a:hover {
   border-top: 0.5px solid rgba(255,255,255,0.15);
   margin: 8px 0;
 }
+/* -------------------------------------------------------
+   MINI MAP
+------------------------------------------------------- */
+
+#line-mini-map {
+  height: 100%;
+  min-height: 200px;
+  opacity: 0.9;
+  border-left: 1px solid rgba(255,255,255,0.1);
+}
 
 /* -------------------------------------------------------
    STATIONS TOGGLE
@@ -264,6 +274,24 @@ nav a:hover {
   border-color: rgba(255,255,255,0.2);
 }
 
+.station-map-link {
+  font-size: 11px;
+  color: #1D9E75;
+  text-decoration: none;
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid #1D9E75;
+  margin-left: 4px;
+  flex-shrink: 0;
+  order: 1;
+  align-self: center;
+}
+
+.station-map-link:hover {
+  background: #1D9E75;
+  color: white;
+}
+
 /* -------------------------------------------------------
    INFO PAGE — GENERAL
 ------------------------------------------------------- */
@@ -277,14 +305,18 @@ body.info-page {
 ------------------------------------------------------- */
 
 .line-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  align-items: stretch;
+  min-height: 180px;
   background: #1a1a2e;
   color: white;
-  padding: 40px 20px;
 }
 
 .line-hero-inner {
-  max-width: 860px;
-  margin: 0 auto;
+  max-width: 100%;
+  padding: 32px 40px;
 }
 
 .line-operator {
@@ -320,6 +352,7 @@ body.info-page {
   text-decoration: none;
   border-radius: 4px;
   font-size: 13px;
+  align-self: flex-start;
 }
 
 .btn-view-map:hover {
@@ -456,15 +489,17 @@ body.info-page {
    LINES LISTING PAGE
 ------------------------------------------------------- */
 
-.lines-hero {
-  background: #1a1a2e;
-  color: white;
-  padding: 40px 20px;
+.line-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  align-items: stretch;
+  min-height: 200px;
 }
 
-.lines-hero-inner {
-  max-width: 960px;
-  margin: 0 auto;
+.line-hero-inner {
+  max-width: 100%;
+  padding: 40px;
 }
 
 .lines-hero h1 {
@@ -645,6 +680,64 @@ body.info-page {
   font-size: 13px;
   color: #555;
   line-height: 1.5;
+}
+
+/* -------------------------------------------------------
+   STATION PAGE
+------------------------------------------------------- */
+
+.station-lines-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.station-line-tag {
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.facilities-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.facility-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  padding: 6px 0;
+  border-bottom: 0.5px solid #eee;
+}
+
+.facility-icon {
+  font-size: 13px;
+  flex-shrink: 0;
+  width: 16px;
+  text-align: center;
+}
+
+.facility-yes .facility-icon {
+  color: #1D9E75;
+}
+
+.facility-no .facility-icon {
+  color: #ccc;
+}
+
+.facility-yes .facility-label {
+  color: #333;
+}
+
+.facility-no .facility-label {
+  color: #bbb;
 }
 
 /* -------------------------------------------------------

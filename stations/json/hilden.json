@@ -1,0 +1,22 @@
+{
+  "id": "hilden",
+  "name": "Hilden",
+  "opened": 1839,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Hilden is a station on the Belfast to Newry line, situated on the northern edge of Lisburn serving the Hilden area. The station is close to the Hilden Brewery, one of Northern Ireland's best known craft breweries.",
+  "history": "Hilden is a small community just north of Lisburn that developed around the linen industry. The station serves as an additional stop between Lambeg and Lisburn.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus connections to Lisburn town centre.",
+  "address": "Grand Street, Hilden, Lisburn",
+  "lat": 54.5222969,
+  "lng": -6.0293849
+}

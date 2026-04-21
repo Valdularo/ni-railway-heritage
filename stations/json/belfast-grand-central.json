@@ -1,0 +1,22 @@
+{
+  "id": "belfast-grand-central",
+  "name": "Belfast Grand Central",
+  "opened": 2024,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry", "Belfast-Bangor", "Belfast-Larne", "Belfast-L/Derry", "Enterprise"],
+  "overview": "Belfast Grand Central is the main railway terminus in Northern Ireland, opened in September 2024 as the new hub for the NI Railways network. Located on Great Victoria Street in the heart of Belfast city centre, it replaced the former Central Station at Lanyon Place as the primary terminus and brought all NI Railways services under one roof for the first time.",
+  "history": "The station was developed as part of a major regeneration of the former Europa Bus Centre site on Great Victoria Street. It was designed to provide Belfast with a modern, integrated transport hub combining rail, bus and coach services. The opening of Grand Central marked a significant milestone for public transport in Northern Ireland, providing step-free access throughout and modern passenger facilities.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": true,
+    "accessibility": true,
+    "toilets": true
+  },
+  "connections": "Belfast Grand Central is directly integrated with the Europa Bus Centre, providing connections to Translink Metro bus services, Goldline coaches, and cross-border services. The station is within walking distance of Belfast city centre, Great Victoria Street and the Botanic area.",
+  "address": "Great Victoria Street, Belfast",
+  "lat": 54.5949816,
+  "lng": -5.9400107
+}

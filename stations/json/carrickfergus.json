@@ -1,0 +1,22 @@
+{
+  "id": "carrickfergus",
+  "name": "Carrickfergus",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Carrickfergus is a major station on the Belfast to Larne line, serving one of the oldest towns in Ireland. The town is dominated by the magnificent Norman castle on the shores of Belfast Lough and is a popular tourist destination.",
+  "history": "Carrickfergus was one of the first destinations reached by the Belfast & Ballymena Railway when it opened in 1848. The town has one of the best preserved Norman castles in Ireland, dating from the twelfth century, and a rich history as a major port and garrison town.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Bus services connect Carrickfergus to Larne, Belfast and surrounding areas. Carrickfergus Castle and marina are a short walk from the station.",
+  "address": "Carrickfergus, County Antrim",
+  "lat": 54.7175375,
+  "lng": -5.8095912
+}

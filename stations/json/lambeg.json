@@ -1,0 +1,22 @@
+{
+  "id": "lambeg",
+  "name": "Lambeg",
+  "opened": 1839,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Lambeg is a station on the Belfast to Newry line, serving the village of Lambeg on the northern outskirts of Lisburn beside the River Lagan. The village is historically associated with the linen industry and drumming traditions.",
+  "history": "Lambeg village has a long history associated with the linen industry that once dominated this part of the Lagan Valley. The station has served the village since the Ulster Railway era.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus connections to Lisburn and Belfast.",
+  "address": "Lambeg, County Antrim",
+  "lat": 54.5296586,
+  "lng": -6.0296261
+}

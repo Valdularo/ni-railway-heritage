@@ -1,0 +1,22 @@
+{
+  "id": "antrim",
+  "name": "Antrim",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Antrim is a major station on the Belfast to L/Derry line, serving the county town of Antrim. The station is an important interchange point and is close to Belfast International Airport.",
+  "history": "Antrim station has served the county town since the opening of the Belfast & Ballymena Railway. The town sits at the northeastern corner of Lough Neagh and has grown significantly as a commuter town. The proximity of Belfast International Airport at Aldergrove adds to the station's importance.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Bus services connect Antrim to Belfast International Airport, Ballymena, Lisburn and surrounding areas.",
+  "address": "Station Road, Antrim",
+  "lat": 54.7180968,
+  "lng": -6.2114756
+}

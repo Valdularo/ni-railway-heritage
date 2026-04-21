@@ -1,0 +1,22 @@
+{
+  "id": "downhill",
+  "name": "Downhill",
+  "opened": 1855,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Downhill is a small station on the Belfast to L/Derry line, situated on one of the most scenic sections of railway in Ireland where the track runs between the sea and the cliffs near the Mussenden Temple.",
+  "history": "Downhill station sits on one of the most dramatic sections of the NI Railways network, where the line hugs the coast between the Atlantic Ocean and the basalt cliffs below Downhill Demesne. The Mussenden Temple, built by the eccentric Bishop of Derry in the 18th century, overlooks the station from the clifftop above.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Close to Downhill Demesne and Mussenden Temple (National Trust). Limited local connections.",
+  "address": "Downhill, County Londonderry",
+  "lat": 55.1743,
+  "lng": -6.8634
+}

@@ -1,0 +1,22 @@
+{
+  "id": "poyntzpass",
+  "name": "Poyntzpass",
+  "opened": 1852,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Poyntzpass is a small rural station on the Belfast to Newry line, serving the village of Poyntzpass in County Armagh close to the County Down border. It is one of the smaller stations on the network.",
+  "history": "Poyntzpass station became sadly well known in March 1998 when two friends, one Catholic and one Protestant, were shot dead in the village bar in one of the last sectarian murders of the Troubles. The tragedy shocked Northern Ireland and the story of the two friends became a symbol of the cost of the conflict.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Limited local bus connections in the Poyntzpass area.",
+  "address": "Poyntzpass, County Armagh",
+  "lat": 54.2930466,
+  "lng": -6.3719667
+}

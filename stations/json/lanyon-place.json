@@ -1,0 +1,22 @@
+{
+  "id": "lanyon-place",
+  "name": "Lanyon Place",
+  "opened": 1976,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor", "Belfast-Larne", "Belfast-L/Derry"],
+  "overview": "Lanyon Place is a station in Belfast city centre, situated on East Bridge Street near the River Lagan. It was previously known as Belfast Central and served as the main Belfast terminus before the opening of Belfast Grand Central in 2024. It remains an important stop on all cross-city services.",
+  "history": "The station opened in 1976 as Belfast Central, built to replace several of Belfast's historic termini that had been closed. It was renamed Lanyon Place in 2019 in recognition of the surrounding regenerated waterfront quarter. Following the opening of Belfast Grand Central in 2024 it became an intermediate stop rather than a terminus.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": true
+  },
+  "connections": "Close to the Waterfront Hall, Belfast Waterfront and the Cathedral Quarter. Metro bus services connect to the city centre.",
+  "address": "East Bridge Street, Belfast",
+  "lat": 54.5951512,
+  "lng": -5.9172896
+}

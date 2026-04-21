@@ -1,0 +1,22 @@
+{
+  "id": "mossley-west",
+  "name": "Mossley West",
+  "opened": 1988,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Mossley West is a station on the Belfast to L/Derry line, serving the Mossley area of Newtownabbey in County Antrim. It is the first stop north of York Street on the L/Derry line.",
+  "history": "Mossley West station was opened in 1988 to serve the growing residential areas of Newtownabbey. It provides a convenient commuter stop for residents of Mossley and the surrounding areas.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Local bus services connect Mossley West to Newtownabbey and Belfast.",
+  "address": "The Glade, Mossley, Newtownabbey",
+  "lat": 54.6968183,
+  "lng": -5.9510752
+}

@@ -1,0 +1,22 @@
+{
+  "id": "botanic",
+  "name": "Botanic",
+  "opened": 1976,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor", "Belfast-Larne", "Belfast-L/Derry"],
+  "overview": "Botanic is a station in the Queen's Quarter of Belfast, serving the Botanic Gardens, Queen's University Belfast and the surrounding area. It is one of the most used stations on the cross-city line due to the density of student and visitor traffic in the area.",
+  "history": "Botanic station serves one of Belfast's most vibrant quarters, home to Queen's University, the Ulster Museum, the Botanic Gardens and a lively cafe and restaurant scene. The station was part of the cross-city link opened in 1976.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Close to Queen's University Belfast, Botanic Gardens and the Ulster Museum. Metro bus services serve the Lisburn Road and University Road corridors.",
+  "address": "Botanic Avenue, Belfast",
+  "lat": 54.5883819,
+  "lng": -5.9326473
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dunmurry",
+  "name": "Dunmurry",
+  "opened": 1839,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Dunmurry is a suburban station on the Belfast to Newry line, serving the town of Dunmurry on the southern outskirts of Belfast. It is a popular commuter station for residents of Dunmurry and the surrounding area.",
+  "history": "Dunmurry station has been part of the main line south from Belfast since the Ulster Railway era. The town of Dunmurry grew significantly during the twentieth century as Belfast expanded outward.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Translink bus services connect Dunmurry to surrounding areas including Lisburn and south Belfast.",
+  "address": "Upper Dunmurry Lane, Dunmurry",
+  "lat": 54.5531263,
+  "lng": -6.0032081
+}

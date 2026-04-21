@@ -1,0 +1,22 @@
+{
+  "id": "larne-harbour",
+  "name": "Larne Harbour",
+  "opened": 1862,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Larne Harbour is the terminus of the Belfast to Larne line, situated directly at the ferry terminal for Stena Line services to Cairnryan in Scotland. It is one of the few remaining rail connections to a working ferry port in Ireland.",
+  "history": "Larne Harbour station was built to serve the port of Larne, which has been a major gateway between Ireland and Scotland for centuries. The rail connection to the harbour makes it one of the most convenient cross-channel ferry connections in Ireland, allowing passengers to travel by train directly to the ferry terminal.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Direct connection to Stena Line ferry services to Cairnryan, Scotland. Services to Belfast take approximately 1 hour 10 minutes by train.",
+  "address": "Olderfleet Road, Larne",
+  "lat": 54.8478421,
+  "lng": -5.7986555
+}

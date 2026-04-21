@@ -1,0 +1,22 @@
+{
+  "id": "trooperslane",
+  "name": "Troopers Lane",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Troopers Lane is a station on the Belfast to Larne line, serving the area between Greenisland and Clipperstown on the Antrim coast.",
+  "history": "Troopers Lane is a small halt on the Larne line serving the local community between Greenisland and Carrickfergus.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Limited local connections in the Trooperslane area.",
+  "address": "Trooperslane, County Antrim",
+  "lat": 54.7102751,
+  "lng": -5.8490732
+}

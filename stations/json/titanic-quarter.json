@@ -1,0 +1,22 @@
+{
+  "id": "titanic-quarter",
+  "name": "Titanic Quarter",
+  "opened": 2018,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Titanic Quarter station serves the regenerated Titanic Quarter area of Belfast, home to the Titanic Belfast museum, the Titanic Studios film complex and a growing residential and commercial district. The station was formerly known as Bridge End.",
+  "history": "The station was rebranded as Titanic Quarter to reflect the major regeneration of the surrounding area, which was previously the site of the Harland and Wolff shipyard where RMS Titanic was built. The area has been transformed into one of Belfast's most visited tourist destinations.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Close to Titanic Belfast museum, the SS Nomadic, Titanic Studios and the Titanic Quarter development. Metro bus services connect to the city centre.",
+  "address": "Queens Road, Titanic Quarter, Belfast",
+  "lat": 54.6018934,
+  "lng": -5.9064967
+}

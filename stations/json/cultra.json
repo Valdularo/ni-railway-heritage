@@ -1,0 +1,22 @@
+{
+  "id": "cultra",
+  "name": "Cultra",
+  "opened": 1848,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Cultra is a station on the Belfast to Bangor line, serving the affluent Cultra area of County Down and providing the nearest rail access to the Ulster Folk Museum and Ulster Transport Museum.",
+  "history": "Cultra station serves one of the most desirable residential areas in Northern Ireland. The Ulster Folk Museum and Ulster Transport Museum complex at Cultra is one of the most visited attractions in Northern Ireland and the station provides easy access for visitors.",
+  "facilities": {
+    "ticket_office": false,
+    "waiting_room": false,
+    "car_park": false,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": false
+  },
+  "connections": "Adjacent to the Ulster Folk Museum and Ulster Transport Museum. Local bus connections to Holywood and Bangor.",
+  "address": "Cultra, County Down",
+  "lat": 54.6523133,
+  "lng": -5.8049808
+}

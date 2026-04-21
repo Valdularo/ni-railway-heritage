@@ -1,0 +1,22 @@
+{
+  "id": "portadown",
+  "name": "Portadown",
+  "opened": 1842,
+  "status": "open",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry", "Enterprise"],
+  "overview": "Portadown is an important junction station on the NI Railways network, where the Belfast to Newry line meets the Enterprise cross-border service to Dublin. It is the first stop for Enterprise services heading south from Belfast Grand Central.",
+  "history": "Portadown has been a railway junction of significance since the 1840s. It was previously a major junction on the Great Northern Railway (Ireland) network, where lines diverged toward Armagh, Dungannon and Dublin. The GNR(I) line westward through Dungannon to L/Derry closed in 1965, leaving Portadown as a through station rather than a junction on the closed routes.",
+  "facilities": {
+    "ticket_office": true,
+    "waiting_room": true,
+    "car_park": true,
+    "bicycle_storage": false,
+    "accessibility": true,
+    "toilets": true
+  },
+  "connections": "Translink bus services connect Portadown to Armagh, Lurgan, Craigavon and surrounding areas.",
+  "address": "Northway, Portadown",
+  "lat": 54.4250835,
+  "lng": -6.4454404
+}
