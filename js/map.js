@@ -98,6 +98,7 @@ function addSidebarButton(name, type, color, onClick, infoId) {
   mainArea.addEventListener('click', function() {
     onClick();
     btn.classList.toggle('active');
+    updateResetButton();
   });
 
   btn.appendChild(mainArea);
@@ -250,7 +251,6 @@ const historicalPromises = historicalLines.map(function(line) {
 
 const stationsVisible = { value: false };
 
-// Name overrides — OSM names that differ from our station page IDs
 const stationNameOverrides = {
   'Derry~Londonderry': 'derry-londonderry',
   'Belfast Lanyon Place': 'lanyon-place',
@@ -258,7 +258,6 @@ const stationNameOverrides = {
   'Dhu Varren': 'duvarren'
 };
 
-// Display name overrides — what to show in the popup
 const stationDisplayNames = {
   'Derry~Londonderry': 'Derry~Londonderry',
   'Belfast Lanyon Place': 'Lanyon Place',
@@ -319,7 +318,6 @@ fetch('data/stations.geojson')
     stationLayer.addData(data);
   });
 
-// Add a toggle button to the map for stations
 const stationsControl = L.control({ position: 'topleft' });
 
 stationsControl.onAdd = function() {
@@ -337,12 +335,142 @@ stationsControl.onAdd = function() {
       div.classList.add('active');
       stationsVisible.value = true;
     }
+    updateResetButton();
   });
 
   return div;
 };
 
 stationsControl.addTo(map);
+
+// -------------------------------------------------------
+// RESET BUTTON
+// -------------------------------------------------------
+
+function isDefaultState() {
+  const allCurrentOn = Object.keys(currentLayers).every(function(name) {
+    return map.hasLayer(currentLayers[name]);
+  });
+
+  const noHistoricalOn = Object.keys(historicalLayers).every(function(id) {
+    return !map.hasLayer(historicalLayers[id]);
+  });
+
+  return allCurrentOn && noHistoricalOn && stationsVisible.value;
+}
+
+function updateResetButton() {
+  const btn = document.getElementById('reset-btn');
+  if (!btn) return;
+  btn.style.display = isDefaultState() ? 'none' : 'block';
+}
+
+function initResetButton() {
+  const btn = document.getElementById('reset-btn');
+
+  // Hide on load since we start in default state
+  btn.style.display = 'none';
+
+  btn.addEventListener('click', function() {
+    // Remove all historical layers
+    Object.keys(historicalLayers).forEach(function(id) {
+      if (map.hasLayer(historicalLayers[id])) {
+        map.removeLayer(historicalLayers[id]);
+      }
+    });
+
+    // Remove and re-add all current layers
+    Object.keys(currentLayers).forEach(function(name) {
+      if (map.hasLayer(currentLayers[name])) {
+        map.removeLayer(currentLayers[name]);
+      }
+      currentLayers[name].addTo(map);
+    });
+
+    // Reset all button active states
+    document.querySelectorAll('.line-btn').forEach(function(b) {
+      b.classList.remove('active');
+    });
+
+    // Re-activate current network buttons
+    document.querySelectorAll('.sidebar-current .line-btn').forEach(function(b) {
+      b.classList.add('active');
+    });
+
+    // Show stations if hidden
+    if (!stationsVisible.value) {
+      stationLayer.addTo(map);
+      stationsVisible.value = true;
+      document.querySelector('.stations-toggle').classList.add('active');
+    }
+
+    // Reset map view
+    map.setView([54.7, -6.7], 8);
+    updateResetButton();
+  });
+}
+
+function initToggleAll() {
+  document.getElementById('toggle-all-on').addEventListener('click', function() {
+    // Turn on all current layers
+    Object.keys(currentLayers).forEach(function(name) {
+      if (!map.hasLayer(currentLayers[name])) {
+        currentLayers[name].addTo(map);
+      }
+    });
+
+    // Turn on all historical layers
+    Object.keys(historicalLayers).forEach(function(id) {
+      if (!map.hasLayer(historicalLayers[id])) {
+        historicalLayers[id].addTo(map);
+      }
+    });
+
+    // Activate all buttons
+    document.querySelectorAll('.line-btn').forEach(function(btn) {
+      btn.classList.add('active');
+    });
+
+    // Show stations if hidden
+    if (!stationsVisible.value) {
+      stationLayer.addTo(map);
+      stationsVisible.value = true;
+      document.querySelector('.stations-toggle').classList.add('active');
+    }
+
+    updateResetButton();
+  });
+
+  document.getElementById('toggle-all-off').addEventListener('click', function() {
+    // Turn off all current layers
+    Object.keys(currentLayers).forEach(function(name) {
+      if (map.hasLayer(currentLayers[name])) {
+        map.removeLayer(currentLayers[name]);
+      }
+    });
+
+    // Turn off all historical layers
+    Object.keys(historicalLayers).forEach(function(id) {
+      if (map.hasLayer(historicalLayers[id])) {
+        map.removeLayer(historicalLayers[id]);
+      }
+    });
+
+    // Deactivate all buttons
+    document.querySelectorAll('.line-btn').forEach(function(btn) {
+      btn.classList.remove('active');
+    });
+
+    // Hide stations
+    if (stationsVisible.value) {
+      map.removeLayer(stationLayer);
+      stationsVisible.value = false;
+      document.querySelector('.stations-toggle').classList.remove('active');
+    }
+
+    updateResetButton();
+  });
+}
 
 // -------------------------------------------------------
 // HIGHLIGHT ON LOAD
@@ -368,6 +496,8 @@ Promise.all([currentPromise, ...historicalPromises]).then(function() {
   document.querySelector('.stations-toggle').classList.add('active');
 
   highlightLineOnLoad();
+  initResetButton();
+  initToggleAll();
 });
 
 function highlightLineOnLoad() {
@@ -395,6 +525,7 @@ function highlightLineOnLoad() {
     } else {
       map.fitBounds(layer.getBounds(), { padding: [40, 40] });
     }
+    updateResetButton();
     return;
   }
 
@@ -412,6 +543,7 @@ function highlightLineOnLoad() {
     } else {
       map.fitBounds(layer.getBounds(), { padding: [40, 40] });
     }
+    updateResetButton();
     return;
   }
 }

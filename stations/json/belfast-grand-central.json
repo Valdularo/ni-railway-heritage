@@ -20,8 +20,8 @@
   "lat": 54.5949816,
   "lng": -5.9400107,
   "images": [
-  { "file": "belfast-grand-central-1.jpg", "caption": "The Grosvenor Road entrance to the station." },
-  { "file": "route-map.png", "caption": "A map showing all NI Railways lines and stations." },
-  { "file": "GCS_sign.jpg", "caption": "A platform sign at Belfast Grand Central Station." }
+  { "file": "../../images/stations/belfast-grand-central/belfast-grand-central-1.jpg", "caption": "The Grosvenor Road entrance to the station." },
+  { "file": "../../images/stations/belfast-grand-central/route-map.png", "caption": "A map showing all NI Railways lines and stations." },
+  { "file": "../../images/stations/belfast-grand-central/GCS_sign.jpg", "caption": "A platform sign at Belfast Grand Central Station." }
 ]
 }

@@ -27,27 +27,47 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 20px;
+  padding: 0 24px;
   background: #16213e;
   color: white;
+  height: 52px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  flex-shrink: 0;
 }
 
 .site-title {
   font-size: 15px;
-  font-weight: 500;
+  font-weight: 600;
   color: white;
   text-decoration: none;
+  letter-spacing: 0.3px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 4px;
 }
 
 nav a {
-  color: #ccc;
+  color: rgba(255,255,255,0.55);
   text-decoration: none;
-  margin-left: 20px;
   font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: all 0.15s;
+  font-weight: 500;
 }
 
 nav a:hover {
   color: white;
+  background: rgba(255,255,255,0.08);
+}
+
+nav a.active {
+  color: white;
+  background: rgba(255,255,255,0.1);
 }
 
 /* -------------------------------------------------------
@@ -104,6 +124,59 @@ nav a:hover {
   color: #444;
 }
 
+.sidebar-toggle-all {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.toggle-all-btn {
+  flex: 1;
+  padding: 7px 12px;
+  background: none;
+  border: 1px solid #3a3a5e;
+  border-radius: 4px;
+  color: #888;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.toggle-all-btn:hover {
+  border-color: #1D9E75;
+  color: #1D9E75;
+}
+
+/* -------------------------------------------------------
+   BACK BUTTON
+------------------------------------------------------- */
+
+.back-btn {
+  display: inline-block;
+  padding: 8px 18px;
+  background: #1D9E75;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 16px;
+  transition: background 0.15s;
+}
+
+.back-btn:hover {
+  background: #0F6E56;
+}
+
+.back-btn:hover {
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
 /* -------------------------------------------------------
    SIDEBAR BUTTONS
 ------------------------------------------------------- */
@@ -125,6 +198,13 @@ nav a:hover {
   border-left: 3px solid var(--line-color, #1D9E75);
 }
 
+.line-btn.active .line-btn-main {
+  color: white;
+}
+
+.line-btn:not(.active) .line-btn-main {
+  opacity: 0.5;
+}
 .line-btn-main {
   display: flex;
   align-items: center;
@@ -153,7 +233,8 @@ nav a:hover {
 
 .line-btn-info {
   font-size: 11px;
-  color: #555;
+  font-weight: 600;
+  color: #1D9E75;
   text-decoration: none;
   padding: 0 12px;
   border-left: 1px solid #2a2a3e;
@@ -161,12 +242,39 @@ nav a:hover {
   align-self: stretch;
   display: flex;
   align-items: center;
-  transition: color 0.15s;
+  transition: color 0.15s, background 0.15s;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
 }
 
 .line-btn-info:hover {
-  color: #aaa;
-  background: #25253a;
+  color: white;
+  background: #1D9E75;
+}
+
+.sidebar-reset {
+  padding: 12px 16px;
+  border-bottom: 1px solid #2a2a3e;
+}
+
+.reset-btn {
+  width: 100%;
+  padding: 7px 12px;
+  background: none;
+  border: 1px solid #3a3a5e;
+  border-radius: 4px;
+  color: #888;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.reset-btn:hover {
+  border-color: #1D9E75;
+  color: #1D9E75;
 }
 
 /* -------------------------------------------------------
@@ -907,6 +1015,156 @@ body.info-page {
 
 .facility-no .facility-label {
   color: #bbb;
+}
+
+/* -------------------------------------------------------
+   WELCOME MODAL
+------------------------------------------------------- */
+
+.welcome-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+  animation: welcome-fade-in 0.3s ease;
+}
+
+.welcome-overlay.welcome-hiding {
+  animation: welcome-fade-out 0.3s ease forwards;
+}
+
+@keyframes welcome-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes welcome-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+.welcome-modal {
+  background: #1e1e2e;
+  border-radius: 12px;
+  max-width: 560px;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 24px 80px rgba(0,0,0,0.5);
+  animation: welcome-slide-in 0.3s ease;
+}
+
+@keyframes welcome-slide-in {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.welcome-header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  padding: 32px 32px 28px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.welcome-header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 6px;
+}
+
+.welcome-subtitle {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  margin: 0;
+}
+
+.welcome-body {
+  padding: 24px 32px;
+}
+
+.welcome-body > p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.welcome-features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.welcome-feature {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.welcome-feature-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.welcome-feature strong {
+  display: block;
+  font-size: 13px;
+  color: white;
+  margin-bottom: 2px;
+}
+
+.welcome-feature p {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.welcome-footer {
+  padding: 20px 32px 24px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.welcome-btn {
+  background: #1D9E75;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.welcome-btn:hover {
+  background: #0F6E56;
+}
+
+.welcome-remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.35);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.welcome-remember input {
+  cursor: pointer;
+  accent-color: #1D9E75;
 }
 
 /* -------------------------------------------------------

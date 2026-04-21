@@ -1,0 +1,20 @@
+{
+  "id": "caf-4000",
+  "name": "CAF Class 4000",
+  "type": "Electric Multiple Unit",
+  "manufacturer": "CAF (Construcciones y Auxiliar de Ferrocarriles)",
+  "introduced": 2004,
+  "retired": null,
+  "status": "active",
+  "operator": "NI Railways",
+  "lines": ["Belfast-Newry", "Belfast-Bangor", "Belfast-Larne", "Belfast-L/Derry", "Coleraine-Portrush", "Enterprise"],
+  "overview": "...",
+  "history": "...",
+  "specifications": {
+    "top_speed_mph": 100,
+    "seats": 164,
+    "power": "Electric/Diesel",
+    "formation": "3-car sets"
+  },
+  "images": []
+}

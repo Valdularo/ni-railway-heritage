@@ -639,5 +639,14 @@
     });
   });
 </script>
+
+
+<script>
+  document.querySelectorAll('nav a').forEach(function(link) {
+    if (link.href === window.location.href.split('?')[0]) {
+      link.classList.add('active');
+    }
+  });
+</script>
 </body>
 </html>

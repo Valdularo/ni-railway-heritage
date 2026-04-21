@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NI Railway Heritage</title>
+  <title>Northern Ireland Railway Heritage</title>
 
   <!-- Leaflet CSS - this styles the map itself -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -14,7 +14,7 @@
 <body>
 
 <header class="site-header">
-    <a href="index.html" class="site-title">NI Railway Heritage</a>
+    <a href="index.html" class="site-title">Northern Ireland Railway Heritage</a>
     <nav>
   <a href="index.html">Map</a>
   <a href="lines.html">Lines</a>
@@ -26,17 +26,26 @@
   <div class="layout">
 
     <aside class="sidebar">
-      <div class="sidebar-section">
-        <div class="sidebar-section-title">Current Network</div>
-        <div class="sidebar-current"></div>
-      </div>
-      <div class="sidebar-section">
-        <div class="sidebar-section-title">Historical Lines</div>
-        <div class="sidebar-historical"></div>
-      </div>
-      <div class="sidebar-spacer"></div>
-      <div class="sidebar-copyright">© Christopher Sanderson</div>
-    </aside>
+  <div class="sidebar-reset">
+    <div class="sidebar-reset">
+  <button id="reset-btn" class="reset-btn">Reset to default</button>
+  <div class="sidebar-toggle-all">
+    <button id="toggle-all-on" class="toggle-all-btn">All on</button>
+    <button id="toggle-all-off" class="toggle-all-btn">All off</button>
+  </div>
+</div>
+  </div>
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Current Network</div>
+    <div class="sidebar-current"></div>
+  </div>
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Historical Lines</div>
+    <div class="sidebar-historical"></div>
+  </div>
+  <div class="sidebar-spacer"></div>
+  <div class="sidebar-copyright">© Christopher Sanderson</div>
+</aside>
 
     <main id="map"></main>
 
@@ -48,5 +57,93 @@
   <!-- Our own JS file, loaded last so the HTML above exists before it runs -->
   <script src="js/map.js"></script>
 
+  <div class="welcome-overlay" id="welcome-overlay">
+  <div class="welcome-modal">
+    <div class="welcome-header">
+      <h1>NI Railway Heritage</h1>
+      <p class="welcome-subtitle">An interactive guide to the railways of Northern Ireland</p>
+    </div>
+    <div class="welcome-body">
+      <p>Welcome to NI Railway Heritage — an interactive map exploring both the current rail network and the historical lines that once served communities across Northern Ireland.</p>
+      <div class="welcome-features">
+        <div class="welcome-feature">
+          <span class="welcome-feature-icon">🗺️</span>
+          <div>
+            <strong>Interactive Map</strong>
+            <p>Toggle current and historical railway lines on and off using the sidebar. Click any line or station for more information.</p>
+          </div>
+        </div>
+        <div class="welcome-feature">
+          <span class="welcome-feature-icon">🚉</span>
+          <div>
+            <strong>Stations</strong>
+            <p>Click any station marker on the map or browse the Stations page to explore individual station histories and facilities.</p>
+          </div>
+        </div>
+        <div class="welcome-feature">
+          <span class="welcome-feature-icon">📋</span>
+          <div>
+            <strong>Lines</strong>
+            <p>Visit the Lines page for a full index of current and historical routes, each with detailed history, stations and timelines.</p>
+          </div>
+        </div>
+        <div class="welcome-feature">
+          <span class="welcome-feature-icon">📖</span>
+          <div>
+            <strong>History</strong>
+            <p>Read about the story of railways in Northern Ireland — from the Victorian pioneers to the closures that shaped the network today.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="welcome-footer">
+      <button class="welcome-btn" id="welcome-close">Explore the map</button>
+      <label class="welcome-remember">
+        <input type="checkbox" id="welcome-dont-show" />
+        Don't show this again
+      </label>
+    </div>
+  </div>
+</div>
+
+<script>
+  const overlay = document.getElementById('welcome-overlay');
+  const closeBtn = document.getElementById('welcome-close');
+  const dontShow = document.getElementById('welcome-dont-show');
+
+  // Only show if user hasn't dismissed it permanently
+  if (localStorage.getItem('welcome-dismissed') === 'true') {
+    overlay.style.display = 'none';
+  }
+
+  closeBtn.addEventListener('click', function() {
+    if (dontShow.checked) {
+      localStorage.setItem('welcome-dismissed', 'true');
+    }
+    overlay.classList.add('welcome-hiding');
+    setTimeout(function() {
+      overlay.style.display = 'none';
+    }, 300);
+  });
+
+  // Also close on backdrop click
+  overlay.addEventListener('click', function(e) {
+    if (e.target === overlay) {
+      overlay.classList.add('welcome-hiding');
+      setTimeout(function() {
+        overlay.style.display = 'none';
+      }, 300);
+    }
+  });
+</script>
+
+
+<script>
+  document.querySelectorAll('nav a').forEach(function(link) {
+    if (link.href === window.location.href.split('?')[0]) {
+      link.classList.add('active');
+    }
+  });
+</script>
 </body>
 </html>

@@ -14,6 +14,7 @@ if (!stationId) {
       document.getElementById('station-content').innerHTML = buildPage(data);
       initMiniMap(data);
       initGallery();
+      initBackButton();
     })
     .catch(err => {
       document.getElementById('station-content').innerHTML =
@@ -206,4 +207,17 @@ function initGallery() {
     if (e.key === 'ArrowLeft' && currentIndex > 0) openLightbox(currentIndex - 1);
     if (e.key === 'ArrowRight' && currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
   });
+}
+
+function initBackButton() {
+  if (window.history.length > 1) {
+    const backBtn = document.createElement('button');
+    backBtn.className = 'back-btn';
+    backBtn.innerHTML = '← Back';
+    backBtn.addEventListener('click', function() {
+      window.history.back();
+    });
+    const hero = document.querySelector('.line-hero-inner');
+    if (hero) hero.prepend(backBtn);
+  }
 }
