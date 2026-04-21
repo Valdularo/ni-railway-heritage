@@ -13,6 +13,7 @@ if (!stationId) {
       document.title = data.name + ' — NI Railway Heritage';
       document.getElementById('station-content').innerHTML = buildPage(data);
       initMiniMap(data);
+      initGallery();
     })
     .catch(err => {
       document.getElementById('station-content').innerHTML =
@@ -20,8 +21,34 @@ if (!stationId) {
     });
 }
 
+function buildGallery(images, type) {
+  if (!images || images.length === 0) return '';
+
+  const items = images.map(function(img) {
+    return '<figure class="gallery-item">' +
+      '<img src="images/' + type + '/' + img.file + '" alt="' + img.caption +
+      '" class="gallery-img" />' +
+      '<figcaption>' + img.caption + '</figcaption>' +
+      '</figure>';
+  }).join('');
+
+  return '<section class="line-section">' +
+    '<h2>Gallery</h2>' +
+    '<div class="gallery">' + items + '</div>' +
+    '</section>' +
+    '<div class="lightbox" id="lightbox">' +
+    '<div class="lightbox-backdrop"></div>' +
+    '<div class="lightbox-content">' +
+    '<img class="lightbox-img" id="lightbox-img" src="" alt="" />' +
+    '<p class="lightbox-caption" id="lightbox-caption"></p>' +
+    '<button class="lightbox-prev" id="lightbox-prev">&#8592;</button>' +
+    '<button class="lightbox-next" id="lightbox-next">&#8594;</button>' +
+    '<button class="lightbox-close" id="lightbox-close">&#10005;</button>' +
+    '</div>' +
+    '</div>';
+}
+
 function buildPage(d) {
-  // Build facilities list
   const facilityLabels = {
     ticket_office: 'Ticket Office',
     waiting_room: 'Waiting Room',
@@ -41,7 +68,6 @@ function buildPage(d) {
       '</div>';
   }).join('');
 
-  // Build lines list
   const linesHtml = d.lines.map(function(line) {
     return '<span class="station-line-tag">' + line + '</span>';
   }).join('');
@@ -67,6 +93,8 @@ function buildPage(d) {
         <h2>Overview</h2>
         <p>${d.overview}</p>
       </section>
+
+      ${buildGallery(d.images, 'stations')}
 
       <section class="line-section">
         <h2>History</h2>
@@ -108,7 +136,6 @@ function initMiniMap(d) {
 
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(miniMap);
 
-  // Centre on the station and add a marker
   miniMap.setView([d.lat, d.lng], 15);
 
   L.circleMarker([d.lat, d.lng], {
@@ -119,4 +146,64 @@ function initMiniMap(d) {
     opacity: 1,
     fillOpacity: 1
   }).addTo(miniMap).bindPopup('<strong>' + d.name + '</strong>');
+}
+
+function initGallery() {
+  const imgs = document.querySelectorAll('.gallery-img');
+  if (imgs.length === 0) return;
+
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxCaption = document.getElementById('lightbox-caption');
+  const closeBtn = document.getElementById('lightbox-close');
+  const prevBtn = document.getElementById('lightbox-prev');
+  const nextBtn = document.getElementById('lightbox-next');
+  const backdrop = document.querySelector('.lightbox-backdrop');
+
+  let currentIndex = 0;
+
+  function openLightbox(index) {
+    currentIndex = index;
+    const img = imgs[currentIndex];
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightboxCaption.textContent = img.alt;
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    updateArrows();
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  function updateArrows() {
+    prevBtn.style.display = currentIndex === 0 ? 'none' : '';
+    nextBtn.style.display = currentIndex === imgs.length - 1 ? 'none' : '';
+  }
+
+  imgs.forEach(function(img, index) {
+    img.addEventListener('click', function() {
+      openLightbox(index);
+    });
+  });
+
+  closeBtn.addEventListener('click', closeLightbox);
+  backdrop.addEventListener('click', closeLightbox);
+
+  prevBtn.addEventListener('click', function() {
+    if (currentIndex > 0) openLightbox(currentIndex - 1);
+  });
+
+  nextBtn.addEventListener('click', function() {
+    if (currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
+  });
+
+  document.addEventListener('keydown', function(e) {
+    if (!lightbox.classList.contains('active')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft' && currentIndex > 0) openLightbox(currentIndex - 1);
+    if (e.key === 'ArrowRight' && currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
+  });
 }

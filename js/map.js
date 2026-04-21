@@ -170,7 +170,6 @@ const currentPromise = fetch('data/current-network.geojson')
       }
 
     });
-    // Note: no .addTo(map) here — layers start hidden
   });
 
 // -------------------------------------------------------
@@ -251,6 +250,31 @@ const historicalPromises = historicalLines.map(function(line) {
 
 const stationsVisible = { value: false };
 
+// Name overrides — OSM names that differ from our station page IDs
+const stationNameOverrides = {
+  'Derry~Londonderry': 'derry-londonderry',
+  'Belfast Lanyon Place': 'lanyon-place',
+  'Trooperslane': 'trooperslane',
+  'Dhu Varren': 'duvarren'
+};
+
+// Display name overrides — what to show in the popup
+const stationDisplayNames = {
+  'Derry~Londonderry': 'Derry~Londonderry',
+  'Belfast Lanyon Place': 'Lanyon Place',
+  'Dhu Varren': 'Dhu Varren'
+};
+
+function stationToId(name) {
+  if (stationNameOverrides[name]) return stationNameOverrides[name];
+  return name
+    .toLowerCase()
+    .replace(/[~]/g, '')
+    .replace(/\s+/g, '-')
+    .replace(/[^a-z0-9-]/g, '')
+    .replace(/-+/g, '-');
+}
+
 const stationLayer = L.geoJSON(null, {
 
   filter: function(feature) {
@@ -269,18 +293,26 @@ const stationLayer = L.geoJSON(null, {
   },
 
   onEachFeature: function(feature, layer) {
-  const name = feature.properties.name || 'Station';
-  layer.bindPopup('<strong>' + name + '</strong>');
-  layer.bindTooltip(name, {
-    permanent: false,
-    direction: 'top',
-    offset: [0, -8]
-  });
-}
-  });
+    const rawName = feature.properties.name;
+    if (!rawName) return;
 
-// Reuse the already-fetched GeoJSON data for stations
-// We need to fetch again since the first fetch didn't store the raw data
+    const displayName = stationDisplayNames[rawName] || rawName;
+    const id = stationToId(rawName);
+
+    layer.bindTooltip(displayName, {
+      permanent: false,
+      direction: 'top',
+      offset: [0, -8]
+    });
+
+    layer.bindPopup(
+      '<strong>' + displayName + '</strong><br>' +
+      '<a href="station.html?id=' + id + '" style="font-size:12px;color:#1D9E75;">View station info →</a>'
+    );
+  }
+
+});
+
 fetch('data/stations.geojson')
   .then(response => response.json())
   .then(data => {

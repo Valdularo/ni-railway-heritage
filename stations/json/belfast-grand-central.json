@@ -18,5 +18,10 @@
   "connections": "Belfast Grand Central is directly integrated with the Europa Bus Centre, providing connections to Translink Metro bus services, Goldline coaches, and cross-border services. The station is within walking distance of Belfast city centre, Great Victoria Street and the Botanic area.",
   "address": "Great Victoria Street, Belfast",
   "lat": 54.5949816,
-  "lng": -5.9400107
+  "lng": -5.9400107,
+  "images": [
+  { "file": "belfast-grand-central-1.jpg", "caption": "The Grosvenor Road entrance to the station." },
+  { "file": "route-map.png", "caption": "A map showing all NI Railways lines and stations." },
+  { "file": "GCS_sign.jpg", "caption": "A platform sign at Belfast Grand Central Station." }
+]
 }
