@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NI Railway Heritage</title>
+
+  <!-- Leaflet CSS - this styles the map itself -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Our own stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="site-title">NI Railway Heritage</a>
+    <nav>
+        <a href="index.html">Map</a>
+        <a href="lines.html">Lines</a>
+        <a href="history.html">History</a>
+    </nav>
+</header>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Current Network</div>
+        <div class="sidebar-current"></div>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Historical Lines</div>
+        <div class="sidebar-historical"></div>
+      </div>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-copyright">© Christopher Sanderson</div>
+    </aside>
+
+    <main id="map"></main>
+
+  </div>
+
+  <!-- Leaflet JS - the mapping library itself -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Our own JS file, loaded last so the HTML above exists before it runs -->
+  <script src="js/map.js"></script>
+
+</body>
+</html>

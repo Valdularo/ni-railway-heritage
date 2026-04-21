@@ -1,0 +1,671 @@
+/* -------------------------------------------------------
+   RESET
+------------------------------------------------------- */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* -------------------------------------------------------
+   BASE
+------------------------------------------------------- */
+
+body {
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* -------------------------------------------------------
+   HEADER
+------------------------------------------------------- */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: #16213e;
+  color: white;
+}
+
+.site-title {
+  font-size: 15px;
+  font-weight: 500;
+  color: white;
+  text-decoration: none;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: white;
+}
+
+/* -------------------------------------------------------
+   LAYOUT
+------------------------------------------------------- */
+
+.layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+#map {
+  flex: 1;
+  height: 100%;
+}
+
+/* -------------------------------------------------------
+   SIDEBAR
+------------------------------------------------------- */
+
+.sidebar {
+  width: 280px;
+  background: #1e1e2e;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  flex-shrink: 0;
+  height: 100%;
+}
+
+.sidebar-section {
+  padding: 16px 0;
+  border-bottom: 1px solid #2a2a3e;
+}
+
+.sidebar-section-title {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #666;
+  padding: 0 16px 10px;
+}
+
+.sidebar-spacer {
+  flex: 1;
+}
+
+.sidebar-copyright {
+  padding: 16px;
+  text-align: center;
+  font-size: 11px;
+  color: #444;
+}
+
+/* -------------------------------------------------------
+   SIDEBAR BUTTONS
+------------------------------------------------------- */
+
+.line-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: none;
+  border-left: 3px solid transparent;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.line-btn.active {
+  background: #2a2a3e;
+  border-left: 3px solid var(--line-color, #1D9E75);
+}
+
+.line-btn-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  padding: 10px 16px;
+  font-size: 13px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.line-btn.active .line-btn-main {
+  color: white;
+}
+
+.line-btn-main:hover {
+  background: #25253a;
+}
+
+.line-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.line-btn-info {
+  font-size: 11px;
+  color: #555;
+  text-decoration: none;
+  padding: 0 12px;
+  border-left: 1px solid #2a2a3e;
+  white-space: nowrap;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  transition: color 0.15s;
+}
+
+.line-btn-info:hover {
+  color: #aaa;
+  background: #25253a;
+}
+
+/* -------------------------------------------------------
+   MAP LEGEND
+------------------------------------------------------- */
+
+.map-legend {
+  background: rgba(30, 30, 46, 0.85) !important;
+  border-radius: 6px !important;
+  padding: 12px 14px !important;
+  font-size: 12px !important;
+  color: #ccc !important;
+  border: 0.5px solid rgba(255,255,255,0.1) !important;
+  min-width: 160px !important;
+  backdrop-filter: blur(4px) !important;
+  box-shadow: none !important;
+}
+
+.legend-title {
+  font-weight: 500;
+  font-size: 12px;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.legend-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  color: #bbb;
+}
+
+.legend-line {
+  display: inline-block;
+  width: 24px;
+  height: 3px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.legend-historical {
+  height: 2px;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-open {
+  background: #1D9E75;
+  border: 1.5px solid #0F6E56;
+}
+
+.dot-closed {
+  background: #c0392b;
+  border: 1.5px solid #993C1D;
+}
+
+.legend-divider {
+  border-top: 0.5px solid rgba(255,255,255,0.15);
+  margin: 8px 0;
+}
+
+/* -------------------------------------------------------
+   STATIONS TOGGLE
+------------------------------------------------------- */
+
+.stations-toggle {
+  background: rgba(30, 30, 46, 0.85);
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #ccc;
+  cursor: pointer;
+  border: 0.5px solid rgba(255,255,255,0.1);
+  box-shadow: none;
+  user-select: none;
+  margin-top: 8px;
+}
+
+.stations-toggle:hover {
+  background: rgba(30, 30, 46, 0.95);
+  color: white;
+}
+
+.stations-toggle.active {
+  background: rgba(30, 30, 46, 0.95);
+  color: white;
+  border-color: rgba(255,255,255,0.2);
+}
+
+/* -------------------------------------------------------
+   INFO PAGE — GENERAL
+------------------------------------------------------- */
+
+body.info-page {
+  background: #f5f5f5;
+}
+
+/* -------------------------------------------------------
+   INFO PAGE — HERO
+------------------------------------------------------- */
+
+.line-hero {
+  background: #1a1a2e;
+  color: white;
+  padding: 40px 20px;
+}
+
+.line-hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.line-operator {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 6px;
+}
+
+.line-hero h1 {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.line-meta-row {
+  display: flex;
+  gap: 24px;
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.line-meta-row strong {
+  color: white;
+}
+
+.btn-view-map {
+  display: inline-block;
+  padding: 8px 18px;
+  background: #1D9E75;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.btn-view-map:hover {
+  background: #0F6E56;
+}
+
+/* -------------------------------------------------------
+   INFO PAGE — BODY
+------------------------------------------------------- */
+
+.line-body {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.line-section {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.line-section h2 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: #1a1a2e;
+}
+
+.line-section p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #444;
+}
+
+.line-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+/* -------------------------------------------------------
+   INFO PAGE — STATIONS
+------------------------------------------------------- */
+
+.station-list {
+  list-style: none;
+  font-size: 13px;
+}
+
+.station-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 0.5px solid #eee;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.station-name {
+  flex: 1;
+  color: #333;
+}
+
+.station-status {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  order: 2;
+  align-self: center;
+}
+
+.station-open .station-status {
+  background: #e1f5ee;
+  color: #0F6E56;
+}
+
+.station-closed .station-status {
+  background: #fde8e8;
+  color: #993C1D;
+}
+
+.station-notes {
+  font-size: 11px;
+  color: #999;
+  flex-basis: 100%;
+  padding-top: 2px;
+  order: 3;
+}
+
+/* -------------------------------------------------------
+   INFO PAGE — TIMELINE
+------------------------------------------------------- */
+
+.timeline {
+  font-size: 13px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 0.5px solid #eee;
+}
+
+.timeline-year {
+  font-weight: 500;
+  color: #1a1a2e;
+  flex-shrink: 0;
+  width: 40px;
+}
+
+.timeline-event {
+  color: #444;
+  line-height: 1.5;
+}
+
+/* -------------------------------------------------------
+   INFO PAGE — SOURCES
+------------------------------------------------------- */
+
+.sources-list {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.8;
+  padding-left: 18px;
+}
+
+/* -------------------------------------------------------
+   LINES LISTING PAGE
+------------------------------------------------------- */
+
+.lines-hero {
+  background: #1a1a2e;
+  color: white;
+  padding: 40px 20px;
+}
+
+.lines-hero-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.lines-hero h1 {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.lines-hero p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.lines-body {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.lines-section {
+  margin-bottom: 40px;
+}
+
+.lines-section h2 {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #999;
+  margin-bottom: 16px;
+}
+
+.lines-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.line-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: white;
+  border-radius: 8px;
+  padding: 18px;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #eee;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.line-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+.line-card-closed {
+  opacity: 0.85;
+}
+
+.line-card-closed:hover {
+  opacity: 1;
+}
+
+.line-card-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.line-card-body {
+  flex: 1;
+}
+
+.line-card-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a2e;
+  margin-bottom: 2px;
+}
+
+.line-card-sub {
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 6px;
+}
+
+.line-card-desc {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.line-card-arrow {
+  font-size: 16px;
+  color: #ccc;
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.line-card:hover .line-card-arrow {
+  color: #1a1a2e;
+}
+
+/* -------------------------------------------------------
+   HISTORY PAGE
+------------------------------------------------------- */
+
+.history-body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.history-section {
+  margin-bottom: 40px;
+}
+
+.history-section h2 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a1a2e;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.history-section p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.history-section p:last-child {
+  margin-bottom: 0;
+}
+
+.history-timeline {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 40px;
+  border: 1px solid #eee;
+}
+
+.history-timeline h2 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.history-timeline-item {
+  display: flex;
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 0.5px solid #f0f0f0;
+}
+
+.history-timeline-item:last-child {
+  border-bottom: none;
+}
+
+.history-timeline-year {
+  font-weight: 600;
+  color: #1a1a2e;
+  flex-shrink: 0;
+  width: 44px;
+  font-size: 13px;
+}
+
+.history-timeline-event {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* -------------------------------------------------------
+   FOOTER
+------------------------------------------------------- */
+
+.site-footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 12px;
+  color: #999;
+  background: #f5f5f5;
+  border-top: 1px solid #eee;
+}
+
+/* -------------------------------------------------------
+   UTILITIES
+------------------------------------------------------- */
+
+.loading, .error {
+  padding: 40px;
+  text-align: center;
+  color: #999;
+}

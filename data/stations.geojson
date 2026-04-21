@@ -1,0 +1,1655 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-04-21T00:51:46Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/270477340",
+        "addr:city": "Castlerock",
+        "addr:street": "Sea Road",
+        "name": "Castlerock",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "CK",
+        "wikidata": "Q588868",
+        "wikipedia": "en:Castlerock railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.7873526,
+          55.165303
+        ]
+      },
+      "id": "node/270477340"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/270477496",
+        "addr:city": "Ballymoney",
+        "addr:postcode": "BT53 6JR",
+        "addr:street": "Seymour Street",
+        "internet_access:fee": "no",
+        "name": "Ballymoney",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "BY",
+        "train": "yes",
+        "wikidata": "Q3968962",
+        "wikipedia": "en:Ballymoney railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5138808,
+          55.066495
+        ]
+      },
+      "id": "node/270477496"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/270477714",
+        "addr:city": "Ballymena",
+        "addr:postcode": "BT42 1AD",
+        "addr:street": "Galgorm Road",
+        "name": "Ballymena",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "BA",
+        "train": "yes",
+        "wikidata": "Q3968964",
+        "wikipedia": "en:Ballymena railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2846354,
+          54.8640702
+        ]
+      },
+      "id": "node/270477714"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/270477798",
+        "addr:city": "Antrim",
+        "addr:street": "Station Road",
+        "name": "Antrim",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "AN",
+        "train": "yes",
+        "wikidata": "Q3968882",
+        "wikipedia": "en:Antrim railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2114756,
+          54.7180968
+        ]
+      },
+      "id": "node/270477798"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/688891375",
+        "addr:city": "Portrush",
+        "addr:street": "Eglinton Street",
+        "name": "Portrush",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "PH",
+        "train": "yes",
+        "wikidata": "Q3970584",
+        "wikipedia": "en:Portrush railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6533861,
+          55.2031155
+        ]
+      },
+      "id": "node/688891375"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/688904769",
+        "name": "Dhu Varren",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "DV",
+        "train": "yes",
+        "wikidata": "Q3969528",
+        "wikipedia": "en:Dhu Varren railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6611895,
+          55.1962242
+        ]
+      },
+      "id": "node/688904769"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/688930190",
+        "addr:city": "Coleraine",
+        "alt_name": "Coleraine University",
+        "name": "University",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "UV",
+        "train": "yes",
+        "wikidata": "Q3971217",
+        "wikipedia": "en:University railway station (Northern Ireland)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6684074,
+          55.1503894
+        ]
+      },
+      "id": "node/688930190"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1526616965",
+        "addr:city": "Cullybackey",
+        "addr:street": "Station Road",
+        "name": "Cullybackey",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "CY",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q3969505",
+        "wikipedia": "en:Cullybackey railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3445252,
+          54.8881287
+        ]
+      },
+      "id": "node/1526616965"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1654332115",
+        "addr:city": "Coleraine",
+        "addr:postcode": "BT52 1PQ",
+        "addr:street": "Railway Place",
+        "name": "Coleraine",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "CE",
+        "train": "yes",
+        "website": "https://www.translink.co.uk/Services/Other-Translink-Services/Park--Ride/Park--Ride-Locations/Coleraine-Park-Ride/",
+        "wikidata": "Q3969452",
+        "wikipedia": "en:Coleraine railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6626658,
+          55.1339557
+        ]
+      },
+      "id": "node/1654332115"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1733511475",
+        "addr:city": "Downpatrick",
+        "addr:postcode": "BT30 6LZ",
+        "addr:street": "Market Street",
+        "name": "Downpatrick",
+        "network": "Downpatrick & County Down Railway",
+        "operator": "Downpatrick & County Down Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "https://www.downrail.co.uk/",
+        "wikidata": "Q5303247",
+        "wikipedia": "en:Downpatrick and County Down Railway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7222509,
+          54.3256771
+        ]
+      },
+      "id": "node/1733511475"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3102961173",
+        "addr:city": "Bushmills",
+        "addr:county": "Antrim",
+        "addr:postcode": "BT57 8SZ",
+        "addr:street": "Runkerry Road",
+        "email": "infogcbr@btconnect.com",
+        "fax": "+44 28 20732844",
+        "name": "Giant's Causeway",
+        "operator": "Giant's Causeway & Bushmills Railway",
+        "phone": "+44 28 20732844",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "https://www.freewebs.com/giantscausewayrailway/",
+        "wikipedia": "en:Giant's Causeway and Bushmills Railway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.518169,
+          55.2311741
+        ]
+      },
+      "id": "node/3102961173"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3102965859",
+        "email": "infogcbr@btconnect.com",
+        "fax": "+44 28 2073 2844",
+        "name": "Bushmills",
+        "operator": "Giant's Causeway & Bushmills Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "wikipedia": "en:Giant's Causeway and Bushmills Railway"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5298478,
+          55.2075906
+        ]
+      },
+      "id": "node/3102965859"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3753001384",
+        "addr:city": "Dungannon",
+        "addr:housename": "Peatlands Country Park",
+        "addr:housenumber": "33",
+        "addr:postcode": "BT71 6NW",
+        "addr:street": "Derryhubert Road",
+        "email": "peat.info@doeni.gov.uk",
+        "name": "Peatlands Park Railway",
+        "opening_hours": "Limited Easter-September",
+        "operator": "Department of the Environment (Northern Ireland)",
+        "phone": "+44 28 3839 9195",
+        "public_transport": "station",
+        "railway": "station",
+        "source": "Email exchange with DOENI",
+        "usage": "tourism",
+        "website": "https://www.doeni.gov.uk/niea/protected_areas_home/new_assi_landing_page/county_armagh-2/peatlands_park_assi.htm",
+        "website:official": "http://www.doeni.gov.uk/niea/railwayinfo1.pdf",
+        "wikidata": "Q7158467",
+        "wikipedia": "en:Peatlands Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6177992,
+          54.4861847
+        ]
+      },
+      "id": "node/3753001384"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3819511458",
+        "addr:city": "Donaghadee",
+        "addr:postcode": "BT21 0LZ",
+        "addr:street": "Upper Gransha Road",
+        "name": "Drumawhey Junction",
+        "operator": "Belfast & County Down Miniature Railway Society",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "http://www.bcdmrs.org.uk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6065795,
+          54.6092346
+        ]
+      },
+      "id": "node/3819511458"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3831785686",
+        "addr:city": "Coleraine",
+        "addr:postcode": "BT52 2JS",
+        "addr:street": "Damhead Road",
+        "contact:facebook": "https://www.facebook.com/DamheadRailway/",
+        "contact:twitter": "https://twitter.com/damheadr",
+        "name": "Damhead Miniature Railway",
+        "opening_hours": "Sa 12:00-17:00",
+        "operator": "Coleraine and District Society of Model Engineers Ltd",
+        "phone:mobile": "+44 7714 026864",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5975599,
+          55.1115126
+        ]
+      },
+      "id": "node/3831785686"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3833324044",
+        "addr:city": "Ballygally",
+        "addr:housename": "Carnfunnock Country Park",
+        "addr:postcode": "BT40 2QG",
+        "addr:street": "Coast Road",
+        "contact:facebook": "https://www.facebook.com/carnfunnockfunzone",
+        "email": "carnfunnock@larne.gov.uk",
+        "name": "Carnfunnock Family Fun Zone Miniature Railway",
+        "opening_hours:url": "https://www.carnfunnock.com/opening-hours",
+        "operator": "Carnfunnock Family Fun Zone",
+        "phone": "+44 7745 570037",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "http://www.carnfunnock.com/#!attractions2/c1tqb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8436285,
+          54.8889179
+        ]
+      },
+      "id": "node/3833324044"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4006549889",
+        "addr:city": "Newtownabbey",
+        "addr:street": "The Glade",
+        "name": "Mossley West",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "MW",
+        "train": "yes",
+        "wikidata": "Q3970237",
+        "wikipedia": "en:Mossley West railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9510752,
+          54.6968183
+        ]
+      },
+      "id": "node/4006549889"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4033022869",
+        "bus": "yes",
+        "name": "York Street",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "YG",
+        "ref": "3045D8",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q125704020",
+        "wikipedia": "en:York Street railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9222171,
+          54.6102271
+        ]
+      },
+      "id": "node/4033022869"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4033059328",
+        "addr:city": "Belfast",
+        "addr:street": "East Bridge Street",
+        "name": "Belfast Lanyon Place",
+        "network": "NIR",
+        "old_name": "Belfast Central",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "CL",
+        "railway:ref:Irish Rail": "BFSTC",
+        "ref": "3043AF",
+        "ref:crs": "BFC",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2704810",
+        "wikipedia": "en:Lanyon Place railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9172896,
+          54.5951512
+        ]
+      },
+      "id": "node/4033059328"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479296",
+        "addr:city": "Bangor",
+        "addr:street": "Abbey Street",
+        "name": "Bangor",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "BR",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2225233",
+        "wikipedia": "en:Bangor railway station (Northern Ireland)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6718411,
+          54.6586507
+        ]
+      },
+      "id": "node/4038479296"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479297",
+        "name": "Carnalea",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "CA",
+        "ref": "3042AB",
+        "train": "yes",
+        "wikidata": "Q3969230",
+        "wikipedia": "en:Carnalea railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7056262,
+          54.6660686
+        ]
+      },
+      "id": "node/4038479297"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479305",
+        "name": "Helen's Bay",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "HB",
+        "ref": "3044BF",
+        "train": "yes",
+        "wikidata": "Q3969782",
+        "wikipedia": "en:Helen's Bay railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7403108,
+          54.6661927
+        ]
+      },
+      "id": "node/4038479305"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479310",
+        "name": "Bangor West",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "BW",
+        "ref": "3042A9",
+        "train": "yes",
+        "wikidata": "Q3968969",
+        "wikipedia": "en:Bangor West railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6929309,
+          54.659554
+        ]
+      },
+      "id": "node/4038479310"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479312",
+        "name": "Seahill",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "SL",
+        "ref": "3045D2",
+        "train": "yes",
+        "wikidata": "Q373039",
+        "wikipedia": "en:Seahill railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7682286,
+          54.6608123
+        ]
+      },
+      "id": "node/4038479312"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479314",
+        "name": "Cultra",
+        "name:ga": "Cúl Trá",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "CT",
+        "ref": "3043B2",
+        "train": "yes",
+        "wikidata": "Q776320",
+        "wikipedia": "en:Cultra railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8049808,
+          54.6523133
+        ]
+      },
+      "id": "node/4038479314"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479315",
+        "name": "Marino",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "MO",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q3970053",
+        "wikipedia": "en:Marino railway station (Northern Ireland)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8173462,
+          54.6469655
+        ]
+      },
+      "id": "node/4038479315"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479316",
+        "addr:street": "Holywood Bypass",
+        "name": "Holywood",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "HW",
+        "ref": "3044C1",
+        "train": "yes",
+        "wikidata": "Q389962",
+        "wikipedia": "en:Holywood railway station (Northern Ireland)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8398138,
+          54.6409881
+        ]
+      },
+      "id": "node/4038479316"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479317",
+        "name": "Sydenham",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "SY",
+        "ref": "3045D3",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q3971066",
+        "wikipedia": "en:Sydenham railway station (Northern Ireland)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8773106,
+          54.6093151
+        ]
+      },
+      "id": "node/4038479317"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038479318",
+        "alt_name": "Bridge End",
+        "name": "Titanic Quarter",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "BE",
+        "ref": "3042A4",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q936393",
+        "wikipedia": "en:Titanic Quarter railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9064967,
+          54.6018934
+        ]
+      },
+      "id": "node/4038479318"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4038617198",
+        "addr:city": "Belfast",
+        "addr:street": "Donegall Road",
+        "name": "City Hospital",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "3042AD",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q3969429",
+        "wikipedia": "en:City Hospital railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9398358,
+          54.5886397
+        ]
+      },
+      "id": "node/4038617198"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626756",
+        "addr:city": "Whiteabbey",
+        "addr:street": "Ypres Park",
+        "internet_access": "no",
+        "name": "Whiteabbey",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "WY",
+        "ref": "3045D7",
+        "train": "yes",
+        "wikidata": "Q3971359",
+        "wikipedia": "en:Whiteabbey railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9045207,
+          54.6721546
+        ]
+      },
+      "id": "node/4060626756"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626758",
+        "addr:city": "Jordanstown",
+        "addr:street": "Jordanstown Road",
+        "air_conditioning": "no",
+        "baby_feeding": "no",
+        "internet_access": "no",
+        "name": "Jordanstown",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "JN",
+        "ref": "3044C2",
+        "train": "yes",
+        "wikidata": "Q3969841",
+        "wikipedia": "en:Jordanstown railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8952955,
+          54.686973
+        ]
+      },
+      "id": "node/4060626758"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626760",
+        "addr:city": "Greenisland",
+        "addr:postcode": "BT38 8RB",
+        "addr:street": "Station Road",
+        "name": "Greenisland",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "GD",
+        "train": "yes",
+        "wikidata": "Q3969756",
+        "wikipedia": "en:Greenisland railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8729098,
+          54.7002769
+        ]
+      },
+      "id": "node/4060626760"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626765",
+        "addr:street": "Trooperslane",
+        "name": "Trooperslane",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "TE",
+        "train": "yes",
+        "wikidata": "Q367361",
+        "wikipedia": "en:Trooperslane railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8490732,
+          54.7102751
+        ]
+      },
+      "id": "node/4060626765"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626766",
+        "addr:street": "Ellis Street",
+        "name": "Clipperstown",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "CP",
+        "train": "yes",
+        "wikidata": "Q3969437",
+        "wikipedia": "en:Clipperstown railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8183914,
+          54.7175372
+        ]
+      },
+      "id": "node/4060626766"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626767",
+        "name": "Carrickfergus",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "CS",
+        "ref": "3043B1",
+        "train": "yes",
+        "wikidata": "Q3969244",
+        "wikipedia": "en:Carrickfergus railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8095912,
+          54.7175375
+        ]
+      },
+      "id": "node/4060626767"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626914",
+        "addr:street": "Marine Highway",
+        "name": "Downshire",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "DP",
+        "ref": "3043B9",
+        "train": "yes",
+        "wikidata": "Q924814",
+        "wikipedia": "en:Downshire railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7903919,
+          54.7209969
+        ]
+      },
+      "id": "node/4060626914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626915",
+        "name": "Whitehead",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "WD",
+        "ref": "3045D6",
+        "train": "yes",
+        "wikidata": "Q3971360",
+        "wikipedia": "en:Whitehead railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7094669,
+          54.752181
+        ]
+      },
+      "id": "node/4060626915"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626916",
+        "name": "Magheramorne",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "MM",
+        "ref": "3044C9",
+        "train": "yes",
+        "wikidata": "Q3970016",
+        "wikipedia": "en:Magheramorne railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7667883,
+          54.8153673
+        ]
+      },
+      "id": "node/4060626916"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626917",
+        "addr:city": "Glynn",
+        "name": "Glynn",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "GN",
+        "ref": "3044BD",
+        "train": "yes",
+        "wikidata": "Q3969738",
+        "wikipedia": "en:Glynn railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8070885,
+          54.827144
+        ]
+      },
+      "id": "node/4060626917"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626918",
+        "addr:street": "Circular Road Roundabout",
+        "name": "Larne Town",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "LN",
+        "ref": "3044C5",
+        "train": "yes",
+        "wikidata": "Q3969922",
+        "wikipedia": "en:Larne Town railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.8138046,
+          54.8499886
+        ]
+      },
+      "id": "node/4060626918"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060626936",
+        "addr:street": "Olderfleet Road",
+        "name": "Larne Harbour",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "LR",
+        "ref": "3044C6",
+        "train": "yes",
+        "wikidata": "Q3969921",
+        "wikipedia": "en:Larne Harbour railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7986555,
+          54.8478421
+        ]
+      },
+      "id": "node/4060626936"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4060630434",
+        "addr:street": "Lough Road",
+        "name": "Ballycarry",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "BC",
+        "ref": "3042A3",
+        "train": "yes",
+        "wikidata": "Q3968956",
+        "wikipedia": "en:Ballycarry railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7256392,
+          54.77722
+        ]
+      },
+      "id": "node/4060630434"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061490621",
+        "addr:city": "Lisburn",
+        "addr:street": "Bachelors Walk",
+        "name": "Lisburn",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "LB",
+        "railway:ref:Irish Rail": "LBURN-",
+        "train": "yes",
+        "wikidata": "Q3969969",
+        "wikipedia": "en:Lisburn railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0453218,
+          54.5139104
+        ]
+      },
+      "id": "node/4061490621"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608585",
+        "name": "Newry",
+        "network": "NIR",
+        "old_name": "Bessbrook",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "NY",
+        "railway:ref:Irish Rail": "NEWRY",
+        "ref": "3045CD",
+        "train": "yes",
+        "wikidata": "Q2057783",
+        "wikipedia": "en:Newry railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3628351,
+          54.1887352
+        ]
+      },
+      "id": "node/4061608585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608586",
+        "addr:city": "Poyntzpass",
+        "name": "Poyntzpass",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "PS",
+        "railway:ref:Irish Rail": "PPASS",
+        "ref": "3045D0",
+        "train": "yes",
+        "wikidata": "Q3970596",
+        "wikipedia": "en:Poyntzpass railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3719667,
+          54.2930466
+        ]
+      },
+      "id": "node/4061608586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608587",
+        "addr:city": "Scarva",
+        "addr:street": "Station Road",
+        "name": "Scarva",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "SV",
+        "ref": "3045D1",
+        "start_date": "1859-03-23",
+        "wikidata": "Q975519",
+        "wikipedia": "en:Scarva railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3665647,
+          54.3316331
+        ]
+      },
+      "id": "node/4061608587"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608588",
+        "addr:city": "Portadown",
+        "addr:street": "Northway",
+        "name": "Portadown",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "PD",
+        "railway:ref:Irish Rail": "PDOWN",
+        "ref": "3045CE",
+        "train": "yes",
+        "wikidata": "Q3970561",
+        "wikipedia": "en:Portadown railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4454404,
+          54.4250835
+        ]
+      },
+      "id": "node/4061608588"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608690",
+        "name": "Moira",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "MR",
+        "railway:ref:Irish Rail": "MOIRA",
+        "ref": "3045CB",
+        "train": "yes",
+        "wikidata": "Q3970165",
+        "wikipedia": "en:Moira railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2141498,
+          54.4921069
+        ]
+      },
+      "id": "node/4061608690"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608691",
+        "addr:city": "Hilden",
+        "addr:street": "Grand Street",
+        "name": "Hilden",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "HD",
+        "ref": "3044C0",
+        "wheelchair": "yes",
+        "wikidata": "Q3969788",
+        "wikipedia": "en:Hilden railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0293849,
+          54.5222969
+        ]
+      },
+      "id": "node/4061608691"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608692",
+        "addr:city": "Derriaghy",
+        "name": "Derriaghy",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "DH",
+        "ref": "3043B5",
+        "train": "yes",
+        "wikidata": "Q3969522",
+        "wikipedia": "en:Derriaghy railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.017688,
+          54.5423922
+        ]
+      },
+      "id": "node/4061608692"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608693",
+        "addr:city": "Dunmurry",
+        "addr:street": "Upper Dunmurry Lane",
+        "name": "Dunmurry",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "DM",
+        "railway:ref:Irish Rail": "DUNMR",
+        "ref": "3043B7",
+        "train": "yes",
+        "wikidata": "Q3969554",
+        "wikipedia": "en:Dunmurry railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0032081,
+          54.5531263
+        ]
+      },
+      "id": "node/4061608693"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608694",
+        "addr:city": "Belfast",
+        "addr:street": "Finaghy Road North",
+        "name": "Finaghy",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "FY",
+        "ref": "3043BB",
+        "train": "yes",
+        "wikidata": "Q3969609",
+        "wikipedia": "en:Finaghy railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9858241,
+          54.5640406
+        ]
+      },
+      "id": "node/4061608694"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608695",
+        "addr:city": "Belfast",
+        "addr:street": "Stockman's Lane",
+        "name": "Balmoral",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "BL",
+        "ref": "3042A5",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q568784",
+        "wikipedia": "en:Balmoral railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9685874,
+          54.5686302
+        ]
+      },
+      "id": "node/4061608695"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608696",
+        "name": "Adelaide",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "AD",
+        "ref": "3042A0",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q3968825",
+        "wikipedia": "en:Adelaide railway station (Northern Ireland)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9550177,
+          54.5784108
+        ]
+      },
+      "id": "node/4061608696"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4061608697",
+        "addr:city": "Lambeg",
+        "name": "Lambeg",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "LG",
+        "ref": "3044C4",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q3969911",
+        "wikipedia": "en:Lambeg railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0296261,
+          54.5296586
+        ]
+      },
+      "id": "node/4061608697"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4065126562",
+        "addr:city": "Bellarena",
+        "addr:street": "Seacoast Road",
+        "name": "Bellarena",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "BN",
+        "wikidata": "Q3969014",
+        "wikipedia": "en:Bellarena railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9510654,
+          55.1270333
+        ]
+      },
+      "id": "node/4065126562"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4167036603",
+        "name": "Inch Abbey",
+        "network": "Downpatrick & County Down Railway",
+        "note": "Preserved railway. Public access only via Downpatrick station.",
+        "operator": "Downpatrick & County Down Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "https://www.downrail.co.uk/",
+        "wikidata": "Q18559352",
+        "wikipedia": "en:Inch Abbey railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7360851,
+          54.3375225
+        ]
+      },
+      "id": "node/4167036603"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4167036604",
+        "name": "King Magnus' Halt",
+        "network": "Downpatrick & County Down Railway",
+        "note": "Preserved railway. Public access only via Downpatrick station.",
+        "operator": "Downpatrick & County Down Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "https://www.downrail.co.uk/",
+        "wikidata": "Q18619242",
+        "wikipedia": "en:King Magnus' Halt railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7309638,
+          54.3194818
+        ]
+      },
+      "id": "node/4167036604"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4167036605",
+        "name": "Downpatrick Loop Platform",
+        "network": "Downpatrick & County Down Railway",
+        "note": "Preserved railway. Public access only via Downpatrick station.",
+        "operator": "Downpatrick & County Down Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "usage": "tourism",
+        "website": "https://www.downrail.co.uk/",
+        "wikidata": "Q5303243",
+        "wikipedia": "en:Downpatrick Loop Platform railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7300584,
+          54.3240056
+        ]
+      },
+      "id": "node/4167036605"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5525053199",
+        "addr:city": "Derry",
+        "addr:postcode": "BT47 1DH",
+        "addr:street": "Railway Road",
+        "alt_name": "Derry",
+        "loc_name": "Waterside",
+        "name": "Derry~Londonderry",
+        "network": "NIR",
+        "old_name": "Londonderry Waterside",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "LY",
+        "train": "yes",
+        "website": "https://www.translink.co.uk/",
+        "wikidata": "Q3969982",
+        "wikipedia": "en:Derry ~ Londonderry railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.3128166,
+          54.9930871
+        ]
+      },
+      "id": "node/5525053199"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10799582352",
+        "name": "Lurgan",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "LU",
+        "railway:ref:Irish Rail": "LURGN",
+        "train": "yes",
+        "wikidata": "Q3970001",
+        "wikipedia": "en:Lurgan railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.33812,
+          54.4672236
+        ]
+      },
+      "id": "node/10799582352"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10799582354",
+        "name": "Botanic",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "BT",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q2911648",
+        "wikipedia": "en:Botanic railway station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9326473,
+          54.5883819
+        ]
+      },
+      "id": "node/10799582354"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10862701123",
+        "name": "Whitehead Excursion",
+        "note": "No public transport tag as it's not a public station.",
+        "operator": "Railway Preservation Society of Ireland",
+        "railway": "station",
+        "railway:ref:Translink NI Railways": "RP",
+        "train": "yes",
+        "wikidata": "Q7284187",
+        "wikipedia": "en:Railway Preservation Society of Ireland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.710925,
+          54.7560183
+        ]
+      },
+      "id": "node/10862701123"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12248421687",
+        "addr:city": "Belfast",
+        "changing_table": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Belfast Grand Central",
+        "name:ga": "Mórstáisiún Lárnach Bhéal Feirste",
+        "network": "NIR",
+        "operator": "Translink NI Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "GC",
+        "toilets": "yes",
+        "toilets:wheelchair": "yes",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q48817446",
+        "wikipedia": "en:Belfast Grand Central station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9400107,
+          54.5949816
+        ]
+      },
+      "id": "node/12248421687"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballycastle Railway",
+        "color": "#d35400",
+        "year_opened": 1880,
+        "year_closed": 1950,
+        "operator": "Ballycastle Railway",
+        "description": "The Ballycastle Railway was a narrow gauge line running from Ballymoney to Ballycastle on the north Antrim coast. It served the coastal communities of north Antrim for 70 years before closure in 1950."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.5100, 55.0700],
+          [-6.3800, 55.0900],
+          [-6.2800, 55.1200],
+          [-6.2400, 55.2000]
+        ]
+      }
+    }
+  ]
+}

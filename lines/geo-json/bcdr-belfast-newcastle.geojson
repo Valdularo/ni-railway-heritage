@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belfast & County Down Railway",
+        "color": "#8e44ad",
+        "year_opened": 1848,
+        "year_closed": 1950,
+        "operator": "Belfast & County Down Railway",
+        "description": "One of the largest railway closures in Irish history. The BCDR ran southeast from Queen's Quay in Belfast through Comber to Downpatrick and Newcastle, with branches to the Ards Peninsula and Ballynahinch."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-5.9100, 54.5960],
+          [-5.8800, 54.5850],
+          [-5.8500, 54.5750],
+          [-5.8200, 54.5700],
+          [-5.7500, 54.5600],
+          [-5.7200, 54.5500],
+          [-5.7000, 54.5200],
+          [-5.6800, 54.4800],
+          [-5.6700, 54.4400],
+          [-5.6800, 54.4000],
+          [-5.6900, 54.3700],
+          [-5.7100, 54.3300],
+          [-5.8900, 54.2200]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belfast & County Down Railway",
+        "color": "#8e44ad",
+        "year_opened": 1861,
+        "year_closed": 1950,
+        "operator": "Belfast & County Down Railway",
+        "description": "Ards Peninsula branch from Comber to Donaghadee via Newtownards."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-5.7000, 54.5200],
+          [-5.6800, 54.5100],
+          [-5.6600, 54.5000],
+          [-5.6300, 54.4900],
+          [-5.5500, 54.4700]
+        ]
+      }
+    }
+  ]
+}

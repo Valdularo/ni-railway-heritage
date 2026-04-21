@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "GNR(I) Portadown–Dungannon–L/Derry",
+        "color": "#c0392b",
+        "year_opened": 1858,
+        "year_closed": 1965,
+        "operator": "Great Northern Railway (Ireland)",
+        "description": "One of the most significant closures of the Beeching era in Ireland. The line ran from Portadown through Dungannon, Donaghmore, Pomeroy, Carrickmore, Omagh, Newtownstewart and Strabane before joining L/Derry. It served communities across mid-Ulster that have had no rail connection since."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.446, 54.425],
+          [-6.48595, 54.43689],
+          [-6.5848, 54.4609],
+          [-6.6100, 54.4650],
+          [-6.6419, 54.4726],
+          [-6.6455, 54.4813],
+          [-6.6900, 54.4900],
+          [-6.7714, 54.5015],
+          [-6.7900, 54.5100],
+          [-6.8184, 54.5265],
+          [-6.8500, 54.5400],
+          [-6.8700, 54.5550],
+          [-6.9221, 54.5894],
+          [-7.0300, 54.5950],
+          [-7.0600, 54.5750],
+          [-7.11844, 54.55514],
+          [-7.15431, 54.55054],
+          [-7.1900, 54.5600],
+          [-7.2200, 54.5650],
+          [-7.2500, 54.5700],
+          [-7.31044, 54.59922]
+        ]
+      }
+    }
+  ]
+}

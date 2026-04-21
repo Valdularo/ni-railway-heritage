@@ -1,0 +1,38 @@
+{
+  "id": "bcdr-belfast-newcastle",
+  "name": "Belfast & County Down Railway",
+  "subtitle": "Belfast & County Down Railway",
+  "opened": 1848,
+  "closed": 1950,
+  "length_miles": 80,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Belfast & County Down Railway was an independent railway company that operated an extensive network across County Down. At its peak it operated over 80 miles of track, serving the coastal towns and rural communities of County Down from its terminus at Queen's Quay in Belfast. The main line ran southeast through Comber to Downpatrick, with branches to Newcastle, Ballynahinch, and the Ards Peninsula.",
+  "history": "The BCDR opened its first section from Queen's Quay in Belfast to Comber in 1848, running southeast through Bloomfield and Knock rather than along the shore of Belfast Lough. The line was extended progressively southward through Downpatrick and on to Newcastle at the foot of the Mourne Mountains. A branch line ran down the Ards Peninsula serving Newtownards, Donaghadee and Portaferry. The railway also served Ballynahinch via a junction at Ballynahinch Junction. Unlike the coastal route to Bangor which was operated by a separate company, the BCDR's main network ran inland through the heart of County Down, serving market towns and rural communities across the county. The line through Comber is today remembered in the Comber Greenway, a walking and cycling path that follows much of the old trackbed from Belfast.",
+  "closure": "The BCDR was nationalised in 1948 and transferred to the Ulster Transport Authority. The UTA closed the entire BCDR network on 24 January 1950 in one of the largest single railway closures in Irish history. The closure left vast swathes of County Down without any rail connection. The trackbed of the main line from Belfast to Comber survives today as the Comber Greenway, one of the most visible legacies of the lost network.",
+  "stations": [
+    { "name": "Belfast Queen's Quay", "status": "closed", "notes": "Original BCDR terminus in Belfast, separate from other Belfast termini" },
+    { "name": "Bloomfield", "status": "closed", "notes": "" },
+    { "name": "Knock", "status": "closed", "notes": "" },
+    { "name": "Dundonald", "status": "closed", "notes": "" },
+    { "name": "Comber", "status": "closed", "notes": "Junction for the Ards Peninsula branch. Trackbed now forms the Comber Greenway" },
+    { "name": "Ballynahinch Junction", "status": "closed", "notes": "Junction for the Ballynahinch branch" },
+    { "name": "Downpatrick", "status": "closed", "notes": "Now home to the Downpatrick & County Down Railway heritage line" },
+    { "name": "Newcastle", "status": "closed", "notes": "Southern terminus at the foot of the Mourne Mountains" },
+    { "name": "Newtownards", "status": "closed", "notes": "First stop on the Ards Peninsula branch" },
+    { "name": "Donaghadee", "status": "closed", "notes": "Terminus of the Ards Peninsula branch" }
+  ],
+  "timeline": [
+    { "year": 1848, "event": "BCDR opens Queen's Quay to Comber" },
+    { "year": 1850, "event": "Line extended to Downpatrick" },
+    { "year": 1869, "event": "Newcastle branch opens" },
+    { "year": 1861, "event": "Donaghadee branch opens from Comber via Newtownards" },
+    { "year": 1892, "event": "Ballynahinch branch opens" },
+    { "year": 1948, "event": "Nationalised and transferred to Ulster Transport Authority" },
+    { "year": 1950, "event": "Entire network closes on 24 January" }
+  ],
+  "sources": [
+    "Friel, M. (1994). The Belfast & County Down Railway. Midland Publishing.",
+    "Patterson, E.M. (1958). The Belfast & County Down Railway. David & Charles.",
+    "Railscot.co.uk — Irish Railway History"
+  ]
+}

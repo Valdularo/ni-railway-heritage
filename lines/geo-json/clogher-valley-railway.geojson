@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clogher Valley Railway",
+        "color": "#2980b9",
+        "year_opened": 1887,
+        "year_closed": 1942,
+        "operator": "Clogher Valley Railway",
+        "description": "The Clogher Valley Railway was a narrow gauge line running through the Clogher Valley in County Tyrone and County Fermanagh, connecting Maguiresbridge to Tynan. It was one of the few railways to run along public roads for much of its route."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-7.6500, 54.3600],
+          [-7.5000, 54.4000],
+          [-7.3500, 54.4200],
+          [-7.2500, 54.4500],
+          [-7.1800, 54.4700],
+          [-7.0200, 54.5100],
+          [-6.8700, 54.5200],
+          [-6.7300, 54.4900]
+        ]
+      }
+    }
+  ]
+}
