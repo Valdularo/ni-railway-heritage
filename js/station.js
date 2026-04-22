@@ -73,6 +73,17 @@ function buildPage(d) {
     return '<span class="station-line-tag">' + line + '</span>';
   }).join('');
 
+  const formerlyHtml = d.formerly ? `
+    <section class="line-section line-section--formerly">
+      <h2>Formerly: ${d.formerly.name}</h2>
+      <div class="formerly-meta">
+        <span>Line: <a href="line.html?id=${d.formerly.line_id}">${d.formerly.line}</a></span>
+        <span>Opened: <strong>${d.formerly.opened}</strong></span>
+        <span>Closed: <strong>${d.formerly.closed}</strong></span>
+      </div>
+      <p>${d.formerly.history}</p>
+    </section>` : '';
+
   return `
     <div class="line-hero">
       <div class="line-hero-inner">
@@ -120,6 +131,8 @@ function buildPage(d) {
         <h2>Address</h2>
         <p>${d.address}</p>
       </section>
+
+      ${formerlyHtml}
 
     </div>
   `;

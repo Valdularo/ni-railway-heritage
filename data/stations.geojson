@@ -714,6 +714,7 @@
         "@id": "node/4038479318",
         "alt_name": "Bridge End",
         "name": "Titanic Quarter",
+        "formerly": "Bridge End (BCDR)",
         "network": "NIR",
         "operator": "Translink NI Railways",
         "public_transport": "station",

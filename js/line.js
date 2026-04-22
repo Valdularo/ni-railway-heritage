@@ -123,6 +123,34 @@ function buildPage(d, stationCoords = {}) {
         <p>${d.closure}</p>
       </section>`;
 
+const trainNameMap = {
+  'caf-3000': 'CAF Class 3000',
+  'caf-4000': 'CAF Class 4000',
+  'de-dietrich': 'De Dietrich Mark 4 Coaches',
+  'bcdr-4-4-2t': 'BCDR Beyer Peacock 4-4-2T',
+  'bcdr-4-6-4t': 'BCDR 4-6-4T Baltic Tanks',
+  'bcdr-heavy-4-4-2t': 'BCDR Heavy 4-4-2T',
+  'bcdr-0-6-0': 'BCDR Beyer Peacock 0-6-0',
+  'bcdr-2-4-2t': 'BCDR Beyer Peacock 2-4-2T',
+  'bcdr-early': 'BCDR Early Locomotives'
+};
+
+const trainsHtml = d.trains && d.trains.length > 0
+  ? '<section class="line-section">' +
+    '<h2>Rolling Stock</h2>' +
+    '<div class="line-trains-list">' +
+    d.trains.map(function(t) {
+      const name = trainNameMap[t.id] || t.id;
+      return '<a class="line-train-item" href="train.html?id=' + t.id + '">' +
+        '<span class="line-train-name">' + name + '</span>' +
+        '<span class="line-train-years">' + t.years + '</span>' +
+        '<span class="line-train-arrow">→</span>' +
+        '</a>';
+    }).join('') +
+    '</div>' +
+    '</section>'
+  : '';
+
   return `
     <div class="line-hero">
       <div class="line-hero-inner">
@@ -168,6 +196,8 @@ function buildPage(d, stationCoords = {}) {
         </section>
 
       </div>
+
+      ${trainsHtml}
 
       <section class="line-section">
         <h2>Sources</h2>

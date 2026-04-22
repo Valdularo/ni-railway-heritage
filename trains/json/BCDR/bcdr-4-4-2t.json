@@ -1,0 +1,38 @@
+{
+  "id": "bcdr-4-4-2t",
+  "name": "BCDR Beyer Peacock 4-4-2T",
+  "type": "Steam Tank Locomotive",
+  "manufacturer": "Beyer Peacock & Co, Manchester",
+  "introduced": 1901,
+  "retired": 1962,
+  "status": "preserved",
+  "operator": "Belfast & County Down Railway",
+  "era": "steam",
+  "lines": ["bcdr-belfast-newcastle"],
+  "overview": "The Beyer Peacock 4-4-2T Atlantic tank was the defining locomotive class of the Belfast and County Down Railway, built in four batches between 1901 and 1921. Twelve examples were constructed over twenty years and the class handled everything from Bangor commuters to summer specials to Newcastle. Though modest in power, they were reliable and represented the archetype of Irish provincial steam. One example, No. 30 of 1901, survives in preservation at the Ulster Folk and Transport Museum at Cultra.",
+  "history": "The 4-4-2T class emerged from the earlier 2-4-2T design developed under locomotive superintendent Robert G. Miller, retaining the 5ft 6in driving wheels that became standard for all subsequent BCDR passenger engines. The first batch of three arrived in 1901, followed by two more in 1904, three with Belpaire fireboxes in 1909, and a final four under Miller's successor John L. Crosthwait in 1921. All were eventually standardised with Belpaire fireboxes. The class worked every part of the system for over half a century, and at nationalisation in 1948 fifteen examples of the combined standard and heavy variants remained on the books. The standard 4-4-2Ts were withdrawn between 1956 and 1962, with No. 30 saved by the Ulster Transport Authority in 1951 and renumbered 230. It is now one of only 19 surviving 5ft 3in gauge steam locomotives in Ireland.",
+  "specifications": {
+    "wheel_arrangement": "4-4-2T",
+    "cylinders": "17 × 24in inside",
+    "driving_wheels": "5ft 6in",
+    "boiler_pressure": "160 psi",
+    "tractive_effort": "14,292 lbf",
+    "weight": "56 tons 18 cwt",
+    "heating_surface": "1,140 sq ft"
+  },
+  "individual_locomotives": [
+    { "number": "30", "works_number": "4231", "year": 1901, "notes": "Preserved at Ulster Folk and Transport Museum, Cultra. Renumbered 230 by UTA in 1951." },
+    { "number": "3", "works_number": "4232", "year": 1901, "notes": "Scrapped 1956" },
+    { "number": "15", "works_number": "4233", "year": 1901, "notes": "Scrapped 1956" },
+    { "number": "11", "works_number": "4585", "year": 1904, "notes": "Scrapped 1956" },
+    { "number": "12", "works_number": "4586", "year": 1904, "notes": "Scrapped 1956" },
+    { "number": "1", "works_number": "5262", "year": 1909, "notes": "Belpaire firebox, 175 psi. Scrapped 1956" },
+    { "number": "17", "works_number": "5263", "year": 1909, "notes": "Belpaire firebox, 175 psi. Scrapped 1956" },
+    { "number": "20", "works_number": "5264", "year": 1909, "notes": "Belpaire firebox, 175 psi. Scrapped 1956" },
+    { "number": "13", "works_number": "6073", "year": 1921, "notes": "Cartazzi trailing axles. Scrapped 1956" },
+    { "number": "18", "works_number": "6074", "year": 1921, "notes": "Cartazzi trailing axles. Scrapped 1956" },
+    { "number": "19", "works_number": "6091", "year": 1921, "notes": "Cartazzi trailing axles. Scrapped 1956" },
+    { "number": "21", "works_number": "6098", "year": 1921, "notes": "Cartazzi trailing axles. Scrapped 1956" }
+  ],
+  "images": []
+}

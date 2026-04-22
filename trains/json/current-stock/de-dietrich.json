@@ -1,0 +1,24 @@
+{
+  "id": "de-dietrich",
+  "name": "De Dietrich Mark 4 Coaches",
+  "type": "Locomotive-hauled coaches",
+  "manufacturer": "De Dietrich, France",
+  "introduced": 1997,
+  "retired": null,
+  "status": "active",
+  "operator": "NI Railways & Iarnród Éireann",
+  "era": "modern",
+  "lines": ["Enterprise Belfast - Dublin"],
+  "overview": "The De Dietrich Mark 4 coaches are the passenger vehicles used on the Enterprise cross-border service between Belfast Grand Central and Dublin Connolly. Built by the French manufacturer De Dietrich, they are hauled by General Motors locomotives and represent the premier passenger experience on the island of Ireland's rail network.",
+  "history": "The current Enterprise coaching stock was introduced in 1997 as part of a major joint investment by NI Railways and Iarnród Éireann to upgrade the cross-border service. The De Dietrich coaches replaced the older locomotive-hauled stock that had served the Enterprise since the service was branded in 1947. Built in France, the coaches offer a high standard of comfort befitting an intercity express service, with both standard and first class accommodation. They are hauled by General Motors Class 201 diesel locomotives supplied by Iarnród Éireann. The fleet has undergone refurbishment since its introduction to maintain the high standard of the service. Plans for new rolling stock on the Enterprise corridor have been discussed for a number of years to replace the ageing De Dietrich coaches.",
+  "specifications": {
+    "formation": "Locomotive + 7 coaches",
+    "traction": "Locomotive hauled (GM Class 201)",
+    "classes": "Standard and First Class",
+    "top_speed_mph": 100,
+    "catering": true,
+    "air_conditioning": true
+  },
+  "individual_locomotives": [],
+  "images": []
+}

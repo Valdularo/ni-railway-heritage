@@ -5,8 +5,16 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Bangor"],
-  "overview": "Titanic Quarter station serves the regenerated Titanic Quarter area of Belfast, home to the Titanic Belfast museum, the Titanic Studios film complex and a growing residential and commercial district. The station was formerly known as Bridge End.",
-  "history": "The station was rebranded as Titanic Quarter to reflect the major regeneration of the surrounding area, which was previously the site of the Harland and Wolff shipyard where RMS Titanic was built. The area has been transformed into one of Belfast's most visited tourist destinations.",
+  "overview": "Titanic Quarter station serves the regenerated Titanic Quarter area of Belfast, home to the Titanic Belfast museum, the Titanic Studios film complex and a growing residential and commercial district. The station occupies a site with deep railway history, having served as Bridge End station on the Belfast & County Down Railway from 1848 until the line's closure in 1950.",
+  "history": "The station was rebranded as Titanic Quarter to reflect the major regeneration of the surrounding area, which was previously the site of the Harland and Wolff shipyard where RMS Titanic was built. The area has been transformed into one of Belfast's most visited tourist destinations. The current station opened in 2018 as part of efforts to improve rail access to the quarter.",
+  "formerly": {
+    "name": "Bridge End",
+    "line": "Belfast & County Down Railway",
+    "line_id": "bcdr-belfast-newcastle",
+    "opened": 1848,
+    "closed": 1950,
+    "history": "Bridge End was one of the earliest stations on the Belfast & County Down Railway, opening with the line's inaugural service from Queen's Quay in 1848. Situated at the eastern edge of the River Lagan crossing, it served the working communities of east Belfast and acted as a gateway to the County Down network. The station took its name from the Queen's Bridge nearby. When the Ulster Transport Authority closed the entire BCDR network on 24 January 1950, Bridge End closed along with it — one of the largest single railway closures in Irish history. The site lay largely dormant for decades, its railway heritage buried beneath the industrial and commercial redevelopment of the docklands, until the regeneration of the Titanic Quarter brought passenger trains back to this stretch of the waterfront."
+  },
   "facilities": {
     "ticket_office": false,
     "waiting_room": false,

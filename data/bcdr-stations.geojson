@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Queens Quay",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Original BCDR terminus in Belfast"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.917626, 54.601369]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dundonald",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.800320, 54.586455]
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "bcdr-0-6-0",
+  "name": "BCDR Beyer Peacock 0-6-0 Tender Engines",
+  "type": "Steam Tender Locomotive",
+  "manufacturer": "Beyer Peacock & Co, Manchester",
+  "introduced": 1878,
+  "retired": 1956,
+  "status": "scrapped",
+  "operator": "Belfast & County Down Railway",
+  "era": "steam",
+  "lines": ["bcdr-belfast-newcastle"],
+  "overview": "The BCDR operated a small fleet of Beyer Peacock 0-6-0 tender engines for goods and heavy freight work across its network. Four were built between 1878 and 1921, with the later examples featuring significantly larger boilers than the early engines. The class handled freight duties across the BCDR network and the later members were also used on heavy passenger excursions to Newcastle.",
+  "history": "The BCDR's freight requirements were modest compared to its larger neighbours but nonetheless demanded dedicated goods engines. The first 0-6-0, No. 4 of 1878, was one of the earliest Beyer Peacock products on the railway and lasted until 1922. A second followed in 1892, becoming famous on the Donaghadee line and surviving until 1950. The third, No. 14 of 1904, was notable as the first BCDR engine to feature a Belpaire firebox and carried the largest boiler the company ever owned. The fourth and final member arrived in 1921 and was capable of hauling sixteen six-wheeled coaches to Newcastle. All surviving members were scrapped between 1950 and 1956 following the UTA takeover.",
+  "specifications": {
+    "wheel_arrangement": "0-6-0 tender",
+    "boiler_pressure": "160-170 psi",
+    "heating_surface": "up to 1,438 sq ft"
+  },
+  "individual_locomotives": [
+    { "number": "4", "works_number": "1789", "year": 1878, "notes": "First BCDR 0-6-0. Scrapped 1922." },
+    { "number": "26", "works_number": "3718", "year": 1892, "notes": "Famous on the Donaghadee line. Scrapped 1950." },
+    { "number": "14", "works_number": "4594", "year": 1904, "notes": "First BCDR engine with Belpaire firebox. Largest boiler on the BCDR. Scrapped 1954." },
+    { "number": "10", "works_number": "5842", "year": 1914, "notes": "170 psi boiler, 1,438 sq ft heating surface. Scrapped 1956." },
+    { "number": "4", "works_number": "6072", "year": 1921, "notes": "Could haul sixteen 6-wheelers to Newcastle. Scrapped 1956." }
+  ],
+  "images": []
+}

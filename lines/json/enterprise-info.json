@@ -6,6 +6,9 @@
   "status": "operational",
   "length_miles": 113,
   "gauge": "5ft 3in (Irish standard gauge)",
+  "trains": [
+  { "id": "de-dietrich", "years": "1997–present" }
+],
   "overview": "The Enterprise is the flagship cross-border rail service connecting Belfast Grand Central with Dublin Connolly, operated jointly by NI Railways and Iarnród Éireann. Running 113 miles across both jurisdictions, it is the only regular rail service crossing the Irish border and serves as a vital economic and social link between the two largest cities on the island of Ireland.",
   "history": "The route between Belfast and Dublin has been operated since the 1850s, originally by the Great Northern Railway (Ireland) which uniquely operated across the border as a single company. The Enterprise brand was introduced in 1947. Following the partition of Ireland the line was jointly operated by the two national railway companies on either side of the border. The service was suspended during the Troubles on several occasions due to security concerns and infrastructure damage.",
   "service": "The Enterprise operates up to 8 services per day in each direction, with the journey taking approximately 2 hours and 15 minutes. The service runs non-stop from Belfast Grand Central to Portadown, then calls at Newry before crossing the Irish border. Passengers should note that different ticketing and reservation systems apply for NI Railways and Iarnród Éireann portions of the journey.",

@@ -21,6 +21,7 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 
 const historicalLayers = {};
 const currentLayers = {};
+const historicalStationLayers = {};
 
 // -------------------------------------------------------
 // LEGEND
@@ -180,23 +181,33 @@ const currentPromise = fetch('data/current-network.geojson')
 const historicalLines = [
   {
     id: 'gnri-portadown-derry',
-    file: 'lines/geo-json/gnri-portadown-derry.geojson'
+    file: 'lines/geo-json/gnri-portadown-derry.geojson',
+    name: 'GNR(I) Portadown–Dungannon–L/Derry',
+    colour: '#c0392b'
   },
   {
     id: 'bcdr-belfast-newcastle',
-    file: 'lines/geo-json/bcdr-belfast-newcastle.geojson'
+    file: 'lines/geo-json/bcdr-belfast-newcastle.geojson',
+    name: 'Belfast & County Down Railway',
+    colour: '#8e44ad'
   },
   {
     id: 'ballycastle-railway',
-    file: 'lines/geo-json/ballycastle-railway.geojson'
+    file: 'lines/geo-json/ballycastle-railway.geojson',
+    name: 'Ballycastle Railway',
+    colour: '#d35400'
   },
   {
     id: 'clogher-valley-railway',
-    file: 'lines/geo-json/clogher-valley-railway.geojson'
+    file: 'lines/geo-json/clogher-valley-railway.geojson',
+    name: 'Clogher Valley Railway',
+    colour: '#2980b9'
   },
   {
     id: 'cookstown-branch',
-    file: 'lines/geo-json/cookstown-branch.geojson'
+    file: 'lines/geo-json/cookstown-branch.geojson',
+    name: 'Cookstown Branch',
+    colour: '#27ae60'
   }
 ];
 
@@ -208,7 +219,7 @@ const historicalPromises = historicalLines.map(function(line) {
 
         style: function(feature) {
           return {
-            color: feature.properties.color,
+            color: line.colour,
             weight: 3,
             opacity: 0.9,
             dashArray: '8 5'
@@ -217,7 +228,7 @@ const historicalPromises = historicalLines.map(function(line) {
 
         onEachFeature: function(feature, layer) {
           layer.bindPopup(
-            '<strong>' + feature.properties.name + '</strong><br>' +
+            '<strong>' + line.name + '</strong><br>' +
             feature.properties.operator + '<br>' +
             'Opened: ' + feature.properties.year_opened +
             ' &nbsp;|&nbsp; Closed: ' + feature.properties.year_closed + '<br><br>' +
@@ -229,21 +240,71 @@ const historicalPromises = historicalLines.map(function(line) {
 
       historicalLayers[line.id] = layer;
 
-      const name = data.features[0].properties.name;
-      const colour = data.features[0].properties.color;
+      addHistoricalLegendEntry(line.name, line.colour);
 
-      addHistoricalLegendEntry(name, colour);
-
-      addSidebarButton(name, 'historical', colour, function() {
+      addSidebarButton(line.name, 'historical', line.colour, function() {
         if (map.hasLayer(layer)) {
           map.removeLayer(layer);
+          if (historicalStationLayers[line.id]) {
+            map.removeLayer(historicalStationLayers[line.id]);
+          }
         } else {
           layer.addTo(map);
           map.fitBounds(layer.getBounds(), { padding: [40, 40] });
+          if (historicalStationLayers[line.id]) {
+            historicalStationLayers[line.id].addTo(map);
+          }
         }
       }, line.id);
     });
 });
+
+// -------------------------------------------------------
+// HISTORICAL STATION LAYERS
+// -------------------------------------------------------
+
+function loadHistoricalStations(lineId, file) {
+  fetch(file)
+    .then(r => r.json())
+    .then(data => {
+      const layer = L.geoJSON(data, {
+
+        filter: function(feature) {
+          return feature.properties.line === lineId;
+        },
+
+        pointToLayer: function(feature, latlng) {
+          return L.circleMarker(latlng, {
+            radius: 5,
+            fillColor: '#c0392b',
+            color: 'white',
+            weight: 2,
+            opacity: 1,
+            fillOpacity: 0.9
+          });
+        },
+
+        onEachFeature: function(feature, layer) {
+          const p = feature.properties;
+          layer.bindTooltip(p.name, {
+            permanent: false,
+            direction: 'top',
+            offset: [0, -8]
+          });
+          layer.bindPopup(
+            '<strong>' + p.name + '</strong><br>' +
+            '<span style="font-size:11px;color:#c0392b;">Closed</span><br>' +
+            '<span style="font-size:11px;color:#666;">' + p.notes + '</span>'
+          );
+        }
+
+      });
+
+      historicalStationLayers[lineId] = layer;
+    });
+}
+
+loadHistoricalStations('bcdr-belfast-newcastle', 'data/bcdr-stations.geojson');
 
 // -------------------------------------------------------
 // STATIONS LAYER
@@ -277,7 +338,8 @@ function stationToId(name) {
 const stationLayer = L.geoJSON(null, {
 
   filter: function(feature) {
-    return feature.geometry.type === 'Point';
+    return feature.geometry.type === 'Point' &&
+      feature.properties.operator === 'Translink NI Railways';
   },
 
   pointToLayer: function(feature, latlng) {
@@ -306,6 +368,7 @@ const stationLayer = L.geoJSON(null, {
 
     layer.bindPopup(
       '<strong>' + displayName + '</strong><br>' +
+      (feature.properties.formerly ? '<em style="font-size:11px;color:#8e44ad;">Formerly: ' + feature.properties.formerly + '</em><br>' : '') +
       '<a href="station.html?id=' + id + '" style="font-size:12px;color:#1D9E75;">View station info →</a>'
     );
   }
@@ -367,8 +430,6 @@ function updateResetButton() {
 
 function initResetButton() {
   const btn = document.getElementById('reset-btn');
-
-  // Hide on load since we start in default state
   btn.style.display = 'none';
 
   btn.addEventListener('click', function() {
@@ -376,6 +437,13 @@ function initResetButton() {
     Object.keys(historicalLayers).forEach(function(id) {
       if (map.hasLayer(historicalLayers[id])) {
         map.removeLayer(historicalLayers[id]);
+      }
+    });
+
+    // Remove all historical station layers
+    Object.keys(historicalStationLayers).forEach(function(id) {
+      if (map.hasLayer(historicalStationLayers[id])) {
+        map.removeLayer(historicalStationLayers[id]);
       }
     });
 
@@ -410,6 +478,10 @@ function initResetButton() {
   });
 }
 
+// -------------------------------------------------------
+// TOGGLE ALL
+// -------------------------------------------------------
+
 function initToggleAll() {
   document.getElementById('toggle-all-on').addEventListener('click', function() {
     // Turn on all current layers
@@ -419,10 +491,13 @@ function initToggleAll() {
       }
     });
 
-    // Turn on all historical layers
+    // Turn on all historical layers and their stations
     Object.keys(historicalLayers).forEach(function(id) {
       if (!map.hasLayer(historicalLayers[id])) {
         historicalLayers[id].addTo(map);
+      }
+      if (historicalStationLayers[id] && !map.hasLayer(historicalStationLayers[id])) {
+        historicalStationLayers[id].addTo(map);
       }
     });
 
@@ -449,10 +524,13 @@ function initToggleAll() {
       }
     });
 
-    // Turn off all historical layers
+    // Turn off all historical layers and their stations
     Object.keys(historicalLayers).forEach(function(id) {
       if (map.hasLayer(historicalLayers[id])) {
         map.removeLayer(historicalLayers[id]);
+      }
+      if (historicalStationLayers[id] && map.hasLayer(historicalStationLayers[id])) {
+        map.removeLayer(historicalStationLayers[id]);
       }
     });
 
@@ -507,7 +585,7 @@ function highlightLineOnLoad() {
   const lng = params.get('lng');
   const zoom = params.get('zoom');
 
-  // If just lat/lng/zoom with no line to highlight (e.g. from station page)
+  // If just lat/lng/zoom with no line to highlight
   if (!highlightId && lat && lng) {
     map.setView([parseFloat(lat), parseFloat(lng)], parseInt(zoom) || 15);
     return;
@@ -519,6 +597,10 @@ function highlightLineOnLoad() {
   if (historicalLayers[highlightId]) {
     const layer = historicalLayers[highlightId];
     layer.addTo(map);
+    // Show historical stations for this line too
+    if (historicalStationLayers[highlightId]) {
+      historicalStationLayers[highlightId].addTo(map);
+    }
     activateSidebarButton(highlightId);
     if (lat && lng) {
       map.setView([parseFloat(lat), parseFloat(lng)], parseInt(zoom) || 14);

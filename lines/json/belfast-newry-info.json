@@ -5,6 +5,10 @@
   "opened": 1839,
   "status": "operational",
   "length_miles": 38,
+  "trains": [
+  { "id": "caf-3000", "years": "1994–present" },
+  { "id": "caf-4000", "years": "2004–present" }
+],
   "gauge": "5ft 3in (Irish standard gauge)",
   "overview": "The Belfast to Newry line is one of the core routes of the NI Railways network, running south from Belfast Grand Central through the south Belfast suburbs of Adelaide, Balmoral and Finaghy before continuing through Lisburn, Lurgan and Portadown to Newry. The line also forms the northern section of the Enterprise corridor between Belfast and Dublin.",
   "history": "The line was opened in stages during the 1840s and 1850s by the Ulster Railway, one of the earliest railway companies in Ireland. The Ulster Railway opened the first section from Belfast to Lisburn in 1839, making it one of the oldest railway lines in Ireland still in operation today. The line was later absorbed into the Great Northern Railway (Ireland) and subsequently passed to the Ulster Transport Authority before becoming part of NI Railways. The opening of Belfast Grand Central in 2024 brought the southern suburbs of Belfast back into the station's catchment area via a new series of stops.",
