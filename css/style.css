@@ -400,7 +400,7 @@ body.info-page {
 .line-hero {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr 320px;
+  grid-template-columns: 1fr auto auto 320px;
   align-items: stretch;
   min-height: 180px;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
@@ -471,11 +471,89 @@ body.info-page {
   margin-top: 4px;
 }
 
+.line-hero-right {
+  overflow: hidden;
+}
+
 #line-mini-map {
   height: 100%;
   min-height: 200px;
   opacity: 0.9;
-  border-left: 1px solid rgba(255,255,255,0.1);
+}
+
+.hero-line-info-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px 28px;
+}
+
+/* Override line-info row styles for dark hero background */
+.hero-line-info-col .line-info-row {
+  background: rgba(255,255,255,0.06);
+  box-shadow: none;
+}
+
+.hero-line-info-col .line-info-prev,
+.hero-line-info-col .line-info-next {
+  color: rgba(255,255,255,0.8);
+}
+
+.hero-line-info-col .line-info-prev:hover,
+.hero-line-info-col .line-info-next:hover {
+  color: white;
+}
+
+.hero-line-info-col .line-info-terminus {
+  color: rgba(255,255,255,0.25);
+}
+
+.hero-facilities-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px 28px;
+}
+
+.hero-facilities-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 8px;
+}
+
+.hero-facilities-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px 24px;
+}
+
+.hero-facility {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.75);
+  white-space: nowrap;
+}
+
+.hero-facility-icon {
+  font-size: 12px;
+  line-height: 1;
+  width: 14px;
+  text-align: center;
+  flex-shrink: 0;
+  font-weight: 600;
+}
+
+.hero-facility-icon--yes {
+  color: #1D9E75;
+}
+
+.hero-facility-icon--no {
+  color: rgba(255,255,255,0.25);
 }
 
 /* -------------------------------------------------------
@@ -929,34 +1007,122 @@ a.station-line-tag--link:hover {
   opacity: 0.8;
 }
 
-.facilities-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
+/* facility-* classes retained for potential future use */
+
+/* Line Information — slim inline navigator, no card chrome */
+.line-info-section {
+  background: transparent !important;
+  padding: 0 !important;
+  margin-bottom: 16px !important;
+  box-shadow: none !important;
 }
 
-.facility-item {
+.line-info-section h2 {
+  display: none;
+}
+
+.line-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.line-info-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0;
+  background: white;
+  border-radius: 6px;
+  padding: 8px 14px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+}
+
+.line-info-prev-col {
+  text-align: right;
+  padding-right: 10px;
+}
+
+.line-info-next-col {
+  text-align: left;
+  padding-left: 10px;
+}
+
+.line-info-center-col {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 13px;
-  padding: 6px 0;
-  border-bottom: 0.5px solid #eee;
-}
-
-.facility-icon {
-  font-size: 13px;
   flex-shrink: 0;
+}
+
+.line-info-rail {
+  height: 2px;
   width: 16px;
-  text-align: center;
+  background: #ccc;
+  flex-shrink: 0;
 }
 
-.facility-yes .facility-icon {
-  color: #1D9E75;
+.line-info-badge {
+  display: inline-block;
+  padding: 3px 11px;
+  border-radius: 20px;
+  background: #888;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  letter-spacing: 0.01em;
 }
 
-.facility-no .facility-icon {
-  color: #ccc;
+a.line-info-badge:hover {
+  opacity: 0.85;
+}
+
+.line-info-prev,
+.line-info-next {
+  font-size: 12px;
+  color: #444;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.line-info-prev:hover,
+.line-info-next:hover {
+  color: #1a1a2e;
+  text-decoration: underline;
+}
+
+.line-info-terminus {
+  font-size: 11px;
+  color: #bbb;
+  font-style: italic;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.service-item {
+  border-left: 4px solid #ccc;
+  padding: 10px 14px;
+  background: #f9f9f9;
+  border-radius: 0 6px 6px 0;
+}
+
+.service-line-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.service-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+  margin: 0;
 }
 
 .facility-yes .facility-label {

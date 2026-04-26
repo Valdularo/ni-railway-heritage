@@ -8,7 +8,6 @@
       "type": "Feature",
       "properties": {
         "@id": "relation/275874",
-        "colour": "green",
         "name": "Belfast-Newry",
         "network": "NI Railways",
         "operator": "Translink",
@@ -9742,7 +9741,6 @@
       "type": "Feature",
       "properties": {
         "@id": "relation/275877",
-        "colour": "yellow",
         "name": "Belfast-Bangor",
         "network": "NI Railways",
         "operator": "Translink",
@@ -14292,7 +14290,6 @@
       "type": "Feature",
       "properties": {
         "@id": "relation/275882",
-        "colour": "red",
         "fixme": "Adjust Belfast terminus to Grand Central when it opens. Should be split into a Belfast - Larne and a Larne - Belfast.",
         "from": "Belfast",
         "name": "Belfast-Larne",
@@ -19819,7 +19816,6 @@
       "type": "Feature",
       "properties": {
         "@id": "relation/281411",
-        "colour": "cyan",
         "name": "Belfast-L/Derry",
         "network": "NI Railways",
         "operator": "Translink",
@@ -29144,8 +29140,7 @@
         "to": "Belfast Grand Central",
         "type": "route",
         "wikidata": "Q488724",
-        "wikipedia": "en:Enterprise (train service)",
-        "colour": "#8e44ad"
+        "wikipedia": "en:Enterprise (train service)"
       },
       "geometry": {
         "type": "MultiLineString",
@@ -40536,7 +40531,6 @@
       "type": "Feature",
       "properties": {
         "@id": "relation/547214",
-        "colour": "navy",
         "name": "Coleraine-Portrush",
         "network": "NI Railways",
         "operator": "Translink",
@@ -44313,8 +44307,7 @@
         "to": "Dublin Connolly",
         "type": "route",
         "wikidata": "Q488724",
-        "wikipedia": "en:Enterprise (train service)",
-        "colour": "#8e44ad"
+        "wikipedia": "en:Enterprise (train service)"
       },
       "geometry": {
         "type": "MultiLineString",

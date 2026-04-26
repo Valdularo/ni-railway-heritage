@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Station Page — Redesign Preview (Antrim)</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* ── HERO ────────────────────────────────────────────── */
+    .stn-hero {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      align-items: stretch;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: white;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .stn-hero-inner {
+      padding: 28px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .stn-operator {
+      font-size: 12px;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .stn-name {
+      font-size: 30px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: -0.3px;
+    }
+    .stn-meta {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 14px;
+    }
+    .stn-meta strong { color: white; }
+    .stn-lines {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+    .stn-line-pill {
+      font-size: 12px;
+      padding: 3px 12px;
+      border-radius: 12px;
+      color: white;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .stn-line-pill:hover { opacity: 0.75; }
+    .stn-hero-bottom { display: flex; align-items: center; gap: 10px; }
+    .stn-map-btn {
+      display: inline-block;
+      padding: 7px 16px;
+      background: #1D9E75;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+    .stn-back-btn {
+      display: inline-block;
+      padding: 7px 16px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: white;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    #stn-mini-map {
+      height: 100%;
+      min-height: 220px;
+      opacity: 0.9;
+      border-left: 1px solid rgba(255,255,255,0.08);
+    }
+
+    /* ── BODY: flat grid, cards placed explicitly so rows align ── */
+    .stn-body {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 24px;
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      grid-template-rows: auto auto auto auto;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    /* Left column */
+    .stn-card-overview    { grid-column: 1; grid-row: 1; }
+    .stn-card-history     { grid-column: 1; grid-row: 2; }
+    .stn-card-services    { grid-column: 1; grid-row: 3; }
+
+    /* Right column */
+    .stn-card-lineinfo    { grid-column: 2; grid-row: 1; }
+    .stn-card-connections { grid-column: 2; grid-row: 2; }
+    .stn-card-facilities  { grid-column: 2; grid-row: 3; }
+    .stn-card-gallery     { grid-column: 2; grid-row: 4; }
+
+    /* Shared card */
+    .stn-card {
+      background: white;
+      border-radius: 8px;
+      padding: 18px 20px;
+      border: 1px solid #eee;
+    }
+    .stn-card h2 {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #bbb;
+      margin-bottom: 12px;
+    }
+    .stn-card p {
+      font-size: 13px;
+      line-height: 1.75;
+      color: #444;
+      margin: 0;
+    }
+
+    /* Gallery */
+    .stn-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .stn-gallery figure { margin: 0; }
+    .stn-gallery img {
+      width: 100%;
+      height: 145px;
+      object-fit: cover;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: opacity 0.15s;
+    }
+    .stn-gallery img:hover { opacity: 0.85; }
+    .stn-gallery figcaption {
+      font-size: 11px;
+      color: #888;
+      margin-top: 5px;
+      line-height: 1.4;
+    }
+
+    /* Services */
+    .stn-services { display: flex; flex-direction: column; gap: 10px; }
+    .stn-service {
+      border-left: 3px solid #ccc;
+      padding: 7px 10px;
+      background: #f9f9f9;
+      border-radius: 0 5px 5px 0;
+    }
+    .stn-service-name {
+      font-size: 12px; font-weight: 600; color: #1a1a2e; margin-bottom: 3px;
+    }
+    .stn-service-desc {
+      font-size: 12px; line-height: 1.6; color: #555; margin: 0;
+    }
+
+    /* Line info */
+    .stn-line-info { display: flex; flex-direction: column; gap: 8px; }
+    .stn-line-row {
+      display: flex;
+      align-items: center;
+      background: #f8f8f8;
+      border-radius: 6px;
+      padding: 7px 10px;
+      gap: 0;
+    }
+    .stn-li-prev {
+      flex: 1;
+      text-align: right;
+      padding-right: 8px;
+      min-width: 0;
+    }
+    .stn-li-next {
+      flex: 1;
+      text-align: left;
+      padding-left: 8px;
+      min-width: 0;
+    }
+    .stn-li-prev a, .stn-li-next a {
+      font-size: 11px;
+      color: #444;
+      text-decoration: none;
+      white-space: nowrap;
+      display: block;
+    }
+    .stn-li-prev a:hover, .stn-li-next a:hover { color: #1a1a2e; text-decoration: underline; }
+    .stn-li-terminus { font-size: 11px; color: #ccc; font-style: italic; display: block; text-align: inherit; }
+    .stn-li-centre {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .stn-li-rail { height: 2px; width: 10px; flex-shrink: 0; }
+    .stn-li-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      color: white;
+      font-size: 10px;
+      font-weight: 600;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+    .stn-li-badge:hover { opacity: 0.85; }
+
+    /* Facilities */
+    .stn-facilities {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px 10px;
+    }
+    .stn-facility {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 12px; color: #555;
+    }
+    .stn-fac-icon {
+      font-size: 11px; font-weight: 700;
+      width: 13px; text-align: center; flex-shrink: 0;
+    }
+    .stn-fac-yes { color: #1D9E75; }
+    .stn-fac-no  { color: #ddd; }
+  </style>
+</head>
+<body class="info-page">
+
+  <header class="site-header">
+    <a href="index.html" class="site-title">
+      <img src="images/site_header.png" alt="Northern Ireland Railway Heritage" class="site-logo">
+      <span class="site-title-text">Northern Ireland Railway Heritage</span>
+    </a>
+    <nav></nav>
+  </header>
+
+  <!-- HERO -->
+  <div class="stn-hero">
+    <div class="stn-hero-inner">
+      <div>
+        <p class="stn-operator">Translink NI Railways</p>
+        <h1 class="stn-name">Antrim</h1>
+        <div class="stn-meta">
+          <span>Opened: <strong>1848</strong></span>
+          <span>Status: <strong style="color:#1D9E75">Open</strong></span>
+        </div>
+        <div class="stn-lines">
+          <a class="stn-line-pill" style="background:#2980b9" href="line.html?id=belfast-derry">Belfast-L/Derry</a>
+        </div>
+      </div>
+      <div class="stn-hero-bottom">
+        <span class="stn-back-btn" onclick="history.back()">← Back</span>
+        <a class="stn-map-btn" href="index.html?lat=54.7180968&lng=-6.2071&zoom=15">View on map</a>
+      </div>
+    </div>
+    <div id="stn-mini-map"></div>
+  </div>
+
+  <!-- BODY: flat grid, no wrapper divs -->
+  <div class="stn-body">
+
+    <div class="stn-card stn-card-overview">
+      <h2>Overview</h2>
+      <p>Major station serving the county town of Antrim, close to Belfast International Airport. The station serves as an important interchange on the Belfast–L/Derry line and has seen significant investment in recent years.</p>
+    </div>
+
+    <div class="stn-card stn-card-history">
+      <h2>History</h2>
+      <p>Antrim station was opened in 1848 as part of the Belfast and Ballymena Railway. The line was later absorbed into the Belfast and Northern Counties Railway, and subsequently the Northern Counties Committee under the Midland Railway. The station remains an important stop on the route to Derry~Londonderry, serving a town that has grown significantly since the 1960s as part of Northern Ireland's new town programme.</p>
+    </div>
+
+    <div class="stn-card stn-card-services">
+      <h2>Services</h2>
+      <div class="stn-services">
+        <div class="stn-service" style="border-left-color:#2980b9">
+          <div class="stn-service-name">Belfast-L/Derry</div>
+          <p class="stn-service-desc">Hourly service throughout the day between Belfast Grand Central and Derry~Londonderry, with additional peak services on weekdays. Some services extend to Portrush via the Coleraine–Portrush branch.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="stn-card stn-card-lineinfo">
+      <h2>Line Information</h2>
+      <div class="stn-line-info">
+        <div class="stn-line-row">
+          <div class="stn-li-prev">
+            <a href="station.html?id=mossley-west">← Mossley West</a>
+          </div>
+          <div class="stn-li-centre">
+            <div class="stn-li-rail" style="background:#2980b9"></div>
+            <a class="stn-li-badge" style="background:#2980b9" href="line.html?id=belfast-derry">Belfast-L/Derry</a>
+            <div class="stn-li-rail" style="background:#2980b9"></div>
+          </div>
+          <div class="stn-li-next">
+            <a href="station.html?id=ballymena">Ballymena →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stn-card stn-card-connections">
+      <h2>Connections</h2>
+      <p>Bus connections to Belfast International Airport and the wider Antrim area are available outside the station.</p>
+    </div>
+
+    <div class="stn-card stn-card-facilities">
+      <h2>Station Facilities</h2>
+      <div class="stn-facilities">
+        <div class="stn-facility"><span class="stn-fac-icon stn-fac-yes">✓</span> Ticket Office</div>
+        <div class="stn-facility"><span class="stn-fac-icon stn-fac-yes">✓</span> Ticket Machine</div>
+        <div class="stn-facility"><span class="stn-fac-icon stn-fac-yes">✓</span> Waiting Room</div>
+        <div class="stn-facility"><span class="stn-fac-icon stn-fac-no">✗</span> Shelter</div>
+        <div class="stn-facility"><span class="stn-fac-icon stn-fac-yes">✓</span> Car Park</div>
+        <div class="stn-facility"><span class="stn-fac-icon stn-fac-yes">✓</span> Bicycle Storage</div>
+        <div class="stn-facility"><span class="stn-fac-icon stn-fac-yes">✓</span> Park &amp; Ride</div>
+        <div class="stn-facility"><span class="stn-fac-icon stn-fac-yes">✓</span> Accessible</div>
+        <div class="stn-facility"><span class="stn-fac-icon stn-fac-yes">✓</span> Toilets</div>
+      </div>
+    </div>
+
+    <div class="stn-card stn-card-gallery">
+      <h2>Gallery</h2>
+      <div class="stn-gallery">
+        <figure>
+          <img src="images/stations/antrim/antrim-1.jpg" alt="A train at Antrim Station" onerror="this.closest('figure').style.display='none'">
+          <figcaption>A train at Antrim Station. By WakefulNI, CC BY-SA 4.0</figcaption>
+        </figure>
+        <figure>
+          <img src="images/stations/antrim/antrim-2.jpg" alt="Antrim Station Entrance" onerror="this.closest('figure').style.display='none'">
+          <figcaption>Antrim Station Entrance. By Wilson Adams, CC BY-SA 2.0</figcaption>
+        </figure>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="site-footer">© Christopher Sanderson</footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const map = L.map('stn-mini-map', {
+      zoomControl: false, attributionControl: false,
+      dragging: false, scrollWheelZoom: false,
+      doubleClickZoom: false, touchZoom: false
+    });
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+    map.setView([54.7180968, -6.2071], 14);
+    L.circleMarker([54.7180968, -6.2071], {
+      radius: 8, fillColor: 'white', color: '#1a1a2e',
+      weight: 3, opacity: 1, fillOpacity: 1
+    }).addTo(map).bindPopup('<strong>Antrim</strong>');
+  </script>
+  <script src="js/nav.js"></script>
+</body>
+</html>

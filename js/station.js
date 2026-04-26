@@ -50,38 +50,55 @@ function buildGallery(images, type) {
 }
 
 function buildPage(d) {
-  const facilityLabels = {
-    ticket_office: 'Ticket Office',
-    ticket_machine: 'Ticket Machine',
-    waiting_room: 'Waiting Room',
-    shelter: 'Shelter',
-    car_park: 'Car Park',
-    bicycle_storage: 'Bicycle Storage',
-    park_ride: 'Park & Ride',
-    accessibility: 'Accessible',
-    toilets: 'Toilets'
+  const facilityMeta = {
+    ticket_office:    { label: 'Ticket Office',    icon: '🎫' },
+    ticket_machine:   { label: 'Ticket Machine',   icon: '🖥️' },
+    waiting_room:     { label: 'Waiting Room',     icon: '🪑' },
+    shelter:          { label: 'Shelter',           icon: '⛺' },
+    car_park:         { label: 'Car Park',          icon: '🅿️' },
+    bicycle_storage:  { label: 'Bicycle Storage',  icon: '🚲' },
+    park_ride:        { label: 'Park & Ride',       icon: '🚌' },
+    accessibility:    { label: 'Accessible',        icon: '♿' },
+    toilets:          { label: 'Toilets',           icon: '🚻' }
   };
 
   const hasFacilities = d.facilities && Object.keys(d.facilities).length > 0;
-  const facilitiesHtml = hasFacilities ? Object.keys(d.facilities).map(function(key) {
-    const available = d.facilities[key];
-    const iconClass = available ? 'facility-yes' : 'facility-no';
-    const icon = available ? '✓' : '✗';
-    return '<div class="facility-item ' + iconClass + '">' +
-      '<span class="facility-icon">' + icon + '</span>' +
-      '<span class="facility-label">' + facilityLabels[key] + '</span>' +
-      '</div>';
-  }).join('') : '';
 
-  // Build lookups from line display name / mapName → id and colour using LINES_CONFIG
+  // Hero column — all facilities with ✓/✗
+  const heroFacilitiesHtml = hasFacilities
+    ? Object.keys(d.facilities)
+        .map(function(key) {
+          const meta = facilityMeta[key] || { label: key };
+          const available = d.facilities[key];
+          const iconClass = available ? 'hero-facility-icon--yes' : 'hero-facility-icon--no';
+          const icon = available ? '✓' : '✗';
+          return '<span class="hero-facility"><span class="hero-facility-icon ' + iconClass + '">' +
+            icon + '</span>' + meta.label + '</span>';
+        }).join('')
+    : '';
+
+  // Full grid still used as fallback if needed elsewhere (currently unused)
+  const facilitiesHtml = '';
+
+  // Build lookups from line display name / mapName → id, colour, service, and stations using LINES_CONFIG
   const lineNameToId = {};
   const lineNameToColour = {};
+  const lineNameToService = {};
+  const lineNameToStations = {};
   if (typeof LINES_CONFIG !== 'undefined') {
     LINES_CONFIG.current.forEach(function(l) {
       lineNameToId[l.mapName] = l.id;
       lineNameToId[l.name] = l.id;
       lineNameToColour[l.mapName] = l.colour;
       lineNameToColour[l.name] = l.colour;
+      if (l.service) {
+        lineNameToService[l.mapName] = l.service;
+        lineNameToService[l.name] = l.service;
+      }
+      if (l.stations) {
+        lineNameToStations[l.mapName] = l.stations;
+        lineNameToStations[l.name] = l.stations;
+      }
     });
     [...LINES_CONFIG.historical, ...LINES_CONFIG.tramway].forEach(function(l) {
       lineNameToId[l.name] = l.id;
@@ -90,8 +107,27 @@ function buildPage(d) {
   }
 
   const linesHtml = d.lines.map(function(lineName) {
-    const lineId = lineNameToId[lineName];
-    const colour = lineNameToColour[lineName];
+    let lineId = lineNameToId[lineName];
+    let colour = lineNameToColour[lineName];
+
+    // Fallback: fuzzy prefix match for variants like "Enterprise" (vs "Enterprise — Belfast–Dublin")
+    // or "Ballycastle Railway (closed 1950)" (vs "Ballycastle Railway")
+    if ((!lineId || !colour) && typeof LINES_CONFIG !== 'undefined') {
+      const allLines = [
+        ...LINES_CONFIG.current,
+        ...LINES_CONFIG.historical,
+        ...LINES_CONFIG.tramway
+      ];
+      const match = allLines.find(function(l) {
+        return (l.name  && (lineName.startsWith(l.name)  || l.name.startsWith(lineName)))  ||
+               (l.mapName && (lineName.startsWith(l.mapName) || l.mapName.startsWith(lineName)));
+      });
+      if (match) {
+        if (!lineId) lineId = match.id;
+        if (!colour) colour = match.colour;
+      }
+    }
+
     const colourStyle = colour
       ? ' style="background:' + colour + ';border-color:' + colour + ';"'
       : '';
@@ -138,9 +174,102 @@ function buildPage(d) {
       </section>`
     : '';
 
-  const infoColumns = (facilitiesSection || connectionsSection)
+  // Services: build from LINES_CONFIG for each line this station serves,
+  // with per-station JSON entries as overrides.
+  const stationServiceOverrides = d.services || {};
+  const serviceItems = d.lines
+    .map(function(lineName) {
+      // Resolve the canonical mapName key for this line name
+      let resolvedKey = lineName;
+      if (!lineNameToService[lineName] && !stationServiceOverrides[lineName]) {
+        if (typeof LINES_CONFIG !== 'undefined') {
+          const all = [...LINES_CONFIG.current];
+          const match = all.find(function(l) {
+            return (l.name && (lineName.startsWith(l.name) || l.name.startsWith(lineName))) ||
+                   (l.mapName && (lineName.startsWith(l.mapName) || l.mapName.startsWith(lineName)));
+          });
+          if (match) resolvedKey = match.mapName;
+        }
+      }
+      const text = stationServiceOverrides[lineName] || lineNameToService[resolvedKey] || lineNameToService[lineName];
+      if (!text) return null;
+      const colour = lineNameToColour[resolvedKey] || lineNameToColour[lineName];
+      const borderStyle = colour ? ' style="border-left-color:' + colour + '"' : '';
+      return '<div class="service-item"' + borderStyle + '>' +
+        '<div class="service-line-name">' + lineName + '</div>' +
+        '<p class="service-desc">' + text + '</p>' +
+        '</div>';
+    })
+    .filter(Boolean);
+
+  const servicesSection = serviceItems.length > 0
+    ? `<section class="line-section">
+        <h2>Services</h2>
+        <div class="services-list">${serviceItems.join('')}</div>
+      </section>`
+    : '';
+
+  // Prev / next stations: for each current line this station appears on,
+  // find its neighbours in the ordered stations array.
+  const prevNextRows = d.lines
+    .map(function(lineName) {
+      let stations = lineNameToStations[lineName];
+      let colour = lineNameToColour[lineName];
+      let lineId = lineNameToId[lineName];
+      if (!stations && typeof LINES_CONFIG !== 'undefined') {
+        const match = LINES_CONFIG.current.find(function(l) {
+          return (l.name && (lineName.startsWith(l.name) || l.name.startsWith(lineName))) ||
+                 (l.mapName && (lineName.startsWith(l.mapName) || l.mapName.startsWith(lineName)));
+        });
+        if (match) { stations = match.stations; colour = match.colour; lineId = match.id; }
+      }
+      if (!stations) return null;
+      const idx = stations.indexOf(d.id);
+      if (idx === -1) return null;
+      const prevId = idx > 0 ? stations[idx - 1] : null;
+      const nextId = idx < stations.length - 1 ? stations[idx + 1] : null;
+      if (!prevId && !nextId) return null;
+
+      function idToLabel(id) {
+        return id.replace(/-/g, ' ').replace(/\b\w/g, function(c) { return c.toUpperCase(); });
+      }
+
+      const prevCol = prevId
+        ? '<a class="line-info-prev" href="station.html?id=' + prevId + '">← ' + idToLabel(prevId) + '</a>'
+        : '<span class="line-info-terminus">Terminus</span>';
+
+      const nextCol = nextId
+        ? '<a class="line-info-next" href="station.html?id=' + nextId + '">' + idToLabel(nextId) + ' →</a>'
+        : '<span class="line-info-terminus">Terminus</span>';
+
+      const badgeStyle = colour ? ' style="background:' + colour + '"' : '';
+      const badge = lineId
+        ? '<a class="line-info-badge" href="line.html?id=' + lineId + '"' + badgeStyle + '>' + lineName + '</a>'
+        : '<span class="line-info-badge"' + badgeStyle + '>' + lineName + '</span>';
+
+      const trackStyle = colour ? ' style="background:' + colour + '"' : '';
+
+      return '<div class="line-info-row">' +
+        '<div class="line-info-prev-col">' + prevCol + '</div>' +
+        '<div class="line-info-center-col">' +
+          '<div class="line-info-rail"' + trackStyle + '></div>' +
+          badge +
+          '<div class="line-info-rail"' + trackStyle + '></div>' +
+        '</div>' +
+        '<div class="line-info-next-col">' + nextCol + '</div>' +
+        '</div>';
+    })
+    .filter(Boolean);
+
+  const heroLineInfoHtml = prevNextRows.length > 0
+    ? '<div class="hero-line-info-col">' +
+        '<p class="hero-facilities-title">Line Information</p>' +
+        '<div class="line-info">' + prevNextRows.join('') + '</div>' +
+      '</div>'
+    : '';
+
+  const infoColumns = connectionsSection
     ? `<div class="line-columns">
-        ${facilitiesSection}
         ${connectionsSection}
       </div>`
     : '';
@@ -160,7 +289,11 @@ function buildPage(d) {
         </div>
         <a href="index.html?lat=${d.lat}&lng=${d.lng}&zoom=15" class="btn-view-map" style="margin-top:16px">View on map</a>
       </div>
-      <div id="line-mini-map"></div>
+      ${heroLineInfoHtml}
+      ${heroFacilitiesHtml ? '<div class="hero-facilities-col"><p class="hero-facilities-title">Station Facilities</p><div class="hero-facilities-grid">' + heroFacilitiesHtml + '</div></div>' : ''}
+      <div class="line-hero-right">
+        <div id="line-mini-map"></div>
+      </div>
     </div>
 
     <div class="line-body">
@@ -178,6 +311,8 @@ function buildPage(d) {
       </section>
 
       ${infoColumns}
+
+      ${servicesSection}
 
       ${addressSection}
 

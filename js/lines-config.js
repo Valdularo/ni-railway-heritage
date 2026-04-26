@@ -27,7 +27,9 @@ const LINES_CONFIG = {
       mapName: 'Belfast-Newry',
       colour: '#1D9E75',
       sub: 'NI Railways · Operational',
-      desc: 'Running south from Belfast through Lisburn, Lurgan and Portadown to Newry. Also forms the northern section of the Enterprise cross-border service.'
+      desc: 'Running south from Belfast through Lisburn, Lurgan and Portadown to Newry. Also forms the northern section of the Enterprise cross-border service.',
+      service: 'Approximately 2 trains per hour between Belfast Grand Central and Lisburn, reducing to hourly south of Lisburn. Additional peak services operate on weekdays.',
+      stations: ['belfast-grand-central', 'adelaide', 'balmoral', 'finaghy', 'dunmurry', 'derriaghy', 'lambeg', 'hilden', 'lisburn', 'moira', 'lurgan', 'portadown', 'scarva', 'poyntzpass', 'newry']
     },
     {
       id: 'belfast-bangor',
@@ -35,7 +37,9 @@ const LINES_CONFIG = {
       mapName: 'Belfast-Bangor',
       colour: '#f1c40f',
       sub: 'NI Railways · Operational',
-      desc: 'One of the busiest commuter routes in Northern Ireland, running east along the southern shore of Belfast Lough to the seaside town of Bangor.'
+      desc: 'One of the busiest commuter routes in Northern Ireland, running east along the southern shore of Belfast Lough to the seaside town of Bangor.',
+      service: 'Approximately 2–3 trains per hour throughout the day, with additional peak services on weekdays.',
+      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'titanic-quarter', 'sydenham', 'holywood', 'marino', 'cultra', 'seahill', 'helens-bay', 'carnalea', 'bangor-west', 'bangor']
     },
     {
       id: 'belfast-larne',
@@ -43,15 +47,19 @@ const LINES_CONFIG = {
       mapName: 'Belfast-Larne',
       colour: '#e74c3c',
       sub: 'NI Railways · Operational',
-      desc: 'Running north along the Antrim coast to Larne Harbour, connecting Belfast with the busiest port in Northern Ireland and ferry services to Scotland.'
+      desc: 'Running north along the Antrim coast to Larne Harbour, connecting Belfast with the busiest port in Northern Ireland and ferry services to Scotland.',
+      service: 'Approximately 2 trains per hour between Belfast Grand Central and Carrickfergus, with hourly service continuing to Larne. Additional peak services operate on weekdays.',
+      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'york-street', 'whiteabbey', 'jordanstown', 'greenisland', 'trooperslane', 'clipperstown', 'carrickfergus', 'downshire', 'whitehead', 'ballycarry', 'magheramorne', 'glynn', 'larne-town', 'larne-harbour']
     },
     {
       id: 'belfast-derry',
       name: 'Belfast–L/Derry',
       mapName: 'Belfast-L/Derry',
-      colour: '#1abc9c',
+      colour: '#2980b9',
       sub: 'NI Railways · Operational',
-      desc: 'The longest route on the NI Railways network at 95 miles, connecting Belfast with L/Derry via Antrim, Ballymena, Ballymoney and Coleraine.'
+      desc: 'The longest route on the NI Railways network at 95 miles, connecting Belfast with L/Derry via Antrim, Ballymena, Ballymoney and Coleraine.',
+      service: 'Hourly service throughout the day between Belfast Grand Central and Derry~Londonderry, with additional peak services on weekdays. Some services extend to Portrush via the Coleraine–Portrush branch.',
+      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'york-street', 'mossley-west', 'antrim', 'ballymena', 'cullybackey', 'ballymoney', 'coleraine', 'castlerock', 'downhill', 'bellarena', 'derry-londonderry']
     },
     {
       id: 'coleraine-portrush',
@@ -59,7 +67,9 @@ const LINES_CONFIG = {
       mapName: 'Coleraine-Portrush',
       colour: '#2c3e88',
       sub: 'NI Railways · Operational',
-      desc: 'A short but historically significant branch to the north Antrim coast. Site of the world\'s first electric railway in 1883.'
+      desc: 'A short but historically significant branch to the north Antrim coast. Site of the world\'s first electric railway in 1883.',
+      service: 'Regular services connecting with Belfast–L/Derry trains at Coleraine. Some through services operate between Portrush and Belfast Grand Central.',
+      stations: ['coleraine', 'university', 'duvarren', 'portrush']
     },
     {
       id: 'enterprise',
@@ -67,7 +77,9 @@ const LINES_CONFIG = {
       mapName: 'Enterprise Belfast - Dublin',
       colour: '#8e44ad',
       sub: 'NI Railways & Iarnród Éireann · Operational',
-      desc: 'The flagship cross-border service connecting Belfast Grand Central with Dublin Connolly, operated jointly across both jurisdictions.'
+      desc: 'The flagship cross-border service connecting Belfast Grand Central with Dublin Connolly, operated jointly across both jurisdictions.',
+      service: 'Approximately 8 services per day in each direction between Belfast Grand Central and Dublin Connolly, operated jointly by NI Railways and Iarnród Éireann. Advance booking recommended.',
+      stations: ['belfast-grand-central', 'portadown', 'newry']
     }
   ],
 

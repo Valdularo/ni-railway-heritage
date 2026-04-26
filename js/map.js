@@ -16,6 +16,13 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 }).addTo(map);
 
 // -------------------------------------------------------
+// PANES — stations always render above line layers
+// -------------------------------------------------------
+
+map.createPane('stationsPane');
+map.getPane('stationsPane').style.zIndex = 450; // overlayPane is 400
+
+// -------------------------------------------------------
 // STORAGE
 // -------------------------------------------------------
 
@@ -154,10 +161,12 @@ function addSidebarButton(name, type, color, onClick, infoId) {
 // CURRENT NETWORK
 // -------------------------------------------------------
 
-// Build a mapName → id lookup from LINES_CONFIG
+// Build mapName → id and mapName → colour lookups from LINES_CONFIG
 const currentLineInfoIds = {};
+const currentLineColours = {};
 LINES_CONFIG.current.forEach(function(line) {
   currentLineInfoIds[line.mapName] = line.id;
+  currentLineColours[line.mapName] = line.colour;
 });
 
 const currentPromise = fetch('data/current-network.geojson')
@@ -170,7 +179,7 @@ const currentPromise = fetch('data/current-network.geojson')
 
     lineFeatures.forEach(function(feature) {
       const name = feature.properties.name || 'NI Railways';
-      const colour = feature.properties.colour || '#1D9E75';
+      const colour = currentLineColours[name] || '#1D9E75';
       const featureGeoJSON = { type: 'FeatureCollection', features: [feature] };
 
       // Outer casing layer (track bed)
@@ -284,7 +293,8 @@ function loadHistoricalStations(lineId, file, colour) {
             color: 'white',
             weight: 2,
             opacity: 1,
-            fillOpacity: 0.9
+            fillOpacity: 0.9,
+            pane: 'stationsPane'
           });
         },
 
@@ -361,7 +371,8 @@ const stationLayer = L.geoJSON(null, {
       color: '#1a1a2e',
       weight: 2,
       opacity: 1,
-      fillOpacity: 1
+      fillOpacity: 1,
+      pane: 'stationsPane'
     });
   },
 
