@@ -1,0 +1,15 @@
+{
+  "id": "gracehill",
+  "name": "Gracehill",
+  "opened": 1880,
+  "closed": 1950,
+  "status": "closed",
+  "operator": "Ballycastle Railway",
+  "lines": ["Ballycastle Railway"],
+  "overview": "Gracehill was a small rural halt on the Ballycastle Railway between Stranocum and Armoy, serving the scattered farming communities of the north Antrim countryside.",
+  "history": "Gracehill opened with the line in 1880 as a request stop and was one of the most lightly-used stations on the route. It should not be confused with the better-known Moravian settlement of Gracehill near Ballymena. The halt consisted of little more than a short platform and a wooden shelter, and goods facilities were minimal. Traffic was predominantly local farmers taking produce to market at Ballymoney. The halt closed with the rest of the line on 3 July 1950.",
+  "connections": "No public transport serves the former halt directly. The nearest villages are Stranocum and Armoy, both on Ulsterbus routes.",
+  "address": "Gracehill, Co. Antrim",
+  "lat": 55.132508,
+  "lng": -6.377927
+}

@@ -11,7 +11,7 @@ if (!trainId) {
       return response.json();
     })
     .then(data => {
-      document.title = data.name + ' — NI Railway Heritage';
+      document.title = data.name + ' — Northern Ireland Railway Heritage';
       document.getElementById('train-content').innerHTML = buildPage(data);
       initGallery();
       initBackButton();

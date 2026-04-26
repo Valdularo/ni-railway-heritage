@@ -1,0 +1,77 @@
+{
+  "id": "gnri-omagh-enniskillen",
+  "name": "GNR(I) Omagh–Enniskillen",
+  "subtitle": "Great Northern Railway (Ireland)",
+  "opened": 1854,
+  "closed": 1957,
+  "length_miles": 27,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Omagh to Enniskillen line ran for 27 miles through west Tyrone and north Fermanagh, linking the GNR(I) Portadown–L/Derry main line at Omagh with the important railway hub at Enniskillen, where it met lines to Sligo, Bundoran and Clones. The line was part of the broader cross-border GNR(I) network and served a sparsely populated but scenically striking stretch of country, with the short Fintona Branch famously worked by a single horse until the line's closure in 1957.",
+  "history": "The line was built by the Londonderry & Enniskillen Railway, opening from Omagh to Enniskillen on 19 August 1854 and completing a through route from Derry to Dundalk via Enniskillen and Clones. The company passed to the Irish North Western Railway in 1860 and was absorbed by the Great Northern Railway (Ireland) in 1876. At Fintona Junction a short branch ran to the village of Fintona, bypassed by the main line when it was straightened in the 1850s. From 1883 this branch was worked by a single horse — famously called 'Dick' (a name passed down through several horses) — making it the last regularly horse-drawn passenger service on the railway network of the British Isles. The line served as part of the 'Bundoran Express' route and carried excursion traffic to the Atlantic coast as well as local passenger and freight services to the market towns of west Tyrone and Fermanagh.",
+  "closure": "The line closed on 1 October 1957 as part of the wholesale closure of GNR(I) routes west of Portadown following the break-up of the company between the UTA in Northern Ireland and CIÉ in the Republic. The closure ended cross-border services via Enniskillen and left Fermanagh without any rail connection, a situation that persists to this day. The horse tram at Fintona made its final journey on the same day — a Northern Irish railway oddity that had outlived steam elsewhere on the system.",
+  "stations": [
+    {
+      "name": "Omagh",
+      "status": "closed",
+      "notes": "Junction with the GNR(I) Portadown–L/Derry main line. Closed 1965."
+    },
+    {
+      "name": "Fintona Junction",
+      "status": "closed",
+      "notes": "Junction for the Fintona Branch. Closed 1 October 1957."
+    },
+    {
+      "name": "Fintona",
+      "status": "closed",
+      "notes": "Terminus of the Fintona Branch — a 0.75 mile horse-drawn service from 1883."
+    },
+    {
+      "name": "Dromore Road",
+      "status": "closed",
+      "notes": "Closed 1 October 1957."
+    },
+    {
+      "name": "Trillick",
+      "status": "closed",
+      "notes": "Closed 1 October 1957."
+    },
+    {
+      "name": "Bundoran Junction",
+      "status": "closed",
+      "notes": "Junction for the Bundoran branch to the Atlantic coast. Closed 1 October 1957."
+    },
+    {
+      "name": "Ballinamallard",
+      "status": "closed",
+      "notes": "Closed 1 October 1957."
+    },
+    {
+      "name": "Enniskillen",
+      "status": "closed",
+      "notes": "Junction with the Clones and Sligo lines. Closed 1 October 1957."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1854,
+      "event": "Londonderry & Enniskillen Railway opens Omagh–Enniskillen on 19 August"
+    },
+    {
+      "year": 1860,
+      "event": "Transferred to the Irish North Western Railway"
+    },
+    {
+      "year": 1876,
+      "event": "Absorbed by the Great Northern Railway (Ireland)"
+    },
+    {
+      "year": 1883,
+      "event": "Fintona Branch begins horse-drawn passenger operation"
+    },
+    {
+      "year": 1957,
+      "event": "Line closes on 1 October; Fintona horse tram makes its final journey"
+    }
+  ],
+  "company_id": "gnri"
+}

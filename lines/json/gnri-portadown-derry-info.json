@@ -6,32 +6,117 @@
   "closed": 1965,
   "length_miles": 73,
   "gauge": "5ft 3in (Irish standard gauge)",
-  "overview": "The Portadown to Londonderry via Dungannon line was one of the most strategically important routes operated by the Great Northern Railway (Ireland). Stretching across mid-Ulster, it connected communities that had no alternative rail access and served both passenger and freight traffic for over a century before its closure as part of the rationalisation of the Northern Ireland rail network in 1965.",
-  "history": "The line was built in stages, with the section from Portadown to Dungannon opening in 1858. The route was extended progressively westward through Donaghmore, Pomeroy and Carrickmore before reaching Omagh, where it connected with the broader GNR(I) network. The line served as a vital link for the agricultural communities of mid-Ulster, carrying livestock, goods and passengers across some of the most rural parts of Northern Ireland. Unlike the coastal routes, this line ran through the heart of the Ulster countryside, climbing through the Sperrin foothills before descending into the Strule valley at Omagh. The closure in 1965 left a swathe of mid-Ulster without any rail connection, a situation that persists to this day.",
-  "closure": "The line was closed on 15 February 1965 as part of the Ulster Transport Authority's programme of railway closures, which mirrored the Beeching cuts taking place across Britain at the same time. The closures were controversial and their economic impact on rural communities was significant and long-lasting.",
+  "overview": "The Portadown to Londonderry line via Dungannon was one of the most strategically important routes operated by the Great Northern Railway (Ireland). Stretching across mid-Ulster, it connected communities that had no alternative rail access and served both passenger and freight traffic for over a century before its closure in 1965. Together with its Cookstown Branch from Dungannon Junction, the line served a large swathe of County Tyrone and Londonderry.",
+  "history": "The line was built in stages, with the section from Portadown to Dungannon opening in 1858. The route was extended progressively westward through Donaghmore, Pomeroy and Carrickmore before reaching Omagh in 1861, where it connected with the broader GNR(I) network, then onwards via Newtownstewart and Strabane to L/Derry. A 14-mile branch from Dungannon Junction north to the market town of Cookstown opened in 1879, serving Stewartstown and the agricultural communities of mid-Tyrone. The line carried livestock, goods and passengers across some of the most rural parts of Northern Ireland, climbing through the Sperrin foothills before descending into the Strule valley at Omagh.",
+  "closure": "The Cookstown Branch closed in 1956 ahead of the main line. The Portadown to L/Derry route itself was closed on 15 February 1965 as part of the Ulster Transport Authority's programme of railway closures, which mirrored the Beeching cuts taking place across Britain at the same time. The closures were controversial and their economic impact on rural communities was significant and long-lasting — mid-Ulster has had no rail connection since.",
   "stations": [
-    { "name": "Portadown", "status": "open", "notes": "Still served by NI Railways on the Belfast–Newry line" },
-    { "name": "Annakeera Crossing", "status": "closed", "notes": "Crossing point, no station" },
-    { "name": "Annaghmore", "status": "closed", "notes": "" },
-    { "name": "Vernersbridge", "status": "closed", "notes": "" },
-    { "name": "Trew and Moy", "status": "closed", "notes": "" },
-    { "name": "Dungannon", "status": "closed", "notes": "Junction for the Cookstown branch" },
-    { "name": "Donaghmore", "status": "closed", "notes": "" },
-    { "name": "Pomeroy", "status": "closed", "notes": "" },
-    { "name": "Carrickmore", "status": "closed", "notes": "" },
-    { "name": "Sixmilecross", "status": "closed", "notes": "" },
-    { "name": "Beragh", "status": "closed", "notes": "" },
-    { "name": "Omagh", "status": "closed", "notes": "Junction with the GNR(I) Derry–Enniskillen line" }
+    {
+      "name": "Portadown",
+      "status": "open",
+      "notes": "Still served by NI Railways on the Belfast–Newry line"
+    },
+    {
+      "name": "Annakeera Crossing",
+      "status": "closed",
+      "notes": "Crossing point, no station"
+    },
+    {
+      "name": "Annaghmore",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Vernersbridge",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Trew and Moy",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Dungannon",
+      "status": "closed",
+      "notes": "Junction for the Cookstown branch"
+    },
+    {
+      "name": "Stewartstown",
+      "status": "closed",
+      "notes": "On the Cookstown branch"
+    },
+    {
+      "name": "Cookstown",
+      "status": "closed",
+      "notes": "Terminus of the Cookstown branch"
+    },
+    {
+      "name": "Donaghmore",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Pomeroy",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Carrickmore",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Sixmilecross",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Beragh",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Omagh",
+      "status": "closed",
+      "notes": "Junction with the GNR(I) Derry–Enniskillen line"
+    },
+    {
+      "name": "Newtownstewart",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Strabane",
+      "status": "closed",
+      "notes": "Junction with County Donegal Railways"
+    },
+    {
+      "name": "L/Derry",
+      "status": "open",
+      "notes": "Still served by NI Railways"
+    }
   ],
   "timeline": [
-    { "year": 1858, "event": "Portadown to Dungannon section opens" },
-    { "year": 1861, "event": "Line extended to Omagh" },
-    { "year": 1879, "event": "Cookstown branch opens from Dungannon Junction" },
-    { "year": 1965, "event": "Line closes on 15 February as part of UTA rationalisation" }
+    {
+      "year": 1858,
+      "event": "Portadown to Dungannon section opens"
+    },
+    {
+      "year": 1861,
+      "event": "Line extended to Omagh"
+    },
+    {
+      "year": 1879,
+      "event": "Cookstown Branch opens from Dungannon Junction"
+    },
+    {
+      "year": 1956,
+      "event": "Cookstown Branch closes"
+    },
+    {
+      "year": 1965,
+      "event": "Main line closes on 15 February as part of UTA rationalisation"
+    }
   ],
-  "sources": [
-    "Rowlands, D. (1997). The GNR(I) in County Tyrone. Railway Preservation Society of Ireland.",
-    "Shepherd, E. (1994). The Midland and Great Northern Joint Railway. Midland Publishing.",
-    "Railscot.co.uk — Irish Railway History"
-  ]
+  "company_id": "gnri"
 }

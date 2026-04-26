@@ -1,0 +1,13 @@
+{
+  "id": "portrush-tramway-terminus",
+  "name": "Portrush Tramway Terminus",
+  "opened": 1883,
+  "closed": 1949,
+  "status": "closed",
+  "operator": "Giant's Causeway, Bushmills & Portrush Electric Railway",
+  "lines": ["Giant's Causeway Tramway (closed 1949)"],
+  "overview": "The Portrush Tramway Terminus was the western starting point of the Giant's Causeway Tramway, located in the seaside resort town of Portrush. It was distinct from the main Portrush railway station on the NCC Portrush branch.",
+  "history": "The terminus opened in 1883 as the departure point for the world's first hydroelectric railway. Portrush was already a popular seaside resort served by the NCC branch from Coleraine, and the tramway extended that tourist reach along the clifftops to the Giant's Causeway. The terminus closed on 30 September 1949 along with the rest of the line.",
+  "lat": 55.20082260309823,
+  "lng": -6.6448949310902865
+}

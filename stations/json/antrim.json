@@ -9,14 +9,25 @@
   "history": "Antrim station has served the county town since the opening of the Belfast & Ballymena Railway. The town sits at the northeastern corner of Lough Neagh and has grown significantly as a commuter town. The proximity of Belfast International Airport at Aldergrove adds to the station's importance.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": false,
     "car_park": true,
-    "bicycle_storage": false,
+    "bicycle_storage": true,
+    "park_ride": true,
     "accessibility": true,
-    "toilets": false
+    "toilets": true
+  },
+  "services": {
+    "Belfast-L/Derry": "Hourly service between Belfast and L/Derry, with additional peak services. Some services extend to Portrush on the Coleraine-Portrush line."
   },
   "connections": "Bus services connect Antrim to Belfast International Airport, Ballymena, Lisburn and surrounding areas.",
   "address": "Station Road, Antrim",
   "lat": 54.7180968,
-  "lng": -6.2114756
+  "lng": -6.2114756,
+  "images": [
+    { "file": "../../images/stations/antrim/antrim-1.jpg", "caption": "A train at Antrim Station. <br/>By WakefulNI - Own work, CC BY-SA 4.0, <a href='https://commons.wikimedia.org/w/index.php?curid=146888826' target='_blank'><br/>View on Wikimedia Commons</a>" },
+    { "file": "../../images/stations/antrim/antrim-2.jpg", "caption": "Antrim Station Entrance. <br/>By Wilson Adams, CC BY-SA 2.0, <a href='https://commons.wikimedia.org/w/index.php?curid=13151319' target='_blank'><br/>View on Wikimedia Commons</a>" }
+]
 }
+

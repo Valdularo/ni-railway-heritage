@@ -1,0 +1,51 @@
+{
+  "id": "ballymena-cushendall-redbay",
+  "name": "Ballymena, Cushendall & Red Bay Railway",
+  "type": "historical",
+  "colour": "#27ae60",
+  "founded": 1872,
+  "large_logo": true,
+  "year_closure": 1930,
+  "dissolved": 1903,
+  "headquarters": "Ballymena",
+  "area": "County Antrim — Braid Valley and Antrim Plateau",
+  "overview": "The Ballymena, Cushendall & Red Bay Railway was a 3ft narrow gauge company that built a line climbing from Ballymena through the Braid Valley to Retreat on the Antrim plateau. Despite its ambitious name, the planned coastal extension to Cushendall and Red Bay was never completed.",
+  "history": "The railway line was incorporated by the Ballymena, Cushendall and Redbay Railway Act 1872 opened in May 1875 and was the first narrow gauge railway in Ireland to be sanctioned by Parliament. It was essentially a mineral railway which ran for 16 miles from Ballymena to Retreat. It served iron mines in the area, which were connected to the mainline by sidings and branch lines, some of which were owned by mining companies. Initially it was financially successful, but later the market collapsed and in October 1884 it was taken over by the Belfast and Northern Counties Railway (BNCR), the sale having been approved by Parliament on 14 July 1884. In 1886 the first passenger trains were introduced, which terminated at Parkmore, some 23 miles from Retreat. <br/><br/>For most of the route from Ballymena trains had to struggle against the gradient taking 50 minutes for the northbound journey and returning in 40 minutes. The summit at Essathohan siding was 1,045 feet (319 m) above sea level, the highest point reached by an Irish railway. To reach the tourist areas of Cushendall and Glenariff, passengers had to hire road transport from the Parkmore terminus. At the start three Black Hawthorn 0-4-2ST engines were used, but these were replaced by the BNCR. Passengers were transported in tramway type bogie carriages. Passenger traffic ceased in 1930 and goods traffic ceased in 1940.",
+  "timeline": [
+    {
+      "year": 1872,
+      "event": "Company incorporated with plans to reach Red Bay"
+    },
+    {
+      "year": 1875,
+      "event": "Line opens from Ballymena to Parkmore"
+    },
+    {
+      "year": 1876,
+      "event": "Extension to Retreat — final terminus built"
+    },
+    {
+      "year": 1884,
+      "event": "Worked by the Midland Railway (NCC)"
+    },
+    {
+      "year": 1903,
+      "event": "Absorbed by Belfast & Northern Counties Railway"
+    },
+    {
+      "year": 1923,
+      "event": "Becomes part of LMS (NCC)"
+    },
+    {
+      "year": 1930,
+      "event": "Line closes"
+    }
+  ],
+  "logo": "Logo_Parliment.png",
+  "lines": [
+    {
+      "id": "ballymena-cushendall-redbay",
+      "name": "Ballymena, Cushendall & Red Bay Railway"
+    }
+  ]
+}

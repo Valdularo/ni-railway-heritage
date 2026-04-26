@@ -1,0 +1,15 @@
+{
+  "id": "dervock",
+  "name": "Dervock",
+  "opened": 1880,
+  "closed": 1950,
+  "status": "closed",
+  "operator": "Ballycastle Railway",
+  "lines": ["Ballycastle Railway"],
+  "overview": "Dervock was the first station out of Ballymoney on the Ballycastle Railway, serving the village of Dervock in north Antrim. It was one of the busier intermediate stops on the line.",
+  "history": "Dervock opened with the Ballycastle Railway in 1880 and lay only a few miles from the junction at Ballymoney. The village had a strong connection with the United States through its 19th century emigrants — Dervock is the ancestral home of US President William McKinley — and the station handled significant passenger traffic in the years when the line was busy with excursions. The station had a stone-built booking office, a passing loop and a goods siding for agricultural traffic. Like the rest of the line, Dervock closed on 3 July 1950. The site has since been cleared, though sections of the trackbed through the village are still traceable.",
+  "connections": "Ulsterbus services between Ballymoney and Ballycastle pass through Dervock.",
+  "address": "Main Street, Dervock",
+  "lat": 55.121470,
+  "lng": -6.466370
+}

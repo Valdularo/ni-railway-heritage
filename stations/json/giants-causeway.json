@@ -1,0 +1,13 @@
+{
+  "id": "giants-causeway",
+  "name": "Giant's Causeway",
+  "opened": 1883,
+  "closed": 1949,
+  "status": "closed",
+  "operator": "Giant's Causeway, Bushmills & Portrush Electric Railway",
+  "lines": ["Giant's Causeway Tramway (closed 1949)"],
+  "overview": "The Giant's Causeway station was the eastern terminus of the tramway, perched on the clifftops above one of Ireland's most famous natural landmarks. The UNESCO World Heritage Site draws visitors to the extraordinary basalt columns formed by ancient volcanic activity.",
+  "history": "The station at Giant's Causeway opened in 1883 as the terminus of the world's first hydroelectric railway. It brought tourists directly from Portrush to the Causeway clifftops, making this remarkable natural site far more accessible than before. The station closed on 30 September 1949. A heritage revival — the Giant's Causeway & Bushmills Railway — later reopened a short section of the route near the Causeway using narrow gauge steam locomotives.",
+  "lat": 55.231167388340225,
+  "lng": -6.517623104064982
+}

@@ -22,6 +22,7 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 const historicalLayers = {};
 const currentLayers = {};
 const historicalStationLayers = {};
+const tramwayLayers = {};
 
 // -------------------------------------------------------
 // LEGEND
@@ -30,8 +31,20 @@ const historicalStationLayers = {};
 const legend = L.control({ position: 'bottomright' });
 
 legend.onAdd = function() {
+  const wrapper = L.DomUtil.create('div', 'map-legend-wrapper');
   const div = L.DomUtil.create('div', 'map-legend');
   div.id = 'map-legend';
+  L.DomEvent.disableScrollPropagation(div);
+  wrapper.appendChild(div);
+
+  const arrow = L.DomUtil.create('div', 'legend-scroll-arrow');
+  arrow.innerHTML = '▾';
+  wrapper.appendChild(arrow);
+
+  div.addEventListener('scroll', function() {
+    const atBottom = div.scrollTop + div.clientHeight >= div.scrollHeight - 4;
+    arrow.style.opacity = atBottom ? '0' : '1';
+  });
   div.innerHTML = `
     <div class="legend-title">Current Network</div>
     <div id="legend-current-entries"></div>
@@ -40,11 +53,17 @@ legend.onAdd = function() {
       <div class="legend-title">Historical Lines</div>
       <div id="legend-historical-entries"></div>
     </div>
+    <div id="legend-tramway-section" style="display:none">
+      <div class="legend-divider"></div>
+      <div class="legend-title">Tramways</div>
+      <div id="legend-tramway-entries"></div>
+    </div>
   `;
-  return div;
+  return wrapper;
 };
 
 legend.addTo(map);
+
 
 function addLegendEntry(name, colour) {
   const container = document.getElementById('legend-current-entries');
@@ -72,6 +91,21 @@ function addHistoricalLegendEntry(name, colour) {
   const row = document.createElement('div');
   row.className = 'legend-row';
   row.id = 'legend-hist-' + name;
+  row.innerHTML = `
+    <span class="legend-line legend-historical" style="background: repeating-linear-gradient(90deg, ${colour} 0px, ${colour} 6px, transparent 6px, transparent 10px)"></span>
+    ${name}
+  `;
+  container.appendChild(row);
+}
+
+function addTramwayLegendEntry(name, colour) {
+  document.getElementById('legend-tramway-section').style.display = 'block';
+  const container = document.getElementById('legend-tramway-entries');
+  if (document.getElementById('legend-tram-' + name)) return;
+
+  const row = document.createElement('div');
+  row.className = 'legend-row';
+  row.id = 'legend-tram-' + name;
   row.innerHTML = `
     <span class="legend-line legend-historical" style="background: repeating-linear-gradient(90deg, ${colour} 0px, ${colour} 6px, transparent 6px, transparent 10px)"></span>
     ${name}
@@ -120,57 +154,52 @@ function addSidebarButton(name, type, color, onClick, infoId) {
 // CURRENT NETWORK
 // -------------------------------------------------------
 
-const currentLineInfoIds = {
-  'Belfast-Newry': 'belfast-newry',
-  'Belfast-Bangor': 'belfast-bangor',
-  'Belfast-Larne': 'belfast-larne',
-  'Belfast-L/Derry': 'belfast-derry',
-  'Coleraine-Portrush': 'coleraine-portrush',
-  'Enterprise Belfast - Dublin': 'enterprise'
-};
+// Build a mapName → id lookup from LINES_CONFIG
+const currentLineInfoIds = {};
+LINES_CONFIG.current.forEach(function(line) {
+  currentLineInfoIds[line.mapName] = line.id;
+});
 
 const currentPromise = fetch('data/current-network.geojson')
   .then(response => response.json())
   .then(data => {
-    L.geoJSON(data, {
+    const lineFeatures = data.features.filter(function(f) {
+      return f.geometry.type === 'MultiLineString' &&
+             f.properties.name !== 'Enterprise Dublin - Belfast';
+    });
 
-      filter: function(feature) {
-        return feature.geometry.type === 'MultiLineString';
-      },
+    lineFeatures.forEach(function(feature) {
+      const name = feature.properties.name || 'NI Railways';
+      const colour = feature.properties.colour || '#1D9E75';
+      const featureGeoJSON = { type: 'FeatureCollection', features: [feature] };
 
-      style: function(feature) {
-        return {
-          color: feature.properties.colour || '#1D9E75',
-          weight: 4,
-          opacity: 0.9
-        };
-      },
+      // Outer casing layer (track bed)
+      const outerLayer = L.geoJSON(featureGeoJSON, {
+        style: { color: '#1a1a2e', weight: 9, opacity: 0.5, lineJoin: 'round', lineCap: 'round' }
+      });
 
-      onEachFeature: function(feature, layer) {
-        const name = feature.properties.name || 'NI Railways';
+      // Inner coloured rail layer (with popup + text labels)
+      const innerLayer = L.geoJSON(featureGeoJSON, {
+        style: { color: colour, weight: 4, opacity: 1, lineJoin: 'round', lineCap: 'round' },
+        onEachFeature: function(feat, lyr) {
+          lyr.bindPopup('<strong>' + name + '</strong>');
+        }
+      });
 
-        if (name === 'Enterprise Dublin - Belfast') return;
+      const trackGroup = L.layerGroup([outerLayer, innerLayer]);
+      currentLayers[name] = trackGroup;
 
-        const colour = feature.properties.colour || '#1D9E75';
+      addLegendEntry(name, colour);
+      const infoId = currentLineInfoIds[name] || null;
 
-        layer.bindPopup('<strong>' + name + '</strong>');
-
-        currentLayers[name] = layer;
-
-        addLegendEntry(name, colour);
-
-        const infoId = currentLineInfoIds[name] || null;
-
-        addSidebarButton(name, 'current', colour, function() {
-          if (map.hasLayer(layer)) {
-            map.removeLayer(layer);
-          } else {
-            layer.addTo(map);
-            map.fitBounds(layer.getBounds(), { padding: [40, 40] });
-          }
-        }, infoId);
-      }
-
+      addSidebarButton(name, 'current', colour, function() {
+        if (map.hasLayer(trackGroup)) {
+          map.removeLayer(trackGroup);
+        } else {
+          trackGroup.addTo(map);
+          map.fitBounds(innerLayer.getBounds(), { padding: [40, 40] });
+        }
+      }, infoId);
     });
   });
 
@@ -178,56 +207,28 @@ const currentPromise = fetch('data/current-network.geojson')
 // HISTORICAL LINES
 // -------------------------------------------------------
 
+// Build combined list from LINES_CONFIG (add tramway flag for tramway entries)
 const historicalLines = [
-  {
-    id: 'gnri-portadown-derry',
-    file: 'lines/geo-json/gnri-portadown-derry.geojson',
-    name: 'GNR(I) Portadown–Dungannon–L/Derry',
-    colour: '#c0392b'
-  },
-  {
-    id: 'bcdr-belfast-newcastle',
-    file: 'lines/geo-json/bcdr-belfast-newcastle.geojson',
-    name: 'Belfast & County Down Railway',
-    colour: '#8e44ad'
-  },
-  {
-    id: 'ballycastle-railway',
-    file: 'lines/geo-json/ballycastle-railway.geojson',
-    name: 'Ballycastle Railway',
-    colour: '#d35400'
-  },
-  {
-    id: 'clogher-valley-railway',
-    file: 'lines/geo-json/clogher-valley-railway.geojson',
-    name: 'Clogher Valley Railway',
-    colour: '#2980b9'
-  },
-  {
-    id: 'cookstown-branch',
-    file: 'lines/geo-json/cookstown-branch.geojson',
-    name: 'Cookstown Branch',
-    colour: '#27ae60'
-  }
+  ...LINES_CONFIG.historical.map(function(l) { return Object.assign({}, l, { tramway: false }); }),
+  ...LINES_CONFIG.tramway.map(function(l) { return Object.assign({}, l, { tramway: true }); })
 ];
 
 const historicalPromises = historicalLines.map(function(line) {
   return fetch(line.file)
     .then(response => response.json())
     .then(data => {
-      const layer = L.geoJSON(data, {
+      const dash = '10 6';
 
-        style: function(feature) {
-          return {
-            color: line.colour,
-            weight: 3,
-            opacity: 0.9,
-            dashArray: '8 5'
-          };
-        },
+      // Outer casing layer (track bed)
+      const outerLayer = L.geoJSON(data, {
+        style: { color: '#1a1a2e', weight: 7, opacity: 0.45, dashArray: dash, lineJoin: 'round', lineCap: 'round' }
+      });
 
-        onEachFeature: function(feature, layer) {
-          layer.bindPopup(
+      // Inner coloured layer (with popup + text labels)
+      const innerLayer = L.geoJSON(data, {
+        style: { color: line.colour, weight: 2.5, opacity: 1, dashArray: dash, lineJoin: 'round', lineCap: 'round' },
+        onEachFeature: function(feature, lyr) {
+          lyr.bindPopup(
             '<strong>' + line.name + '</strong><br>' +
             feature.properties.operator + '<br>' +
             'Opened: ' + feature.properties.year_opened +
@@ -235,25 +236,26 @@ const historicalPromises = historicalLines.map(function(line) {
             '<em>' + feature.properties.description + '</em>'
           );
         }
-
       });
 
-      historicalLayers[line.id] = layer;
+      const trackGroup = L.layerGroup([outerLayer, innerLayer]);
 
-      addHistoricalLegendEntry(line.name, line.colour);
+      if (line.tramway) {
+        tramwayLayers[line.id] = trackGroup;
+        addTramwayLegendEntry(line.name, line.colour);
+      } else {
+        historicalLayers[line.id] = trackGroup;
+        addHistoricalLegendEntry(line.name, line.colour);
+      }
 
-      addSidebarButton(line.name, 'historical', line.colour, function() {
-        if (map.hasLayer(layer)) {
-          map.removeLayer(layer);
-          if (historicalStationLayers[line.id]) {
-            map.removeLayer(historicalStationLayers[line.id]);
-          }
+      const sidebarType = line.tramway ? 'tramway' : 'historical';
+
+      addSidebarButton(line.name, sidebarType, line.colour, function() {
+        if (map.hasLayer(trackGroup)) {
+          map.removeLayer(trackGroup);
         } else {
-          layer.addTo(map);
-          map.fitBounds(layer.getBounds(), { padding: [40, 40] });
-          if (historicalStationLayers[line.id]) {
-            historicalStationLayers[line.id].addTo(map);
-          }
+          trackGroup.addTo(map);
+          map.fitBounds(innerLayer.getBounds(), { padding: [40, 40] });
         }
       }, line.id);
     });
@@ -263,7 +265,9 @@ const historicalPromises = historicalLines.map(function(line) {
 // HISTORICAL STATION LAYERS
 // -------------------------------------------------------
 
-function loadHistoricalStations(lineId, file) {
+function loadHistoricalStations(lineId, file, colour) {
+  const markerColour = colour || '#c0392b';
+
   fetch(file)
     .then(r => r.json())
     .then(data => {
@@ -276,7 +280,7 @@ function loadHistoricalStations(lineId, file) {
         pointToLayer: function(feature, latlng) {
           return L.circleMarker(latlng, {
             radius: 5,
-            fillColor: '#c0392b',
+            fillColor: markerColour,
             color: 'white',
             weight: 2,
             opacity: 1,
@@ -286,6 +290,7 @@ function loadHistoricalStations(lineId, file) {
 
         onEachFeature: function(feature, layer) {
           const p = feature.properties;
+          const id = stationToId(p.name);
           layer.bindTooltip(p.name, {
             permanent: false,
             direction: 'top',
@@ -293,24 +298,31 @@ function loadHistoricalStations(lineId, file) {
           });
           layer.bindPopup(
             '<strong>' + p.name + '</strong><br>' +
-            '<span style="font-size:11px;color:#c0392b;">Closed</span><br>' +
-            '<span style="font-size:11px;color:#666;">' + p.notes + '</span>'
+            '<span style="font-size:11px;color:' + markerColour + ';">Closed</span><br>' +
+            '<span style="font-size:11px;color:#666;">' + (p.notes || '') + '</span><br>' +
+            '<a href="station.html?id=' + id + '" style="font-size:12px;color:#1D9E75;">View station info →</a>'
           );
         }
 
       });
 
       historicalStationLayers[lineId] = layer;
+      layer.addTo(map);
     });
 }
 
-loadHistoricalStations('bcdr-belfast-newcastle', 'data/bcdr-stations.geojson');
+// Load historical stations for any line that has a stationFile defined
+[...LINES_CONFIG.historical, ...LINES_CONFIG.tramway].forEach(function(line) {
+  if (line.stationFile) {
+    loadHistoricalStations(line.id, line.stationFile, line.colour);
+  }
+});
 
 // -------------------------------------------------------
 // STATIONS LAYER
 // -------------------------------------------------------
 
-const stationsVisible = { value: false };
+const stationsVisible = { value: true };
 
 const stationNameOverrides = {
   'Derry~Londonderry': 'derry-londonderry',
@@ -379,32 +391,8 @@ fetch('data/stations.geojson')
   .then(response => response.json())
   .then(data => {
     stationLayer.addData(data);
+    stationLayer.addTo(map);
   });
-
-const stationsControl = L.control({ position: 'topleft' });
-
-stationsControl.onAdd = function() {
-  const div = L.DomUtil.create('div', 'stations-toggle');
-  div.innerHTML = 'Stations';
-  div.title = 'Toggle station markers';
-
-  div.addEventListener('click', function() {
-    if (stationsVisible.value) {
-      map.removeLayer(stationLayer);
-      div.classList.remove('active');
-      stationsVisible.value = false;
-    } else {
-      stationLayer.addTo(map);
-      div.classList.add('active');
-      stationsVisible.value = true;
-    }
-    updateResetButton();
-  });
-
-  return div;
-};
-
-stationsControl.addTo(map);
 
 // -------------------------------------------------------
 // RESET BUTTON
@@ -419,7 +407,7 @@ function isDefaultState() {
     return !map.hasLayer(historicalLayers[id]);
   });
 
-  return allCurrentOn && noHistoricalOn && stationsVisible.value;
+  return allCurrentOn && noHistoricalOn;
 }
 
 function updateResetButton() {
@@ -440,13 +428,6 @@ function initResetButton() {
       }
     });
 
-    // Remove all historical station layers
-    Object.keys(historicalStationLayers).forEach(function(id) {
-      if (map.hasLayer(historicalStationLayers[id])) {
-        map.removeLayer(historicalStationLayers[id]);
-      }
-    });
-
     // Remove and re-add all current layers
     Object.keys(currentLayers).forEach(function(name) {
       if (map.hasLayer(currentLayers[name])) {
@@ -464,13 +445,6 @@ function initResetButton() {
     document.querySelectorAll('.sidebar-current .line-btn').forEach(function(b) {
       b.classList.add('active');
     });
-
-    // Show stations if hidden
-    if (!stationsVisible.value) {
-      stationLayer.addTo(map);
-      stationsVisible.value = true;
-      document.querySelector('.stations-toggle').classList.add('active');
-    }
 
     // Reset map view
     map.setView([54.7, -6.7], 8);
@@ -506,13 +480,6 @@ function initToggleAll() {
       btn.classList.add('active');
     });
 
-    // Show stations if hidden
-    if (!stationsVisible.value) {
-      stationLayer.addTo(map);
-      stationsVisible.value = true;
-      document.querySelector('.stations-toggle').classList.add('active');
-    }
-
     updateResetButton();
   });
 
@@ -539,13 +506,6 @@ function initToggleAll() {
       btn.classList.remove('active');
     });
 
-    // Hide stations
-    if (stationsVisible.value) {
-      map.removeLayer(stationLayer);
-      stationsVisible.value = false;
-      document.querySelector('.stations-toggle').classList.remove('active');
-    }
-
     updateResetButton();
   });
 }
@@ -567,11 +527,6 @@ Promise.all([currentPromise, ...historicalPromises]).then(function() {
       }
     });
   });
-
-  // Show stations on load
-  stationLayer.addTo(map);
-  stationsVisible.value = true;
-  document.querySelector('.stations-toggle').classList.add('active');
 
   highlightLineOnLoad();
   initResetButton();

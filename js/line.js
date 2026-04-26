@@ -1,28 +1,56 @@
 const params = new URLSearchParams(window.location.search);
 const lineId = params.get('id');
 
+// Build historical station file registry from LINES_CONFIG
+const historicalStationFiles = {};
+[...LINES_CONFIG.historical, ...LINES_CONFIG.tramway].forEach(function(line) {
+  if (line.stationFile) historicalStationFiles[line.id] = line.stationFile;
+});
+
 if (!lineId) {
   document.getElementById('line-content').innerHTML = '<p class="error">No line specified.</p>';
 } else {
-  Promise.all([
+  const histFile = historicalStationFiles[lineId];
+  const fetches = [
     fetch('lines/json/' + lineId + '-info.json').then(r => {
       if (!r.ok) throw new Error('Line not found');
       return r.json();
     }),
     fetch('data/stations.geojson').then(r => r.json())
-  ])
-  .then(function([data, stationsGeoJSON]) {
-    document.title = data.name + ' — NI Railway Heritage';
+  ];
+
+  if (histFile) {
+    fetches.push(
+      fetch(histFile)
+        .then(r => r.ok ? r.json() : { features: [] })
+        .catch(() => ({ features: [] }))
+    );
+  }
+
+  Promise.all(fetches)
+  .then(function(results) {
+    const data = results[0];
+    const stationsGeoJSON = results[1];
+    const histStationsGeoJSON = results[2];
+
+    document.title = data.name + ' — Northern Ireland Railway Heritage';
 
     const stationCoords = {};
-    stationsGeoJSON.features.forEach(function(feature) {
-      if (feature.geometry.type === 'Point' && feature.properties.name) {
-        stationCoords[feature.properties.name] = {
-          lat: feature.geometry.coordinates[1],
-          lng: feature.geometry.coordinates[0]
-        };
-      }
-    });
+
+    function collectCoords(gj) {
+      if (!gj || !gj.features) return;
+      gj.features.forEach(function(feature) {
+        if (feature.geometry.type === 'Point' && feature.properties.name) {
+          stationCoords[feature.properties.name] = {
+            lat: feature.geometry.coordinates[1],
+            lng: feature.geometry.coordinates[0]
+          };
+        }
+      });
+    }
+
+    collectCoords(stationsGeoJSON);
+    collectCoords(histStationsGeoJSON);
 
     document.getElementById('line-content').innerHTML = buildPage(data, stationCoords);
     initMiniMap(data);
@@ -105,9 +133,6 @@ function buildPage(d, stationCoords = {}) {
       '</div>';
   }).join('');
 
-  const sourceItems = d.sources.map(function(s) {
-    return '<li>' + s + '</li>';
-  }).join('');
 
   const closedOrStatus = d.status === 'operational'
     ? '<span>Status: <strong style="color:#1D9E75">Operational</strong></span>'
@@ -151,10 +176,16 @@ const trainsHtml = d.trains && d.trains.length > 0
     '</section>'
   : '';
 
+  const operatorRow = d.company_id
+    ? `<div class="line-company-row">
+        <div class="line-company-label">Line Operator:</div>
+        <a href="company.html?id=${d.company_id}" class="line-company-tag">${d.subtitle}</a>
+      </div>`
+    : '';
+
   return `
     <div class="line-hero">
       <div class="line-hero-inner">
-        <p class="line-operator">${d.subtitle}</p>
         <h1>${d.name}</h1>
         <div class="line-meta-row">
           <span>Opened: <strong>${d.opened}</strong></span>
@@ -162,6 +193,7 @@ const trainsHtml = d.trains && d.trains.length > 0
           <span>Length: <strong>${d.length_miles} miles</strong></span>
           <span>Gauge: <strong>${d.gauge}</strong></span>
         </div>
+        ${operatorRow}
         <a href="index.html?highlight=${d.id}" class="btn-view-map">View on map</a>
       </div>
       <div id="line-mini-map"></div>
@@ -198,11 +230,6 @@ const trainsHtml = d.trains && d.trains.length > 0
       </div>
 
       ${trainsHtml}
-
-      <section class="line-section">
-        <h2>Sources</h2>
-        <ul class="sources-list">${sourceItems}</ul>
-      </section>
 
     </div>
   `;

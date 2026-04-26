@@ -1,0 +1,41 @@
+{
+  "id": "portstewart-tramway",
+  "name": "Portstewart Tramway Company",
+  "type": "historical",
+  "colour": "#795548",
+  "founded": 1880,
+  "year_closure": 1926,
+  "dissolved": 1926,
+  "headquarters": "Portstewart",
+  "area": "North Antrim coast — Portstewart",
+  "overview": "The Portstewart Tramway Company operated a short steam tramway connecting the NCC main line station at Portstewart (later renamed Cromore) with the seaside resort town of Portstewart. At just 1.5 miles long, it was one of Ireland's smallest railways but an important link for Victorian holidaymakers.",
+  "history": "The company was incorporated in 1880 and the tramway opened in 1882, one year before the more celebrated Giant's Causeway electric tramway began operating nearby at Portrush. The Portstewart Tramway used steam tram locomotives running along the public road, connecting the main line railway station — which lay at some distance from the town — with the seafront. It served the popular seaside resort through the Victorian and Edwardian periods, carrying holidaymakers from the NCC main line to the beach. Competition from motor buses, which could run directly through the town without requiring a change at the station, undermined the tramway's viability and it closed on 31 January 1926. The NCC station it had connected to survived as Cromore until 1956.",
+  "timeline": [
+    {
+      "year": 1880,
+      "event": "Portstewart Tramway Company incorporated"
+    },
+    {
+      "year": 1882,
+      "event": "Tramway opens between Portstewart station and the town"
+    },
+    {
+      "year": 1883,
+      "event": "Giant's Causeway electric tramway opens nearby at Portrush"
+    },
+    {
+      "year": 1926,
+      "event": "Tramway closes on 31 January due to bus competition"
+    },
+    {
+      "year": 1956,
+      "event": "Portstewart (Cromore) NCC main line station also closes"
+    }
+  ],
+  "lines": [
+    {
+      "id": "portstewart-tramway",
+      "name": "Portstewart Tramway"
+    }
+  ]
+}

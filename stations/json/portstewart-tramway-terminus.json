@@ -1,0 +1,15 @@
+{
+  "id": "portstewart-tramway-terminus",
+  "name": "Portstewart Tramway Terminus",
+  "opened": 1882,
+  "closed": 1926,
+  "status": "closed",
+  "operator": "Portstewart Tramway Company",
+  "lines": [
+    "Portstewart Tramway (closed 1926)"
+  ],
+  "overview": "The town terminus of the Portstewart Tramway, located in the seaside resort of Portstewart on the north Antrim coast. The tramway brought rail passengers the final mile and a half from the NCC main line into the heart of the town.",
+  "history": "The terminus opened in 1882 and served as the arrival and departure point for visitors travelling by steam tram from the NCC main line station. Portstewart was a popular Victorian seaside resort and the tramway was a key part of its tourist infrastructure. The terminus closed on 31 January 1926 when the tramway was discontinued in favour of motor bus services.",
+  "lat": 55.18734430658094,
+  "lng": -6.708297993304132
+}

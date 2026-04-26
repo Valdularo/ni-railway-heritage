@@ -30,17 +30,31 @@ body {
   padding: 0 24px;
   background: #16213e;
   color: white;
-  height: 52px;
+  height: 76px;
   border-bottom: 1px solid rgba(255,255,255,0.06);
   flex-shrink: 0;
 }
 
 .site-title {
-  font-size: 15px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+}
+
+.site-logo {
+  height: 58px;
+  width: auto;
+  display: block;
+}
+
+.site-title-text {
+  font-size: 16px;
   font-weight: 600;
   color: white;
-  text-decoration: none;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.2px;
+  margin-left: 14px;
+  white-space: nowrap;
 }
 
 nav {
@@ -251,6 +265,11 @@ nav a.active {
    MAP LEGEND
 ------------------------------------------------------- */
 
+.map-legend-wrapper {
+  position: relative !important;
+  border-radius: 6px !important;
+}
+
 .map-legend {
   background: rgba(30, 30, 46, 0.85) !important;
   border-radius: 6px !important;
@@ -261,6 +280,28 @@ nav a.active {
   min-width: 160px !important;
   backdrop-filter: blur(4px) !important;
   box-shadow: none !important;
+  max-height: 40vh !important;
+  overflow-y: auto !important;
+  scrollbar-width: thin !important;
+  scrollbar-color: rgba(255,255,255,0.2) transparent !important;
+}
+
+.legend-scroll-arrow {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 32px !important;
+  background: linear-gradient(transparent, rgba(30, 30, 46, 0.92)) !important;
+  border-radius: 0 0 6px 6px !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: center !important;
+  padding-bottom: 4px !important;
+  color: rgba(255,255,255,0.7) !important;
+  font-size: 16px !important;
+  pointer-events: none !important;
+  transition: opacity 0.2s !important;
 }
 
 .legend-title {
@@ -406,10 +447,28 @@ body.info-page {
   border-radius: 4px;
   font-size: 13px;
   align-self: flex-start;
+  border: 1px solid transparent;
+  box-sizing: border-box;
 }
 
 .btn-view-map:hover {
   background: #0F6E56;
+}
+
+.btn-secondary {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.22);
+}
+
+.hero-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 4px;
 }
 
 #line-mini-map {
@@ -619,6 +678,25 @@ body.info-page {
   color: #0F6E56;
 }
 
+/* Highlighted modifier for Lines Operated section */
+.line-section.lines-operated {
+  border-left: 6px solid var(--line-accent, #1D9E75);
+  background: linear-gradient(180deg, #ffffff 0%, #fbfffb 100%);
+  box-shadow: 0 6px 18px rgba(29,158,117,0.06);
+  padding: 28px;
+}
+
+.line-section.lines-operated h2 {
+  color: var(--line-accent, #1D9E75);
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.line-section.lines-operated .line-train-item {
+  padding-left: 12px;
+  border-left: 4px solid rgba(29,158,117,0.06);
+}
+
 /* -------------------------------------------------------
    LINES LISTING PAGE
 ------------------------------------------------------- */
@@ -780,20 +858,75 @@ body.info-page {
    STATION PAGE
 ------------------------------------------------------- */
 
+.line-company-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+  margin-bottom: 20px;
+}
+
+.line-company-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
+}
+
+.line-company-tag {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 16px;
+  border-radius: 4px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.25);
+  text-decoration: none;
+  transition: opacity 0.15s;
+}
+
+.line-company-tag:hover {
+  opacity: 0.8;
+}
+
 .station-lines-row {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 8px;
   margin-top: 12px;
 }
 
+.station-lines-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
+}
+
+.station-lines-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .station-line-tag {
-  font-size: 11px;
-  padding: 3px 10px;
+  font-size: 13px;
+  padding: 4px 13px;
   border-radius: 12px;
   background: rgba(255,255,255,0.15);
   color: white;
   border: 1px solid rgba(255,255,255,0.2);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a.station-line-tag--link {
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+a.station-line-tag--link:hover {
+  opacity: 0.8;
 }
 
 .facilities-grid {
@@ -1337,6 +1470,69 @@ body.info-page {
 }
 
 /* -------------------------------------------------------
+   COMPANY PAGE
+------------------------------------------------------- */
+
+.company-hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: white;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.company-hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 40px;
+}
+
+.company-hero-inner h1 {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.company-hero-logo {
+  display: block;
+  max-height: 52px;
+  max-width: 200px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 14px;
+}
+
+/* UTA-specific larger logo */
+.company-hero-logo--large {
+  max-height: 130px;
+  max-width: 320px;
+  margin-bottom: 10px;
+}
+
+.company-status-badge {
+  display: block;
+  width: fit-content;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 3px 10px;
+  border-radius: 10px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.company-status-current {
+  background: rgba(29, 158, 117, 0.25);
+  color: #1D9E75;
+  border: 1px solid rgba(29, 158, 117, 0.4);
+}
+
+.company-status-historical {
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.55);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* -------------------------------------------------------
    UTILITIES
 ------------------------------------------------------- */
 
@@ -1344,4 +1540,90 @@ body.info-page {
   padding: 40px;
   text-align: center;
   color: #999;
+}
+/* -------------------------------------------------------
+   About page
+------------------------------------------------------- */
+
+.about-hero {
+  background: linear-gradient(160deg, #0d1b2a 0%, #16213e 45%, #0f3460 100%);
+  color: white;
+  padding: 64px 20px 56px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.about-hero-logo {
+  max-width: 560px;
+  width: 90%;
+  height: auto;
+  display: block;
+  margin: 0 auto 32px;
+  filter: drop-shadow(0 4px 24px rgba(0,0,0,0.45));
+}
+
+.about-hero p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.65);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.about-body {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.about-section {
+  margin-bottom: 44px;
+}
+
+.about-section h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  letter-spacing: -0.2px;
+}
+
+.about-section p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.75;
+  margin-bottom: 14px;
+}
+
+.about-section p:last-child {
+  margin-bottom: 0;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.about-feature {
+  background: white;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 8px;
+  padding: 18px 20px;
+}
+
+.about-feature-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 6px;
+}
+
+.about-feature-desc {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
 }

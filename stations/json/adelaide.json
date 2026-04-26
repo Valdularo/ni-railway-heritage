@@ -9,14 +9,22 @@
   "history": "The station has served the south Belfast suburbs since the early days of the Ulster Railway. The surrounding area developed significantly during the twentieth century as Belfast expanded southward.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
     "car_park": false,
     "bicycle_storage": false,
+    "park_ride": false,
     "accessibility": true,
     "toilets": false
   },
   "connections": "Translink Metro bus services serve the surrounding area along the Lisburn Road and Donegall Road corridors.",
-  "address": "Adelaide, Belfast",
+  "address": "43 Adelaide Ave, Belfast, BT9 7FY, Northern Ireland",
   "lat": 54.5784108,
-  "lng": -5.9550177
+  "lng": -5.9550177,
+  "images": [
+  { "file": "../../images/stations/adelaide/adelaide-1.jpg", "caption": "The entrance to Adelaide Station." },
+  { "file": "../../images/stations/adelaide/adelaide-2.jpg", "caption": "A CAF4K at Adelaide Station on Platform 2." },
+  { "file": "../../images/stations/adelaide/adelaide-3.jpg", "caption": "A CAF3K at Adelaide Station on Platform 1." }
+]
 }

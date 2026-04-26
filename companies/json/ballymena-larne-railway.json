@@ -1,0 +1,73 @@
+{
+  "id": "ballymena-larne-railway",
+  "name": "Ballymena & Larne Railway",
+  "type": "historical",
+  "colour": "#16a085",
+  "founded": 1874,
+  "year_closure": 1950,
+  "dissolved": 1950,
+  "headquarters": "Ballymena",
+  "area": "County Antrim — east Antrim",
+  "overview": "The Ballymena & Larne Railway was a 3ft narrow gauge company that built a line from Larne on the Antrim coast to Ballymena via Ballyclare and Doagh, providing an inland connection through east Antrim. The company was absorbed by the NCC in 1884 but the line itself operated until 1940.",
+  "history": "Incorporated in 1874, the Ballymena & Larne Railway opened its line in 1878, providing a narrow gauge connection from the ferry port at Larne through the east Antrim countryside to Ballymena, where it connected with the standard gauge Belfast to Londonderry main line. The route via Ballyclare and Doagh Junction was the company's main line; a branch extended to Parkgate. The company was absorbed by the Belfast & Northern Counties Railway in 1884 and subsequently became part of the NCC under Midland Railway and later LMS ownership. Passenger services ended in 1933 and goods traffic continued until final closure in 1940.",
+  "timeline": [
+    {
+      "year": 1874,
+      "event": "Ballymena & Larne Railway Company incorporated"
+    },
+    {
+      "year": 1877,
+      "event": "Line opens from Larne to Ballyclare"
+    },
+    {
+      "year": 1878,
+      "event": "Line opens between Ballyboley and Ballymena and stops at Harryville"
+    },
+    {
+      "year": 1880,
+      "event": "Line extends to Ballymena BNCR Station which still resides today"
+    },
+    {
+      "year": 1884,
+      "event": "Line opens between Ballyclare & Doagh "
+    },
+     {
+      "year": 1889,
+      "event": "Line is taken over by the Belfast & Northern Counties Railway (BNCR)"
+    },
+    {
+      "year": 1903,
+      "event": "Passes to Midland Railway (NCC)"
+    },
+    {
+      "year": 1923,
+      "event": "Becomes part of LMS (NCC)"
+    },
+     {
+      "year": 1928,
+      "event": "New Carriages purchased by LMS (NCC) for the line"
+    },
+    {
+      "year": 1930,
+      "event": "Passenger services withdrawn between Doagh & Ballyclare"
+    },
+    {
+      "year": 1933,
+      "event": "Passenger services withdrawn on entire line"
+    },
+    {
+      "year": 1940,
+      "event": "Goods services cease between Ballyboley & Ballymena; narrow gauge fully closed between these stations"
+    },
+    {
+      "year": 1950,
+      "event": "Line closed between Ballyclare & Larne, line entirely closed on 3 July"
+    }
+  ],
+  "lines": [
+    {
+      "id": "ballymena-larne-doagh",
+      "name": "Ballymena & Larne Railway"
+    }
+  ]
+}

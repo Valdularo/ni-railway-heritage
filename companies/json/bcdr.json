@@ -1,0 +1,51 @@
+{
+  "id": "bcdr",
+  "name": "Belfast & County Down Railway",
+  "type": "historical",
+  "colour": "#8e44ad",
+  "founded": 1846,
+  "large_logo": true,
+  "year_closure": 1948,
+  "dissolved": "Disolved",
+  "headquarters": "Belfast (Queen's Quay)",
+  "area": "County Down",
+  "overview": "The Belfast & County Down Railway was an independent railway company serving the whole of County Down from its terminus at Queen's Quay in Belfast. At its peak it operated a network of lines reaching Newcastle, Donaghadee, Ardglass, and Ballynahinch, making it the principal railway of County Down for over a century.",
+  "history": "The BCDR opened its first section in 1848 and gradually expanded to cover County Down with a network of branches. Its main lines ran from Belfast Queen's Quay to Bangor along the south shore of Belfast Lough, and southward through Comber and Ballynahinch to Newcastle on the County Down coast. Unlike most Irish railways, the BCDR remained independent throughout its existence and was never absorbed into a larger grouping. It was known for its intensive suburban service to Bangor and its tourist traffic to the County Down coast. The company was taken over by the Ulster Transport Authority in 1948 and within two years the UTA had closed the entire network — one of the largest single acts of railway closure in Irish history — leaving most of County Down without any rail connection to this day.",
+  "timeline": [
+    {
+      "year": 1846,
+      "event": "Belfast & County Down Railway incorporated"
+    },
+    {
+      "year": 1848,
+      "event": "First section opens: Belfast to Comber"
+    },
+    {
+      "year": 1869,
+      "event": "Line extended to Downpatrick and Newcastle"
+    },
+    {
+      "year": 1892,
+      "event": "Bangor line opens"
+    },
+    {
+      "year": 1923,
+      "event": "BCDR remains independent at the grouping — one of few Irish companies to do so"
+    },
+    {
+      "year": 1948,
+      "event": "BCDR absorbed by Ulster Transport Authority"
+    },
+    {
+      "year": 1950,
+      "event": "Entire BCDR network closed by UTA on 24 January"
+    }
+  ],
+  "logo": "Logo_BCDR.jpg",
+  "lines": [
+    {
+      "id": "bcdr-belfast-newcastle",
+      "name": "Belfast & County Down Railway (BCDR)"
+    }
+  ]
+}

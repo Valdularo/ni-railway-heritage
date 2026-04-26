@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Portrush Tramway Terminus",
+        "status": "closed",
+        "type": "station",
+        "line": "giantscauseway-bushmills",
+        "notes": "Western terminus of the tramway in Portrush town. Closed 30 September 1949."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.6448949310902865, 55.20082260309823]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bushmills",
+        "status": "closed",
+        "type": "station",
+        "line": "giantscauseway-bushmills",
+        "notes": "Main intermediate stop serving Bushmills village, home of the world-famous distillery. Closed 30 September 1949."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.529715321435808, 55.20583516053648]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Giant's Causeway",
+        "status": "closed",
+        "type": "station",
+        "line": "giantscauseway-bushmills",
+        "notes": "Eastern terminus at the UNESCO World Heritage basalt columns. Closed 30 September 1949."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.517623104064982, 55.231167388340225]
+      }
+    }
+  ]
+}

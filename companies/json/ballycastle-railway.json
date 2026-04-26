@@ -1,0 +1,43 @@
+{
+  "id": "ballycastle-railway",
+  "name": "Ballycastle Railway",
+  "type": "historical",
+  "colour": "#d35400",
+  "founded": 1872,
+  "large_logo": true,
+  "year_closure": 1950,
+  "dissolved": 1924,
+  "headquarters": "Ballycastle",
+  "area": "North Antrim",
+  "overview": "The Ballycastle Railway was an independent narrow gauge company operating a 16-mile 3ft gauge line from Ballymoney on the NCC main line to the coastal town of Ballycastle. It served north Antrim communities for over 70 years before eventual closure in 1950.",
+  "history": "The Ballycastle Railway Company was incorporated in 1872 and opened its line in 1880. It operated independently until 1924, when financial pressures led to absorption by the LMS (NCC). The line climbed steeply from the junction at Ballymoney through Stranocum, Dervock, Armoy and Gracehill before descending to Ballycastle on the north Antrim coast. It carried both passengers and freight, including significant limestone and agricultural traffic. After absorption by the NCC, the line continued to operate until the UTA closed it in 1950 as part of the post-war rationalisation programme.",
+  "timeline": [
+    {
+      "year": 1872,
+      "event": "Ballycastle Railway Company incorporated"
+    },
+    {
+      "year": 1880,
+      "event": "Line opens from Ballymoney to Ballycastle"
+    },
+    {
+      "year": 1924,
+      "event": "Absorbed by LMS (NCC)"
+    },
+    {
+      "year": 1948,
+      "event": "Transferred to Ulster Transport Authority"
+    },
+    {
+      "year": 1950,
+      "event": "Line closed on 3 July"
+    }
+  ],
+  "logo": "Logo_Parliment.png",
+  "lines": [
+    {
+      "id": "ballycastle-railway",
+      "name": "Ballycastle Railway"
+    }
+  ]
+}

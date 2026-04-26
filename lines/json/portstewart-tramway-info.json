@@ -1,0 +1,47 @@
+{
+  "id": "portstewart-tramway",
+  "name": "Portstewart Tramway",
+  "subtitle": "Portstewart Tramway Company",
+  "opened": 1882,
+  "closed": 1926,
+  "length_miles": 1.5,
+  "gauge": "Standard gauge",
+  "overview": "The Portstewart Tramway was a short steam-worked roadside tramway connecting the NCC main line station at Portstewart (later renamed Cromore) with the seaside resort town of Portstewart. Though only a mile and a half long, it was an important link for visitors arriving by train who wished to reach the town itself, which lay some distance from the main line.",
+  "history": "The tramway opened in 1882, operated by steam tram locomotives running along the public road between the railway station and the town. It was one of the earliest tramways in Ireland and predated the more celebrated Giant's Causeway electric tramway by a year. The line served a purely local function, shuttling passengers between the NCC station and the seafront. The station it connected to was known as Portstewart throughout the tramway's life, though it was later renamed Cromore when it briefly remained open after the tramway closed.",
+  "closure": "The tramway closed on 31 January 1926, a victim of increasing competition from motor bus services which could run directly into the town without requiring a change of mode. The NCC station at Portstewart (Cromore) survived a little longer but also eventually closed.",
+  "stations": [
+    {
+      "name": "Portstewart",
+      "status": "closed",
+      "notes": "Junction with the NCC main Belfast–L/Derry line. The station was later renamed Cromore and closed in 1956."
+    },
+    {
+      "name": "Portstewart Tramway Terminus",
+      "status": "closed",
+      "notes": "Town terminus in Portstewart. Closed 31 January 1926."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1882,
+      "event": "Portstewart Tramway opens"
+    },
+    {
+      "year": 1883,
+      "event": "Giant's Causeway electric tramway opens nearby at Portrush"
+    },
+    {
+      "year": 1923,
+      "event": "NCC absorbed into LMS"
+    },
+    {
+      "year": 1926,
+      "event": "Tramway closes on 31 January due to bus competition"
+    },
+    {
+      "year": 1956,
+      "event": "Portstewart (Cromore) NCC station also closes"
+    }
+  ],
+  "company_id": "portstewart-tramway"
+}

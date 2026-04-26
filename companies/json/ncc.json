@@ -1,0 +1,59 @@
+{
+  "id": "ncc",
+  "name": "Northern Counties Committee",
+  "type": "historical",
+  "colour": "#2c3e88",
+  "founded": 1903,
+  "large_logo": true,
+  "year_closure": 1948,
+  "dissolved": 1948,
+  "headquarters": "Belfast (York Road)",
+  "area": "Counties Antrim, Londonderry, Tyrone",
+  "overview": "The Northern Counties Committee (NCC) was the railway management body responsible for operating the former Midland Railway and LMS lines in Northern Ireland. Operating from Belfast York Road, it ran the main line to Londonderry via Antrim, Ballymena and Coleraine, plus branches to Larne, Portrush, Portstewart, and the narrow gauge lines to Ballycastle and through the Glens of Antrim.",
+  "history": "The NCC's origins lay with the Belfast & Northern Counties Railway, which was absorbed by the Midland Railway of England in 1903, creating the Northern Counties Committee as a management body. When the Midland Railway became part of the London Midland & Scottish Railway (LMS) at the 1923 grouping, the NCC continued as an LMS subsidiary. The NCC operated an unusually varied network — standard gauge main lines alongside 3ft narrow gauge branches to Ballycastle and through the Antrim plateau. It also worked the Portstewart Tramway connection. The NCC was known for the quality of its express services between Belfast York Road and Londonderry. At nationalisation in 1948 it passed to the Ulster Transport Authority, and the distinctive York Road terminus that had been the NCC's Belfast base was eventually closed when services were rerouted to Belfast Central.",
+  "timeline": [
+    {
+      "year": 1860,
+      "event": "Belfast & Northern Counties Railway formed"
+    },
+    {
+      "year": 1903,
+      "event": "Midland Railway absorbs B&NCR; NCC formed as management committee"
+    },
+    {
+      "year": 1923,
+      "event": "LMS grouping; NCC becomes LMS subsidiary"
+    },
+    {
+      "year": 1924,
+      "event": "Ballycastle Railway absorbed by NCC"
+    },
+    {
+      "year": 1930,
+      "event": "Ballymena, Cushendall & Red Bay narrow gauge closes"
+    },
+    {
+      "year": 1933,
+      "event": "Ballymena & Larne narrow gauge passenger services end"
+    },
+    {
+      "year": 1940,
+      "event": "Ballymena & Larne goods services end; narrow gauge fully closed"
+    },
+    {
+      "year": 1948,
+      "event": "NCC transferred to Ulster Transport Authority"
+    }
+  ],
+  "logo": "Logo_NCC.png",
+  "lines": [
+    {
+      "id": "ballymena-cushendall-redbay",
+      "name": "Ballymena, Cushendall & Red Bay Railway"
+    },
+    {
+      "id": "ballymena-larne-doagh",
+      "name": "Ballymena & Larne Railway"
+    }
+  ]
+}

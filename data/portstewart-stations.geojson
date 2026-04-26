@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Portstewart",
+        "status": "closed",
+        "type": "station",
+        "line": "portstewart-tramway",
+        "notes": "Junction with the NCC main Belfast\u2013L/Derry line. Later renamed Cromore; closed 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.688073226273853,
+          55.178207944461064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Portstewart Tramway Terminus",
+        "status": "closed",
+        "type": "station",
+        "line": "portstewart-tramway",
+        "notes": "Town terminus in Portstewart. Closed 31 January 1926."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.708297993304132,
+          55.18734430658094
+        ]
+      }
+    }
+  ]
+}

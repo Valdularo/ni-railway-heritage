@@ -29144,7 +29144,8 @@
         "to": "Belfast Grand Central",
         "type": "route",
         "wikidata": "Q488724",
-        "wikipedia": "en:Enterprise (train service)"
+        "wikipedia": "en:Enterprise (train service)",
+        "colour": "#8e44ad"
       },
       "geometry": {
         "type": "MultiLineString",
@@ -44312,7 +44313,8 @@
         "to": "Dublin Connolly",
         "type": "route",
         "wikidata": "Q488724",
-        "wikipedia": "en:Enterprise (train service)"
+        "wikipedia": "en:Enterprise (train service)",
+        "colour": "#8e44ad"
       },
       "geometry": {
         "type": "MultiLineString",

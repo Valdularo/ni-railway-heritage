@@ -10,36 +10,122 @@
   "history": "The line was built by the Belfast & Ballymena Railway, later becoming part of the Belfast & Northern Counties Railway and subsequently the Midland Railway (NCC). It was one of the earliest railways in Ireland and has remained continuously open since 1848. The Larne Harbour branch serves the port directly, making it one of the few remaining rail connections to a working ferry port in Ireland.",
   "service": "NI Railways operates regular services between Belfast Grand Central and Larne, with some services terminating at Larne Harbour to connect with Stena Line ferry services to Cairnryan in Scotland. The line is used by both commuters and ferry passengers.",
   "stations": [
-    { "name": "Belfast Grand Central", "status": "open", "notes": "Southern terminus, opened 2024" },
-    { "name": "City Hospital", "status": "open", "notes": "" },
-    { "name": "Botanic", "status": "open", "notes": "" },
-    { "name": "Lanyon Place", "status": "open", "notes": "" },
-    { "name": "York Street", "status": "open", "notes": "Formerly known as Yorkgate" },
-    { "name": "Whiteabbey", "status": "open", "notes": "" },
-    { "name": "Jordanstown", "status": "open", "notes": "" },
-    { "name": "Greenisland", "status": "open", "notes": "" },
-    { "name": "Trooperslane", "status": "open", "notes": "" },
-    { "name": "Clipperstown", "status": "open", "notes": "" },
-    { "name": "Carrickfergus", "status": "open", "notes": "" },
-    { "name": "Downshire", "status": "open", "notes": "" },
-    { "name": "Whitehead", "status": "open", "notes": "" },
-    { "name": "Ballycarry", "status": "open", "notes": "" },
-    { "name": "Magheramorne", "status": "open", "notes": "" },
-    { "name": "Glynn", "status": "open", "notes": "" },
-    { "name": "Larne Town", "status": "open", "notes": "" },
-    { "name": "Larne Harbour", "status": "open", "notes": "Ferry connection to Cairnryan, Scotland" }
+    {
+      "name": "Belfast Grand Central",
+      "status": "open",
+      "notes": "Southern terminus, opened 2024"
+    },
+    {
+      "name": "City Hospital",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Botanic",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Lanyon Place",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "York Street",
+      "status": "open",
+      "notes": "Formerly known as Yorkgate"
+    },
+    {
+      "name": "Whiteabbey",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Jordanstown",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Greenisland",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Trooperslane",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Clipperstown",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Carrickfergus",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Downshire",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Whitehead",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Ballycarry",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Magheramorne",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Glynn",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Larne Town",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Larne Harbour",
+      "status": "open",
+      "notes": "Ferry connection to Cairnryan, Scotland"
+    }
   ],
   "timeline": [
-    { "year": 1848, "event": "Belfast & Ballymena Railway opens Belfast to Carrickfergus" },
-    { "year": 1862, "event": "Line extended to Larne" },
-    { "year": 1903, "event": "Absorbed into Midland Railway (NCC)" },
-    { "year": 1948, "event": "Transferred to Ulster Transport Authority" },
-    { "year": 1967, "event": "Becomes part of NI Railways" },
-    { "year": 2024, "event": "Services extended to new Belfast Grand Central terminus" }
+    {
+      "year": 1848,
+      "event": "Belfast & Ballymena Railway opens Belfast to Carrickfergus"
+    },
+    {
+      "year": 1862,
+      "event": "Line extended to Larne"
+    },
+    {
+      "year": 1903,
+      "event": "Absorbed into Midland Railway (NCC)"
+    },
+    {
+      "year": 1948,
+      "event": "Transferred to Ulster Transport Authority"
+    },
+    {
+      "year": 1967,
+      "event": "Becomes part of NI Railways"
+    },
+    {
+      "year": 2024,
+      "event": "Services extended to new Belfast Grand Central terminus"
+    }
   ],
-  "sources": [
-    "Translink NI Railways — translink.co.uk",
-    "Friel, M. (1993). The Belfast & Northern Counties Railway. Midland Publishing.",
-    "Railscot.co.uk — Irish Railway History"
-  ]
+  "company_id": "nir"
 }

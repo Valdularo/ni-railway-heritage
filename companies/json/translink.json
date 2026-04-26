@@ -1,0 +1,63 @@
+{
+  "id": "translink",
+  "name": "Translink",
+  "type": "current",
+  "colour": "#1D9E75",
+  "founded": 1996,
+  "year_closure": null,
+  "dissolved": null,
+  "headquarters": "Belfast",
+  "area": "Northern Ireland",
+  "overview": "Translink is the public transport authority for Northern Ireland, operating rail, Metro bus, and Ulsterbus services across the region. As the umbrella organisation for Northern Ireland Railways, it is responsible for all passenger rail services currently running in Northern Ireland.",
+  "history": "Translink was established in 1996 as a holding company to bring together the three main public transport operators in Northern Ireland — Northern Ireland Railways, Citybus (now Metro), and Ulsterbus — under a single corporate structure. The creation of Translink was part of a broader reorganisation of public transport in the region, providing an integrated approach to bus and rail services. Since its formation, Translink has overseen significant investment in new rolling stock, including the introduction of the CAF Class 3000 and CAF Class 4000 trains. The opening of Belfast Grand Central station in 2024 marked one of the most significant infrastructure milestones in the organisation's history, replacing the older Lanyon Place and Europa Bus Centre with a unified transport hub.",
+  "timeline": [
+    {
+      "year": 1996,
+      "event": "Translink established as holding company for NIR, Citybus and Ulsterbus"
+    },
+    {
+      "year": 2004,
+      "event": "CAF Class 3000 trains introduced"
+    },
+    {
+      "year": 2011,
+      "event": "CAF Class 4000 trains introduced"
+    },
+    {
+      "year": 2018,
+      "event": "Belfast Grand Central planning approved"
+    },
+    {
+      "year": 2024,
+      "event": "Belfast Grand Central station opens"
+    }
+  ],
+  "logo": "Logo_Translink.svg.png",
+  "images": [],
+  "lines": [
+    {
+      "id": "belfast-newry",
+      "name": "Belfast–Newry"
+    },
+    {
+      "id": "belfast-bangor",
+      "name": "Belfast–Bangor"
+    },
+    {
+      "id": "belfast-larne",
+      "name": "Belfast–Larne"
+    },
+    {
+      "id": "belfast-derry",
+      "name": "Belfast–L/Derry"
+    },
+    {
+      "id": "coleraine-portrush",
+      "name": "Coleraine–Portrush"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise — Belfast–Dublin"
+    }
+  ]
+}

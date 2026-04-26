@@ -1,0 +1,15 @@
+{
+  "id": "capecastle",
+  "name": "Capecastle",
+  "opened": 1880,
+  "closed": 1950,
+  "status": "closed",
+  "operator": "Ballycastle Railway",
+  "lines": ["Ballycastle Railway"],
+  "overview": "Capecastle was a small intermediate station on the Ballycastle Railway, sitting at the summit of the line as it climbed through the hills south of Ballycastle. It served the sparsely populated area around Cape Castle and was one of the more remote stops on the route.",
+  "history": "The station opened with the line in 1880 and served as a crossing point for trains working the steep gradients between Armoy and the descent to Ballycastle. The summit at Capecastle was one of the operational challenges of the line, and locomotive crews often needed a pause here before continuing. The station building was modest — a simple wooden structure typical of the Ballycastle Railway's lightly-engineered intermediate stops. Capecastle closed with the rest of the line on 3 July 1950, the last trains having run the previous day.",
+  "connections": "No modern public transport runs directly to the former station site. The area is now served by local roads between Ballycastle and Armoy.",
+  "address": "Capecastle, Co. Antrim",
+  "lat": 55.164895,
+  "lng": -6.296200
+}

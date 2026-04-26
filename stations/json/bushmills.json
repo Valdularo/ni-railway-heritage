@@ -1,0 +1,13 @@
+{
+  "id": "bushmills",
+  "name": "Bushmills",
+  "opened": 1883,
+  "closed": 1949,
+  "status": "closed",
+  "operator": "Giant's Causeway, Bushmills & Portrush Electric Railway",
+  "lines": ["Giant's Causeway Tramway (closed 1949)"],
+  "overview": "Bushmills was the principal intermediate station on the Giant's Causeway Tramway, serving the village of Bushmills in north County Antrim. The village is world-famous as the home of the Old Bushmills Distillery, the oldest licensed whiskey distillery in the world.",
+  "history": "The station opened with the tramway in 1883 and served as the main stopping point between Portrush and the Giant's Causeway. The line's hydro-electric generator was located on the River Bush at Bushmills, making this station central to the operation of the world's first hydroelectric railway. The station closed with the rest of the tramway on 30 September 1949.",
+  "lat": 55.20583516053648,
+  "lng": -6.529715321435808
+}

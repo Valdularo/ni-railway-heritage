@@ -1,0 +1,41 @@
+{
+  "id": "clogher-valley-railway",
+  "name": "Clogher Valley Railway",
+  "type": "historical",
+  "colour": "#2980b9",
+  "founded": 1887,
+  "year_closure": 1941,
+  "dissolved": 1942,
+  "headquarters": "Aughnacloy",
+  "area": "Counties Tyrone and Fermanagh",
+  "overview": "The Clogher Valley Railway was a 3ft narrow gauge tramway running 37 miles from Maguiresbridge in County Fermanagh to Tynan in County Armagh, passing through the Clogher Valley via Fivemiletown and Augher. Uniquely, much of the line ran along the public road, giving it the character of a rural tramway rather than a conventional railway.",
+  "history": "Incorporated in 1884 and opened in stages from 1887, the Clogher Valley Railway connected a string of small market towns through the Clogher Valley. Its mixed character — part roadside tramway, part conventional railway — made it an unusual operation. Steam locomotives hauled both passenger carriages and freight wagons along the same track. The CVR was worked by steam throughout its existence. It was never financially strong and struggled against road competition in the 1920s and 1930s. After years of difficulty, the company entered receivership and the line was closed on 31 December 1941, with the last trains running on New Year's Eve.",
+  "timeline": [
+    {
+      "year": 1884,
+      "event": "Clogher Valley Railway Company incorporated"
+    },
+    {
+      "year": 1887,
+      "event": "First section opens"
+    },
+    {
+      "year": 1891,
+      "event": "Full line open from Maguiresbridge to Tynan"
+    },
+    {
+      "year": 1928,
+      "event": "Receivership; financial difficulties mount"
+    },
+    {
+      "year": 1941,
+      "event": "Line closes on 31 December"
+    }
+  ],
+  "lines": [
+    {
+      "id": "clogher-valley-railway",
+      "name": "Clogher Valley Railway"
+    }
+  ]
+}

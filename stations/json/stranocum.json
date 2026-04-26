@@ -1,0 +1,15 @@
+{
+  "id": "stranocum",
+  "name": "Stranocum",
+  "opened": 1880,
+  "closed": 1950,
+  "status": "closed",
+  "operator": "Ballycastle Railway",
+  "lines": ["Ballycastle Railway"],
+  "overview": "Stranocum was an intermediate station on the Ballycastle Railway, serving the village of Stranocum in the valley of the River Bush between Dervock and Armoy.",
+  "history": "Stranocum station opened with the line in 1880 and sat at the head of the valley as the railway began its climb towards the summit at Capecastle. It handled passengers, parcels and a modest amount of agricultural freight from the surrounding farms. The station had a passing loop, making it one of the operational focal points of the line where up and down trains could cross. Stranocum closed with the rest of the Ballycastle Railway on 3 July 1950. The former station building survived for many years afterwards in private use.",
+  "connections": "Ulsterbus services run through Stranocum between Ballymoney and Ballycastle.",
+  "address": "Stranocum, Co. Antrim",
+  "lat": 55.120591,
+  "lng": -6.419530
+}

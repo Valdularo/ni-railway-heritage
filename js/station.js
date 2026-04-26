@@ -10,7 +10,7 @@ if (!stationId) {
       return response.json();
     })
     .then(data => {
-      document.title = data.name + ' — NI Railway Heritage';
+      document.title = data.name + ' — Northern Ireland Railway Heritage';
       document.getElementById('station-content').innerHTML = buildPage(data);
       initMiniMap(data);
       initGallery();
@@ -52,14 +52,18 @@ function buildGallery(images, type) {
 function buildPage(d) {
   const facilityLabels = {
     ticket_office: 'Ticket Office',
+    ticket_machine: 'Ticket Machine',
     waiting_room: 'Waiting Room',
+    shelter: 'Shelter',
     car_park: 'Car Park',
     bicycle_storage: 'Bicycle Storage',
+    park_ride: 'Park & Ride',
     accessibility: 'Accessible',
     toilets: 'Toilets'
   };
 
-  const facilitiesHtml = Object.keys(d.facilities).map(function(key) {
+  const hasFacilities = d.facilities && Object.keys(d.facilities).length > 0;
+  const facilitiesHtml = hasFacilities ? Object.keys(d.facilities).map(function(key) {
     const available = d.facilities[key];
     const iconClass = available ? 'facility-yes' : 'facility-no';
     const icon = available ? '✓' : '✗';
@@ -67,10 +71,34 @@ function buildPage(d) {
       '<span class="facility-icon">' + icon + '</span>' +
       '<span class="facility-label">' + facilityLabels[key] + '</span>' +
       '</div>';
-  }).join('');
+  }).join('') : '';
 
-  const linesHtml = d.lines.map(function(line) {
-    return '<span class="station-line-tag">' + line + '</span>';
+  // Build lookups from line display name / mapName → id and colour using LINES_CONFIG
+  const lineNameToId = {};
+  const lineNameToColour = {};
+  if (typeof LINES_CONFIG !== 'undefined') {
+    LINES_CONFIG.current.forEach(function(l) {
+      lineNameToId[l.mapName] = l.id;
+      lineNameToId[l.name] = l.id;
+      lineNameToColour[l.mapName] = l.colour;
+      lineNameToColour[l.name] = l.colour;
+    });
+    [...LINES_CONFIG.historical, ...LINES_CONFIG.tramway].forEach(function(l) {
+      lineNameToId[l.name] = l.id;
+      lineNameToColour[l.name] = l.colour;
+    });
+  }
+
+  const linesHtml = d.lines.map(function(lineName) {
+    const lineId = lineNameToId[lineName];
+    const colour = lineNameToColour[lineName];
+    const colourStyle = colour
+      ? ' style="background:' + colour + ';border-color:' + colour + ';"'
+      : '';
+    if (lineId) {
+      return '<a class="station-line-tag station-line-tag--link"' + colourStyle + ' href="line.html?id=' + lineId + '">' + lineName + '</a>';
+    }
+    return '<span class="station-line-tag"' + colourStyle + '>' + lineName + '</span>';
   }).join('');
 
   const formerlyHtml = d.formerly ? `
@@ -84,6 +112,39 @@ function buildPage(d) {
       <p>${d.formerly.history}</p>
     </section>` : '';
 
+  const isClosed = d.status === 'closed';
+  const statusHtml = isClosed
+    ? '<span>Closed: <strong>' + (d.closed || '—') + '</strong></span>'
+    : '<span>Status: <strong style="color:#1D9E75">Open</strong></span>';
+
+  const facilitiesSection = hasFacilities
+    ? `<section class="line-section">
+        <h2>Facilities</h2>
+        <div class="facilities-grid">${facilitiesHtml}</div>
+      </section>`
+    : '';
+
+  const connectionsSection = d.connections
+    ? `<section class="line-section">
+        <h2>Connections</h2>
+        <p>${d.connections}</p>
+      </section>`
+    : '';
+
+  const addressSection = d.address
+    ? `<section class="line-section">
+        <h2>Address</h2>
+        <p>${d.address}</p>
+      </section>`
+    : '';
+
+  const infoColumns = (facilitiesSection || connectionsSection)
+    ? `<div class="line-columns">
+        ${facilitiesSection}
+        ${connectionsSection}
+      </div>`
+    : '';
+
   return `
     <div class="line-hero">
       <div class="line-hero-inner">
@@ -91,9 +152,12 @@ function buildPage(d) {
         <h1>${d.name}</h1>
         <div class="line-meta-row">
           <span>Opened: <strong>${d.opened}</strong></span>
-          <span>Status: <strong style="color:#1D9E75">Open</strong></span>
+          ${statusHtml}
         </div>
-        <div class="station-lines-row">${linesHtml}</div>
+        <div class="station-lines-row">
+          <div class="station-lines-label">Lines this station serves:</div>
+          <div class="station-lines-tags">${linesHtml}</div>
+        </div>
         <a href="index.html?lat=${d.lat}&lng=${d.lng}&zoom=15" class="btn-view-map" style="margin-top:16px">View on map</a>
       </div>
       <div id="line-mini-map"></div>
@@ -113,24 +177,9 @@ function buildPage(d) {
         <p>${d.history}</p>
       </section>
 
-      <div class="line-columns">
+      ${infoColumns}
 
-        <section class="line-section">
-          <h2>Facilities</h2>
-          <div class="facilities-grid">${facilitiesHtml}</div>
-        </section>
-
-        <section class="line-section">
-          <h2>Connections</h2>
-          <p>${d.connections}</p>
-        </section>
-
-      </div>
-
-      <section class="line-section">
-        <h2>Address</h2>
-        <p>${d.address}</p>
-      </section>
+      ${addressSection}
 
       ${formerlyHtml}
 

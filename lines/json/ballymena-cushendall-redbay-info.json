@@ -1,0 +1,95 @@
+{
+  "id": "ballymena-cushendall-redbay",
+  "name": "Ballymena, Cushendall & Red Bay Railway",
+  "subtitle": "Ballymena, Cushendall & Red Bay Railway Company",
+  "opened": 1875,
+  "closed": 1930,
+  "length_miles": 16,
+  "gauge": "3ft (narrow gauge)",
+  "overview": "The Ballymena, Cushendall & Red Bay Railway was a narrow gauge line climbing from Ballymena through the Braid Valley to its terminus at Retreat, just beyond Parkmore on the Antrim plateau. Despite its ambitious name, the line never reached Cushendall or Red Bay — those extensions were planned but never built. At over 1,100 feet above sea level near its terminus, it was one of the highest railways in Ireland.",
+  "history": "Incorporated in 1872 with the intention of reaching the Antrim coast at Red Bay, the railway opened in stages from 1875. In the event, construction stopped at Retreat, beyond Parkmore on the Antrim plateau, and the coastal section was never completed. The route climbed steeply through the Braid Valley from Ballymena before cresting the plateau. The railway connected remote farming and limestone-quarrying communities to the market town of Ballymena and the wider rail network. It was worked by the Midland Railway (NCC) from 1884 and later became part of the LMS (NCC) system.",
+  "closure": "Passenger services were withdrawn in 1930, with goods traffic ending shortly after. The line was never a commercial success given its challenging terrain and sparse population. Much of the trackbed survives as a distinctive feature in the Antrim plateau landscape.",
+  "stations": [
+    {
+      "name": "Ballymena",
+      "status": "open",
+      "notes": "Southern terminus and junction with the main Belfast–L/Derry line, still served by NI Railways."
+    },
+    {
+      "name": "Ballygarvey",
+      "status": "closed",
+      "notes": "First stop north of Ballymena. Closed 1930."
+    },
+    {
+      "name": "Ballycloughan",
+      "status": "closed",
+      "notes": "Rural halt in the Braid Valley. Closed 1930."
+    },
+    {
+      "name": "Rathkenny",
+      "status": "closed",
+      "notes": "Small stop serving the Rathkenny area. Closed 1930."
+    },
+    {
+      "name": "Clough Road",
+      "status": "closed",
+      "notes": "Halt on the climb towards the Antrim plateau. Closed 1930."
+    },
+    {
+      "name": "Knockanally",
+      "status": "closed",
+      "notes": "Rural halt as the line climbed higher into the hills. Closed 1930."
+    },
+    {
+      "name": "Cross Roads",
+      "status": "closed",
+      "notes": "Wayside halt serving surrounding farmland. Closed 1930."
+    },
+    {
+      "name": "Cargan",
+      "status": "closed",
+      "notes": "Principal intermediate station; served the local quarrying community. Closed 1930."
+    },
+    {
+      "name": "Parkmore",
+      "status": "closed",
+      "notes": "Near the summit of the line, over 1,100 ft above sea level. Closed 1930."
+    },
+    {
+      "name": "Retreat",
+      "status": "closed",
+      "notes": "Northern terminus of the line on the Antrim plateau. The planned extension to Cushendall and Red Bay was never built. Closed 1930."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1872,
+      "event": "Company incorporated by Act of Parliament with plans to reach Red Bay"
+    },
+    {
+      "year": 1875,
+      "event": "First section opens: Ballymena to Parkmore"
+    },
+    {
+      "year": 1876,
+      "event": "Extension to Retreat completed — final terminus, coastal section never built"
+    },
+    {
+      "year": 1884,
+      "event": "Worked by Midland Railway (NCC)"
+    },
+    {
+      "year": 1903,
+      "event": "Absorbed by Belfast & Northern Counties Railway"
+    },
+    {
+      "year": 1923,
+      "event": "Becomes part of LMS (NCC)"
+    },
+    {
+      "year": 1930,
+      "event": "Passenger services withdrawn; line closes"
+    }
+  ],
+  "company_id": "ballymena-cushendall-redbay"
+}

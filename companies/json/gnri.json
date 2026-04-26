@@ -1,0 +1,51 @@
+{
+  "id": "gnri",
+  "name": "Great Northern Railway (Ireland)",
+  "type": "historical",
+  "colour": "#c0392b",
+  "founded": 1876,
+  "large_logo": true,
+  "year_closure": 1965,
+  "dissolved": 1958,
+  "headquarters": "Dublin (Amiens Street)",
+  "area": "Ulster and Leinster — cross-border",
+  "overview": "The Great Northern Railway (Ireland) was the largest railway company on the island of Ireland to operate across both jurisdictions. It ran an extensive network stretching from Dublin to Belfast, Londonderry, Bundoran, and across much of Ulster, including the lines through mid-Ulster that were among the most significant closures in Irish railway history.",
+  "history": "The GNR(I) was formed in 1876 through the amalgamation of several Ulster and Leinster railway companies. At its peak it operated over 550 miles of track and was the dominant railway presence in Ulster outside the NCC network. Its main line between Dublin and Belfast via Dundalk and Portadown formed the backbone of cross-border travel. The GNR(I) also operated extensive branch networks through counties Tyrone and Fermanagh, including the line from Portadown through Dungannon to Londonderry and the branch from Omagh to Enniskillen. The partition of Ireland in 1921 created operational complications, as much of the network crossed the new border. Following financial difficulties in the post-war period, the two governments jointly took over the GNR(I) in 1953, creating the GNR(I) Board. This body was wound up in 1958, with assets divided between CIÉ in the Republic and the UTA in Northern Ireland. The UTA's portion was rationalised rapidly, with the closure of the Portadown–Dungannon–Londonderry line in 1965 being the most significant.",
+  "timeline": [
+    {
+      "year": 1876,
+      "event": "Great Northern Railway (Ireland) formed by amalgamation"
+    },
+    {
+      "year": 1921,
+      "event": "Partition of Ireland creates cross-border operating complications"
+    },
+    {
+      "year": 1953,
+      "event": "GNR(I) jointly taken over by Irish and Northern Irish governments"
+    },
+    {
+      "year": 1957,
+      "event": "Omagh–Enniskillen line and Fintona Branch close"
+    },
+    {
+      "year": 1958,
+      "event": "GNR(I) Board wound up; assets split between CIÉ and UTA"
+    },
+    {
+      "year": 1965,
+      "event": "Portadown–Dungannon–Londonderry line closed by UTA"
+    }
+  ],
+  "logo": "Logo_GNRI.jpg",
+  "lines": [
+    {
+      "id": "gnri-portadown-derry",
+      "name": "GNR(I) Portadown–L/Derry"
+    },
+    {
+      "id": "gnri-omagh-enniskillen",
+      "name": "GNR(I) Omagh–Enniskillen"
+    }
+  ]
+}

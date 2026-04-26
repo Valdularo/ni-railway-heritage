@@ -10,31 +10,98 @@
   "history": "The line was originally built by the Belfast & County Down Railway, with the section to Holywood opening in 1848. The route to Bangor was completed in 1865. When the BCDR was closed in 1950 by the Ulster Transport Authority, the Bangor line was one of the few sections retained due to its high commuter traffic. It was transferred to the newly formed NI Railways in 1967 and has remained one of the most heavily used lines on the network ever since.",
   "service": "NI Railways operates frequent services throughout the day, with trains running every 30 minutes at peak times. The journey from Belfast Grand Central to Bangor takes approximately 30 minutes. The line is primarily a commuter service with several intermediate stops serving the suburbs along Belfast Lough.",
   "stations": [
-    { "name": "Belfast Grand Central", "status": "open", "notes": "Western terminus, opened 2024" },
-    { "name": "City Hospital", "status": "open", "notes": "" },
-    { "name": "Botanic", "status": "open", "notes": "" },
-    { "name": "Lanyon Place", "status": "open", "notes": "" },
-    { "name": "Titanic Quarter", "status": "open", "notes": "Serves the Titanic Belfast museum quarter" },
-    { "name": "Sydenham", "status": "open", "notes": "" },
-    { "name": "Holywood", "status": "open", "notes": "" },
-    { "name": "Marino", "status": "open", "notes": "" },
-    { "name": "Cultra", "status": "open", "notes": "Adjacent to Ulster Folk Museum" },
-    { "name": "Seahill", "status": "open", "notes": "" },
-    { "name": "Helen's Bay", "status": "open", "notes": "" },
-    { "name": "Carnalea", "status": "open", "notes": "" },
-    { "name": "Bangor West", "status": "open", "notes": "" },
-    { "name": "Bangor", "status": "open", "notes": "Eastern terminus" }
+    {
+      "name": "Belfast Grand Central",
+      "status": "open",
+      "notes": "Western terminus, opened 2024"
+    },
+    {
+      "name": "City Hospital",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Botanic",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Lanyon Place",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Titanic Quarter",
+      "status": "open",
+      "notes": "Serves the Titanic Belfast museum quarter"
+    },
+    {
+      "name": "Sydenham",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Holywood",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Marino",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Cultra",
+      "status": "open",
+      "notes": "Adjacent to Ulster Folk Museum"
+    },
+    {
+      "name": "Seahill",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Helen's Bay",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Carnalea",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Bangor West",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Bangor",
+      "status": "open",
+      "notes": "Eastern terminus"
+    }
   ],
   "timeline": [
-    { "year": 1848, "event": "Belfast & County Down Railway opens Belfast to Holywood" },
-    { "year": 1865, "event": "Line extended to Bangor" },
-    { "year": 1950, "event": "BCDR closes but Bangor line is retained due to commuter demand" },
-    { "year": 1967, "event": "Becomes part of NI Railways" },
-    { "year": 2024, "event": "Services extended to new Belfast Grand Central terminus" }
+    {
+      "year": 1848,
+      "event": "Belfast & County Down Railway opens Belfast to Holywood"
+    },
+    {
+      "year": 1865,
+      "event": "Line extended to Bangor"
+    },
+    {
+      "year": 1950,
+      "event": "BCDR closes but Bangor line is retained due to commuter demand"
+    },
+    {
+      "year": 1967,
+      "event": "Becomes part of NI Railways"
+    },
+    {
+      "year": 2024,
+      "event": "Services extended to new Belfast Grand Central terminus"
+    }
   ],
-  "sources": [
-    "Translink NI Railways — translink.co.uk",
-    "Patterson, E.M. (1958). The Belfast & County Down Railway. David & Charles.",
-    "Railscot.co.uk — Irish Railway History"
-  ]
+  "company_id": "nir"
 }

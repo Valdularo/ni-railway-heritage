@@ -10,32 +10,102 @@
   "history": "The line was built by the Belfast & Ballymena Railway and its successors, reaching L/Derry in 1855. It formed part of the Belfast & Northern Counties Railway network which was later absorbed by the Midland Railway. The route has been continuously operated since opening and remains one of the most important intercity routes in Northern Ireland, connecting the two largest cities on the network.",
   "service": "NI Railways operates regular services throughout the day between Belfast Grand Central and L/Derry, with the journey taking approximately 2 hours. Services call at all major intermediate stations including Antrim, Ballymena, Ballymoney and Coleraine, where passengers can connect to the Portrush branch.",
   "stations": [
-    { "name": "Belfast Grand Central", "status": "open", "notes": "Eastern terminus, opened 2024" },
-    { "name": "City Hospital", "status": "open", "notes": "" },
-    { "name": "Botanic", "status": "open", "notes": "" },
-    { "name": "Lanyon Place", "status": "open", "notes": "" },
-    { "name": "York Street", "status": "open", "notes": "Formerly known as Yorkgate" },
-    { "name": "Mossley West", "status": "open", "notes": "" },
-    { "name": "Antrim", "status": "open", "notes": "" },
-    { "name": "Ballymena", "status": "open", "notes": "" },
-    { "name": "Cullybackey", "status": "open", "notes": "" },
-    { "name": "Ballymoney", "status": "open", "notes": "Junction for Ballycastle Railway until 1950" },
-    { "name": "Coleraine", "status": "open", "notes": "Junction for Portrush branch" },
-    { "name": "Castlerock", "status": "open", "notes": "" },
-    { "name": "Bellarena", "status": "open", "notes": "" },
-    { "name": "L/Derry", "status": "open", "notes": "Western terminus" }
+    {
+      "name": "Belfast Grand Central",
+      "status": "open",
+      "notes": "Eastern terminus, opened 2024"
+    },
+    {
+      "name": "City Hospital",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Botanic",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Lanyon Place",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "York Street",
+      "status": "open",
+      "notes": "Formerly known as Yorkgate"
+    },
+    {
+      "name": "Mossley West",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Antrim",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Ballymena",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Cullybackey",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Ballymoney",
+      "status": "open",
+      "notes": "Junction for Ballycastle Railway until 1950"
+    },
+    {
+      "name": "Coleraine",
+      "status": "open",
+      "notes": "Junction for Portrush branch"
+    },
+    {
+      "name": "Castlerock",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "Bellarena",
+      "status": "open",
+      "notes": ""
+    },
+    {
+      "name": "L/Derry",
+      "status": "open",
+      "notes": "Western terminus"
+    }
   ],
   "timeline": [
-    { "year": 1848, "event": "Belfast & Ballymena Railway opens first section" },
-    { "year": 1855, "event": "Line reaches L/Derry" },
-    { "year": 1903, "event": "Absorbed into Midland Railway (NCC)" },
-    { "year": 1948, "event": "Transferred to Ulster Transport Authority" },
-    { "year": 1967, "event": "Becomes part of NI Railways" },
-    { "year": 2024, "event": "Services extended to new Belfast Grand Central terminus" }
+    {
+      "year": 1848,
+      "event": "Belfast & Ballymena Railway opens first section"
+    },
+    {
+      "year": 1855,
+      "event": "Line reaches L/Derry"
+    },
+    {
+      "year": 1903,
+      "event": "Absorbed into Midland Railway (NCC)"
+    },
+    {
+      "year": 1948,
+      "event": "Transferred to Ulster Transport Authority"
+    },
+    {
+      "year": 1967,
+      "event": "Becomes part of NI Railways"
+    },
+    {
+      "year": 2024,
+      "event": "Services extended to new Belfast Grand Central terminus"
+    }
   ],
-  "sources": [
-    "Translink NI Railways — translink.co.uk",
-    "Friel, M. (1993). The Belfast & Northern Counties Railway. Midland Publishing.",
-    "Railscot.co.uk — Irish Railway History"
-  ]
+  "company_id": "nir"
 }

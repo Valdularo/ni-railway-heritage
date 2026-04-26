@@ -1,0 +1,89 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballycastle",
+        "status": "closed",
+        "type": "station",
+        "line": "ballycastle-railway",
+        "notes": "Coastal terminus of the line. Closed 3 July 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.248227, 55.201126]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Capecastle",
+        "status": "closed",
+        "type": "station",
+        "line": "ballycastle-railway",
+        "notes": "Summit station between Armoy and Ballycastle. Closed 3 July 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.296200, 55.164895]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Armoy",
+        "status": "closed",
+        "type": "station",
+        "line": "ballycastle-railway",
+        "notes": "Principal intermediate station, limestone traffic. Closed 3 July 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.335677, 55.132937]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gracehill",
+        "status": "closed",
+        "type": "station",
+        "line": "ballycastle-railway",
+        "notes": "Rural halt between Stranocum and Armoy. Closed 3 July 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.377927, 55.132508]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stranocum",
+        "status": "closed",
+        "type": "station",
+        "line": "ballycastle-railway",
+        "notes": "Passing loop in the Bush valley. Closed 3 July 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.419530, 55.120591]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dervock",
+        "status": "closed",
+        "type": "station",
+        "line": "ballycastle-railway",
+        "notes": "First station north of Ballymoney. Closed 3 July 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.466370, 55.121470]
+      }
+    }
+  ]
+}

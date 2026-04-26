@@ -1,0 +1,15 @@
+{
+  "id": "ballycastle",
+  "name": "Ballycastle",
+  "opened": 1880,
+  "closed": 1950,
+  "status": "closed",
+  "operator": "Ballycastle Railway",
+  "lines": ["Ballycastle Railway"],
+  "overview": "Ballycastle was the coastal terminus of the narrow gauge Ballycastle Railway on the scenic north Antrim coast. Opened with the line in 1880, it served the resort town of Ballycastle for seventy years until closure in 1950.",
+  "history": "The Ballycastle Railway reached the town in 1880, terminating at a station close to the sea front on the east side of the town. The location made it a favourite destination for day-trippers travelling from Belfast via the main BNCR line at Ballymoney, and excursion traffic to Ballycastle was a mainstay of the line's summer business. The station handled both passengers and goods, with limestone from the surrounding hills and agricultural produce forming much of the freight traffic. The terminus was rebuilt and expanded under NCC ownership in the 1920s, but the line's viability declined after the Second World War. Ballycastle closed along with the rest of the line on 3 July 1950 during the UTA's rationalisation of narrow gauge routes in Northern Ireland. The station building was later demolished; the site has since been redeveloped and no railway infrastructure remains in the town.",
+  "connections": "Historic connections to the rest of Northern Ireland required a change at Ballymoney onto the BNCR/NCC main line. Today the town is served by Translink Ulsterbus routes to Ballymoney, Coleraine and Belfast.",
+  "address": "Quay Road, Ballycastle",
+  "lat": 55.201126,
+  "lng": -6.248227
+}

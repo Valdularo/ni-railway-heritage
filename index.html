@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <title>Home - Northern Ireland Railway Heritage</title>
 
   <!-- Leaflet CSS - this styles the map itself -->
@@ -14,14 +16,8 @@
 <body>
 
 <header class="site-header">
-    <a href="index.html" class="site-title">Northern Ireland Railway Heritage</a>
-<nav>
-  <a href="index.html">Map</a>
-  <a href="lines.html">Lines</a>
-  <a href="stations.html">Stations</a>
-  <a href="trains.html">Trains</a>
-  <a href="history.html">History</a>
-</nav>
+    <a href="index.html" class="site-title"><img src="images/site_header.png" alt="Northern Ireland Railway Heritage" class="site-logo"><span class="site-title-text">Northern Ireland Railway Heritage</span></a>
+<nav></nav>
 </header>
 
   <div class="layout">
@@ -44,6 +40,10 @@
     <div class="sidebar-section-title">Historical Lines</div>
     <div class="sidebar-historical"></div>
   </div>
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Tramways</div>
+    <div class="sidebar-tramway"></div>
+  </div>
   <div class="sidebar-spacer"></div>
   <div class="sidebar-copyright">© Christopher Sanderson</div>
 </aside>
@@ -55,17 +55,19 @@
   <!-- Leaflet JS - the mapping library itself -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-  <!-- Our own JS file, loaded last so the HTML above exists before it runs -->
+  <!-- Shared config and nav, then our own map script -->
+  <script src="js/lines-config.js"></script>
+  <script src="js/nav.js"></script>
   <script src="js/map.js"></script>
 
   <div class="welcome-overlay" id="welcome-overlay">
   <div class="welcome-modal">
     <div class="welcome-header">
-      <h1>NI Railway Heritage</h1>
+      <h1>Northern Ireland Railway Heritage</h1>
       <p class="welcome-subtitle">An interactive guide to the railways of Northern Ireland</p>
     </div>
     <div class="welcome-body">
-      <p>Welcome to NI Railway Heritage — an interactive map exploring both the current rail network and the historical lines that once served communities across Northern Ireland.</p>
+      <p>Welcome to Northern Ireland Railway Heritage — an interactive map exploring both the current rail network and the historical lines that once served communities across Northern Ireland.</p>
       <div class="welcome-features">
         <div class="welcome-feature">
           <span class="welcome-feature-icon">🗺️</span>
@@ -139,12 +141,6 @@
 </script>
 
 
-<script>
-  document.querySelectorAll('nav a').forEach(function(link) {
-    if (link.href === window.location.href.split('?')[0]) {
-      link.classList.add('active');
-    }
-  });
-</script>
+
 </body>
 </html>

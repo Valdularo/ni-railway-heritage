@@ -1,0 +1,13 @@
+{
+  "id": "killwaughter",
+  "name": "Killwaughter Halt",
+  "opened": 1888,
+  "closed": 1933,
+  "status": "closed",
+  "operator": "Ballymena & Larne Railway",
+  "lines": ["Ballymena-Larne"],
+  "overview": "Kilwaughter Halt railway station was on the Ballymena and Larne Railway which ran from Ballymena to Larne in Northern Ireland.",
+  "history": "The station was located close to the hamlet of Kilwaughter and opened by the Ballymena and Larne Railway on 1 January 1888. It was taken over by the Belfast and Northern Counties Railway in July 1889. This was in turn taken over by the Northern Counties Committee in 1906. <br/><br/>The station closed to passengers on 1 October 1933.",
+  "lat": 54.825241,
+  "lng": -5.883002
+}

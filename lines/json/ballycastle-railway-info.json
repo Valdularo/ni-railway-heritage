@@ -10,20 +10,59 @@
   "history": "The Ballycastle Railway opened in 1880 and was operated independently for much of its life. The line climbed steeply from Ballymoney through Stranocum and Armoy before descending to Ballycastle on the coast. It connected at Ballymoney with the main Belfast and Northern Counties Railway line, allowing passengers to travel from Belfast to Ballycastle with one change. The railway carried significant amounts of limestone and agricultural produce in addition to passengers.",
   "closure": "The line was taken over by the LMS (NCC) in 1924 and later transferred to the Ulster Transport Authority. It closed in 1950 as part of the UTA rationalisation programme, the same year as the BCDR closures. The trackbed is still visible in places across the north Antrim countryside.",
   "stations": [
-    { "name": "Ballymoney", "status": "open", "notes": "Junction with main Belfast–L/Derry line, still served by NI Railways" },
-    { "name": "Stranocum", "status": "closed", "notes": "" },
-    { "name": "Armoy", "status": "closed", "notes": "" },
-    { "name": "Ballycastle", "status": "closed", "notes": "Coastal terminus" }
+    {
+      "name": "Ballycastle",
+      "status": "closed",
+      "notes": "Coastal terminus of the line. Closed 3 July 1950."
+    },
+    {
+      "name": "Capecastle",
+      "status": "closed",
+      "notes": "Summit station between Armoy and Ballycastle. Closed 3 July 1950."
+    },
+    {
+      "name": "Armoy",
+      "status": "closed",
+      "notes": "Principal intermediate station; limestone traffic. Closed 3 July 1950."
+    },
+    {
+      "name": "Gracehill",
+      "status": "closed",
+      "notes": "Rural halt between Stranocum and Armoy. Closed 3 July 1950."
+    },
+    {
+      "name": "Stranocum",
+      "status": "closed",
+      "notes": "Passing loop in the Bush valley. Closed 3 July 1950."
+    },
+    {
+      "name": "Dervock",
+      "status": "closed",
+      "notes": "First station north of Ballymoney; birthplace area of US President McKinley's ancestors. Closed 3 July 1950."
+    },
+    {
+      "name": "Ballymoney",
+      "status": "open",
+      "notes": "Junction with the main Belfast–L/Derry line, still served by NI Railways."
+    }
   ],
   "timeline": [
-    { "year": 1880, "event": "Ballycastle Railway opens" },
-    { "year": 1924, "event": "Absorbed by LMS (NCC)" },
-    { "year": 1948, "event": "Transferred to Ulster Transport Authority" },
-    { "year": 1950, "event": "Line closes" }
+    {
+      "year": 1880,
+      "event": "Ballycastle Railway opens"
+    },
+    {
+      "year": 1924,
+      "event": "Absorbed by LMS (NCC)"
+    },
+    {
+      "year": 1948,
+      "event": "Transferred to Ulster Transport Authority"
+    },
+    {
+      "year": 1950,
+      "event": "Line closes"
+    }
   ],
-  "sources": [
-    "Patterson, E.M. (1965). The Ballycastle Railway. David & Charles.",
-    "Newham, A.T. (1979). The Ballycastle Railway. Oakwood Press.",
-    "Railscot.co.uk — Irish Railway History"
-  ]
+  "company_id": "ballycastle-railway"
 }

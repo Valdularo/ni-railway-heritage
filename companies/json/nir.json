@@ -1,0 +1,66 @@
+{
+  "id": "nir",
+  "name": "Northern Ireland Railways",
+  "type": "current",
+  "colour": "#16a085",
+  "founded": 1967,
+  "year_closure": null,
+  "dissolved": null,
+  "headquarters": "Belfast",
+  "area": "Northern Ireland",
+  "overview": "Northern Ireland Railways (NIR) is the rail subsidiary of Translink and the sole operator of passenger rail services in Northern Ireland. It operates five routes totalling approximately 200 miles of track, connecting Belfast with Bangor, Larne, Londonderry, Newry, and Portrush.",
+  "history": "Northern Ireland Railways was formed in 1967 from the railway operations of the Ulster Transport Authority, which had itself inherited the railways of Northern Ireland in 1948. The UTA had overseen a programme of dramatic closure during the 1950s and 1960s, and by the time NIR was created the network had been reduced to its current core routes. NIR was constituted as a statutory body under the Transport Act (Northern Ireland) 1967. In its early years the company operated a fleet of ageing diesel multiple units. Major reinvestment came in the 1970s with the 80 Class units. The company became part of the Translink group in 1996. Subsequent decades saw the introduction of the CAF 3000 series trains and later the Class 4000s. The opening of Belfast Grand Central in 2024 was the most transformative infrastructure project in NIR's recent history.",
+  "timeline": [
+    {
+      "year": 1967,
+      "event": "Northern Ireland Railways formed from UTA railway operations"
+    },
+    {
+      "year": 1974,
+      "event": "80 Class diesel multiple units introduced"
+    },
+    {
+      "year": 1996,
+      "event": "NIR becomes part of the Translink group"
+    },
+    {
+      "year": 2004,
+      "event": "CAF Class 3000 trains enter service"
+    },
+    {
+      "year": 2011,
+      "event": "CAF Class 4000 trains enter service"
+    },
+    {
+      "year": 2024,
+      "event": "Belfast Grand Central opens, replacing Lanyon Place"
+    }
+  ],
+  "logo": "Logo_NIR.png",
+  "lines": [
+    {
+      "id": "belfast-newry",
+      "name": "Belfast–Newry"
+    },
+    {
+      "id": "belfast-bangor",
+      "name": "Belfast–Bangor"
+    },
+    {
+      "id": "belfast-larne",
+      "name": "Belfast–Larne"
+    },
+    {
+      "id": "belfast-derry",
+      "name": "Belfast–L/Derry"
+    },
+    {
+      "id": "coleraine-portrush",
+      "name": "Coleraine–Portrush"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise — Belfast–Dublin"
+    }
+  ]
+}

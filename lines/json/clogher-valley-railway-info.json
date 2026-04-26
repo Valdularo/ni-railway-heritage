@@ -10,22 +10,54 @@
   "history": "The CVR opened in 1887 and served the agricultural communities of the Clogher Valley for over 50 years. The line passed through Aughnacloy, Clogher, Fivemiletown and several other villages, providing a vital link for farmers transporting livestock and produce to market. Because it ran along public roads it was subject to speed restrictions and had to give way to road traffic, making it one of the slower railway journeys in Ireland. The line was never financially strong and struggled throughout its existence.",
   "closure": "The Clogher Valley Railway closed in 1942 after the board concluded it could no longer operate economically. The closure was made easier by wartime restrictions on travel. Unlike many closures this one was relatively uncontroversial as the line had been loss-making for many years. Much of the route through the towns is now unrecognisable as a former railway.",
   "stations": [
-    { "name": "Tynan", "status": "closed", "notes": "Eastern terminus" },
-    { "name": "Aughnacloy", "status": "closed", "notes": "" },
-    { "name": "Clogher", "status": "closed", "notes": "Gave the railway its name" },
-    { "name": "Fivemiletown", "status": "closed", "notes": "" },
-    { "name": "Brookeborough", "status": "closed", "notes": "" },
-    { "name": "Maguiresbridge", "status": "closed", "notes": "Western terminus, connection with GNR(I)" }
+    {
+      "name": "Tynan",
+      "status": "closed",
+      "notes": "Eastern terminus"
+    },
+    {
+      "name": "Aughnacloy",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Clogher",
+      "status": "closed",
+      "notes": "Gave the railway its name"
+    },
+    {
+      "name": "Fivemiletown",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Brookeborough",
+      "status": "closed",
+      "notes": ""
+    },
+    {
+      "name": "Maguiresbridge",
+      "status": "closed",
+      "notes": "Western terminus, connection with GNR(I)"
+    }
   ],
   "timeline": [
-    { "year": 1887, "event": "Clogher Valley Railway opens" },
-    { "year": 1928, "event": "Passenger numbers peak before road competition increases" },
-    { "year": 1941, "event": "Board votes to close the railway" },
-    { "year": 1942, "event": "Line closes on 31 December" }
+    {
+      "year": 1887,
+      "event": "Clogher Valley Railway opens"
+    },
+    {
+      "year": 1928,
+      "event": "Passenger numbers peak before road competition increases"
+    },
+    {
+      "year": 1941,
+      "event": "Board votes to close the railway"
+    },
+    {
+      "year": 1942,
+      "event": "Line closes on 31 December"
+    }
   ],
-  "sources": [
-    "Patterson, E.M. (1964). The Clogher Valley Railway. David & Charles.",
-    "Fayle, H. (1939). The Narrow Gauge Railways of Ireland. Greenlake Publications.",
-    "Railscot.co.uk — Irish Railway History"
-  ]
+  "company_id": "clogher-valley-railway"
 }

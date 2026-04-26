@@ -5,10 +5,11 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Newry"],
-  "overview": "Poyntzpass is a small rural station on the Belfast to Newry line, serving the village of Poyntzpass in County Armagh close to the County Down border. It is one of the smaller stations on the network.",
+  "overview": "Poyntzpass is a small rural station on the Belfast to Newry line, serving the village of Poyntzpass in County Armagh close to the County Down border. There is a level crossing at the southern end of the station, alongside a signal cabin which is now disused but preserved. On platform 1 there is a stone waiting shelter with origins tracing back to the Great Northern Railway (Ireland) which is now locked shut so it cannot be used, but both platforms now have modern Translink branded waiting shelters. There is also a siding next to platform 2 where ballast hoppers are stored and occasionally ballast trains operate to and from the station typically hauled by an N.I.R. 111 Class or I.É 201 Class locomotive",
   "history": "Poyntzpass station became sadly well known in March 1998 when two friends, one Catholic and one Protestant, were shot dead in the village bar in one of the last sectarian murders of the Troubles. The tragedy shocked Northern Ireland and the story of the two friends became a symbol of the cost of the conflict.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
     "car_park": false,
     "bicycle_storage": false,

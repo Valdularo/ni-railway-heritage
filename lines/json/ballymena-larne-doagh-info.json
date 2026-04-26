@@ -1,0 +1,77 @@
+{
+  "id": "ballymena-larne-doagh",
+  "name": "Ballymena & Larne Railway",
+  "subtitle": "Ballymena & Larne Railway Company",
+  "opened": 1878,
+  "closed": 1940,
+  "length_miles": 27,
+  "gauge": "3ft (narrow gauge)",
+  "overview": "The Ballymena & Larne Railway was a 3ft narrow gauge line threading through the east Antrim countryside from Larne on the coast to Ballymena inland, via Ballyclare and Doagh Junction. It provided an important inland connection for communities between the two towns, and allowed freight from Larne Harbour to reach Ballymena and beyond.",
+  "history": "The line opened in 1878 and ran from Larne via Ballyclare, Doagh, and Kells to Ballymena. A branch from Doagh Junction to Ballyclare and on to Parkgate gave access to additional communities. The railway connected with the NCC main line at Ballymena and with the Larne Harbour boat trains, providing a route that was especially useful for livestock and agricultural traffic. The line was worked by the NCC from its early years and later passed to the LMS (NCC) on the grouping of 1923.",
+  "closure": "Passenger services on the main line ended in 1933, with goods working continuing until final closure in 1940. The branch sections had closed earlier. The line was a casualty of road competition and the general rationalisation of the NCC's narrow gauge operations during the 1930s.",
+  "stations": [
+    {
+      "name": "Larne Town",
+      "status": "open",
+      "notes": "Still served by NI Railways on the Belfast\u2013Larne line."
+    },
+    {
+      "name": "Magheramorne",
+      "status": "open",
+      "notes": "Still served by NI Railways. Narrow gauge station was nearby."
+    },
+    {
+      "name": "Ballycarry",
+      "status": "open",
+      "notes": "Still served by NI Railways."
+    },
+    {
+      "name": "Ballynure",
+      "status": "closed",
+      "notes": "Intermediate station. Closed 1933."
+    },
+    {
+      "name": "Ballyclare",
+      "status": "closed",
+      "notes": "Main intermediate town on the route. Closed 1933."
+    },
+    {
+      "name": "Doagh",
+      "status": "closed",
+      "notes": "Junction for the Parkgate branch. Closed 1933."
+    },
+    {
+      "name": "Kells",
+      "status": "closed",
+      "notes": "Small town north of Ballymena. Closed 1933."
+    },
+    {
+      "name": "Ballymena",
+      "status": "open",
+      "notes": "Junction with the main Belfast\u2013L/Derry line, still served by NI Railways."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1878,
+      "event": "Ballymena & Larne Railway opens"
+    },
+    {
+      "year": 1884,
+      "event": "Worked by the Belfast & Northern Counties Railway (NCC)"
+    },
+    {
+      "year": 1923,
+      "event": "Becomes part of LMS (NCC)"
+    },
+    {
+      "year": 1933,
+      "event": "Passenger services withdrawn"
+    },
+    {
+      "year": 1940,
+      "event": "Remaining goods services cease; line fully closed"
+    }
+  ],
+  "company_id": "ballymena-larne-railway"
+}
