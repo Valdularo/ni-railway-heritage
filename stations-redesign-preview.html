@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stations (Redesign Preview) — NI Railway Heritage</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f0f2f6;
+      color: #2c3e50;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── HEADER ── */
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      background: #16213e;
+      color: white;
+      height: 76px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      flex-shrink: 0;
+    }
+    .site-title { font-size: 16px; font-weight: 700; color: white; }
+    .site-title span { color: #1D9E75; }
+    .site-header nav { display: flex; gap: 4px; }
+    .site-header nav a {
+      color: rgba(255,255,255,0.55); text-decoration: none;
+      font-size: 13px; padding: 6px 12px; border-radius: 4px; font-weight: 500;
+    }
+    .site-header nav a:hover { color: white; background: rgba(255,255,255,0.08); }
+    .site-header nav a.active { color: white; background: rgba(255,255,255,0.1); }
+
+    /* ── HERO ── */
+    .stations-hero {
+      background: #16213e;
+      padding: 36px 24px 32px;
+      border-bottom: 3px solid #1D9E75;
+    }
+    .stations-hero h1 {
+      font-size: 26px; font-weight: 700; color: #fff;
+      margin-bottom: 6px; letter-spacing: -0.3px;
+    }
+    .stations-hero p { font-size: 14px; color: rgba(255,255,255,0.55); }
+
+    /* ── STICKY FILTER BAR ── */
+    .stations-filter-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #dde3ec;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .stations-search {
+      flex: 1;
+      min-width: 200px;
+      max-width: 340px;
+      position: relative;
+    }
+    .stations-search input {
+      width: 100%;
+      padding: 8px 12px 8px 34px;
+      border: 1px solid #d0d7e2;
+      border-radius: 6px;
+      font-size: 13px;
+      font-family: inherit;
+      color: #2c3e50;
+      background: #f8f9fb;
+      transition: border-color 0.15s, box-shadow 0.15s;
+      -webkit-appearance: none;
+    }
+    .stations-search input:focus {
+      outline: none;
+      border-color: #1D9E75;
+      box-shadow: 0 0 0 3px rgba(29,158,117,0.1);
+      background: #fff;
+    }
+    .stations-search-icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #9aa5b4;
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    /* Tab switcher */
+    .stations-tabs {
+      display: flex;
+      background: #f0f2f6;
+      border-radius: 7px;
+      padding: 3px;
+      gap: 2px;
+      transition: opacity 0.2s;
+    }
+    .stations-tabs.searching {
+      opacity: 0.4;
+      pointer-events: none;
+    }
+    .stations-tab {
+      padding: 6px 16px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: #6b7a8d;
+      font-family: inherit;
+      transition: background 0.15s, color 0.15s;
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .stations-tab .tab-count {
+      background: rgba(0,0,0,0.1);
+      color: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 10px;
+    }
+    .stations-tab.active {
+      background: #fff;
+      color: #16213e;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+    .stations-tab.active .tab-count {
+      background: #1D9E75;
+      color: #fff;
+    }
+
+    /* Count summary */
+    .stations-filter-count {
+      font-size: 12px;
+      color: #9aa5b4;
+      margin-left: auto;
+      white-space: nowrap;
+    }
+
+    /* ── BODY ── */
+    .stations-body {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 24px 48px;
+      width: 100%;
+    }
+
+    /* Panel visibility */
+    .stations-panel { display: none; }
+    .stations-panel.active { display: block; }
+
+    /* ── SECTION DIVIDER ── */
+    .stn-section {
+      margin-bottom: 32px;
+    }
+    .stn-section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .stn-section-line {
+      width: 4px;
+      height: 18px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .stn-section-name {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #6b7a8d;
+    }
+    .stn-section-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: #9aa5b4;
+      background: #edf0f4;
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+    .stn-section-closed-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: #e07b39;
+      background: #fef3ec;
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+
+    /* ── STATION CARDS GRID ── */
+    .stn-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .stn-card {
+      background: #fff;
+      border: 1px solid #e4e9f0;
+      border-left: 4px solid #ccc;
+      border-radius: 7px;
+      padding: 14px 14px 14px 16px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: box-shadow 0.15s, transform 0.1s, border-left-color 0.15s;
+      min-width: 0;
+    }
+    .stn-card:hover {
+      box-shadow: 0 3px 12px rgba(0,0,0,0.09);
+      transform: translateY(-1px);
+    }
+    .stn-card.closed-stn {
+      background: #fafbfc;
+    }
+
+    .stn-card-body {
+      flex: 1;
+      min-width: 0;
+    }
+    .stn-card-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: #16213e;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 3px;
+    }
+    .stn-card.closed-stn .stn-card-name { color: #4a5568; }
+
+    .stn-card-meta {
+      font-size: 11.5px;
+      color: #9aa5b4;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .stn-card-badges {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 5px;
+      flex-wrap: wrap;
+    }
+    .stn-badge {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      padding: 2px 7px;
+      border-radius: 10px;
+    }
+    .stn-badge-open {
+      background: #e6f6f1;
+      color: #1D9E75;
+    }
+    .stn-badge-closed {
+      background: #fef3ec;
+      color: #c0540a;
+    }
+    .stn-badge-terminus {
+      background: #edf0f4;
+      color: #6b7a8d;
+    }
+
+    .stn-card-arrow {
+      color: #c8d0db;
+      font-size: 16px;
+      flex-shrink: 0;
+      transition: color 0.15s, transform 0.15s;
+    }
+    .stn-card:hover .stn-card-arrow {
+      color: #1D9E75;
+      transform: translateX(2px);
+    }
+
+    /* No results */
+    .stn-no-results {
+      text-align: center;
+      padding: 48px 24px;
+      color: #9aa5b4;
+      font-size: 14px;
+      display: none;
+    }
+
+    @media (max-width: 900px) { .stn-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 580px) {
+      .stn-grid { grid-template-columns: 1fr; }
+      .stations-filter-bar { gap: 10px; }
+      .stations-search { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-title">NI <span>Railway</span> Heritage</div>
+    <nav>
+      <a href="#">Map</a>
+      <a href="#">Lines</a>
+      <a href="#" class="active">Stations</a>
+      <a href="#">Trains</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+
+  <div class="stations-hero">
+    <h1>Stations</h1>
+    <p>Current NI Railways stations and historical closed stations from lines across Northern Ireland.</p>
+  </div>
+
+  <!-- STICKY FILTER BAR -->
+  <div class="stations-filter-bar">
+    <div class="stations-search">
+      <span class="stations-search-icon">🔍</span>
+      <input type="text" id="stn-search" placeholder="Search stations…" autocomplete="off" />
+    </div>
+    <div class="stations-tabs">
+      <button class="stations-tab active" data-panel="current" onclick="switchTab(this)">
+        Current Network <span class="tab-count" id="count-current">46</span>
+      </button>
+      <button class="stations-tab" data-panel="historical" onclick="switchTab(this)">
+        Historical Lines <span class="tab-count" id="count-historical">12</span>
+      </button>
+    </div>
+    <div class="stations-filter-count" id="filter-count">Showing all stations</div>
+  </div>
+
+  <div class="stations-body">
+
+    <!-- CURRENT NETWORK PANEL -->
+    <div class="stations-panel active" id="panel-current">
+
+      <!-- Belfast Hub -->
+      <div class="stn-section" data-section="current">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#1D9E75"></div>
+          <span class="stn-section-name">Belfast Hub</span>
+          <span class="stn-section-badge">6 stations</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card" href="station.html?id=belfast-grand-central" style="border-left-color:#1D9E75">
+            <div class="stn-card-body">
+              <div class="stn-card-name">Belfast Grand Central</div>
+              <div class="stn-card-meta">All lines</div>
+              <div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span><span class="stn-badge stn-badge-terminus">Terminus</span></div>
+            </div>
+            <span class="stn-card-arrow">→</span>
+          </a>
+          <a class="stn-card" href="station.html?id=botanic" style="border-left-color:#1D9E75">
+            <div class="stn-card-body">
+              <div class="stn-card-name">Botanic</div>
+              <div class="stn-card-meta">Bangor, Larne, L/Derry lines</div>
+              <div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div>
+            </div>
+            <span class="stn-card-arrow">→</span>
+          </a>
+          <a class="stn-card" href="station.html?id=city-hospital" style="border-left-color:#1D9E75">
+            <div class="stn-card-body">
+              <div class="stn-card-name">City Hospital</div>
+              <div class="stn-card-meta">Bangor, Larne, L/Derry lines</div>
+              <div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div>
+            </div>
+            <span class="stn-card-arrow">→</span>
+          </a>
+          <a class="stn-card" href="station.html?id=lanyon-place" style="border-left-color:#1D9E75">
+            <div class="stn-card-body">
+              <div class="stn-card-name">Lanyon Place</div>
+              <div class="stn-card-meta">Bangor, Larne, L/Derry lines</div>
+              <div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div>
+            </div>
+            <span class="stn-card-arrow">→</span>
+          </a>
+          <a class="stn-card" href="station.html?id=york-street" style="border-left-color:#1D9E75">
+            <div class="stn-card-body">
+              <div class="stn-card-name">York Street</div>
+              <div class="stn-card-meta">Larne, L/Derry lines</div>
+              <div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div>
+            </div>
+            <span class="stn-card-arrow">→</span>
+          </a>
+          <a class="stn-card" href="station.html?id=titanic-quarter" style="border-left-color:#1D9E75">
+            <div class="stn-card-body">
+              <div class="stn-card-name">Titanic Quarter</div>
+              <div class="stn-card-meta">Bangor line</div>
+              <div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div>
+            </div>
+            <span class="stn-card-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Belfast–Newry -->
+      <div class="stn-section" data-section="current">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#1D9E75"></div>
+          <span class="stn-section-name">Belfast–Newry Line</span>
+          <span class="stn-section-badge">14 stations</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card" href="station.html?id=adelaide" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Adelaide</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=balmoral" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Balmoral</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=finaghy" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Finaghy</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=dunmurry" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Dunmurry</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=derriaghy" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Derriaghy</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=lambeg" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Lambeg</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=hilden" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Hilden</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=lisburn" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Lisburn</div><div class="stn-card-meta">Belfast–Newry line · Est. 1839</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=moira" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Moira</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=lurgan" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Lurgan</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=portadown" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Portadown</div><div class="stn-card-meta">Belfast–Newry & Enterprise</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=scarva" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Scarva</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=poyntzpass" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Poyntzpass</div><div class="stn-card-meta">Belfast–Newry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=newry" style="border-left-color:#1D9E75"><div class="stn-card-body"><div class="stn-card-name">Newry</div><div class="stn-card-meta">Belfast–Newry & Enterprise</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span><span class="stn-badge stn-badge-terminus">Terminus</span></div></div><span class="stn-card-arrow">→</span></a>
+        </div>
+      </div>
+
+      <!-- Belfast–Bangor -->
+      <div class="stn-section" data-section="current">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#f1c40f"></div>
+          <span class="stn-section-name">Belfast–Bangor Line</span>
+          <span class="stn-section-badge">9 stations</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card" href="station.html?id=sydenham" style="border-left-color:#f1c40f"><div class="stn-card-body"><div class="stn-card-name">Sydenham</div><div class="stn-card-meta">Belfast–Bangor line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=holywood" style="border-left-color:#f1c40f"><div class="stn-card-body"><div class="stn-card-name">Holywood</div><div class="stn-card-meta">Belfast–Bangor line · Est. 1848</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=marino" style="border-left-color:#f1c40f"><div class="stn-card-body"><div class="stn-card-name">Marino</div><div class="stn-card-meta">Belfast–Bangor line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=cultra" style="border-left-color:#f1c40f"><div class="stn-card-body"><div class="stn-card-name">Cultra</div><div class="stn-card-meta">Belfast–Bangor line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=seahill" style="border-left-color:#f1c40f"><div class="stn-card-body"><div class="stn-card-name">Seahill</div><div class="stn-card-meta">Belfast–Bangor line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=helens-bay" style="border-left-color:#f1c40f"><div class="stn-card-body"><div class="stn-card-name">Helen's Bay</div><div class="stn-card-meta">Belfast–Bangor line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=carnalea" style="border-left-color:#f1c40f"><div class="stn-card-body"><div class="stn-card-name">Carnalea</div><div class="stn-card-meta">Belfast–Bangor line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=bangor-west" style="border-left-color:#f1c40f"><div class="stn-card-body"><div class="stn-card-name">Bangor West</div><div class="stn-card-meta">Belfast–Bangor line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=bangor" style="border-left-color:#f1c40f"><div class="stn-card-body"><div class="stn-card-name">Bangor</div><div class="stn-card-meta">Belfast–Bangor line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span><span class="stn-badge stn-badge-terminus">Terminus</span></div></div><span class="stn-card-arrow">→</span></a>
+        </div>
+      </div>
+
+      <!-- Belfast–Larne -->
+      <div class="stn-section" data-section="current">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#e74c3c"></div>
+          <span class="stn-section-name">Belfast–Larne Line</span>
+          <span class="stn-section-badge">13 stations</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card" href="station.html?id=whiteabbey" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Whiteabbey</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=jordanstown" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Jordanstown</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=greenisland" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Greenisland</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=trooperslane" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Troopers Lane</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=clipperstown" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Clipperstown</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=carrickfergus" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Carrickfergus</div><div class="stn-card-meta">Belfast–Larne line · Est. 1848</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=downshire" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Downshire</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=whitehead" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Whitehead</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=ballycarry" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Ballycarry</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=magheramorne" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Magheramorne</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=glynn" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Glynn</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=larne-town" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Larne Town</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=larne-harbour" style="border-left-color:#e74c3c"><div class="stn-card-body"><div class="stn-card-name">Larne Harbour</div><div class="stn-card-meta">Belfast–Larne line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span><span class="stn-badge stn-badge-terminus">Terminus</span></div></div><span class="stn-card-arrow">→</span></a>
+        </div>
+      </div>
+
+      <!-- Belfast–L/Derry -->
+      <div class="stn-section" data-section="current">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#2980b9"></div>
+          <span class="stn-section-name">Belfast–L/Derry Line</span>
+          <span class="stn-section-badge">9 stations</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card" href="station.html?id=mossley-west" style="border-left-color:#2980b9"><div class="stn-card-body"><div class="stn-card-name">Mossley West</div><div class="stn-card-meta">Belfast–L/Derry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=antrim" style="border-left-color:#2980b9"><div class="stn-card-body"><div class="stn-card-name">Antrim</div><div class="stn-card-meta">Belfast–L/Derry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=ballymena" style="border-left-color:#2980b9"><div class="stn-card-body"><div class="stn-card-name">Ballymena</div><div class="stn-card-meta">Belfast–L/Derry line · Est. 1848</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=cullybackey" style="border-left-color:#2980b9"><div class="stn-card-body"><div class="stn-card-name">Cullybackey</div><div class="stn-card-meta">Belfast–L/Derry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=ballymoney" style="border-left-color:#2980b9"><div class="stn-card-body"><div class="stn-card-name">Ballymoney</div><div class="stn-card-meta">Belfast–L/Derry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=coleraine" style="border-left-color:#2980b9"><div class="stn-card-body"><div class="stn-card-name">Coleraine</div><div class="stn-card-meta">L/Derry & Portrush lines</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=castlerock" style="border-left-color:#2980b9"><div class="stn-card-body"><div class="stn-card-name">Castlerock</div><div class="stn-card-meta">Belfast–L/Derry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=bellarena" style="border-left-color:#2980b9"><div class="stn-card-body"><div class="stn-card-name">Bellarena</div><div class="stn-card-meta">Belfast–L/Derry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=derry-londonderry" style="border-left-color:#2980b9"><div class="stn-card-body"><div class="stn-card-name">Derry~Londonderry</div><div class="stn-card-meta">Belfast–L/Derry line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span><span class="stn-badge stn-badge-terminus">Terminus</span></div></div><span class="stn-card-arrow">→</span></a>
+        </div>
+      </div>
+
+      <!-- Coleraine–Portrush -->
+      <div class="stn-section" data-section="current">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#2c3e88"></div>
+          <span class="stn-section-name">Coleraine–Portrush Line</span>
+          <span class="stn-section-badge">3 stations</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card" href="station.html?id=university" style="border-left-color:#2c3e88"><div class="stn-card-body"><div class="stn-card-name">University</div><div class="stn-card-meta">Coleraine–Portrush line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=duvarren" style="border-left-color:#2c3e88"><div class="stn-card-body"><div class="stn-card-name">Dhu Varren</div><div class="stn-card-meta">Coleraine–Portrush line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card" href="station.html?id=portrush" style="border-left-color:#2c3e88"><div class="stn-card-body"><div class="stn-card-name">Portrush</div><div class="stn-card-meta">Coleraine–Portrush line</div><div class="stn-card-badges"><span class="stn-badge stn-badge-open">Open</span><span class="stn-badge stn-badge-terminus">Terminus</span></div></div><span class="stn-card-arrow">→</span></a>
+        </div>
+      </div>
+
+    </div><!-- /panel-current -->
+
+    <!-- HISTORICAL PANEL -->
+    <div class="stations-panel" id="panel-historical">
+
+      <!-- Ballycastle Railway -->
+      <div class="stn-section" data-section="historical">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#d35400"></div>
+          <span class="stn-section-name">Ballycastle Railway</span>
+          <span class="stn-section-closed-tag">Closed 1950</span>
+          <span class="stn-section-badge">6 stations</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card closed-stn" href="station.html?id=dervock" style="border-left-color:#d35400"><div class="stn-card-body"><div class="stn-card-name">Dervock</div><div class="stn-card-meta">Ballycastle Railway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1950</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card closed-stn" href="station.html?id=stranocum" style="border-left-color:#d35400"><div class="stn-card-body"><div class="stn-card-name">Stranocum</div><div class="stn-card-meta">Ballycastle Railway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1950</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card closed-stn" href="station.html?id=gracehill" style="border-left-color:#d35400"><div class="stn-card-body"><div class="stn-card-name">Gracehill</div><div class="stn-card-meta">Ballycastle Railway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1950</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card closed-stn" href="station.html?id=armoy" style="border-left-color:#d35400"><div class="stn-card-body"><div class="stn-card-name">Armoy</div><div class="stn-card-meta">Ballycastle Railway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1950</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card closed-stn" href="station.html?id=capecastle" style="border-left-color:#d35400"><div class="stn-card-body"><div class="stn-card-name">Capecastle</div><div class="stn-card-meta">Ballycastle Railway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1950</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card closed-stn" href="station.html?id=ballycastle" style="border-left-color:#d35400"><div class="stn-card-body"><div class="stn-card-name">Ballycastle</div><div class="stn-card-meta">Ballycastle Railway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1950</span><span class="stn-badge stn-badge-terminus">Terminus</span></div></div><span class="stn-card-arrow">→</span></a>
+        </div>
+      </div>
+
+      <!-- Giant's Causeway Tramway -->
+      <div class="stn-section" data-section="historical">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#f39c12"></div>
+          <span class="stn-section-name">Giant's Causeway Tramway</span>
+          <span class="stn-section-closed-tag">Closed 1949</span>
+          <span class="stn-section-badge">3 stations</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card closed-stn" href="station.html?id=portrush-tramway-terminus" style="border-left-color:#f39c12"><div class="stn-card-body"><div class="stn-card-name">Portrush Tramway Terminus</div><div class="stn-card-meta">Giant's Causeway Tramway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1949</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card closed-stn" href="station.html?id=bushmills" style="border-left-color:#f39c12"><div class="stn-card-body"><div class="stn-card-name">Bushmills</div><div class="stn-card-meta">Giant's Causeway Tramway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1949</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card closed-stn" href="station.html?id=giants-causeway" style="border-left-color:#f39c12"><div class="stn-card-body"><div class="stn-card-name">Giant's Causeway</div><div class="stn-card-meta">Giant's Causeway Tramway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1949</span><span class="stn-badge stn-badge-terminus">Terminus</span></div></div><span class="stn-card-arrow">→</span></a>
+        </div>
+      </div>
+
+      <!-- Portstewart Tramway -->
+      <div class="stn-section" data-section="historical">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#795548"></div>
+          <span class="stn-section-name">Portstewart Tramway</span>
+          <span class="stn-section-closed-tag">Closed 1926</span>
+          <span class="stn-section-badge">2 stations</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card closed-stn" href="station.html?id=portstewart" style="border-left-color:#795548"><div class="stn-card-body"><div class="stn-card-name">Portstewart</div><div class="stn-card-meta">NCC / Tramway junction</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed</span></div></div><span class="stn-card-arrow">→</span></a>
+          <a class="stn-card closed-stn" href="station.html?id=portstewart-tramway-terminus" style="border-left-color:#795548"><div class="stn-card-body"><div class="stn-card-name">Portstewart Town Terminus</div><div class="stn-card-meta">Portstewart Tramway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1926</span><span class="stn-badge stn-badge-terminus">Terminus</span></div></div><span class="stn-card-arrow">→</span></a>
+        </div>
+      </div>
+
+      <!-- Ballymena & Larne Railway -->
+      <div class="stn-section" data-section="historical">
+        <div class="stn-section-head">
+          <div class="stn-section-line" style="background:#16a085"></div>
+          <span class="stn-section-name">Ballymena &amp; Larne Railway</span>
+          <span class="stn-section-closed-tag">Closed 1940</span>
+          <span class="stn-section-badge">1 station</span>
+        </div>
+        <div class="stn-grid">
+          <a class="stn-card closed-stn" href="station.html?id=killwaughter" style="border-left-color:#16a085"><div class="stn-card-body"><div class="stn-card-name">Killwaughter Halt</div><div class="stn-card-meta">Ballymena &amp; Larne Railway</div><div class="stn-card-badges"><span class="stn-badge stn-badge-closed">Closed 1940</span></div></div><span class="stn-card-arrow">→</span></a>
+        </div>
+      </div>
+
+    </div><!-- /panel-historical -->
+
+    <div class="stn-no-results" id="no-results">No stations match your search.</div>
+
+  </div><!-- /stations-body -->
+
+  <footer style="text-align:center;padding:16px;font-size:12px;color:#999;background:#f0f2f6;border-top:1px solid #e0e4eb;">
+    © Christopher Sanderson — Preview Only
+  </footer>
+
+  <script>
+    // Track which tab was active before a search started
+    var activeTabPanel = 'current';
+
+    function switchTab(btn) {
+      // Only works when not searching
+      if (document.getElementById('stn-search').value.trim()) return;
+      document.querySelectorAll('.stations-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      activeTabPanel = btn.dataset.panel;
+      document.querySelectorAll('.stations-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('panel-' + activeTabPanel).classList.add('active');
+    }
+
+    function filterStations(query) {
+      query = query.toLowerCase().trim();
+      const tabs     = document.querySelector('.stations-tabs');
+      const allCards = document.querySelectorAll('.stn-card');
+      const allSecs  = document.querySelectorAll('.stn-section');
+      const noRes    = document.getElementById('no-results');
+      const countEl  = document.getElementById('filter-count');
+
+      if (query) {
+        // ── SEARCHING: show both panels, dim tabs ──────────
+        tabs.classList.add('searching');
+        document.querySelectorAll('.stations-panel').forEach(p => p.classList.add('active'));
+
+        let visible = 0;
+        allCards.forEach(function(card) {
+          const name = card.querySelector('.stn-card-name').textContent.toLowerCase();
+          const show = name.includes(query);
+          card.style.display = show ? '' : 'none';
+          if (show) visible++;
+        });
+
+        // Hide sections where all cards are hidden
+        allSecs.forEach(function(sec) {
+          const vis = sec.querySelectorAll('.stn-card:not([style*="display: none"])');
+          sec.style.display = vis.length > 0 ? '' : 'none';
+        });
+
+        countEl.textContent = visible + ' station' + (visible !== 1 ? 's' : '') + ' match "' + query + '"';
+        noRes.style.display = visible === 0 ? 'block' : 'none';
+
+      } else {
+        // ── CLEARED: restore tab view ──────────────────────
+        tabs.classList.remove('searching');
+        document.querySelectorAll('.stations-panel').forEach(p => p.classList.remove('active'));
+        document.getElementById('panel-' + activeTabPanel).classList.add('active');
+
+        // Show all cards and sections
+        allCards.forEach(c => c.style.display = '');
+        allSecs.forEach(s => s.style.display = '');
+        noRes.style.display = 'none';
+        countEl.textContent = 'Showing all stations';
+      }
+    }
+
+    document.getElementById('stn-search').addEventListener('input', function() {
+      filterStations(this.value);
+    });
+  </script>
+
+</body>
+</html>

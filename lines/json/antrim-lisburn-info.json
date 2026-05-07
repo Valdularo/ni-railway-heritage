@@ -1,0 +1,91 @@
+{
+  "id": "antrim-lisburn",
+  "name": "Antrim–Lisburn Line",
+  "subtitle": "Translink NI Railways",
+  "company_id": "translink",
+  "status": "closed",
+  "opened": 1871,
+  "closed": 2003,
+  "length_miles": 18,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Antrim–Lisburn line was an 18-mile cross-country branch connecting Knockmore Junction, near Lisburn on the Belfast–Dublin main line, with Antrim on the Belfast–Londonderry main line. Running through the quiet countryside of County Antrim via Glenavy and Crumlin, the line provided a valuable link between Northern Ireland's two principal railway arteries for over 130 years.",
+  "history": "The line was opened in 1871 by the Belfast & Northern Counties Railway (B&NCR) as part of an effort to create better cross-country connectivity between the growing network of lines serving Belfast's hinterland. The route branched from Knockmore Junction — where it met the Great Northern Railway's Belfast to Dublin line — and curved north-west through the gently rolling Antrim countryside, passing through the villages of Glenavy and Crumlin before reaching Antrim, where it connected with the B&NCR's own main line to Londonderry. The line passed through the control of the Midland Railway (Northern Counties Committee) in 1903, then to the LMS (NCC) in 1923. After partition it became part of the Ulster Transport Authority in 1948 and later Northern Ireland Railways in 1967, eventually passing to Translink. For much of its life the line saw regular passenger services, and it was also used as a diversionary route when engineering works or incidents affected either of the main lines it connected.",
+  "closure": "Passenger services on the Antrim–Lisburn line were withdrawn in 2003 as part of service rationalisation. The line's low passenger numbers and the availability of alternative routes via Belfast made it difficult to justify ongoing operation. Although the track was not immediately lifted and the infrastructure remained largely intact, no regular services have operated since closure. There have been occasional proposals to reinstate the line to provide a cross-country rail link, particularly as a way of serving Belfast International Airport at Aldergrove, which sits close to the route.",
+  "stations": [
+    {
+      "name": "Antrim",
+      "status": "open",
+      "notes": "Northern terminus of the branch. Connects with the Belfast–Londonderry main line; still served by NI Railways."
+    },
+    {
+      "name": "Aldergrove",
+      "status": "closed",
+      "notes": "Halt near the Aldergrove area, close to what later became Belfast International Airport. Closed 2003."
+    },
+    {
+      "name": "Crumlin",
+      "status": "closed",
+      "notes": "Principal intermediate station serving the village of Crumlin. Closed 2003."
+    },
+    {
+      "name": "Glenavy",
+      "status": "closed",
+      "notes": "Station serving the village of Glenavy on the west Antrim plain. Closed 2003."
+    },
+    {
+      "name": "Legatiriff Halt",
+      "status": "closed",
+      "notes": "Small rural halt between Glenavy and Ballinderry. Closed 2003."
+    },
+    {
+      "name": "Ballinderry",
+      "status": "closed",
+      "notes": "Station serving the Ballinderry area near Lough Neagh. Closed 2003."
+    },
+    {
+      "name": "Brookhill",
+      "status": "closed",
+      "notes": "Halt on the southern section approaching Lisburn. Closed 2003."
+    },
+    {
+      "name": "Brookmount",
+      "status": "closed",
+      "notes": "Halt close to Knockmore Junction on the outskirts of Lisburn. Closed 2003."
+    },
+    {
+      "name": "Knockmore",
+      "status": "closed",
+      "notes": "Junction with the Belfast–Dublin main line where the branch diverged. Closed 2003."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1871,
+      "event": "Line opened by the Belfast & Northern Counties Railway"
+    },
+    {
+      "year": 1903,
+      "event": "B&NCR absorbed by the Midland Railway (Northern Counties Committee)"
+    },
+    {
+      "year": 1923,
+      "event": "Passes to LMS (Northern Counties Committee) under grouping"
+    },
+    {
+      "year": 1948,
+      "event": "Transferred to the Ulster Transport Authority"
+    },
+    {
+      "year": 1967,
+      "event": "Becomes part of Northern Ireland Railways"
+    },
+    {
+      "year": 1995,
+      "event": "NIR rebranded under Translink umbrella"
+    },
+    {
+      "year": 2003,
+      "event": "Regular passenger services withdrawn; line closed"
+    }
+  ]
+}

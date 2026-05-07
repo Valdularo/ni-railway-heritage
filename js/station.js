@@ -60,6 +60,8 @@ if (!stationId) {
       initGallery();
       // Inject a back button into the hero
       initBackButton();
+      // Wire up "All Stations" line tab switcher (multi-line stations)
+      initOtlTabs();
     })
     .catch(err => {
       document.getElementById('station-content').innerHTML =
@@ -366,59 +368,42 @@ function buildPage(d) {
   }
 
   // ── "On this line" route diagram card ─────────────────
-  // Renders a vertical list of all stations on the first line
-  // that has a stations array, highlighting the current station.
-  // Each other station links to its own station page.
+  // Collects all lines serving this station that have a stations
+  // array. If only one line, renders a plain list. If multiple,
+  // renders a tab switcher — one tab per line, panels toggled by JS.
   let onThisLineCardHtml = '';
   (function() {
-    for (let i = 0; i < d.lines.length; i++) {
-      const lineName  = d.lines[i];
-      let stations    = lineNameToStations[lineName];
-      let colour      = lineNameToColour[lineName];
-      let lineId      = lineNameToId[lineName];
-      let displayName = lineName;
 
-      // Resolve via fuzzy match if exact lookup failed
-      if (!stations && typeof LINES_CONFIG !== 'undefined') {
-        const allLines = [...LINES_CONFIG.current, ...LINES_CONFIG.historical, ...LINES_CONFIG.tramway];
-        const match = allLines.find(function(l) {
-          return (l.name    && (lineName.startsWith(l.name)    || l.name.startsWith(lineName)))    ||
-                 (l.mapName && (lineName.startsWith(l.mapName) || l.mapName.startsWith(lineName)));
-        });
-        if (match) {
-          stations    = match.stations;
-          colour      = match.colour;
-          lineId      = match.id;
-          displayName = match.mapName || match.name;
-        }
-      }
+    // Short label for tab buttons: strip "Belfast–" prefix etc.
+    function shortOtlName(name) {
+      var s = name
+        .replace(/^Belfast[–\-]\s*/i, '')
+        .replace(/^[^–—]+[–—]\s*/, '')
+        .replace(/\s*[—–].*$/, '')
+        .trim();
+      if (!s || s.length < 2) s = name.split(/[\s–—\-]/)[0];
+      return s.length > 13 ? s.substring(0, 12) + '…' : s;
+    }
 
-      if (!stations || stations.length === 0) continue; // no station list — try next line
-
+    // Build the station list HTML for one resolved line entry
+    function buildList(stations, colour) {
       const trackStyle = colour ? ';background:' + colour : '';
-
-      // Build one row per station in the ordered list
-      const itemsHtml = stations.map(function(stnId, idx) {
-        const isCurrent = stnId === d.id;  // highlight this station
-        const isFirst   = idx === 0;
-        const isLast    = idx === stations.length - 1;
-        const label     = idToLabel(stnId);
-
-        // Top/bottom track segments — terminals have a spacer instead
-        const trackTop = !isFirst
+      return stations.map(function(stnId, idx) {
+        const isCurrent   = stnId === d.id;
+        const isFirst     = idx === 0;
+        const isLast      = idx === stations.length - 1;
+        const label       = idToLabel(stnId);
+        const trackTop    = !isFirst
           ? '<div class="stn-route-track" style="height:6px' + trackStyle + '"></div>'
           : '<div style="height:6px"></div>';
         const trackBottom = !isLast
           ? '<div class="stn-route-track" style="height:6px' + trackStyle + '"></div>'
           : '<div style="height:6px"></div>';
-
-        // Dot styling: filled for current station, outlined for others
         const dotStyle = colour
           ? ' style="' + (isCurrent
               ? 'border-color:' + colour + ';background:' + colour
               : 'border-color:' + colour) + '"'
           : '';
-
         const inner =
           '<div class="stn-route-line-wrap">' +
             trackTop +
@@ -426,20 +411,69 @@ function buildPage(d) {
             trackBottom +
           '</div>' +
           '<span>' + label + '</span>';
-
-        // Current station is a non-linked div; others are anchor links
         return isCurrent
           ? '<div class="stn-route-item current">' + inner + '</div>'
           : '<a class="stn-route-item" href="station.html?id=' + stnId + '">' + inner + '</a>';
       }).join('');
-
-      onThisLineCardHtml =
-        '<div class="stn-card stn-card-online"><h2>All Stations — ' + displayName + '</h2>' +
-          '<div class="stn-route-list">' + itemsHtml + '</div>' +
-        '</div>';
-
-      break; // only build the card for the first line with station data
     }
+
+    // Collect every line that has a usable stations array for this station
+    const resolved = [];
+    for (let i = 0; i < d.lines.length; i++) {
+      const lineName = d.lines[i];
+      let stations   = lineNameToStations[lineName];
+      let colour     = lineNameToColour[lineName];
+      let lineId     = lineNameToId[lineName];
+      let displayName = lineName;
+
+      if (!stations && typeof LINES_CONFIG !== 'undefined') {
+        const allLines = [...LINES_CONFIG.current, ...LINES_CONFIG.historical, ...LINES_CONFIG.tramway];
+        const match = allLines.find(function(l) {
+          return (l.name    && (lineName.startsWith(l.name)    || l.name.startsWith(lineName)))    ||
+                 (l.mapName && (lineName.startsWith(l.mapName) || l.mapName.startsWith(lineName)));
+        });
+        if (match) { stations = match.stations; colour = match.colour; lineId = match.id; displayName = match.name; }
+      }
+
+      if (!stations || stations.length === 0) continue;
+      if (stations.indexOf(d.id) === -1) continue; // station not in this list
+
+      resolved.push({ displayName, stations, colour, lineId });
+    }
+
+    if (resolved.length === 0) return;
+
+    // Single line — plain card, no tabs
+    if (resolved.length === 1) {
+      const r = resolved[0];
+      onThisLineCardHtml =
+        '<div class="stn-card stn-card-online"><h2>All Stations — ' + r.displayName + '</h2>' +
+          '<div class="stn-route-list">' + buildList(r.stations, r.colour) + '</div>' +
+        '</div>';
+      return;
+    }
+
+    // Multiple lines — tab switcher
+    const tabsHtml = resolved.map(function(r, i) {
+      return '<button class="stn-otl-tab' + (i === 0 ? ' active' : '') + '"' +
+        ' style="--otl-c:' + (r.colour || '#444') + '"' +
+        ' data-panel="otl-panel-' + i + '">' +
+        shortOtlName(r.displayName) + '</button>';
+    }).join('');
+
+    const panelsHtml = resolved.map(function(r, i) {
+      return '<div class="stn-route-list" id="otl-panel-' + i + '"' +
+        (i > 0 ? ' style="display:none"' : '') + '>' +
+        buildList(r.stations, r.colour) +
+        '</div>';
+    }).join('');
+
+    onThisLineCardHtml =
+      '<div class="stn-card stn-card-online">' +
+        '<h2>All Stations</h2>' +
+        '<div class="stn-otl-tabs" id="stn-otl-tabs">' + tabsHtml + '</div>' +
+        panelsHtml +
+      '</div>';
   })();
 
   // ── Formerly card ──────────────────────────────────────
@@ -633,4 +667,33 @@ function initBackButton() {
     const heroBottom = document.querySelector('.stn-hero-bottom');
     if (heroBottom) heroBottom.prepend(backBtn);
   }
+}
+
+// -------------------------------------------------------
+// initOtlTabs()
+// -------------------------------------------------------
+// Wires up click behaviour for the "All Stations" tab
+// switcher rendered when a station serves multiple lines.
+// Tabs toggle the visibility of per-line station panels.
+// -------------------------------------------------------
+function initOtlTabs() {
+  const tabsContainer = document.getElementById('stn-otl-tabs');
+  if (!tabsContainer) return; // single-line station — nothing to do
+
+  tabsContainer.addEventListener('click', function(e) {
+    const tab = e.target.closest('.stn-otl-tab');
+    if (!tab) return;
+
+    // Deactivate all tabs
+    tabsContainer.querySelectorAll('.stn-otl-tab').forEach(function(t) {
+      t.classList.remove('active');
+    });
+    tab.classList.add('active');
+
+    // Hide all panels, show the target one
+    const panelId = tab.dataset.panel;
+    document.querySelectorAll('.stn-card-online .stn-route-list').forEach(function(panel) {
+      panel.style.display = panel.id === panelId ? '' : 'none';
+    });
+  });
 }

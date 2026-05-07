@@ -1,0 +1,158 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Antrim",
+        "status": "open",
+        "type": "station",
+        "line": "antrim-lisburn",
+        "notes": "Northern terminus of the line; connects with the Belfast\u2013Londonderry main line. Still served by Translink NI Railways."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2112,
+          54.7176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aldergrove",
+        "status": "closed",
+        "type": "halt",
+        "line": "antrim-lisburn",
+        "notes": "Halt near the Aldergrove area, close to Belfast International Airport. Closed 2003."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2413,
+          54.6452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Crumlin",
+        "status": "closed",
+        "type": "station",
+        "line": "antrim-lisburn",
+        "notes": "Principal intermediate station serving the village of Crumlin. Closed 2003."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2117,
+          54.6208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Glenavy",
+        "status": "closed",
+        "type": "station",
+        "line": "antrim-lisburn",
+        "notes": "Station serving the village of Glenavy on the west Antrim plain. Closed 2003."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.214,
+          54.5876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Legatiriff Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "antrim-lisburn",
+        "notes": "Small rural halt between Glenavy and Ballinderry. Closed 2003."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.216,
+          54.565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballinderry",
+        "status": "closed",
+        "type": "station",
+        "line": "antrim-lisburn",
+        "notes": "Station serving the Ballinderry area near Lough Neagh. Closed 2003."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2035,
+          54.5442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brookhill",
+        "status": "closed",
+        "type": "halt",
+        "line": "antrim-lisburn",
+        "notes": "Halt on the southern section of the line approaching Lisburn. Closed 2003."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.1256,
+          54.5201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brookmount",
+        "status": "closed",
+        "type": "halt",
+        "line": "antrim-lisburn",
+        "notes": "Halt close to Knockmore on the outskirts of Lisburn. Closed 2003."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0704,
+          54.511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Knockmore",
+        "status": "closed",
+        "type": "junction",
+        "line": "antrim-lisburn",
+        "notes": "Junction with the Belfast\u2013Dublin main line where the Antrim\u2013Lisburn branch diverged. Closed 2003."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.064,
+          54.5119
+        ]
+      }
+    }
+  ]
+}

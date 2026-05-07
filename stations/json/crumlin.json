@@ -1,0 +1,13 @@
+{
+  "id": "crumlin",
+  "name": "Crumlin",
+  "opened": 1871,
+  "closed": 2003,
+  "status": "closed",
+  "operator": "Translink NI Railways",
+  "lines": ["Antrim–Lisburn Line"],
+  "overview": "Crumlin was the principal intermediate station on the Antrim–Lisburn line, serving the village of Crumlin in County Antrim. It was the largest intermediate stop on the branch and provided the main rail connection for the village and surrounding townlands throughout the line's 132-year history.",
+  "history": "Crumlin station opened with the line in 1871 under the Belfast & Northern Counties Railway. The village of Crumlin, situated on the edge of the Antrim plateau above the Sixmilewater valley, developed as a linen manufacturing and agricultural centre in the nineteenth century, and the railway provided an important link to both Belfast and the county town of Antrim. The station passed through the successive operators of the line — the Midland Railway (NCC), LMS (NCC), the Ulster Transport Authority, and finally Northern Ireland Railways under the Translink brand — before closing in 2003 with the withdrawal of the last passenger services on the branch.",
+  "lat": 54.6208,
+  "lng": -6.2117
+}

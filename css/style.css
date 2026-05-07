@@ -838,6 +838,14 @@ body.info-page {
   margin-bottom: 16px;
 }
 
+.lines-section-closed {
+  font-size: 11px;
+  font-weight: 500;
+  color: #bbb;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
 .lines-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -2161,6 +2169,8 @@ body.station-page {
   text-decoration: none;
   white-space: nowrap;
   display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
   transition: color 0.12s;
 }
 
@@ -2700,4 +2710,374 @@ body.station-page {
   .contrib-type-selector { grid-template-columns: 1fr; }
   .contrib-form-row { grid-template-columns: 1fr; }
   .contribute-sidebar { display: none; }
+}
+
+/* -------------------------------------------------------
+   STATIONS LIST — MULTI-LINE CARD TABS
+------------------------------------------------------- */
+
+.line-card-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.line-card-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px 3px 7px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--tab-colour, #444);
+  background: transparent;
+  border: 1.5px solid var(--tab-colour, #ccc);
+  cursor: pointer;
+  transition: background 0.13s, color 0.13s;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.line-card-tab::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--tab-colour, #ccc);
+  flex-shrink: 0;
+}
+
+.line-card-tab.active {
+  background: var(--tab-colour, #444);
+  color: #fff;
+}
+
+.line-card-tab.active::before {
+  background: rgba(255,255,255,0.7);
+}
+
+/* When a card has tabs, the left dot is driven by JS — hide the static one */
+.line-card.has-tabs > .line-card-dot {
+  transition: background 0.2s;
+}
+
+/* -------------------------------------------------------
+   STATION PAGE — ALL STATIONS LINE TAB SWITCHER
+------------------------------------------------------- */
+
+.stn-otl-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.stn-otl-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--otl-c, #444);
+  background: transparent;
+  border: 1.5px solid var(--otl-c, #ccc);
+  cursor: pointer;
+  transition: background 0.13s, color 0.13s;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.stn-otl-tab::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--otl-c, #ccc);
+  flex-shrink: 0;
+}
+
+.stn-otl-tab.active {
+  background: var(--otl-c, #444);
+  color: #fff;
+}
+
+.stn-otl-tab.active::before {
+  background: rgba(255,255,255,0.7);
+}
+
+.stn-otl-tab:hover:not(.active) {
+  background: rgba(0,0,0,0.05);
+}
+
+/* -------------------------------------------------------
+   STATIONS LIST PAGE — REDESIGN
+------------------------------------------------------- */
+
+/* Filter bar */
+.stations-filter-bar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid #dde3ec;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 11px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.stations-search {
+  flex: 1;
+  min-width: 180px;
+  max-width: 320px;
+  position: relative;
+}
+
+.stations-search input {
+  width: 100%;
+  padding: 8px 12px 8px 32px;
+  border: 1px solid #d0d7e2;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #2c3e50;
+  background: #f8f9fb;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.stations-search input:focus {
+  outline: none;
+  border-color: #1D9E75;
+  box-shadow: 0 0 0 3px rgba(29,158,117,0.1);
+  background: #fff;
+}
+
+.stations-search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9aa5b4;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+/* Tab switcher */
+.stations-tabs {
+  display: flex;
+  background: #f0f2f6;
+  border-radius: 7px;
+  padding: 3px;
+  gap: 2px;
+  transition: opacity 0.2s;
+}
+
+.stations-tabs.searching {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.stations-tab {
+  padding: 6px 16px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: #6b7a8d;
+  font-family: inherit;
+  transition: background 0.15s, color 0.15s;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stations-tab .tab-count {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.08);
+  color: inherit;
+}
+
+.stations-tab.active {
+  background: #fff;
+  color: #16213e;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.stations-tab.active .tab-count {
+  background: #1D9E75;
+  color: #fff;
+}
+
+.stations-filter-count {
+  font-size: 12px;
+  color: #9aa5b4;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+/* Panel */
+.stations-panel { display: none; }
+.stations-panel.active { display: block; }
+
+/* Body wrapper */
+.stns-body {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 24px 48px;
+  width: 100%;
+}
+
+/* Section dividers */
+.stns-section { margin-bottom: 32px; }
+
+.stns-section-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.stns-section-line {
+  width: 4px;
+  height: 16px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.stns-section-name {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #6b7a8d;
+}
+
+.stns-section-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #9aa5b4;
+  background: #edf0f4;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.stns-section-closed-tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: #c0540a;
+  background: #fef3ec;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+/* Grid */
+.stns-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+}
+
+/* Cards */
+.stns-card {
+  background: #fff;
+  border: 1px solid #e4e9f0;
+  border-left: 4px solid #ccc;
+  border-radius: 7px;
+  padding: 13px 13px 13px 15px;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: box-shadow 0.15s, transform 0.12s;
+  min-width: 0;
+}
+
+.stns-card:hover {
+  box-shadow: 0 3px 12px rgba(0,0,0,0.09);
+  transform: translateY(-1px);
+}
+
+.stns-card.closed-stn { background: #fafbfc; }
+
+.stns-card-body { flex: 1; min-width: 0; }
+
+.stns-card-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #16213e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 3px;
+}
+
+.stns-card.closed-stn .stns-card-name { color: #4a5568; }
+
+.stns-card-meta {
+  font-size: 11.5px;
+  color: #9aa5b4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 5px;
+}
+
+.stns-card-badges { display: flex; gap: 5px; flex-wrap: wrap; }
+
+.stns-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  padding: 2px 7px;
+  border-radius: 10px;
+}
+
+.stns-badge-open  { background: #e6f6f1; color: #178c65; }
+.stns-badge-closed { background: #fef3ec; color: #c0540a; }
+.stns-badge-terminus { background: #edf0f4; color: #6b7a8d; }
+
+.stns-card-arrow {
+  color: #c8d0db;
+  font-size: 15px;
+  flex-shrink: 0;
+  transition: color 0.15s, transform 0.15s;
+}
+
+.stns-card:hover .stns-card-arrow {
+  color: #1D9E75;
+  transform: translateX(2px);
+}
+
+.stns-no-results {
+  text-align: center;
+  padding: 48px 24px;
+  color: #9aa5b4;
+  font-size: 14px;
+  display: none;
+}
+
+@media (max-width: 900px) { .stns-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) {
+  .stns-grid { grid-template-columns: 1fr; }
+  .stations-filter-bar { gap: 10px; }
+  .stations-search { max-width: 100%; min-width: 0; flex: 1; }
+  .stations-filter-count { display: none; }
 }
