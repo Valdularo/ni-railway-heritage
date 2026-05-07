@@ -1,0 +1,13 @@
+{
+  "id": "legatiriff-halt",
+  "name": "Legatiriff Halt",
+  "opened": 1871,
+  "closed": 2003,
+  "status": "closed",
+  "operator": "Translink NI Railways",
+  "lines": ["Antrim–Lisburn Line"],
+  "overview": "Legatiriff Halt was a small rural stopping point on the Antrim–Lisburn line, situated between Glenavy and Ballinderry in the west Antrim countryside. As a halt rather than a full station, it had minimal infrastructure and served the scattered rural population of the surrounding townlands.",
+  "history": "Legatiriff Halt provided a basic stopping point for passengers in the sparsely populated countryside between Glenavy and Ballinderry. Rural halts of this type were common on cross-country branches in Ireland, where the dispersed nature of rural settlement made it impractical to build full stations at every community. The halt closed in 2003 alongside all other stations on the Antrim–Lisburn branch when Translink withdrew passenger services.",
+  "lat": 54.55969,
+  "lng": -6.21604
+}

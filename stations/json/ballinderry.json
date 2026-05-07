@@ -1,0 +1,13 @@
+{
+  "id": "ballinderry",
+  "name": "Ballinderry",
+  "opened": 1871,
+  "closed": 2003,
+  "status": "closed",
+  "operator": "Translink NI Railways",
+  "lines": ["Antrim–Lisburn Line"],
+  "overview": "Ballinderry was a station on the Antrim–Lisburn line, serving the Ballinderry area near the western shore of Lough Neagh. It was one of the more substantial intermediate stops on the southern half of the branch, providing a rail connection to the village and the broader loughside community.",
+  "history": "Ballinderry station opened with the branch in 1871, positioned to serve the community around the Ballinderry River where it flows into Lough Neagh. The surrounding area is one of the oldest settled parts of County Antrim, with a history of linen weaving and agriculture. The railway gave local residents access to the commercial centres of Lisburn and Antrim for the first time without a long road journey. The station closed in 2003 as part of the withdrawal of all passenger services on the Antrim–Lisburn branch.",
+  "lat": 54.544153,
+  "lng": -6.20344
+}

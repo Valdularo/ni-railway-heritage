@@ -1,0 +1,13 @@
+{
+  "id": "brookmount",
+  "name": "Brookmount",
+  "opened": 1871,
+  "closed": 2003,
+  "status": "closed",
+  "operator": "Translink NI Railways",
+  "lines": ["Antrim–Lisburn Line"],
+  "overview": "Brookmount was a halt close to Knockmore Junction on the outskirts of Lisburn, forming one of the final stops on the Antrim–Lisburn branch before it met the Belfast–Dublin main line. It served the western edge of Lisburn and the surrounding rural area throughout the branch's history.",
+  "history": "Brookmount Halt sat near the end of the Antrim–Lisburn branch, close to where the line curved in to join the Great Northern Railway's Belfast to Dublin main line at Knockmore Junction. As Lisburn grew during the twentieth century, the area around Brookmount gradually became more suburban, though the halt itself remained a modest stopping point with basic facilities. The halt closed in 2003 with the rest of the Antrim–Lisburn branch when Translink withdrew all passenger services.",
+  "lat": 54.5201,
+  "lng": -6.1256
+}

@@ -1,0 +1,13 @@
+{
+  "id": "knockmore",
+  "name": "Knockmore",
+  "opened": 1871,
+  "closed": 2003,
+  "status": "closed",
+  "operator": "Translink NI Railways",
+  "lines": ["Antrim–Lisburn Line"],
+  "overview": "Knockmore was the southern terminus of the Antrim–Lisburn branch, situated at the junction with the Belfast–Dublin main line on the western outskirts of Lisburn. It was the point at which the cross-country branch diverged from the Great Northern Railway's main line, giving the Antrim–Lisburn route its connection to the wider Northern Ireland network.",
+  "history": "Knockmore Junction was where the Antrim–Lisburn branch met the Great Northern Railway's Belfast to Dublin main line, and the station here served passengers transferring between the two routes. The junction gave the branch its strategic value as a cross-country link — a train could travel from Antrim to Lisburn without passing through Belfast, and the branch also served as a useful diversionary route when engineering works or incidents affected either main line. The station and the branch closed in 2003 when Translink withdrew all passenger services. The infrastructure has largely remained in place since closure, and the site has periodically featured in proposals to reopen the branch as an airport rail link serving Belfast International Airport.",
+  "lat": 54.51139,
+  "lng": -6.06806
+}

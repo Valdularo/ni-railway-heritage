@@ -97,7 +97,8 @@ const LINES_CONFIG = {
       file: 'lines/geo-json/antrim-lisburn.geojson',
       stationFile: 'data/antrim-lisburn-stations.geojson',
       sub: 'Translink NI Railways · Closed 2003',
-      desc: 'A cross-country branch connecting the Belfast–Dublin and Belfast–Londonderry main lines, threading through the Antrim countryside via Crumlin. Used as a passenger and diversionary route for over 130 years before closure in 2003.'
+      desc: 'A cross-country branch connecting the Belfast–Dublin and Belfast–Londonderry main lines, threading through the Antrim countryside via Crumlin. Used as a passenger and diversionary route for over 130 years before closure in 2003.',
+      stations: ['antrim', 'aldergrove', 'crumlin', 'glenavy', 'legatiriff-halt', 'ballinderry', 'brookhill', 'brookmount', 'knockmore', 'lisburn']
     },
     {
       id: 'gnri-portadown-derry',

@@ -1,0 +1,13 @@
+{
+  "id": "brookhill",
+  "name": "Brookhill",
+  "opened": 1871,
+  "closed": 2003,
+  "status": "closed",
+  "operator": "Translink NI Railways",
+  "lines": ["Antrim–Lisburn Line"],
+  "overview": "Brookhill was a halt on the southern section of the Antrim–Lisburn line, situated between Ballinderry and Brookmount as the branch descended towards Knockmore Junction near Lisburn. It served the rural area on the outskirts of Lisburn and provided a stopping point for passengers in the final stretch of the branch.",
+  "history": "Brookhill Halt occupied a quiet spot on the approach to Lisburn, serving the scattered farms and small settlements in this part of County Antrim and County Down borderland. As the line neared its southern terminus at Knockmore Junction, the landscape became more suburban in character with the expansion of Lisburn during the twentieth century. The halt closed in 2003 when Translink ended passenger services on the Antrim–Lisburn branch.",
+  "lat": 54.5337,
+  "lng": -6.1612
+}
