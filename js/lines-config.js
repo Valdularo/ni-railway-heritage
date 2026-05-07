@@ -29,7 +29,8 @@ const LINES_CONFIG = {
       sub: 'NI Railways · Operational',
       desc: 'Running south from Belfast through Lisburn, Lurgan and Portadown to Newry. Also forms the northern section of the Enterprise cross-border service.',
       service: 'Approximately 2 trains per hour between Belfast Grand Central and Lisburn, reducing to hourly south of Lisburn. Additional peak services operate on weekdays.',
-      stations: ['belfast-grand-central', 'adelaide', 'balmoral', 'finaghy', 'dunmurry', 'derriaghy', 'lambeg', 'hilden', 'lisburn', 'moira', 'lurgan', 'portadown', 'scarva', 'poyntzpass', 'newry']
+      stations: ['belfast-grand-central', 'adelaide', 'balmoral', 'finaghy', 'dunmurry', 'derriaghy', 'lambeg', 'hilden', 'lisburn', 'moira', 'lurgan', 'portadown', 'scarva', 'poyntzpass', 'newry'],
+      trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
       id: 'belfast-bangor',
@@ -39,7 +40,8 @@ const LINES_CONFIG = {
       sub: 'NI Railways · Operational',
       desc: 'One of the busiest commuter routes in Northern Ireland, running east along the southern shore of Belfast Lough to the seaside town of Bangor.',
       service: 'Approximately 2–3 trains per hour throughout the day, with additional peak services on weekdays.',
-      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'titanic-quarter', 'sydenham', 'holywood', 'marino', 'cultra', 'seahill', 'helens-bay', 'carnalea', 'bangor-west', 'bangor']
+      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'titanic-quarter', 'sydenham', 'holywood', 'marino', 'cultra', 'seahill', 'helens-bay', 'carnalea', 'bangor-west', 'bangor'],
+      trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
       id: 'belfast-larne',
@@ -49,7 +51,8 @@ const LINES_CONFIG = {
       sub: 'NI Railways · Operational',
       desc: 'Running north along the Antrim coast to Larne Harbour, connecting Belfast with the busiest port in Northern Ireland and ferry services to Scotland.',
       service: 'Approximately 2 trains per hour between Belfast Grand Central and Carrickfergus, with hourly service continuing to Larne. Additional peak services operate on weekdays.',
-      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'york-street', 'whiteabbey', 'jordanstown', 'greenisland', 'trooperslane', 'clipperstown', 'carrickfergus', 'downshire', 'whitehead', 'ballycarry', 'magheramorne', 'glynn', 'larne-town', 'larne-harbour']
+      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'york-street', 'whiteabbey', 'jordanstown', 'greenisland', 'trooperslane', 'clipperstown', 'carrickfergus', 'downshire', 'whitehead', 'ballycarry', 'magheramorne', 'glynn', 'larne-town', 'larne-harbour'],
+      trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
       id: 'belfast-derry',
@@ -59,7 +62,8 @@ const LINES_CONFIG = {
       sub: 'NI Railways · Operational',
       desc: 'The longest route on the NI Railways network at 95 miles, connecting Belfast with L/Derry via Antrim, Ballymena, Ballymoney and Coleraine.',
       service: 'Hourly service throughout the day between Belfast Grand Central and Derry~Londonderry, with additional peak services on weekdays. Some services extend to Portrush via the Coleraine–Portrush branch.',
-      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'york-street', 'mossley-west', 'antrim', 'ballymena', 'cullybackey', 'ballymoney', 'coleraine', 'castlerock', 'downhill', 'bellarena', 'derry-londonderry']
+      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'york-street', 'mossley-west', 'antrim', 'ballymena', 'cullybackey', 'ballymoney', 'coleraine', 'castlerock', 'downhill', 'bellarena', 'derry-londonderry'],
+      trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
       id: 'coleraine-portrush',
@@ -69,7 +73,8 @@ const LINES_CONFIG = {
       sub: 'NI Railways · Operational',
       desc: 'A short but historically significant branch to the north Antrim coast. Site of the world\'s first electric railway in 1883.',
       service: 'Regular services connecting with Belfast–L/Derry trains at Coleraine. Some through services operate between Portrush and Belfast Grand Central.',
-      stations: ['coleraine', 'university', 'duvarren', 'portrush']
+      stations: ['coleraine', 'university', 'duvarren', 'portrush'],
+      trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
       id: 'enterprise',
@@ -79,7 +84,8 @@ const LINES_CONFIG = {
       sub: 'NI Railways & Iarnród Éireann · Operational',
       desc: 'The flagship cross-border service connecting Belfast Grand Central with Dublin Connolly, operated jointly across both jurisdictions.',
       service: 'Approximately 8 services per day in each direction between Belfast Grand Central and Dublin Connolly, operated jointly by NI Railways and Iarnród Éireann. Advance booking recommended.',
-      stations: ['belfast-grand-central', 'portadown', 'newry']
+      stations: ['belfast-grand-central', 'portadown', 'newry'],
+      trains: [{ id: 'de-dietrich', name: 'De Dietrich Mark 4' }]
     }
   ],
 
@@ -116,7 +122,8 @@ const LINES_CONFIG = {
       file: 'lines/geo-json/ballycastle-railway.geojson',
       stationFile: 'data/ballycastle-stations.geojson',
       sub: 'Ballycastle Railway Company · Closed 1950',
-      desc: 'A narrow gauge line connecting Ballymoney with the scenic north Antrim coast town of Ballycastle, operating for 70 years.'
+      desc: 'A narrow gauge line connecting Ballymoney with the scenic north Antrim coast town of Ballycastle, operating for 70 years.',
+      stations: ['ballymoney', 'dervock', 'stranocum', 'gracehill', 'armoy', 'capecastle', 'ballycastle']
     },
     {
       id: 'clogher-valley-railway',
@@ -152,7 +159,8 @@ const LINES_CONFIG = {
       file: 'lines/geo-json/portstewart-tramway.geojson',
       stationFile: 'data/portstewart-stations.geojson',
       sub: 'Portstewart Tramway Company · Closed 1926',
-      desc: 'A short steam tramway linking the NCC main line station with the seaside town of Portstewart, one of Ireland\'s earliest tramways and a vital connection for Victorian holidaymakers.'
+      desc: 'A short steam tramway linking the NCC main line station with the seaside town of Portstewart, one of Ireland\'s earliest tramways and a vital connection for Victorian holidaymakers.',
+      stations: ['portstewart', 'portstewart-tramway-terminus']
     },
     {
       id: 'giantscauseway-bushmills',
@@ -161,7 +169,8 @@ const LINES_CONFIG = {
       file: 'lines/geo-json/giantscauseway-bushmills.geojson',
       stationFile: 'data/giantscauseway-stations.geojson',
       sub: "Giant's Causeway, Bushmills & Portrush Electric Railway · Closed 1949",
-      desc: 'The world\'s first hydroelectric railway, opening in 1883 and running along the north Antrim clifftops from Portrush through Bushmills to the Giant\'s Causeway.'
+      desc: 'The world\'s first hydroelectric railway, opening in 1883 and running along the north Antrim clifftops from Portrush through Bushmills to the Giant\'s Causeway.',
+      stations: ['portrush-tramway-terminus', 'bushmills', 'giants-causeway']
     }
   ]
 

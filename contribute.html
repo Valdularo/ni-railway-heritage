@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <title>Contribute — Northern Ireland Railway Heritage</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="info-page">
+
+<header class="site-header">
+  <a href="index.html" class="site-title"><img src="images/site_header.png" alt="Northern Ireland Railway Heritage" class="site-logo"><span class="site-title-text">Northern Ireland Railway Heritage</span></a>
+  <nav></nav>
+</header>
+
+<div class="contribute-hero">
+  <h1>Contribute to the Archive</h1>
+  <p>Help us build a richer record of Northern Ireland's railway history. Submit photographs, correct station details, or share what you know.</p>
+</div>
+
+<div class="contribute-outer">
+  <div class="contribute-layout">
+
+    <!-- MAIN FORM COLUMN -->
+    <div>
+
+      <!-- TYPE SELECTOR -->
+      <div class="contrib-type-selector">
+        <div class="contrib-type-card selected" id="typePhoto" onclick="selectType('photo')">
+          <div class="contrib-type-icon">📷</div>
+          <div class="contrib-type-text">
+            <h3>Submit a Photo</h3>
+            <p>Share a historical or contemporary photograph of a station, line, or rolling stock.</p>
+          </div>
+        </div>
+        <div class="contrib-type-card" id="typeEdit" onclick="selectType('edit')">
+          <div class="contrib-type-icon">✏️</div>
+          <div class="contrib-type-text">
+            <h3>Suggest an Edit</h3>
+            <p>Correct or add to information about a station, line, or locomotive class.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM CARD -->
+      <div class="contrib-form-card" id="formCard">
+        <div class="contrib-form-header">
+          <h2 id="formTitle">Submit a Photo</h2>
+          <span class="contrib-moderated-badge">Moderated</span>
+        </div>
+        <div class="contrib-form-body">
+
+          <!-- MODERATION NOTICE -->
+          <div class="contrib-mod-notice">
+            <span class="mod-icon">🔍</span>
+            <p><strong>All contributions are reviewed before publication.</strong> We'll check submissions for accuracy and quality, and may follow up by email if we have questions. You'll hear back within a few days.</p>
+          </div>
+
+          <!-- SUBJECT -->
+          <div class="contrib-form-group">
+            <label class="contrib-label" for="relatedType">Related to <span class="req">*</span></label>
+            <select class="contrib-select" id="relatedType" onchange="updateRelatedFields()">
+              <option value="">— Select type —</option>
+              <option value="station">A Station</option>
+              <option value="line">A Line</option>
+              <option value="rolling-stock">Rolling Stock / Locomotive</option>
+              <option value="general">General / Other</option>
+            </select>
+          </div>
+
+          <div class="contrib-form-group" id="stationGroup" style="display:none;">
+            <label class="contrib-label" for="stationSelect">Station <span class="req">*</span></label>
+            <select class="contrib-select" id="stationSelect">
+              <option value="">— Select a station —</option>
+            </select>
+          </div>
+
+          <div class="contrib-form-group" id="lineGroup" style="display:none;">
+            <label class="contrib-label" for="lineSelect">Line <span class="req">*</span></label>
+            <select class="contrib-select" id="lineSelect">
+              <option value="">— Select a line —</option>
+            </select>
+          </div>
+
+          <!-- PHOTO SECTION -->
+          <div id="photoSection">
+            <div class="contrib-section-title">Photo</div>
+
+            <div class="contrib-form-group">
+              <label class="contrib-label">Image File <span class="req">*</span></label>
+              <div class="contrib-file-drop" id="fileDrop">
+                <input type="file" accept="image/*" id="fileInput" onchange="handleFile(this)" />
+                <div class="contrib-file-icon">🖼️</div>
+                <div class="contrib-file-drop-label">Drop a file here, or <span>browse</span></div>
+                <div class="contrib-file-drop-hint">JPG, PNG or WEBP · Max 10 MB</div>
+              </div>
+              <div class="contrib-file-preview" id="filePreview">
+                <span class="contrib-file-preview-name" id="fileName">—</span>
+                <span class="contrib-file-preview-size" id="fileSize">—</span>
+                <button class="contrib-file-remove" onclick="clearFile()" title="Remove">✕</button>
+              </div>
+            </div>
+
+            <div class="contrib-form-group">
+              <label class="contrib-label" for="caption">Caption <span class="req">*</span></label>
+              <input class="contrib-input" type="text" id="caption" placeholder="e.g. A train arrives at Ballycastle for the Lammas Fair, c.1935" />
+            </div>
+
+            <div class="contrib-form-group">
+              <label class="contrib-label" for="photoDate">Approximate Date <span class="opt">(optional)</span></label>
+              <input class="contrib-input" type="text" id="photoDate" placeholder="e.g. 1935, c.1920s, Unknown" />
+            </div>
+
+            <div class="contrib-form-group">
+              <label class="contrib-label" for="source">Source / Credit <span class="opt">(optional)</span></label>
+              <input class="contrib-input" type="text" id="source" placeholder="e.g. Personal collection, National Railway Museum, Public domain" />
+            </div>
+          </div>
+
+          <!-- EDIT SECTION -->
+          <div id="editSection" style="display:none;">
+            <div class="contrib-section-title">Suggested Edit</div>
+            <div class="contrib-form-group">
+              <label class="contrib-label" for="editBody">What needs changing? <span class="req">*</span></label>
+              <textarea class="contrib-textarea" id="editBody" rows="5" placeholder="Describe the correction or addition. For example: 'The opening date listed is 1880 but it should be 1882 — see the Belfast Newsletter archive, 14 June 1882.'"></textarea>
+            </div>
+          </div>
+
+          <!-- CONTRIBUTOR DETAILS -->
+          <div class="contrib-section-title">Your Details</div>
+          <div class="contrib-form-row">
+            <div class="contrib-form-group">
+              <label class="contrib-label" for="contribName">Your Name <span class="opt">(optional)</span></label>
+              <input class="contrib-input" type="text" id="contribName" placeholder="e.g. John McAllister" />
+            </div>
+            <div class="contrib-form-group">
+              <label class="contrib-label" for="contribEmail">Email Address <span class="req">*</span></label>
+              <input class="contrib-input" type="email" id="contribEmail" placeholder="you@example.com" />
+            </div>
+          </div>
+
+          <div class="contrib-form-group">
+            <label class="contrib-label" for="contribNotes">Anything else to add? <span class="opt">(optional)</span></label>
+            <textarea class="contrib-textarea" id="contribNotes" rows="3" placeholder="Any additional context, notes, or questions for the editor…"></textarea>
+          </div>
+
+          <!-- ACTIONS -->
+          <div class="contrib-form-actions">
+            <a href="index.html" class="contrib-btn-cancel">Cancel</a>
+            <button class="contrib-btn-submit" onclick="submitForm(event)">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1.5 7h11M8 2.5l5 4.5-5 4.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Send Contribution
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SUCCESS STATE -->
+      <div class="contrib-success" id="successState">
+        <div class="contrib-success-icon">✅</div>
+        <h2>Thanks for your contribution!</h2>
+        <p>Your submission has been received and will be reviewed by the site team. We'll be in touch at your email address if we have any questions.</p>
+        <a href="index.html" class="contrib-btn-return">Return to the site</a>
+      </div>
+
+    </div>
+
+    <!-- SIDEBAR -->
+    <aside class="contribute-sidebar">
+      <div class="contrib-info-card">
+        <h3>📋 What we accept</h3>
+        <ul>
+          <li>Historical photographs of stations or lines</li>
+          <li>Contemporary photos showing heritage or closures</li>
+          <li>Corrections to dates, names, or descriptions</li>
+          <li>New information with a citable source</li>
+        </ul>
+      </div>
+      <div class="contrib-info-card no-check">
+        <h3>🚫 What we can't use</h3>
+        <ul>
+          <li>Images without clear rights or provenance</li>
+          <li>Unsourced changes to factual data</li>
+          <li>Low resolution or heavily edited images</li>
+          <li>Content unrelated to NI railways</li>
+        </ul>
+      </div>
+      <div class="contrib-info-card">
+        <h3>⏱ What happens next</h3>
+        <ul>
+          <li>Your submission lands in the moderation queue</li>
+          <li>The editor reviews for accuracy and quality</li>
+          <li>Approved content is added to the archive</li>
+          <li>You'll be credited if a name was provided</li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<footer class="site-footer">© Christopher Sanderson</footer>
+
+<script src="js/lines-config.js"></script>
+<script src="js/nav.js"></script>
+<script>
+(function() {
+  // Populate station and line dropdowns from LINES_CONFIG
+  var stationSelect = document.getElementById('stationSelect');
+  var lineSelect = document.getElementById('lineSelect');
+
+  // Stations — build a deduplicated flat list from all lines that have a stations array,
+  // plus a manually curated fallback label map
+  var stationIds = [];
+  var seenIds = {};
+
+  function toTitleCase(id) {
+    return id.replace(/-/g, ' ').replace(/\b\w/g, function(c) { return c.toUpperCase(); });
+  }
+
+  var allLines = LINES_CONFIG.current.concat(LINES_CONFIG.historical).concat(LINES_CONFIG.tramway);
+
+  allLines.forEach(function(line) {
+    if (line.stations) {
+      line.stations.forEach(function(id) {
+        if (!seenIds[id]) {
+          seenIds[id] = true;
+          stationIds.push(id);
+        }
+      });
+    }
+  });
+
+  // Sort alphabetically by display name
+  stationIds.sort(function(a, b) {
+    return toTitleCase(a).localeCompare(toTitleCase(b));
+  });
+
+  stationIds.forEach(function(id) {
+    var opt = document.createElement('option');
+    opt.value = id;
+    opt.textContent = toTitleCase(id);
+    stationSelect.appendChild(opt);
+  });
+
+  // Lines
+  function addLineGroup(label, lines) {
+    var group = document.createElement('optgroup');
+    group.label = label;
+    lines.forEach(function(line) {
+      var opt = document.createElement('option');
+      opt.value = line.id;
+      opt.textContent = line.name;
+      group.appendChild(opt);
+    });
+    lineSelect.appendChild(group);
+  }
+
+  addLineGroup('Current', LINES_CONFIG.current);
+  addLineGroup('Historical', LINES_CONFIG.historical);
+  addLineGroup('Tramways', LINES_CONFIG.tramway);
+})();
+
+function selectType(type) {
+  document.getElementById('typePhoto').classList.toggle('selected', type === 'photo');
+  document.getElementById('typeEdit').classList.toggle('selected', type === 'edit');
+  document.getElementById('photoSection').style.display = type === 'photo' ? '' : 'none';
+  document.getElementById('editSection').style.display = type === 'edit' ? '' : 'none';
+  document.getElementById('formTitle').textContent = type === 'photo' ? 'Submit a Photo' : 'Suggest an Edit';
+}
+
+function updateRelatedFields() {
+  var val = document.getElementById('relatedType').value;
+  document.getElementById('stationGroup').style.display = val === 'station' ? '' : 'none';
+  document.getElementById('lineGroup').style.display = val === 'line' ? '' : 'none';
+}
+
+function handleFile(input) {
+  if (!input.files.length) return;
+  var file = input.files[0];
+  document.getElementById('fileName').textContent = file.name;
+  document.getElementById('fileSize').textContent = (file.size / 1024 / 1024).toFixed(1) + ' MB';
+  document.getElementById('filePreview').classList.add('show');
+}
+
+function clearFile() {
+  document.getElementById('fileInput').value = '';
+  document.getElementById('filePreview').classList.remove('show');
+}
+
+function submitForm(e) {
+  e.preventDefault();
+  // Basic validation
+  var email = document.getElementById('contribEmail').value.trim();
+  if (!email) {
+    alert('Please enter your email address so we can follow up.');
+    document.getElementById('contribEmail').focus();
+    return;
+  }
+  // TODO: wire up to Formspree / Netlify Forms here
+  // e.g. fetch('https://formspree.io/f/YOUR_ID', { method: 'POST', body: new FormData(...) })
+  document.getElementById('formCard').style.display = 'none';
+  document.getElementById('successState').classList.add('show');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>

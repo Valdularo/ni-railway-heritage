@@ -11,5 +11,8 @@
   "connections": "Historic connections to the rest of Northern Ireland required a change at Ballymoney onto the BNCR/NCC main line. Today the town is served by Translink Ulsterbus routes to Ballymoney, Coleraine and Belfast.",
   "address": "Quay Road, Ballycastle",
   "lat": 55.201126,
-  "lng": -6.248227
+  "lng": -6.248227,
+  "images": [
+    { "file": "../../images/stations/ballycastle/ballycastle_1.webp", "caption": "A Train arrives with passengers for the Lamas Fair on the narrow gauge railway at Ballycastle Station." }
+  ]
 }

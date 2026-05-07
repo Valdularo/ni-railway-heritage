@@ -1,19 +1,55 @@
+// -------------------------------------------------------
+// TRAIN.JS — rolling stock detail page controller
+// -------------------------------------------------------
+// Drives train.html. Reads the ?id= query parameter,
+// determines the correct JSON subfolder, fetches the
+// data, builds the page HTML, then initialises the
+// gallery lightbox and back button.
+//
+// JSON subfolders under trains/json/:
+//   current-stock/  — active and retired modern traction
+//   bcdr/           — Belfast & County Down Railway stock
+//                     (identified by ids prefixed "bcdr")
+//
+// Expected JSON shape (trains/json/<subfolder>/<id>.json):
+//   name                  string   — class/type name
+//   operator              string   — operating company
+//   type                  string   — e.g. "DMU", "Steam Locomotive"
+//   era                   string   — "steam" | "diesel" | "electric"
+//   introduced            number   — year entered service
+//   retired               number?  — year withdrawn (omit if still active)
+//   status                string   — "active" | "preserved" | "scrapped"
+//   overview              string   — short introductory paragraph
+//   history               string   — full history paragraph
+//   lines                 array    — line IDs this stock served
+//   specifications        object   — key/value pairs for the spec table
+//   individual_locomotives array?  — [{ number, works_number, year, notes }]
+//   images                array?   — [{ file, caption }] gallery images
+// -------------------------------------------------------
+
+// Read the rolling stock ID from the URL query string
 const params = new URLSearchParams(window.location.search);
 const trainId = params.get('id');
 
 if (!trainId) {
+  // No ID provided — show a user-friendly error
   document.getElementById('train-content').innerHTML = '<p class="error">No train specified.</p>';
 } else {
-    const subfolder = trainId.startsWith('bcdr') ? 'bcdr' : 'current-stock';
-    fetch('trains/json/' + subfolder + '/' + trainId + '.json')
+  // BCDR stock lives in its own subfolder; everything else is current-stock
+  const subfolder = trainId.startsWith('bcdr') ? 'bcdr' : 'current-stock';
+
+  fetch('trains/json/' + subfolder + '/' + trainId + '.json')
     .then(response => {
       if (!response.ok) throw new Error('Train not found');
       return response.json();
     })
     .then(data => {
+      // Update the browser tab title
       document.title = data.name + ' — Northern Ireland Railway Heritage';
       document.getElementById('train-content').innerHTML = buildPage(data);
+      // Wire up gallery click-to-lightbox behaviour
       initGallery();
+      // Inject a back button into the hero if there is history
       initBackButton();
     })
     .catch(err => {
@@ -22,6 +58,15 @@ if (!trainId) {
     });
 }
 
+// -------------------------------------------------------
+// buildGallery(images, type)
+// -------------------------------------------------------
+// Builds the gallery section HTML and the lightbox overlay.
+// Returns an empty string if no images are provided.
+//
+// images — array of { file, caption } objects from the JSON
+// type   — subfolder under images/ (e.g. "trains")
+// -------------------------------------------------------
 function buildGallery(images, type) {
   if (!images || images.length === 0) return '';
 
@@ -33,6 +78,7 @@ function buildGallery(images, type) {
       '</figure>';
   }).join('');
 
+  // Lightbox overlay is hidden by default; initGallery() activates it
   return '<section class="line-section">' +
     '<h2>Gallery</h2>' +
     '<div class="gallery">' + items + '</div>' +
@@ -49,13 +95,21 @@ function buildGallery(images, type) {
     '</div>';
 }
 
+// -------------------------------------------------------
+// buildPage(d)
+// -------------------------------------------------------
+// Generates the full inner HTML for a rolling stock page.
+// Called once with the parsed JSON data object.
+// Returns a template-literal string of HTML.
+// -------------------------------------------------------
 function buildPage(d) {
-  // Status badge
+
+  // Colour-code the status badge based on service state
   const statusColour = d.status === 'active'
     ? '#1D9E75'
     : d.status === 'preserved'
     ? '#2980b9'
-    : '#c0392b';
+    : '#c0392b'; // scrapped
 
   const statusLabel = d.status === 'active'
     ? 'In Service'
@@ -63,42 +117,51 @@ function buildPage(d) {
     ? 'Preserved'
     : 'Scrapped';
 
+  // Show retirement year in meta row for withdrawn stock, or "In Service" for active
   const retiredOrCurrent = d.retired
     ? '<span>Retired: <strong>' + d.retired + '</strong></span>'
     : '<span>Status: <strong style="color:#1D9E75">In Service</strong></span>';
 
-  // Specifications table
+  // Build the specification table rows from the specifications object.
+  // Boolean values are skipped (they are not suitable for table display).
+  // Underscore-separated keys are converted to title case for labels.
   const specRows = Object.keys(d.specifications).map(function(key) {
     const label = key
       .replace(/_/g, ' ')
       .replace(/\b\w/g, l => l.toUpperCase());
     const value = d.specifications[key];
-    if (typeof value === 'boolean') return '';
+    if (typeof value === 'boolean') return ''; // skip boolean flags
     return '<tr>' +
       '<td class="spec-label">' + label + '</td>' +
       '<td class="spec-value">' + value + '</td>' +
       '</tr>';
   }).filter(Boolean).join('');
 
-const lineNameMap = {
-  'belfast-newry': 'Belfast–Newry',
-  'belfast-bangor': 'Belfast–Bangor',
-  'belfast-larne': 'Belfast–Larne',
-  'belfast-derry': 'Belfast–L/Derry',
-  'coleraine-portrush': 'Coleraine–Portrush',
-  'enterprise': 'Enterprise Belfast–Dublin',
-  'bcdr-belfast-newcastle': 'Belfast & County Down Railway'
-};
+  // Human-readable names for line IDs used in this file.
+  // These mirror the id values in LINES_CONFIG but are kept
+  // local here to avoid a dependency on lines-config.js in
+  // pages that load train.js without it.
+  const lineNameMap = {
+    'belfast-newry':          'Belfast–Newry',
+    'belfast-bangor':         'Belfast–Bangor',
+    'belfast-larne':          'Belfast–Larne',
+    'belfast-derry':          'Belfast–L/Derry',
+    'coleraine-portrush':     'Coleraine–Portrush',
+    'enterprise':             'Enterprise Belfast–Dublin',
+    'bcdr-belfast-newcastle': 'Belfast & County Down Railway'
+  };
 
-const linesHtml = d.lines.map(function(lineId) {
-  const name = lineNameMap[lineId] || lineId;
-  return '<a class="train-line-tag" href="line.html?id=' + lineId + '">' +
-    '<span class="train-line-tag-name">' + name + '</span>' +
-    '<span class="train-line-tag-arrow">→</span>' +
-    '</a>';
-}).join('');
+  // Build linked tags for each line this stock served
+  const linesHtml = d.lines.map(function(lineId) {
+    const name = lineNameMap[lineId] || lineId;
+    return '<a class="train-line-tag" href="line.html?id=' + lineId + '">' +
+      '<span class="train-line-tag-name">' + name + '</span>' +
+      '<span class="train-line-tag-arrow">→</span>' +
+      '</a>';
+  }).join('');
 
-  // Individual locomotives table
+  // Individual locomotives table — only rendered if the JSON
+  // includes an individual_locomotives array with at least one entry
   const locoRows = d.individual_locomotives && d.individual_locomotives.length > 0
     ? '<section class="line-section">' +
       '<h2>Individual Locomotives</h2>' +
@@ -173,17 +236,25 @@ const linesHtml = d.lines.map(function(lineId) {
   `;
 }
 
+// -------------------------------------------------------
+// initGallery()
+// -------------------------------------------------------
+// Wires up click-to-open lightbox behaviour for all
+// .gallery-img elements. Handles prev/next navigation
+// and keyboard shortcuts (Escape, arrow keys).
+// Safe to call when no gallery images exist.
+// -------------------------------------------------------
 function initGallery() {
   const imgs = document.querySelectorAll('.gallery-img');
   if (imgs.length === 0) return;
 
-  const lightbox = document.getElementById('lightbox');
-  const lightboxImg = document.getElementById('lightbox-img');
+  const lightbox        = document.getElementById('lightbox');
+  const lightboxImg     = document.getElementById('lightbox-img');
   const lightboxCaption = document.getElementById('lightbox-caption');
-  const closeBtn = document.getElementById('lightbox-close');
-  const prevBtn = document.getElementById('lightbox-prev');
-  const nextBtn = document.getElementById('lightbox-next');
-  const backdrop = document.querySelector('.lightbox-backdrop');
+  const closeBtn        = document.getElementById('lightbox-close');
+  const prevBtn         = document.getElementById('lightbox-prev');
+  const nextBtn         = document.getElementById('lightbox-next');
+  const backdrop        = document.querySelector('.lightbox-backdrop');
 
   let currentIndex = 0;
 
@@ -194,7 +265,7 @@ function initGallery() {
     lightboxImg.alt = img.alt;
     lightboxCaption.textContent = img.alt;
     lightbox.classList.add('active');
-    document.body.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden'; // lock page scroll
     updateArrows();
   }
 
@@ -203,6 +274,7 @@ function initGallery() {
     document.body.style.overflow = '';
   }
 
+  // Hide prev arrow on first image, next arrow on last image
   function updateArrows() {
     prevBtn.style.display = currentIndex === 0 ? 'none' : '';
     nextBtn.style.display = currentIndex === imgs.length - 1 ? 'none' : '';
@@ -215,7 +287,7 @@ function initGallery() {
   });
 
   closeBtn.addEventListener('click', closeLightbox);
-  backdrop.addEventListener('click', closeLightbox);
+  backdrop.addEventListener('click', closeLightbox); // click outside to close
 
   prevBtn.addEventListener('click', function() {
     if (currentIndex > 0) openLightbox(currentIndex - 1);
@@ -227,12 +299,19 @@ function initGallery() {
 
   document.addEventListener('keydown', function(e) {
     if (!lightbox.classList.contains('active')) return;
-    if (e.key === 'Escape') closeLightbox();
-    if (e.key === 'ArrowLeft' && currentIndex > 0) openLightbox(currentIndex - 1);
+    if (e.key === 'Escape')     closeLightbox();
+    if (e.key === 'ArrowLeft'  && currentIndex > 0)               openLightbox(currentIndex - 1);
     if (e.key === 'ArrowRight' && currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
   });
 }
 
+// -------------------------------------------------------
+// initBackButton()
+// -------------------------------------------------------
+// Prepends a "← Back" button to the hero area if the
+// browser has navigable history. Returns the user to
+// wherever they came from (trains list, line page, etc.).
+// -------------------------------------------------------
 function initBackButton() {
   if (window.history.length > 1) {
     const backBtn = document.createElement('button');
