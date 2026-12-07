@@ -1,0 +1,18 @@
+{
+  "id": "saintfield",
+  "name": "Saintfield",
+  "opened": "10 September 1858",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Saintfield station served the town of Saintfield on the BCDR main line.",
+  "history": "The BCDR opened the station on 10 September 1858, and it closed on 16 January 1950. Part of the old trackbed approaching the station, with two bridges, can be seen from Windmill Park.",
+  "address": "County Down",
+  "lat": 54.461255,
+  "lng": -5.825671,
+  "wikidata": "Q7402379",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Former_railway_station%2C_Saintfield_%28geograph_3166122%29.jpg", "caption": "Former railway station, Saintfield (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Saintfield_(geograph_3166122).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "millisle-road-halt",
+  "name": "Millisle Road Halt",
+  "opened": "1 June 1928",
+  "closed": "24 April 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Donaghadee Branch"],
+  "overview": "Millisle Road Halt was on the southern edge of Donaghadee, on the road to Millisle.",
+  "history": "The BCDR opened the halt on 1 June 1928 and it closed with the line on 24 April 1950.",
+  "address": "County Down",
+  "lat": 54.635282,
+  "lng": -5.532422,
+  "wikidata": "Q6859875"
+}

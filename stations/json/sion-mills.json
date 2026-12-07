@@ -1,0 +1,16 @@
+{
+  "id": "sion-mills",
+  "name": "Sion Mills",
+  "opened": "9 May 1852",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Sion Mills station served the linen-mill village of Sion Mills, south of Strabane.",
+  "history": "The Londonderry and Enniskillen Railway opened the station on 9 May 1852. The Great Northern Railway took it over in 1883. Between here and Strabane, a level crossing on Ballyfatton Road saw two accidents: in 1876 the crossing keeper's wife was killed by a mail train, and in 1883 a train hit a horse and cart. The Board of Trade then ordered the crossing to be replaced with a bridge. The station closed on 15 February 1965.",
+  "address": "County Tyrone",
+  "lat": 54.78556,
+  "lng": -7.46713,
+  "wikidata": "Q7525363"
+}
+

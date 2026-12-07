@@ -11,5 +11,6 @@
   "connections": "No public transport serves the former halt directly. The nearest villages are Stranocum and Armoy, both on Ulsterbus routes.",
   "address": "Gracehill, Co. Antrim",
   "lat": 55.132508,
-  "lng": -6.377927
+  "lng": -6.377927,
+  "wikidata": "Q5591455"
 }

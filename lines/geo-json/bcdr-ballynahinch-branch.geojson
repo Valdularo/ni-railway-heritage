@@ -1,0 +1,115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "BCDR Ballynahinch Branch",
+        "color": "#7986cb",
+        "year_opened": 1858,
+        "year_closed": 1950,
+        "operator": "Belfast and County Down Railway",
+        "description": "The short branch from Ballynahinch Junction to the market town of Ballynahinch, opened in 1858. Closed on 16 January 1950.",
+        "source": "Route traced by Madfly2 on Wikimedia Commons (Data:Belfast and County Down Railway.map, CC BY 4.0), checked against the Ordnance Survey one-inch map of 1898–1902 (National Library of Scotland).",
+        "attribution": "Route: <a href=\"https://commons.wikimedia.org/wiki/Data:Belfast_and_County_Down_Railway.map\" target=\"_blank\" rel=\"noopener\">Madfly2, Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.82127,
+            54.426572
+          ],
+          [
+            -5.821145,
+            54.426981
+          ],
+          [
+            -5.822798,
+            54.425739
+          ],
+          [
+            -5.824186,
+            54.425126
+          ],
+          [
+            -5.830224,
+            54.424099
+          ],
+          [
+            -5.832666,
+            54.423266
+          ],
+          [
+            -5.835175,
+            54.422033
+          ],
+          [
+            -5.839121,
+            54.419867
+          ],
+          [
+            -5.84088,
+            54.419202
+          ],
+          [
+            -5.843584,
+            54.418361
+          ],
+          [
+            -5.859806,
+            54.41499
+          ],
+          [
+            -5.861838,
+            54.414374
+          ],
+          [
+            -5.863397,
+            54.413666
+          ],
+          [
+            -5.864784,
+            54.412742
+          ],
+          [
+            -5.86929,
+            54.408455
+          ],
+          [
+            -5.871293,
+            54.406856
+          ],
+          [
+            -5.873139,
+            54.40584
+          ],
+          [
+            -5.875356,
+            54.404891
+          ],
+          [
+            -5.877402,
+            54.404275
+          ],
+          [
+            -5.879934,
+            54.403717
+          ],
+          [
+            -5.882294,
+            54.403401
+          ],
+          [
+            -5.885112,
+            54.403267
+          ],
+          [
+            -5.893552,
+            54.403576
+          ]
+        ]
+      }
+    }
+  ]
+}

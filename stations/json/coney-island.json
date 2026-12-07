@@ -1,0 +1,15 @@
+{
+  "id": "coney-island",
+  "name": "Coney Island",
+  "opened": "1929",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Ardglass Branch"],
+  "overview": "Coney Island Halt stood on the causeway across the head of Killough harbour, between Killough and Ardglass.",
+  "history": "The BCDR added the halt in 1929. The line reached it along an embankment across the tidal head of Killough harbour. It closed with the branch on 16 January 1950, and the site is now a caravan park.",
+  "address": "County Down",
+  "lat": 54.263322,
+  "lng": -5.63472,
+  "wikidata": "Q5159613"
+}

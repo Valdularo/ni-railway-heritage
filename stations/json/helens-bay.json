@@ -18,5 +18,12 @@
   "connections": "Walking distance from Crawfordsburn Country Park and Helen's Bay beach. Local bus connections to Bangor and Holywood.",
   "address": "Helen's Bay, County Down",
   "lat": 54.6661927,
-  "lng": -5.7403108
+  "lng": -5.7403108,
+  "wikidata": "Q3969782",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Helen%27s_Bay_station.jpg/960px-Helen%27s_Bay_station.jpg", "caption": "Helen's Bay station (2005)", "credit": {"author": "Michael Parry", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Helen%27s_Bay_station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Helen%27s_Bay_station_building_-_geograph.org.uk_-_2410160.jpg", "caption": "Helen's Bay station building (1971)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Helen%27s_Bay_station_building_-_geograph.org.uk_-_2410160.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Helen%27s_Bay_Railway_Station_-_geograph.org.uk_-_5998.jpg", "caption": "Helen's Bay Railway Station (2005)", "credit": {"author": "Michael Parry", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Helen%27s_Bay_Railway_Station_-_geograph.org.uk_-_5998.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Station_Platforms_Helen%27s_Bay_Station.jpg/960px-Station_Platforms_Helen%27s_Bay_Station.jpg", "caption": "Station Platforms Helen's Bay Station (2020)", "credit": {"author": "Slowtech2000", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Station_Platforms_Helen%27s_Bay_Station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

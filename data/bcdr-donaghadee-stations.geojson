@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Comber",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-donaghadee-branch",
+        "notes": "Junction with the main line. Closed 24 April 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.755277,
+          54.552298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newtownards",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-donaghadee-branch",
+        "notes": "Opened 1850; moved 1861; closed 24 April 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695044,
+          54.597914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Conlig",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-donaghadee-branch",
+        "notes": "Open only from 1861 to 1865."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659346,
+          54.631827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballygrainey",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-donaghadee-branch",
+        "notes": "Opened 3 June 1861; closed 24 April 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.630167,
+          54.632782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Millisle Road Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "bcdr-donaghadee-branch",
+        "notes": "Opened 1 June 1928; closed 24 April 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.532422,
+          54.635282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Donaghadee",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-donaghadee-branch",
+        "notes": "Opened 3 June 1861; closed 24 April 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.531957,
+          54.642963
+        ]
+      }
+    }
+  ]
+}

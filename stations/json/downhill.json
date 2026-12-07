@@ -18,5 +18,12 @@
   "connections": "Close to Downhill Demesne and Mussenden Temple (National Trust). Limited local connections.",
   "address": "Downhill, County Londonderry",
   "lat": 55.1743,
-  "lng": -6.8634
+  "lng": -6.8634,
+  "commons_category": "Downhill railway station",
+  "commons_files": ["Downhill Railway Tunnel postcard 1905.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Downhill_Railway_Tunnel_postcard_1905.jpg", "caption": "Downhill railway tunnel, postcard c. 1905", "credit": {"author": "SamMck1992", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Downhill_Railway_Tunnel_postcard_1905.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Railway_Bridge_-_geograph.org.uk_-_344838.jpg", "caption": "Railway bridge at Downhill (1992)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway_Bridge_-_geograph.org.uk_-_344838.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Derailed_train%2C_Downhill_-_geograph.org.uk_-_1429625.jpg", "caption": "Derailed train, Downhill (2002)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Derailed_train,_Downhill_-_geograph.org.uk_-_1429625.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

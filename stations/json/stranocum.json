@@ -11,5 +11,6 @@
   "connections": "Ulsterbus services run through Stranocum between Ballymoney and Ballycastle.",
   "address": "Stranocum, Co. Antrim",
   "lat": 55.120591,
-  "lng": -6.419530
+  "lng": -6.41953,
+  "wikidata": "Q7621653"
 }

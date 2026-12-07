@@ -1,0 +1,16 @@
+{
+  "id": "cross-roads",
+  "name": "Cross Roads",
+  "opened": "1 August 1886",
+  "closed": "1 October 1930",
+  "status": "closed",
+  "operator": "Ballymena, Cushendall & Red Bay Railway",
+  "lines": ["Ballymena, Cushendall & Red Bay Railway"],
+  "overview": "Cross Roads station, originally called Carrowcowan, stood in the Glenravel valley south of Cargan.",
+  "history": "The station opened to passengers on 1 August 1886, a few months after the rest of the line's passenger stations. It closed completely on 1 October 1930.",
+  "address": "County Antrim",
+  "lat": 54.97873,
+  "lng": -6.20462,
+  "wikidata": "Q5188411"
+}
+

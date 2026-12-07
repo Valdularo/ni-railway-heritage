@@ -1,0 +1,16 @@
+{
+  "id": "retreat",
+  "name": "Retreat",
+  "opened": "May 1875",
+  "closed": "1940",
+  "status": "closed",
+  "operator": "Ballymena, Cushendall & Red Bay Railway",
+  "lines": ["Ballymena, Cushendall & Red Bay Railway"],
+  "overview": "Retreat was the end of the line, about two miles beyond Parkmore. Despite the railway's name, it was as close as it ever got to Cushendall.",
+  "history": "Retreat opened in May 1875 with the line, which was built to carry iron ore. Passenger trains never ran beyond Parkmore, so Retreat handled only goods. It closed when the line closed in 1940. The planned extension down to Cushendall and Red Bay was never built.",
+  "address": "County Antrim",
+  "lat": 55.04976,
+  "lng": -6.11625,
+  "wikidata": "Q7316930"
+}
+

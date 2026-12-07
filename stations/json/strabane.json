@@ -1,0 +1,18 @@
+{
+  "id": "strabane",
+  "name": "Strabane",
+  "opened": "19 April 1847",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Strabane was a major interchange where the GNR(I) main line met the narrow-gauge County Donegal Railways.",
+  "history": "The Londonderry and Enniskillen Railway reached Strabane on 19 April 1847, its first section of line from Derry. The Finn Valley Railway began running Irish-gauge trains from here to Stranorlar in 1863. When that line was converted to 3 ft gauge in 1894, the narrow-gauge platforms of what became the County Donegal Railways were built alongside the GNR station, and transfer between the two gauges became one of the station's main jobs. The CDR platforms closed on 1 January 1960 and the GNR platforms on 15 February 1965. Both have been demolished. Strabane's platform sign is in the Ulster Folk and Transport Museum at Cultra.",
+  "address": "County Tyrone",
+  "lat": 54.83035,
+  "lng": -7.47028,
+  "wikidata": "Q7620783",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/The_platform_at_Strabane%2C_Cultra_-_geograph.org.uk_-_2760667.jpg", "caption": "The platform at Strabane, Cultra (2012)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_platform_at_Strabane,_Cultra_-_geograph.org.uk_-_2760667.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

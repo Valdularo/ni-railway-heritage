@@ -18,5 +18,12 @@
   "connections": "Close to the Waterfront Hall, Belfast Waterfront and the Cathedral Quarter. Metro bus services connect to the city centre.",
   "address": "East Bridge Street, Belfast",
   "lat": 54.5951512,
-  "lng": -5.9172896
+  "lng": -5.9172896,
+  "wikidata": "Q2704810",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Belfast_Lanyon_Place.jpg/960px-Belfast_Lanyon_Place.jpg", "caption": "Belfast Lanyon Place (2019)", "credit": {"author": "William Murphy", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Belfast_Lanyon_Place.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Belfast_Central_station_-_interior_%281976%29_%28geograph_3583659%29.jpg/960px-Belfast_Central_station_-_interior_%281976%29_%28geograph_3583659%29.jpg", "caption": "Belfast Central station - interior (1976)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Belfast_Central_station_-_interior_(1976)_(geograph_3583659).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Central_Railway_Station%2C_Belfast_-_geograph.org.uk_-_2359719.jpg", "caption": "Central Railway Station, Belfast (2011)", "credit": {"author": "Andrew Abbott", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Central_Railway_Station,_Belfast_-_geograph.org.uk_-_2359719.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bahnhof_Belfast_Lanyon_Place.jpg/960px-Bahnhof_Belfast_Lanyon_Place.jpg", "caption": "Bahnhof Belfast Lanyon Place (2026)", "credit": {"author": "Andreas Wolf 01", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Bahnhof_Belfast_Lanyon_Place.jpg", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} }
+  ]
 }

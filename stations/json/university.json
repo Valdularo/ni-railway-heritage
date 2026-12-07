@@ -18,5 +18,10 @@
   "connections": "Direct access to Ulster University Coleraine campus. Local bus connections to Coleraine town centre.",
   "address": "Coleraine, County Londonderry",
   "lat": 55.1503894,
-  "lng": -6.6684074
+  "lng": -6.6684074,
+  "commons_files": ["University station, Coleraine (geograph 2859367).jpg", "University station, Coleraine - geograph.org.uk - 7724856.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/University_station%2C_Coleraine_%28geograph_2859367%29.jpg", "caption": "University station, Coleraine (1979)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:University_station,_Coleraine_(geograph_2859367).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/University_station%2C_Coleraine_-_geograph.org.uk_-_7724856.jpg/960px-University_station%2C_Coleraine_-_geograph.org.uk_-_7724856.jpg", "caption": "University station, Coleraine (2024)", "credit": {"author": "Rossographer", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:University_station,_Coleraine_-_geograph.org.uk_-_7724856.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

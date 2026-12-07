@@ -1,0 +1,15 @@
+{
+  "id": "maguiresbridge",
+  "name": "Maguiresbridge",
+  "opened": "1 March 1859",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Enniskillen–Newtownbutler", "Clogher Valley Railway"],
+  "overview": "Maguiresbridge was a station on the Great Northern Railway's line from Enniskillen to Clones, and the western end of the Clogher Valley Railway.",
+  "history": "The Dundalk and Enniskillen Railway opened the station on 1 March 1859; the company became part of the Great Northern Railway (Ireland) in 1876. The Clogher Valley trains used the station for passengers from 2 May 1887, with their own goods yard, water tank, engine shed and a shed for moving goods between the two gauges. The CVR closed on 1 January 1942. The GNR station stayed open until 1 October 1957.",
+  "address": "County Fermanagh",
+  "lat": 54.293344,
+  "lng": -7.471534,
+  "wikidata": "Q6732524"
+}

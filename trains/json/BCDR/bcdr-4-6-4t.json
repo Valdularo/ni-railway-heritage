@@ -3,14 +3,17 @@
   "name": "BCDR 4-6-4T Baltic Tanks",
   "type": "Steam Tank Locomotive",
   "manufacturer": "Beyer Peacock & Co, Manchester",
+  "operator": "Belfast & County Down Railway",
+  "era": "steam",
   "introduced": 1920,
   "retired": 1956,
   "status": "scrapped",
-  "operator": "Belfast & County Down Railway",
-  "era": "steam",
+  "number_built": "4",
+  "fleet_numbers": "22–25 (UTA 222–225)",
+  "summary": "Four \"Baltic\" tanks of 1920, the biggest engines the BCDR ever owned, which proved too heavy and thirsty for its lines.",
   "lines": ["bcdr-belfast-newcastle"],
   "overview": "The BCDR 4-6-4T Baltic tanks were the most powerful locomotives ever operated by the Belfast and County Down Railway, arriving in 1920. At over 81 tons they were the heaviest tank engines on any Irish line until the NCC 2-6-4Ts of 1946. Despite their impressive dimensions they proved disappointing in service, being heavy on coal and sluggish in performance, and were ultimately confined to the short Belfast to Bangor run. All four were scrapped in 1956 with none preserved.",
-  "history": "The Baltic tanks were conceived under locomotive superintendent Robert G. Miller, who had been impressed by the London Brighton and South Coast Railway Baltic tanks, but were delivered under his successor John L. Crosthwait in 1920. Though ambitious in specification, with 19 × 26in outside cylinders and 5ft 9in driving wheels, Crosthwait's decision to omit superheating proved a mistake. Crews alleged fuel consumption of 70 lb per mile, and a notorious early trial on a Ballynahinch fair-day train saw one break its train in two places between Saintfield and Comber. Thereafter they were confined to the 12¼ mile Bangor line, where their power was entirely unnecessary. O.S. Nock recorded the verdict that they proved ridiculously large for the moderate traffic of the line. They were displaced by ex-NCC WT 2-6-4Ts from 1949 and all scrapped by 1956.",
+  "history": "The Baltic tanks were conceived under locomotive superintendent Robert G. Miller, who had been impressed by the London Brighton and South Coast Railway Baltic tanks, but were delivered under his successor John L. Crosthwait in 1920. Though ambitious in specification, with 19 × 26in outside cylinders and 5ft 9in driving wheels, Crosthwait's decision to omit superheating proved a mistake. Crews alleged fuel consumption of 70 lb per mile, and a notorious early trial on a Ballynahinch fair-day train saw one break its train in two places between Saintfield and Comber. Thereafter they were confined to the 12¼ mile Bangor line, where their power was entirely unnecessary. O.S. Nock recorded the verdict that they proved ridiculously large for the moderate traffic of the line. They were displaced by ex-NCC WT 2-6-4Ts from 1949 and all scrapped by 1956. No. 25 was hauling the crowded 7:10 am Bangor to Belfast train that was struck from behind at Ballymacarrett on 10 January 1945, the worst railway accident in Northern Ireland since 1889.",
   "specifications": {
     "wheel_arrangement": "4-6-4T",
     "cylinders": "19 × 26in outside",
@@ -23,10 +26,14 @@
     "valve_gear": "Walschaerts"
   },
   "individual_locomotives": [
-    { "number": "22", "works_number": "5999", "year": 1920, "notes": "Renumbered 222 by UTA. Scrapped 1956." },
-    { "number": "23", "works_number": "6000", "year": 1920, "notes": "Renumbered 223 by UTA. Scrapped 1956." },
-    { "number": "24", "works_number": "6001", "year": 1920, "notes": "Renumbered 224 by UTA. Scrapped 1956." },
-    { "number": "25", "works_number": "6002", "year": 1920, "notes": "Renumbered 225 by UTA. Scrapped 1956." }
+    { "number": "22", "works_number": "5999", "year": 1920, "notes": "Renumbered 222 by UTA.", "fate": "Scrapped 1956" },
+    { "number": "23", "works_number": "6000", "year": 1920, "notes": "Renumbered 223 by UTA.", "fate": "Scrapped 1956" },
+    { "number": "24", "works_number": "6001", "year": 1920, "notes": "Renumbered 224 by UTA.", "fate": "Scrapped 1956" },
+    { "number": "25", "works_number": "6002", "year": 1920, "notes": "Renumbered 225 by UTA. Hauling the train struck in the Ballymacarrett crash, 1945.", "fate": "Scrapped 1956" }
   ],
-  "images": []
+  "images": [],
+  "sources": [
+    { "title": "BCDR 4-6-4T — Wikipedia", "url": "https://en.wikipedia.org/wiki/BCDR_4-6-4T" },
+    { "title": "Ballymacarrett rail crash — Wikipedia", "url": "https://en.wikipedia.org/wiki/Ballymacarrett_rail_crash" }
+  ]
 }

@@ -18,5 +18,12 @@
   "connections": "Limited local connections. Carrickfergus town centre is nearby.",
   "address": "Ellis Street, Clipperstown",
   "lat": 54.7175372,
-  "lng": -5.8183914
+  "lng": -5.8183914,
+  "wikidata": "Q3969437",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Clipperstown_station%2C_Carrickfergus_%282%29_-_geograph.org.uk_-_1734994.jpg", "caption": "Clipperstown station, Carrickfergus (2) (2010)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Clipperstown_station,_Carrickfergus_(2)_-_geograph.org.uk_-_1734994.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Clipperstown_station%2C_Carrickfergus_%284%29_-_geograph.org.uk_-_2713659.jpg", "caption": "Clipperstown station, Carrickfergus (4) (1984)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Clipperstown_station,_Carrickfergus_(4)_-_geograph.org.uk_-_2713659.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Clipperstown_station%2C_Carrickfergus_-_geograph.org.uk_-_250522.jpg", "caption": "Clipperstown station, Carrickfergus (2006)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Clipperstown_station,_Carrickfergus_-_geograph.org.uk_-_250522.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Departing_Clipperstown_station_-_geograph.org.uk_-_1735028.jpg", "caption": "Departing Clipperstown station (2010)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Departing_Clipperstown_station_-_geograph.org.uk_-_1735028.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

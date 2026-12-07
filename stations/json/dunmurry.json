@@ -18,5 +18,12 @@
   "connections": "Translink bus services connect Dunmurry to surrounding areas including Lisburn and south Belfast.",
   "address": "Upper Dunmurry Lane, Dunmurry",
   "lat": 54.5531263,
-  "lng": -6.0032081
+  "lng": -6.0032081,
+  "wikidata": "Q3969554",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Dunmurrystation.JPG/960px-Dunmurrystation.JPG", "caption": "Dunmurrystation (2009)", "credit": {"author": "finaghy", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Dunmurrystation.JPG", "source_name": "Wikimedia Commons"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Train_passing_remains_of_Dunmurry_signal_cabin_-_geograph.org.uk_-_2436976.jpg", "caption": "Train passing remains of Dunmurry signal cabin (1973)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_passing_remains_of_Dunmurry_signal_cabin_-_geograph.org.uk_-_2436976.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Dunmurry_Station_-_geograph.org.uk_-_577993.jpg", "caption": "Dunmurry Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dunmurry_Station_-_geograph.org.uk_-_577993.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Dunmurry_-_geograph-3559498-by-Albert-Bridge.jpg", "caption": "Dunmurry (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dunmurry_-_geograph-3559498-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

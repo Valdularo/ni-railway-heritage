@@ -1,0 +1,15 @@
+{
+  "id": "colebrooke",
+  "name": "Colebrooke",
+  "opened": "2 May 1887",
+  "closed": "1926",
+  "status": "closed",
+  "operator": "Clogher Valley Railway",
+  "lines": ["Clogher Valley Railway"],
+  "overview": "Colebrooke served the Colebrooke estate and the surrounding countryside between Fivemiletown and Brookeborough.",
+  "history": "Colebrooke opened as a full station with the line in 1887 but was later reduced to a halt. Traffic was light, and it closed in 1926, sixteen years before the rest of the line. The station house survives as a private home.",
+  "address": "County Fermanagh",
+  "lat": 54.335585,
+  "lng": -7.374196
+}
+

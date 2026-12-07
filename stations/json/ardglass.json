@@ -1,0 +1,21 @@
+{
+  "id": "ardglass",
+  "name": "Ardglass",
+  "opened": "8 July 1892",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Ardglass Branch"],
+  "overview": "Ardglass was the end of the Ardglass branch, built to carry herring from the harbour.",
+  "history": "The Downpatrick, Killough and Ardglass Railway was the only \"Balfour line\" built in what is now Northern Ireland: a light railway paid for with state aid under the Light Railways (Ireland) Act 1889, to help the herring fishery at Ardglass. Fish traffic began on 31 May 1892 and passengers on 8 July. The BCDR built and worked the line. It closed on 16 January 1950.",
+  "address": "County Down",
+  "lat": 54.263362,
+  "lng": -5.611889,
+  "wikidata": "Q4788014",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Old_railway_station%2C_Ardglass_%282%29_-_geograph.org.uk_-_1607331.jpg", "caption": "Old railway station, Ardglass (2) (2009)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway_station,_Ardglass_(2)_-_geograph.org.uk_-_1607331.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ardglass_Goods_Shed_-_geograph.org.uk_-_348372.jpg", "caption": "Ardglass Goods Shed (2003)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ardglass_Goods_Shed_-_geograph.org.uk_-_348372.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ardglass_Station_-_geograph.org.uk_-_348365.jpg", "caption": "Ardglass Station (2003)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ardglass_Station_-_geograph.org.uk_-_348365.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ardglas_railway_station_%28site%29%2C_County_Down_%28geograph_5699662%29.jpg/960px-Ardglas_railway_station_%28site%29%2C_County_Down_%28geograph_5699662%29.jpg", "caption": "Ardglas railway station (site), County Down (2017)", "credit": {"author": "Nigel Thompson", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ardglas_railway_station_(site),_County_Down_(geograph_5699662).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

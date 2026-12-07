@@ -1,0 +1,16 @@
+{
+  "id": "kells",
+  "name": "Kells",
+  "opened": "24 August 1880",
+  "closed": "3 June 1940",
+  "status": "closed",
+  "operator": "Ballymena & Larne Railway",
+  "lines": ["Ballymena & Larne Railway"],
+  "overview": "Kells station served the villages of Kells and Connor, the last stop before Ballymena.",
+  "history": "The station opened on 24 August 1880. Passenger trains ended on 31 January 1933, and the station closed completely on 3 June 1940, when goods trains between Ballymena and Ballyboley Junction stopped.",
+  "address": "County Antrim",
+  "lat": 54.81266,
+  "lng": -6.21973,
+  "wikidata": "Q6385878"
+}
+

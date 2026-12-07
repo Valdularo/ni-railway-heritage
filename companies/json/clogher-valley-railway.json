@@ -2,34 +2,50 @@
   "id": "clogher-valley-railway",
   "name": "Clogher Valley Railway",
   "type": "historical",
-  "colour": "#2980b9",
+  "colour": "#827717",
   "founded": 1887,
   "year_closure": 1941,
   "dissolved": 1942,
   "headquarters": "Aughnacloy",
   "area": "Counties Tyrone and Fermanagh",
   "overview": "The Clogher Valley Railway was a 3ft narrow gauge tramway running 37 miles from Maguiresbridge in County Fermanagh to Tynan in County Armagh, passing through the Clogher Valley via Fivemiletown and Augher. Uniquely, much of the line ran along the public road, giving it the character of a rural tramway rather than a conventional railway.",
-  "history": "Incorporated in 1884 and opened in stages from 1887, the Clogher Valley Railway connected a string of small market towns through the Clogher Valley. Its mixed character — part roadside tramway, part conventional railway — made it an unusual operation. Steam locomotives hauled both passenger carriages and freight wagons along the same track. The CVR was worked by steam throughout its existence. It was never financially strong and struggled against road competition in the 1920s and 1930s. After years of difficulty, the company entered receivership and the line was closed on 31 December 1941, with the last trains running on New Year's Eve.",
+  "history": "Authorised in 1884 and opened throughout on 2 May 1887, the Clogher Valley Railway connected a string of small market towns through the Clogher Valley. Its mixed character — part roadside tramway, part conventional railway — made it an unusual operation. Steam locomotives hauled both passenger carriages and freight wagons along the same track. The CVR was worked by steam until 1932, when a diesel railbus was introduced. It was never financially strong and struggled against road competition in the 1920s and 1930s. From 1928 it was managed by a committee of the Tyrone and Fermanagh county councils. The last trains ran on 31 December 1941, and the line formally closed on 1 January 1942.",
   "timeline": [
     {
       "year": 1884,
-      "event": "Clogher Valley Railway Company incorporated"
+      "event": "Clogher Valley Tramway authorised"
     },
     {
       "year": 1887,
-      "event": "First section opens"
+      "event": "Line opens from Tynan to Maguiresbridge on 2 May"
     },
     {
-      "year": 1891,
-      "event": "Full line open from Maguiresbridge to Tynan"
+      "year": 1894,
+      "event": "Renamed the Clogher Valley Railway"
+    },
+    {
+      "year": 1904,
+      "event": "Best year ever: a profit of £791"
+    },
+    {
+      "year": 1926,
+      "event": "Colebrooke closes"
     },
     {
       "year": 1928,
-      "event": "Receivership; financial difficulties mount"
+      "event": "Management taken over by a committee of the Tyrone and Fermanagh county councils"
+    },
+    {
+      "year": 1932,
+      "event": "Diesel railbus introduced, followed by a rail lorry in 1933"
     },
     {
       "year": 1941,
-      "event": "Line closes on 31 December"
+      "event": "Last trains run on 31 December"
+    },
+    {
+      "year": 1942,
+      "event": "Line formally closed on 1 January"
     }
   ],
   "lines": [

@@ -1,0 +1,48 @@
+{
+  "id": "bcdr-ballynahinch-branch",
+  "name": "BCDR Ballynahinch Branch",
+  "subtitle": "Belfast and County Down Railway",
+  "opened": 1858,
+  "closed": 1950,
+  "length_miles": 3.5,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Ballynahinch branch was a short line from Ballynahinch Junction on the BCDR main line to the market town of Ballynahinch.",
+  "history": "The line from Comber through Ballygowan and Saintfield to Ballynahinch opened on 10 September 1858. The following year the BCDR extended its main line from a junction north of Ballynahinch to Downpatrick, and the last few miles into the town became a branch. Creevyargon Halt was added in 1930.",
+  "closure": "The branch closed on 16 January 1950, when the Ulster Transport Authority shut the BCDR south of Comber.",
+  "stations": [
+    {
+      "name": "Ballynahinch Junction",
+      "status": "closed",
+      "notes": "Junction with the main line. Closed 16 January 1950."
+    },
+    {
+      "name": "Creevyargon Halt",
+      "status": "closed",
+      "notes": "Opened 1 November 1930; closed 16 January 1950."
+    },
+    {
+      "name": "Ballynahinch",
+      "status": "closed",
+      "notes": "Opened 10 September 1858; closed 16 January 1950."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1858,
+      "event": "Comber to Ballynahinch opens on 10 September"
+    },
+    {
+      "year": 1859,
+      "event": "Main line extended to Downpatrick; Ballynahinch becomes a branch"
+    },
+    {
+      "year": 1930,
+      "event": "Creevyargon Halt opens"
+    },
+    {
+      "year": 1950,
+      "event": "Branch closes on 16 January"
+    }
+  ],
+  "company_id": "bcdr"
+}

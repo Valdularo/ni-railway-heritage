@@ -1,24 +1,34 @@
 {
   "id": "de-dietrich",
-  "name": "De Dietrich Mark 4 Coaches",
+  "name": "Enterprise De Dietrich Coaches",
   "type": "Locomotive-hauled coaches",
-  "manufacturer": "De Dietrich, France",
+  "manufacturer": "De Dietrich Ferroviaire, France (coaches); GM-EMD, USA (201 Class locomotives)",
+  "operator": "NI Railways & Iarnród Éireann",
+  "era": "modern",
   "introduced": 1997,
   "retired": null,
   "status": "active",
-  "operator": "NI Railways & Iarnród Éireann",
-  "era": "modern",
-  "lines": ["Enterprise Belfast - Dublin"],
-  "overview": "The De Dietrich Mark 4 coaches are the passenger vehicles used on the Enterprise cross-border service between Belfast Grand Central and Dublin Connolly. Built by the French manufacturer De Dietrich, they are hauled by General Motors locomotives and represent the premier passenger experience on the island of Ireland's rail network.",
-  "history": "The current Enterprise coaching stock was introduced in 1997 as part of a major joint investment by NI Railways and Iarnród Éireann to upgrade the cross-border service. The De Dietrich coaches replaced the older locomotive-hauled stock that had served the Enterprise since the service was branded in 1947. Built in France, the coaches offer a high standard of comfort befitting an intercity express service, with both standard and first class accommodation. They are hauled by General Motors Class 201 diesel locomotives supplied by Iarnród Éireann. The fleet has undergone refurbishment since its introduction to maintain the high standard of the service. Plans for new rolling stock on the Enterprise corridor have been discussed for a number of years to replace the ageing De Dietrich coaches.",
+  "number_built": "28 coaches",
+  "summary": "French-built coaches, pushed and pulled by 201 Class diesel locomotives, that have run the cross-border Enterprise between Belfast and Dublin since 1997.",
+  "lines": ["enterprise"],
+  "overview": "The Enterprise between Belfast and Dublin is worked by trains of seven De Dietrich coaches with a 201 Class diesel locomotive at one end and a driving cab at the other, so the train can be driven from either end without the locomotive moving round. The coaches were bought jointly by NI Railways and Iarnród Éireann and have run the service since 1997. They are due to be replaced by new trains from around 2028.",
+  "history": "NIR and Iarnród Éireann ordered new locomotives and coaches for the Enterprise together in 1994. The 28 coaches, built by De Dietrich Ferroviaire in France, are based on the design of the Eurostar trains, with interiors that matched the original Eurostar ones, although unlike Eurostar they are ordinary separate coaches. They were delivered as four sets of seven and entered service in 1997 as three sets of eight. The two operators share ownership: NIR maintains the coaches and Iarnród Éireann the locomotives. Because the original driving coaches could not generate power, the locomotives also had to supply all the train’s heating and lighting, which caused reliability problems; from 10 September 2012 converted Mark 3 generator vans were added to take over that job. In 2023 the two operators sought tenders for eight new battery-equipped electro-diesel trains, and in September 2025 the contract went to Stadler. The new trains, able to run on electric, diesel or battery power, are expected from late 2028, with the De Dietrich coaches fully replaced by 2030.",
   "specifications": {
-    "formation": "Locomotive + 7 coaches",
-    "traction": "Locomotive hauled (GM Class 201)",
-    "classes": "Standard and First Class",
-    "top_speed_mph": 100,
-    "catering": true,
-    "air_conditioning": true
+    "formation": "7 coaches, a 201 Class locomotive and a generator van",
+    "locomotives": "GM-EMD 201 Class diesel",
+    "accommodation": "Standard and first class",
+    "gauge": "5 ft 3 in (Irish gauge)",
+    "replacement": "New Stadler tri-mode trains due from late 2028"
   },
   "individual_locomotives": [],
-  "images": []
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/The_%22Enterprise%22_at_Poyntzpass_-_geograph.org.uk_-_1719543.jpg", "caption": "The \"Enterprise\" at Poyntzpass (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_%22Enterprise%22_at_Poyntzpass_-_geograph.org.uk_-_1719543.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Enterprise_Class_201_no._8208.jpg/960px-Enterprise_Class_201_no._8208.jpg", "caption": "NIR-owned 201 Class locomotive 8208 on the Enterprise (2022)", "credit": {"author": "WakefulNI", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Enterprise_Class_201_no._8208.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/The_Belfast_to_Dublin_Enterprise_Train_crossing_the_Craigmore_Viaduct_-_geograph.org.uk_-_5073389.jpg/960px-The_Belfast_to_Dublin_Enterprise_Train_crossing_the_Craigmore_Viaduct_-_geograph.org.uk_-_5073389.jpg", "caption": "The Enterprise crossing the Craigmore Viaduct near Newry (2016)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_Belfast_to_Dublin_Enterprise_Train_crossing_the_Craigmore_Viaduct_-_geograph.org.uk_-_5073389.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Enterprise_train_at_Belfast_Lanyon_Place_-_geograph.org.uk_-_6289796.jpg/960px-Enterprise_train_at_Belfast_Lanyon_Place_-_geograph.org.uk_-_6289796.jpg", "caption": "The Enterprise at Lanyon Place, Belfast (2019)", "credit": {"author": "Gareth James", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Enterprise_train_at_Belfast_Lanyon_Place_-_geograph.org.uk_-_6289796.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ],
+  "sources": [
+    { "title": "Enterprise (train service) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Enterprise_(train_service)" }
+  ],
+  "commons_files": ["The Belfast to Dublin Enterprise Train crossing the Craigmore Viaduct - geograph.org.uk - 5073389.jpg", "Enterprise Class 201 no. 8208.jpg", "The \"Enterprise\" at Poyntzpass - geograph.org.uk - 1719543.jpg", "Enterprise train at Belfast Lanyon Place - geograph.org.uk - 6289796.jpg"]
 }

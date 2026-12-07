@@ -18,5 +18,12 @@
   "connections": "Translink bus services connect Lurgan to Portadown, Craigavon and surrounding areas.",
   "address": "Lurgan, County Armagh",
   "lat": 54.4672236,
-  "lng": -6.33812
+  "lng": -6.33812,
+  "wikidata": "Q3970001",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lurgan_Station.JPG/960px-Lurgan_Station.JPG", "caption": "Lurgan Station (2015)", "credit": {"author": "FNO1", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Lurgan_Station.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/MPD_train_at_Lurgan_station_-_geograph.org.uk_-_2437046.jpg", "caption": "MPD train at Lurgan station (1972)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MPD_train_at_Lurgan_station_-_geograph.org.uk_-_2437046.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lurgan_Railway_Station_Front_Entrance.jpg/960px-Lurgan_Railway_Station_Front_Entrance.jpg", "caption": "Lurgan Railway Station Front Entrance (2008)", "credit": {"author": "Denzell393", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:Lurgan_Railway_Station_Front_Entrance.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by/3.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Train%2C_Lurgan_station_%28May_2015%29_-_geograph.org.uk_-_4475050.jpg", "caption": "Train, Lurgan station (May 2015)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Lurgan_station_(May_2015)_-_geograph.org.uk_-_4475050.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

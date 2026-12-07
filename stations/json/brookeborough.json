@@ -1,0 +1,18 @@
+{
+  "id": "brookeborough",
+  "name": "Brookeborough",
+  "opened": "2 May 1887",
+  "closed": "1 January 1942",
+  "status": "closed",
+  "operator": "Clogher Valley Railway",
+  "lines": ["Clogher Valley Railway"],
+  "overview": "Brookeborough is the best-preserved station on the Clogher Valley Railway, restored with a short length of narrow-gauge track.",
+  "history": "The Clogher Valley Railway opened the station on 2 May 1887. The line closed on 1 January 1942. The station building and platform were restored in 1997 by the Brookeborough and District Community Development Association, and a short section of 3 ft gauge track has been relaid beside the platform.",
+  "address": "County Fermanagh",
+  "lat": 54.314304,
+  "lng": -7.4084,
+  "wikidata": "Q17984421",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Brookeborough_station_-_geograph.org.uk_-_612553.jpg", "caption": "Brookeborough station (2007)", "credit": {"author": "Jonathan Billinger", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Brookeborough_station_-_geograph.org.uk_-_612553.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

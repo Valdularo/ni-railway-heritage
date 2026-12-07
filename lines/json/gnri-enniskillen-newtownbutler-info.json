@@ -1,0 +1,66 @@
+{
+  "id": "gnri-enniskillen-newtownbutler",
+  "name": "GNR(I) Enniskillen–Newtownbutler",
+  "subtitle": "Dundalk and Enniskillen Railway / Great Northern Railway (Ireland)",
+  "opened": 1858,
+  "closed": 1957,
+  "length_miles": 17,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "This was the western end of the Dundalk and Enniskillen Railway, running through County Fermanagh from Enniskillen past Lisbellaw, Maguiresbridge and Lisnaskea to Newtownbutler, then across the border to Clones. It was part of the GNR's route from Dundalk to Enniskillen and on to Derry. At Maguiresbridge it met the narrow-gauge Clogher Valley Railway.",
+  "history": "The Dundalk and Enniskillen Railway built westwards from Dundalk in stages. It opened Newtownbutler in June 1858 and Lisnaskea and Lisbellaw in August 1858, and it reached Enniskillen in February 1859, where it joined the Londonderry and Enniskillen Railway. Maguiresbridge station opened on 1 March 1859. The company leased the Londonderry line in 1860, was renamed the Irish North Western Railway in 1862, and merged into the Great Northern Railway (Ireland) in 1876. The Clogher Valley Railway opened to Maguiresbridge in 1887. After partition the line crossed the border between Newtownbutler and Clones.",
+  "closure": "In 1957 the Government of Northern Ireland made the GNR close its cross-border lines other than the Dublin–Belfast main line. The line from Enniskillen to the border closed on 1 October 1957, along with the lines from Omagh to Enniskillen and from Enniskillen to Sligo, leaving County Fermanagh without a railway.",
+  "stations": [
+    {
+      "name": "Enniskillen",
+      "status": "closed",
+      "notes": "Junction with the lines to Omagh and Derry, and to Sligo. Closed 1 October 1957."
+    },
+    {
+      "name": "Lisbellaw",
+      "status": "closed",
+      "notes": "Opened 16 August 1858; closed 1 October 1957."
+    },
+    {
+      "name": "Maguiresbridge",
+      "status": "closed",
+      "notes": "Junction with the Clogher Valley Railway. Opened 1 March 1859; closed 1 October 1957."
+    },
+    {
+      "name": "Lisnaskea",
+      "status": "closed",
+      "notes": "Opened 26 August 1858; closed 1 October 1957."
+    },
+    {
+      "name": "Newtownbutler",
+      "status": "closed",
+      "notes": "Last station before the border. Opened 26 June 1858; closed 1 October 1957."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1858,
+      "event": "Dundalk and Enniskillen Railway opens Newtownbutler, Lisnaskea and Lisbellaw"
+    },
+    {
+      "year": 1859,
+      "event": "Line reaches Enniskillen in February; Maguiresbridge opens on 1 March"
+    },
+    {
+      "year": 1862,
+      "event": "Company renamed the Irish North Western Railway"
+    },
+    {
+      "year": 1876,
+      "event": "Becomes part of the Great Northern Railway (Ireland)"
+    },
+    {
+      "year": 1887,
+      "event": "Clogher Valley Railway opens to Maguiresbridge"
+    },
+    {
+      "year": 1957,
+      "event": "Line closes on 1 October"
+    }
+  ],
+  "company_id": "gnri"
+}

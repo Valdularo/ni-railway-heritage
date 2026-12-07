@@ -2,7 +2,7 @@
   "id": "ballymena-larne-railway",
   "name": "Ballymena & Larne Railway",
   "type": "historical",
-  "colour": "#16a085",
+  "colour": "#33691e",
   "founded": 1874,
   "year_closure": 1950,
   "dissolved": 1950,
@@ -31,7 +31,7 @@
       "year": 1884,
       "event": "Line opens between Ballyclare & Doagh "
     },
-     {
+    {
       "year": 1889,
       "event": "Line is taken over by the Belfast & Northern Counties Railway (BNCR)"
     },
@@ -43,7 +43,7 @@
       "year": 1923,
       "event": "Becomes part of LMS (NCC)"
     },
-     {
+    {
       "year": 1928,
       "event": "New Carriages purchased by LMS (NCC) for the line"
     },
@@ -68,6 +68,10 @@
     {
       "id": "ballymena-larne-doagh",
       "name": "Ballymena & Larne Railway"
+    },
+    {
+      "id": "ballymena-larne-doagh-branch",
+      "name": "Ballymena & Larne Railway (Doagh branch)"
     }
   ]
 }

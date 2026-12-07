@@ -1,0 +1,15 @@
+{
+  "id": "bloomfield",
+  "name": "Bloomfield",
+  "opened": "12 May 1879",
+  "closed": "24 April 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Bloomfield station served the Beersbridge Road area of east Belfast, 1¼ miles from Queen's Quay.",
+  "history": "The station was built after the local builder and brickmaker Sinclair Boyd lobbied the BCDR, and it opened on 12 May 1879. The line through it was doubled in 1888. It closed on 24 April 1950, when the last trains ran on the line to Comber and Donaghadee. The trackbed is now the Comber Greenway.",
+  "address": "Belfast",
+  "lat": 54.595236,
+  "lng": -5.883152,
+  "wikidata": "Q4928280"
+}

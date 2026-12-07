@@ -1,0 +1,16 @@
+{
+  "id": "annakeera-crossing",
+  "name": "Annakeera Crossing",
+  "opened": "by June 1938",
+  "closed": "13 June 1960",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Annakeera Crossing was a level crossing on the Portadown–Omagh line near Annaghmore, County Armagh, which by 1938 also served as a request halt.",
+  "history": "The crossing was on the Portadown, Dungannon and Omagh Junction Railway from its opening in 1858. By June 1938 the Great Northern Railway was also stopping trains here on request, one of the small wayside halts the GNR opened to serve rural communities. The Ulster Transport Authority took over the GNR's remaining lines in Northern Ireland in 1958 and closed the halt on 13 June 1960, five years before the line itself.",
+  "address": "County Armagh",
+  "lat": 54.436428,
+  "lng": -6.484651,
+  "wikidata": "Q4767801"
+}
+

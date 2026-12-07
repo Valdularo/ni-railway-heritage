@@ -1,0 +1,18 @@
+{
+  "id": "st-johnston",
+  "name": "St Johnston",
+  "opened": "19 April 1847",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "St Johnston station served the village of St Johnston in east Donegal, on the west bank of the Foyle.",
+  "history": "The station opened on 19 April 1847 with the first section of the Londonderry and Enniskillen Railway. By 1907 traffic had grown enough for the GNR to double the track from Derry Foyle Road to St Johnston, but it was singled again in 1932. The station closed with the line on 15 February 1965.",
+  "address": "County Donegal",
+  "lat": 54.93408,
+  "lng": -7.45635,
+  "wikidata": "Q7589036",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/St_Johnston_Railway_Station_-_geograph.org.uk_-_142072.jpg", "caption": "St Johnston Railway Station (2006)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:St_Johnston_Railway_Station_-_geograph.org.uk_-_142072.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

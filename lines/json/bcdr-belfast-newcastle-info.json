@@ -1,159 +1,109 @@
 {
   "id": "bcdr-belfast-newcastle",
-  "name": "Belfast & County Down Railway",
+  "name": "BCDR Belfast–Newcastle",
   "subtitle": "Belfast & County Down Railway",
-  "opened": 1848,
+  "opened": 1850,
   "closed": 1950,
-  "length_miles": 80,
+  "length_miles": 37,
   "gauge": "5ft 3in (Irish standard gauge)",
-  "overview": "The Belfast and County Down Railway was an independent railway company that operated roughly 60 stations and halts across 80 miles of Irish-gauge track entirely within County Down between 1848 and its absorption into the Ulster Transport Authority on 1 October 1948. At its peak the network spanned a main line from Belfast Queen's Quay to Newcastle plus five branches — to Bangor, Donaghadee, Ballynahinch, Ardglass and from 1906 Castlewellan — with its longest route, Belfast to Castlewellan, measuring 41 miles. The railway was incorporated on 26 June 1846 during the height of Railway Mania and served the communities of County Down for a century before its near-total closure in January 1950.",
+  "overview": "This was the Belfast and County Down Railway's main line, running 37 miles from Queen's Quay in Belfast through Comber, Saintfield and Downpatrick to Newcastle at the foot of the Mourne Mountains. Branches left it for Donaghadee at Comber, for Ballynahinch at Ballynahinch Junction and for Ardglass at Downpatrick, and the separate line to Bangor survives today. The BCDR was an independent company that served County Down from 1848 until it passed to the Ulster Transport Authority in 1948.",
   "history": "The first section of the BCDR from Belfast Queen's Quay to Holywood opened on 2 August 1848, with the chief engineer being Sir John Macneill, famous for carrying the line across the marshy Quoile estuary at Downpatrick. The line to Downpatrick followed on 25 March 1859, with a Ballynahinch branch opened the year before on 10 September 1858. The independent Belfast, Holywood and Bangor Railway pushed the coastal route on to Bangor on 1 May 1865 and was absorbed by the BCDR in 1884. The Downpatrick, Dundrum and Newcastle Railway reached the Mourne coast on 25 March 1869, the Donaghadee branch opened in June 1861, the Downpatrick, Killough and Ardglass Balfour Line followed on 8 July 1892, and the Newcastle to Castlewellan connection to the Great Northern Railway's Banbridge line opened on 24 March 1906, completing the system. The BCDR was unusual among Irish railways in never becoming part of the Great Northern Railway or the Midland Railway systems, remaining fiercely independent throughout its existence. The railway also pioneered diesel traction in Ireland, trialling the country's first diesel-electric locomotive — a Harland and Wolff built machine designated D1 — on the Ballynahinch branch. Following the opening of Belfast Grand Central in 2024, the surviving Belfast to Bangor line has the distinction of being the first main railway in the British Isles to have run solely on diesel traction, after the Ulster Transport Authority introduced MED railcars from 1953.",
-  "closure": "The BCDR was nationalised and transferred to the Ulster Transport Authority on 1 October 1948 following crippling compensation payments arising from the catastrophic Ballymacarrett rail crash of 10 January 1945, in which 23 people were killed and 27 injured when a railmotor collided with a stationary passenger train. The UTA closed almost the entire network south of Comber on 15 January 1950 — one of the largest single railway closures in Irish history — leaving vast swathes of County Down without any rail connection. Tracks were lifted by 1953. The Castlewellan branch clung on under Great Northern Railway operation until final closure on 2 May 1955. The Belfast to Comber section of the main line trackbed now forms the Comber Greenway, a 7-mile walking and cycling route. The only surviving section carrying passengers is the Belfast to Bangor line, now the busiest commuter route in Northern Ireland.",
+  "closure": "The BCDR was nationalised and transferred to the Ulster Transport Authority on 1 October 1948 following crippling compensation payments arising from the catastrophic Ballymacarrett rail crash of 10 January 1945, in which 23 people were killed and 27 injured when a railmotor collided with a stationary passenger train. The UTA closed the main line south of Comber, with the Ballynahinch and Ardglass branches, on 16 January 1950 (the last trains ran on the 15th). Belfast to Comber stayed open for the Donaghadee trains until 24 April 1950 — one of the largest single railway closures in Irish history — leaving vast swathes of County Down without any rail connection. Tracks were lifted by 1953. The Castlewellan branch clung on under Great Northern Railway operation until final closure on 2 May 1955. The Belfast to Comber section of the main line trackbed now forms the Comber Greenway, a 7-mile walking and cycling route. The only surviving section carrying passengers is the Belfast to Bangor line, now the busiest commuter route in Northern Ireland.",
   "stations": [
     {
-      "name": "Belfast Queen's Quay",
+      "name": "Queen's Quay",
       "status": "closed",
-      "notes": "Original BCDR terminus. Closed 10 April 1976, replaced by Belfast Central (now Lanyon Place) and Belfast Grand Central in 2024. Site now under the M3 motorway flyover."
+      "notes": "BCDR terminus; Bangor trains used it until 10 April 1976."
     },
     {
-      "name": "Ballymacarrett Halt",
+      "name": "Fraser Street Halt",
       "status": "closed",
-      "notes": "Opened 1 May 1905. Closed 9 May 1977, replaced by Bridge End, renamed Titanic Quarter in March 2012."
+      "notes": "Opened 1 July 1935 for shipyard workers; closed 16 January 1950."
     },
     {
       "name": "Bloomfield",
       "status": "closed",
-      "notes": "Main line station on the Belfast to Comber section. Closed January 1950."
+      "notes": "Opened 12 May 1879; closed 24 April 1950."
     },
     {
       "name": "Neill's Hill",
       "status": "closed",
-      "notes": "Opened 1 March 1890 as a station, demoted to a halt in 1946. Closed January 1950."
+      "notes": "Opened 1 March 1890; closed 1950."
     },
     {
       "name": "Knock",
       "status": "closed",
-      "notes": "Closed January 1950. Trackbed now forms part of the Comber Greenway."
+      "notes": "Opened 6 May 1850; closed 24 April 1950."
     },
     {
       "name": "Dundonald",
       "status": "closed",
-      "notes": "Closed January 1950."
+      "notes": "Opened 6 May 1850; closed 24 April 1950."
     },
     {
       "name": "Comber",
       "status": "closed",
-      "notes": "Junction for the Donaghadee branch. Closed January 1950. Goods shed still survives. Trackbed now forms the Comber Greenway."
+      "notes": "Junction for Donaghadee. Opened 6 May 1850; closed 24 April 1950."
     },
     {
       "name": "Ballygowan",
       "status": "closed",
-      "notes": "Opened 10 September 1858. Closed January 1950. Goods shed still survives."
+      "notes": "Opened 10 September 1858; closed January 1950."
+    },
+    {
+      "name": "Shepherd's Bridge Halt",
+      "status": "closed",
+      "notes": "Opened 24 November 1930; closed January 1950."
     },
     {
       "name": "Saintfield",
       "status": "closed",
-      "notes": "Closed January 1950. Signal box and station buildings still exist in private ownership."
+      "notes": "Opened 10 September 1858; closed 16 January 1950."
     },
     {
       "name": "Ballynahinch Junction",
       "status": "closed",
-      "notes": "Junction for the Ballynahinch branch. Closed January 1950."
+      "notes": "Junction for Ballynahinch. Opened 10 September 1858; closed 16 January 1950."
     },
     {
       "name": "Crossgar",
       "status": "closed",
-      "notes": "Closed January 1950."
+      "notes": "Opened 23 March 1859; closed 16 January 1950."
+    },
+    {
+      "name": "King's Bridge Halt",
+      "status": "closed",
+      "notes": "Opened 1 November 1929; closed January 1942."
     },
     {
       "name": "Downpatrick",
       "status": "closed",
-      "notes": "Opened 25 March 1859. Original station on Market Street demolished 1972. Heritage line reopened on adjacent site 1987 as the Downpatrick and County Down Railway."
+      "notes": "Terminus on a spur off the main line. Opened 1859; closed 1950."
     },
     {
       "name": "Downpatrick Loop Platform",
       "status": "closed",
-      "notes": "Opened 1892. The only original BCDR structure to survive 1950s demolition. Now used by the Downpatrick and County Down Railway heritage line."
+      "notes": "Interchange for Downpatrick and Ardglass. Opened 8 July 1892; closed 16 January 1950."
     },
     {
       "name": "Tullymurry",
       "status": "closed",
-      "notes": "Opened 7 August 1871, relocated 500m south-west in 1896. Closed January 1950. Signal cabin is one of only three surviving on the entire ex-BCDR system."
+      "notes": "Opened 7 August 1871; closed 16 January 1950."
+    },
+    {
+      "name": "Ballykinlar Halt",
+      "status": "closed",
+      "notes": "Opened October 1914 for Ballykinlar camp; closed 16 January 1950."
     },
     {
       "name": "Dundrum",
       "status": "closed",
-      "notes": "Opened 25 March 1869. Closed January 1950."
+      "notes": "Opened 1869; closed 1950."
     },
     {
       "name": "Newcastle",
       "status": "closed",
-      "notes": "Southern terminus. Site now occupied by a supermarket beside the Slieve Donard Hotel, which the BCDR itself built in 1897."
-    },
-    {
-      "name": "Holywood",
-      "status": "open",
-      "notes": "Opened 2 August 1848 as the original terminus. Refurbished 2008. Now served by NI Railways on the Belfast to Bangor line."
-    },
-    {
-      "name": "Marino",
-      "status": "open",
-      "notes": "Closed by UTA then reopened. Now served by NI Railways on the Belfast to Bangor line."
-    },
-    {
-      "name": "Cultra",
-      "status": "open",
-      "notes": "Adjacent to the Ulster Folk and Transport Museum. Now served by NI Railways on the Belfast to Bangor line."
-    },
-    {
-      "name": "Helen's Bay",
-      "status": "open",
-      "notes": "Opened 1 May 1865. Scottish Baronial station designed in 1863 by Benjamin Ferrey for the Marquess of Dufferin and Ava. A disused BCDR signal cabin survives on the down platform."
-    },
-    {
-      "name": "Carnalea",
-      "status": "open",
-      "notes": "Refurbished 2005. Now served by NI Railways on the Belfast to Bangor line."
-    },
-    {
-      "name": "Bangor West",
-      "status": "open",
-      "notes": "Opened 1 June 1928. One of the few intermediate stations with a staffed ticket office."
-    },
-    {
-      "name": "Bangor",
-      "status": "open",
-      "notes": "Opened 1 May 1865. Rebuilt in 2000 on the site of Charles Lanyon's original 1864-65 Italianate station."
-    },
-    {
-      "name": "Newtownards",
-      "status": "closed",
-      "notes": "Donaghadee branch. 13.5 miles from Queen's Quay. Closed 22 April 1950."
-    },
-    {
-      "name": "Conlig",
-      "status": "closed",
-      "notes": "Donaghadee branch. Closed 22 April 1950."
-    },
-    {
-      "name": "Donaghadee",
-      "status": "closed",
-      "notes": "Terminus of the Donaghadee branch. Originally envisaged as a gateway to a Portpatrick to Scotland ferry, but the Scottish harbour proved too storm-battered and services went to Larne instead. Closed 22 April 1950."
-    },
-    {
-      "name": "Ballynahinch",
-      "status": "closed",
-      "notes": "Terminus of the Ballynahinch branch. Built as a through-station in the forlorn hope of extending to Dromore. Closed 15 January 1950."
-    },
-    {
-      "name": "Killough",
-      "status": "closed",
-      "notes": "Ardglass branch. Station building still stands in private ownership. Closed 16 January 1950."
-    },
-    {
-      "name": "Ardglass",
-      "status": "closed",
-      "notes": "Terminus of the Ardglass branch. Built under the Light Railways (Ireland) Act 1889 to support the Ardglass herring trade. Station building still stands in private ownership. Closed 16 January 1950."
+      "notes": "Belfast trains ended 16 January 1950; GNR trains to 2 May 1955."
     }
   ],
   "timeline": [
@@ -166,12 +116,16 @@
       "event": "First section opens from Belfast Queen's Quay to Holywood on 2 August"
     },
     {
+      "year": 1850,
+      "event": "Line from Belfast to Comber and Newtownards opens on 6 May"
+    },
+    {
       "year": 1858,
-      "event": "Ballynahinch branch opens 10 September"
+      "event": "Line from Comber to Ballynahinch opens on 10 September"
     },
     {
       "year": 1859,
-      "event": "Main line extended to Downpatrick on 25 March"
+      "event": "Main line extended from Ballynahinch Junction to Downpatrick in March"
     },
     {
       "year": 1861,
@@ -211,7 +165,7 @@
     },
     {
       "year": 1950,
-      "event": "Entire network south of Comber closed on 15 January. Donaghadee branch closes 22 April."
+      "event": "Main line south of Comber, Ballynahinch and Ardglass branches close on 16 January; Belfast–Comber and the Donaghadee branch close on 24 April"
     },
     {
       "year": 1953,
@@ -224,38 +178,28 @@
     {
       "year": 1987,
       "event": "Downpatrick and County Down Railway heritage line opens on 4 December"
-    },
-    {
-      "year": 2024,
-      "event": "Surviving Belfast to Bangor line integrated into new Belfast Grand Central terminus"
     }
   ],
   "trains": [
     {
-      "id": "bcdr-early",
-      "years": "1848–1896"
+      "id": "bcdr-early"
     },
     {
-      "id": "bcdr-2-4-2t",
-      "years": "1896–1950"
+      "id": "bcdr-2-4-2t"
     },
     {
-      "id": "bcdr-0-6-0",
-      "years": "1878–1956"
+      "id": "bcdr-0-6-0"
     },
     {
-      "id": "bcdr-4-4-2t",
-      "years": "1901–1962"
+      "id": "bcdr-4-4-2t"
     },
     {
-      "id": "bcdr-4-6-4t",
-      "years": "1920–1956"
+      "id": "bcdr-4-6-4t"
     },
     {
-      "id": "bcdr-heavy-4-4-2t",
-      "years": "1924–1956"
+      "id": "bcdr-heavy-4-4-2t"
     }
   ],
-  "colour": "#1a5276",
+  "colour": "#00838f",
   "company_id": "bcdr"
 }

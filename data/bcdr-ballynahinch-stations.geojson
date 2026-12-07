@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballynahinch Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-ballynahinch-branch",
+        "notes": "Junction with the main line. Closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.82129,
+          54.4267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Creevyargon Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "bcdr-ballynahinch-branch",
+        "notes": "Opened 1 November 1930; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.862412,
+          54.414294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballynahinch",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-ballynahinch-branch",
+        "notes": "Opened 10 September 1858; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.89384,
+          54.4036
+        ]
+      }
+    }
+  ]
+}

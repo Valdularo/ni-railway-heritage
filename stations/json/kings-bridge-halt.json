@@ -1,0 +1,15 @@
+{
+  "id": "kings-bridge-halt",
+  "name": "King's Bridge Halt",
+  "opened": "1 November 1929",
+  "closed": "January 1942",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "King's Bridge Halt was a small halt between Crossgar and Downpatrick.",
+  "history": "The BCDR opened the halt on 1 November 1929 and closed it in January 1942, during the Second World War.",
+  "address": "County Down",
+  "lat": 54.358266,
+  "lng": -5.754538,
+  "wikidata": "Q6410858"
+}

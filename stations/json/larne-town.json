@@ -4,7 +4,7 @@
   "opened": 1862,
   "status": "open",
   "operator": "Translink NI Railways",
-  "lines": ["Belfast-Larne"],
+  "lines": ["Belfast-Larne", "Ballymena & Larne Railway"],
   "overview": "Larne Town is the penultimate station on the Belfast to Larne line, serving the town centre of Larne in County Antrim. Most local services terminate here while some continue to Larne Harbour to connect with ferry services.",
   "history": "Larne Town station serves the centre of Larne, one of the main towns on the Antrim coast. The town has been an important port since medieval times and was the landing point for the Ulster Volunteer Force gun-running in 1914.",
   "facilities": {
@@ -18,5 +18,13 @@
   "connections": "Bus services connect Larne to Ballymena, Carrickfergus and surrounding areas. Larne town centre is adjacent.",
   "address": "Circular Road, Larne",
   "lat": 54.8499886,
-  "lng": -5.8138046
+  "lng": -5.8138046,
+  "wikidata": "Q3969922",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Larne_Town_railway_station_in_2006.jpg", "caption": "Larne Town railway station in 2006", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Larne_Town_railway_station_in_2006.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Larne_Railway_Station_-_geograph.org.uk_-_149099.jpg", "caption": "Larne Railway Station (2006)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Larne_Railway_Station_-_geograph.org.uk_-_149099.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Larne_Town_station_-_geograph.org.uk_-_2691393.jpg", "caption": "Larne Town station (2011)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Larne_Town_station_-_geograph.org.uk_-_2691393.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/11.08.25_Larne_Town_4009.jpg/960px-11.08.25_Larne_Town_4009.jpg", "caption": "11.08.25 Larne Town 4009 (2025)", "credit": {"author": "Phil Richards", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:11.08.25_Larne_Town_4009.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }
+

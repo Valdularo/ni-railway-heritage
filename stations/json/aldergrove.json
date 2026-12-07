@@ -9,5 +9,10 @@
   "overview": "Aldergrove was a halt on the Antrim–Lisburn line, situated close to the Aldergrove area of County Antrim. The halt served the local rural community and is notable for its proximity to what is now Belfast International Airport, which was developed on the Aldergrove airfield site from the 1930s onwards.",
   "history": "The halt at Aldergrove served passengers on the cross-country branch between Antrim and Knockmore Junction near Lisburn throughout the line's operational life. As the RAF and later civil aviation developed the adjacent Aldergrove aerodrome into one of Northern Ireland's principal airports, proposals periodically arose to use the railway line as an airport rail link — a connection that was never realised. The halt closed in 2003 when Translink withdrew all passenger services on the Antrim–Lisburn branch.",
   "lat": 54.6452,
-  "lng": -6.2413
+  "lng": -6.2413,
+  "wikidata": "Q4713665",
+  "commons_files": ["Aldergrove - geograph.org.uk - 343573.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Aldergrove_-_geograph.org.uk_-_343573.jpg", "caption": "UTA No. 4 about to pass the site of Aldergrove station (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Aldergrove_-_geograph.org.uk_-_343573.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

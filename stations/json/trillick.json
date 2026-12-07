@@ -1,0 +1,16 @@
+{
+  "id": "trillick",
+  "name": "Trillick",
+  "opened": "19 August 1854",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Omagh–Enniskillen"],
+  "overview": "Trillick station served the village of Trillick in the south-west of County Tyrone.",
+  "history": "The station opened on 19 August 1854, when the Londonderry and Enniskillen Railway completed its line to Enniskillen. The Great Northern Railway took it over in 1883. It closed with the line on 1 October 1957.",
+  "address": "County Tyrone",
+  "lat": 54.46106,
+  "lng": -7.53481,
+  "wikidata": "Q7842020"
+}
+

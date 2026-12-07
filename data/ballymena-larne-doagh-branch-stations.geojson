@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballyboley Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh-branch",
+        "notes": "Junction for the Doagh branch; originally Ballyclare Junction. Closed 3 June 1940."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.940270, 54.794430]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballynure",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh-branch",
+        "notes": "Closed 1 October 1930."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.969460, 54.774220]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballyclare (B&LR)",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh-branch",
+        "notes": "Last station open; goods to the paper mill until 1950. Closed 3 July 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.997790, 54.750850]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Doagh (B&LR)",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh-branch",
+        "notes": "End of the branch. Closed 1 October 1930."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.040290, 54.736640]
+      }
+    }
+  ]
+}

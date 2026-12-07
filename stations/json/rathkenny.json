@@ -1,0 +1,16 @@
+{
+  "id": "rathkenny",
+  "name": "Rathkenny",
+  "opened": "5 April 1886",
+  "closed": "3 June 1940",
+  "status": "closed",
+  "operator": "Ballymena, Cushendall & Red Bay Railway",
+  "lines": ["Ballymena, Cushendall & Red Bay Railway"],
+  "overview": "Rathkenny station served the village of Rathkenny, about six miles from Ballymena.",
+  "history": "The station opened to passengers on 5 April 1886. Passenger trains ended on 1 October 1930 and goods on 12 April 1937, and the station closed completely on 3 June 1940.",
+  "address": "County Antrim",
+  "lat": 54.9351,
+  "lng": -6.25493,
+  "wikidata": "Q7295652"
+}
+

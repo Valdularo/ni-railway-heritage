@@ -5,6 +5,14 @@
   "opened": 1855,
   "status": "operational",
   "length_miles": 95,
+  "trains": [
+    {
+      "id": "caf-3000"
+    },
+    {
+      "id": "caf-4000"
+    }
+  ],
   "gauge": "5ft 3in (Irish standard gauge)",
   "overview": "The Belfast to L/Derry line is the longest route on the NI Railways network, running 95 miles from Belfast Grand Central through the city centre stops before heading north via York Street and Mossley West to Antrim, Ballymena, Ballymoney and Coleraine before reaching L/Derry. The line passes through some of the most scenic countryside in Northern Ireland.",
   "history": "The line was built by the Belfast & Ballymena Railway and its successors, reaching L/Derry in 1855. It formed part of the Belfast & Northern Counties Railway network which was later absorbed by the Midland Railway. The route has been continuously operated since opening and remains one of the most important intercity routes in Northern Ireland, connecting the two largest cities on the network.",

@@ -1,0 +1,18 @@
+{
+  "id": "bundoran-junction",
+  "name": "Bundoran Junction",
+  "opened": "19 August 1854",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Omagh–Enniskillen"],
+  "overview": "Bundoran Junction was where the line to the Atlantic resort of Bundoran left the Omagh–Enniskillen line, near Irvinestown.",
+  "history": "The Londonderry and Enniskillen Railway opened the station on 19 August 1854 as Lowtherstown Road. It became Irvinestown in 1861 and Irvinestown Road in 1863. On 13 June 1866 the Enniskillen and Bundoran Railway opened its line to Bundoran and Ballyshannon, and the station took the name Bundoran Junction. Excursion trains and the \"Bundoran Express\" passed through on their way to the coast. The station closed on 1 October 1957. One of its signal cabins survives: the top of the North Cabin was moved to the Downpatrick and County Down Railway in 2011 for restoration.",
+  "address": "County Fermanagh",
+  "lat": 54.44595,
+  "lng": -7.55585,
+  "wikidata": "Q4997563",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bundoran_Jct_Cabin_1.jpg/960px-Bundoran_Jct_Cabin_1.jpg", "caption": "Bundoran Jct Cabin 1 (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Bundoran_Jct_Cabin_1.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
+}

@@ -9,5 +9,10 @@
   "overview": "Glenavy was a station on the Antrim–Lisburn line, serving the village of Glenavy on the west Antrim plain. Situated close to the northern shore of Lough Neagh, the station provided the village's only rail connection throughout the branch's operational life.",
   "history": "Glenavy station opened in 1871 with the Belfast & Northern Counties Railway's cross-country branch. The village of Glenavy lies in a quiet rural area between Crumlin and the Lough Neagh shoreline, and the railway brought improved connectivity to a community that had previously depended entirely on road transport. The station served the local farming community and provided access to markets in both Lisburn and Antrim. It closed in 2003 when Translink withdrew passenger services from the entire Antrim–Lisburn branch.",
   "lat": 54.588845,
-  "lng": -6.214802
+  "lng": -6.214802,
+  "wikidata": "Q5568153",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Glenavy_railway_station_in_1980.jpg", "caption": "Glenavy railway station in 1980", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Glenavy_railway_station_in_1980.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Glenavy_station_building_-_geograph.org.uk_-_2412092.jpg", "caption": "Glenavy station building (1971)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Glenavy_station_building_-_geograph.org.uk_-_2412092.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

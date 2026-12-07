@@ -18,5 +18,12 @@
   "connections": "Home of the Railway Preservation Society of Ireland. Local bus services connect Whitehead to Carrickfergus and Larne.",
   "address": "Whitehead, County Antrim",
   "lat": 54.752181,
-  "lng": -5.7094669
+  "lng": -5.7094669,
+  "wikidata": "Q3971360",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Whitehead_railway_station_-_geograph.org.uk_-_212034.jpg", "caption": "Whitehead railway station (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Whitehead_railway_station_-_geograph.org.uk_-_212034.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/MPD_train_leaving_Whitehead_-_geograph.org.uk_-_2448152.jpg", "caption": "MPD train leaving Whitehead (1977)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MPD_train_leaving_Whitehead_-_geograph.org.uk_-_2448152.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ageing_trains%2C_Whitehead_%282%29_-_geograph.org.uk_-_1323485.jpg", "caption": "Ageing trains, Whitehead (2) (2009)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ageing_trains,_Whitehead_(2)_-_geograph.org.uk_-_1323485.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Whitehead_railway_station_-_geograph.org.uk_-_6289734.jpg/960px-Whitehead_railway_station_-_geograph.org.uk_-_6289734.jpg", "caption": "Whitehead railway station (2019)", "credit": {"author": "Gareth James", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Whitehead_railway_station_-_geograph.org.uk_-_6289734.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

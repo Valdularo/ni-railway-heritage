@@ -3,92 +3,100 @@
   "name": "Ballymena, Cushendall & Red Bay Railway",
   "subtitle": "Ballymena, Cushendall & Red Bay Railway Company",
   "opened": 1875,
-  "closed": 1930,
+  "closed": 1940,
   "length_miles": 16,
   "gauge": "3ft (narrow gauge)",
-  "overview": "The Ballymena, Cushendall & Red Bay Railway was a narrow gauge line climbing from Ballymena through the Braid Valley to its terminus at Retreat, just beyond Parkmore on the Antrim plateau. Despite its ambitious name, the line never reached Cushendall or Red Bay — those extensions were planned but never built. At over 1,100 feet above sea level near its terminus, it was one of the highest railways in Ireland.",
-  "history": "Incorporated in 1872 with the intention of reaching the Antrim coast at Red Bay, the railway opened in stages from 1875. In the event, construction stopped at Retreat, beyond Parkmore on the Antrim plateau, and the coastal section was never completed. The route climbed steeply through the Braid Valley from Ballymena before cresting the plateau. The railway connected remote farming and limestone-quarrying communities to the market town of Ballymena and the wider rail network. It was worked by the Midland Railway (NCC) from 1884 and later became part of the LMS (NCC) system.",
-  "closure": "Passenger services were withdrawn in 1930, with goods traffic ending shortly after. The line was never a commercial success given its challenging terrain and sparse population. Much of the trackbed survives as a distinctive feature in the Antrim plateau landscape.",
+  "overview": "The Ballymena, Cushendall and Red Bay Railway was a 3 ft narrow-gauge line built to carry iron ore from the Glenravel valley and the Antrim plateau down to Ballymena. It ran 16 miles from Ballymena to Retreat, with branches to the mines around Cargan and Parkmore, and near Parkmore it reached the highest point of any railway in Ireland. Despite its name it never reached Cushendall or Red Bay.",
+  "history": "Authorised in 1872, the BC&RB was the first narrow-gauge railway in Ireland sanctioned by Parliament. It opened in May 1875 as a mineral line, and at first it made money from the iron mines. When the market for ore collapsed, the Belfast and Northern Counties Railway took it over in October 1884. The B&NCR introduced passenger trains in 1886, running as far as Parkmore. Trains took around 50 minutes for the climb from Ballymena and 40 for the run back down. Tourists bound for Glenariff and Cushendall hired road transport at Parkmore. The B&NCR became part of the Midland Railway in 1903, and the line was then run by its Northern Counties Committee, part of the LMS from 1923.",
+  "closure": "Passenger trains ended on 1 October 1930. Goods traffic dwindled through the 1930s, with several stations closing completely in 1937, and the line closed in 1940. Parts of the trackbed can still be traced across the Antrim plateau.",
   "stations": [
     {
       "name": "Ballymena",
       "status": "open",
-      "notes": "Southern terminus and junction with the main Belfast–L/Derry line, still served by NI Railways."
+      "notes": "Still open on the Belfast–Derry line."
     },
     {
       "name": "Ballygarvey",
       "status": "closed",
-      "notes": "First stop north of Ballymena. Closed 1930."
+      "notes": "Opened 1 October 1888; closed 1 October 1930."
     },
     {
       "name": "Ballycloughan",
       "status": "closed",
-      "notes": "Rural halt in the Braid Valley. Closed 1930."
+      "notes": "Opened with the passenger service in 1886. Opened 5 April 1886; closed 3 June 1940."
     },
     {
       "name": "Rathkenny",
       "status": "closed",
-      "notes": "Small stop serving the Rathkenny area. Closed 1930."
+      "notes": "Opened 5 April 1886; closed 3 June 1940."
     },
     {
       "name": "Clough Road",
       "status": "closed",
-      "notes": "Halt on the climb towards the Antrim plateau. Closed 1930."
+      "notes": "Opened 5 April 1886; closed 1 October 1930."
     },
     {
       "name": "Knockanally",
       "status": "closed",
-      "notes": "Rural halt as the line climbed higher into the hills. Closed 1930."
+      "notes": "Renamed Martinstown in 1920; mineral line to Crooknahaya. Opened 5 April 1886; closed 12 April 1937."
     },
     {
       "name": "Cross Roads",
       "status": "closed",
-      "notes": "Wayside halt serving surrounding farmland. Closed 1930."
+      "notes": "Originally Carrowcowan. Opened 1 August 1886; closed 1 October 1930."
     },
     {
       "name": "Cargan",
       "status": "closed",
-      "notes": "Principal intermediate station; served the local quarrying community. Closed 1930."
+      "notes": "Centre of the Glenravel iron mines. Opened 1889; closed 12 April 1937."
     },
     {
       "name": "Parkmore",
       "status": "closed",
-      "notes": "Near the summit of the line, over 1,100 ft above sea level. Closed 1930."
+      "notes": "End of the passenger line; road connection to Glenariff. Opened 1 September 1888; closed 1 October 1930."
     },
     {
       "name": "Retreat",
       "status": "closed",
-      "notes": "Northern terminus of the line on the Antrim plateau. The planned extension to Cushendall and Red Bay was never built. Closed 1930."
+      "notes": "Goods only; terminus of the line. Opened May 1875; closed 1940."
     }
   ],
   "timeline": [
     {
       "year": 1872,
-      "event": "Company incorporated by Act of Parliament with plans to reach Red Bay"
+      "event": "Company incorporated: the first narrow-gauge railway in Ireland sanctioned by Parliament"
     },
     {
       "year": 1875,
-      "event": "First section opens: Ballymena to Parkmore"
-    },
-    {
-      "year": 1876,
-      "event": "Extension to Retreat completed — final terminus, coastal section never built"
+      "event": "Line opens in May for iron ore traffic, Ballymena to Retreat"
     },
     {
       "year": 1884,
-      "event": "Worked by Midland Railway (NCC)"
+      "event": "Taken over by the Belfast and Northern Counties Railway"
+    },
+    {
+      "year": 1886,
+      "event": "Passenger trains introduced, running to Parkmore"
     },
     {
       "year": 1903,
-      "event": "Absorbed by Belfast & Northern Counties Railway"
+      "event": "B&NCR becomes part of the Midland Railway (Northern Counties Committee)"
+    },
+    {
+      "year": 1920,
+      "event": "Knockanally renamed Martinstown"
     },
     {
       "year": 1923,
-      "event": "Becomes part of LMS (NCC)"
+      "event": "Becomes part of the LMS (NCC)"
     },
     {
       "year": 1930,
-      "event": "Passenger services withdrawn; line closes"
+      "event": "Passenger trains end on 1 October"
+    },
+    {
+      "year": 1940,
+      "event": "Goods traffic ends and the line closes"
     }
   ],
   "company_id": "ballymena-cushendall-redbay"

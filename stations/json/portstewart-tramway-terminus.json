@@ -5,11 +5,15 @@
   "closed": 1926,
   "status": "closed",
   "operator": "Portstewart Tramway Company",
-  "lines": [
-    "Portstewart Tramway (closed 1926)"
-  ],
+  "lines": ["Portstewart Tramway (closed 1926)"],
   "overview": "The town terminus of the Portstewart Tramway, located in the seaside resort of Portstewart on the north Antrim coast. The tramway brought rail passengers the final mile and a half from the NCC main line into the heart of the town.",
   "history": "The terminus opened in 1882 and served as the arrival and departure point for visitors travelling by steam tram from the NCC main line station. Portstewart was a popular Victorian seaside resort and the tramway was a key part of its tourist infrastructure. The terminus closed on 31 January 1926 when the tramway was discontinued in favour of motor bus services.",
   "lat": 55.18734430658094,
-  "lng": -6.708297993304132
+  "lng": -6.708297993304132,
+  "commons_files": ["Portstewart Tramway train 1927.png"],
+  "commons_category": "Portstewart Tramway",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Portstewart_Tramway_train_1927.png/960px-Portstewart_Tramway_train_1927.png", "caption": "A Portstewart Tramway train, 1927", "credit": {"author": "Unknown", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Portstewart_Tramway_train_1927.png", "source_name": "Wikimedia Commons"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Streetlife_Museum_20190202_110203_%2846899843694%29.jpg/960px-Streetlife_Museum_20190202_110203_%2846899843694%29.jpg", "caption": "Portstewart Tramway engine preserved at the Streetlife Museum, Hull (2019)", "credit": {"author": "Irid Escent", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Streetlife_Museum_20190202_110203_(46899843694).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

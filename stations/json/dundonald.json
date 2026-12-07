@@ -1,0 +1,19 @@
+{
+  "id": "dundonald",
+  "name": "Dundonald",
+  "opened": "6 May 1850",
+  "closed": "24 April 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Dundonald station served the village of Dundonald, five miles from Queen's Quay.",
+  "history": "The BCDR opened the station on 6 May 1850, and it closed on 24 April 1950, just short of a hundred years later. The buildings were demolished after the line was lifted, and the trackbed is now the Comber Greenway.",
+  "address": "County Down",
+  "lat": 54.586579,
+  "lng": -5.800923,
+  "wikidata": "Q5314899",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Dundonald_station_-_Geograph-3772137-by-Albert-Bridge.jpg", "caption": "Dundonald station - Geograph-3772137-by-Albert-Bridge (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dundonald_station_-_Geograph-3772137-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Dundonald_station_-_Geograph-3772161-by-Albert-Bridge.jpg", "caption": "Dundonald station - Geograph-3772161-by-Albert-Bridge (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dundonald_station_-_Geograph-3772161-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

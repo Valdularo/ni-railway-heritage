@@ -18,5 +18,12 @@
   "connections": "Close to Queen's University Belfast, Botanic Gardens and the Ulster Museum. Metro bus services serve the Lisburn Road and University Road corridors.",
   "address": "Botanic Avenue, Belfast",
   "lat": 54.5883819,
-  "lng": -5.9326473
+  "lng": -5.9326473,
+  "wikidata": "Q2911648",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Botanic_station%2C_Belfast_%282%29_-_geograph.org.uk_-_1158626.jpg", "caption": "Botanic station, Belfast (2) (1976)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Botanic_station,_Belfast_(2)_-_geograph.org.uk_-_1158626.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Botanic_station%2C_Belfast_%284%29_-_geograph.org.uk_-_2465342.jpg", "caption": "Botanic station, Belfast (4) (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Botanic_station,_Belfast_(4)_-_geograph.org.uk_-_2465342.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Botanic_railway_station_1%2C_Belfast.JPG/960px-Botanic_railway_station_1%2C_Belfast.JPG", "caption": "Botanic railway station 1, Belfast (2013)", "credit": {"author": "Bazonka", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Botanic_railway_station_1,_Belfast.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Translink_NI_Railways_Class_4000_%284019%29_at_Botanic_station.jpg/960px-Translink_NI_Railways_Class_4000_%284019%29_at_Botanic_station.jpg", "caption": "Translink NI Railways Class 4000 (4019) at Botanic station (2023)", "credit": {"author": "davwheat", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Translink_NI_Railways_Class_4000_(4019)_at_Botanic_station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

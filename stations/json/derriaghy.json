@@ -18,5 +18,12 @@
   "connections": "Limited local bus connections in the Derriaghy area.",
   "address": "Derriaghy, County Antrim",
   "lat": 54.5423922,
-  "lng": -6.017688
+  "lng": -6.017688,
+  "wikidata": "Q3969522",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Derriaghy_railway_station_in_2004.jpg", "caption": "Derriaghy railway station in 2004", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Derriaghy_railway_station_in_2004.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Railway_Bridge_-_geograph.org.uk_-_345382.jpg", "caption": "Railway Bridge (2003)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway_Bridge_-_geograph.org.uk_-_345382.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Train%2C_Derriaghy_station_%281%29_-_geograph.org.uk_-_1222379.jpg", "caption": "Train, Derriaghy station (1) (2009)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Derriaghy_station_(1)_-_geograph.org.uk_-_1222379.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Derriaghy_Platform_2.jpg/960px-Derriaghy_Platform_2.jpg", "caption": "Derriaghy Platform 2 (2024)", "credit": {"author": "WakefulNI", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Derriaghy_Platform_2.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

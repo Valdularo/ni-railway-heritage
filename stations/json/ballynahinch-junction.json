@@ -1,0 +1,21 @@
+{
+  "id": "ballynahinch-junction",
+  "name": "Ballynahinch Junction",
+  "opened": "10 September 1858",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle", "BCDR Ballynahinch Branch"],
+  "overview": "Ballynahinch Junction was where the Ballynahinch branch left the BCDR main line to Downpatrick.",
+  "history": "The BCDR opened the station on 10 September 1858 with the line to Ballynahinch. When the line was extended to Downpatrick in 1859 it became a junction. It closed on 16 January 1950.",
+  "address": "County Down",
+  "lat": 54.4267,
+  "lng": -5.82129,
+  "wikidata": "Q4852247",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Ballynahinch_Junction_-_geograph.org.uk_-_348498.jpg", "caption": "Ballynahinch Junction (1980)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballynahinch_Junction_-_geograph.org.uk_-_348498.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ballynahinch_Junction_-_geograph.org.uk_-_348478.jpg", "caption": "Ballynahinch Junction (1980)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballynahinch_Junction_-_geograph.org.uk_-_348478.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Former_Ballynahinch_Junction_-_Geograph-3062461-by-Albert-Bridge.jpg", "caption": "Former Ballynahinch Junction - Geograph-3062461-by-Albert-Bridge (1983)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Ballynahinch_Junction_-_Geograph-3062461-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Ballynahinch_Junction_Station_-_geograph.org.uk_-_1030838.jpg", "caption": "Ballynahinch Junction Station (2008)", "credit": {"author": "Alistair McCann", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballynahinch_Junction_Station_-_geograph.org.uk_-_1030838.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

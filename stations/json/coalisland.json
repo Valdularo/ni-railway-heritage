@@ -1,0 +1,16 @@
+{
+  "id": "coalisland",
+  "name": "Coalisland",
+  "opened": "28 July 1879",
+  "closed": "1 April 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Cookstown Branch"],
+  "overview": "Coalisland was the first station on the GNR's branch from Dungannon to Cookstown, serving a village known for its coal mines and brickworks.",
+  "history": "The Great Northern Railway opened the station on 28 July 1879. Passenger trains ended on 16 January 1956. Goods trains carried on, mainly for the coal mines around the village, after the line north of Coalisland closed in the late 1950s. Coalisland outlived the Derry Road by a few weeks, closing on 1 April 1965.",
+  "address": "County Tyrone",
+  "lat": 54.5395,
+  "lng": -6.7073,
+  "wikidata": "Q5137888"
+}
+

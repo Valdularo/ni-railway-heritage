@@ -26,8 +26,11 @@
   "lat": 54.7180968,
   "lng": -6.2114756,
   "images": [
-    { "file": "../../images/stations/antrim/antrim-1.jpg", "caption": "A train at Antrim Station. <br/>By WakefulNI - Own work, CC BY-SA 4.0, <a href='https://commons.wikimedia.org/w/index.php?curid=146888826' target='_blank'><br/>View on Wikimedia Commons</a>" },
-    { "file": "../../images/stations/antrim/antrim-2.jpg", "caption": "Antrim Station Entrance. <br/>By Wilson Adams, CC BY-SA 2.0, <a href='https://commons.wikimedia.org/w/index.php?curid=13151319' target='_blank'><br/>View on Wikimedia Commons</a>" }
-]
+    { "file": "antrim/antrim-1.jpg", "caption": "A train at Antrim Station.", "credit": {"author": "WakefulNI", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/w/index.php?curid=146888826", "source_name": "Wikimedia Commons"} },
+    { "file": "antrim/antrim-2.jpg", "caption": "Antrim Station entrance.", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "license_url": "https://creativecommons.org/licenses/by-sa/2.0/", "source": "https://commons.wikimedia.org/w/index.php?curid=13151319", "source_name": "Wikimedia Commons"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Antrim_Station_-_geograph.org.uk_-_603505.jpg", "caption": "Antrim Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Antrim_Station_-_geograph.org.uk_-_603505.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Railcar_at_Antrim_-_geograph.org.uk_-_1108855.jpg", "caption": "Railcar at Antrim (1974)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railcar_at_Antrim_-_geograph.org.uk_-_1108855.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Antrim_Station_-_geograph.org.uk_-_590228.jpg", "caption": "Antrim Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Antrim_Station_-_geograph.org.uk_-_590228.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ],
+  "wikidata": "Q3968882"
 }
-

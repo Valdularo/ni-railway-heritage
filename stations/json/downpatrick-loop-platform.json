@@ -1,0 +1,20 @@
+{
+  "id": "downpatrick-loop-platform",
+  "name": "Downpatrick Loop Platform",
+  "opened": "8 July 1892",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle", "BCDR Ardglass Branch"],
+  "overview": "The Loop Platform was an interchange station on the triangle of lines just south of Downpatrick, with no road access.",
+  "history": "The BCDR opened the platform on 8 July 1892, together with a direct curve for Belfast–Newcastle trains and the Ardglass branch. Through trains stopped here, and passengers for Downpatrick changed to a connecting train. It closed on 16 January 1950. The heritage Downpatrick and County Down Railway reopened it in 1987.",
+  "address": "County Down",
+  "lat": 54.324006,
+  "lng": -5.730058,
+  "wikidata": "Q5303243",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Downpatrick_Loop_Platform_-_geograph.org.uk_-_350087.jpg", "caption": "Downpatrick Loop Platform (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Downpatrick_Loop_Platform_-_geograph.org.uk_-_350087.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Downpatrick_Loop_Platform_-_geograph.org.uk_-_350091.jpg", "caption": "Downpatrick Loop Platform (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Downpatrick_Loop_Platform_-_geograph.org.uk_-_350091.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Atlas%2C_Loop_Platform.jpg/960px-Atlas%2C_Loop_Platform.jpg", "caption": "Atlas, Loop Platform (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Atlas,_Loop_Platform.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
+}

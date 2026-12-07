@@ -1,0 +1,18 @@
+{
+  "id": "ballynahinch",
+  "name": "Ballynahinch",
+  "opened": "10 September 1858",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Ballynahinch Branch"],
+  "overview": "Ballynahinch was the end of the short BCDR branch from Ballynahinch Junction.",
+  "history": "The BCDR opened the station on 10 September 1858. It was the end of the line from Comber until the following year, when the main line was extended from Ballynahinch Junction to Downpatrick and Ballynahinch became a branch. It closed on 16 January 1950.",
+  "address": "County Down",
+  "lat": 54.4036,
+  "lng": -5.89384,
+  "wikidata": "Q4852251",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Former_railway_station%2C_Ballynahinch_-_geograph.org.uk_-_2831059.jpg", "caption": "Former railway station, Ballynahinch (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Ballynahinch_-_geograph.org.uk_-_2831059.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "tynan",
+  "name": "Tynan",
+  "opened": "25 May 1858",
+  "closed": "October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–Armagh–Tynan", "Clogher Valley Railway"],
+  "overview": "Tynan and Caledon was a station on the Great Northern Railway's line from Portadown and Armagh to Clones, and the eastern end of the Clogher Valley Railway.",
+  "history": "The Ulster Railway opened the station on 25 May 1858 as Tynan, Caledon & Middletown, and renamed it Tynan & Caledon on 1 January 1880. The Clogher Valley Railway arrived on 2 May 1887. Its trains shared the station rather than having a building of their own, and alongside it the CVR had a narrow-gauge yard with an engine shed, turntable, water tank and a shed where goods were moved between the two gauges. The CVR closed on 1 January 1942. The GNR station closed in October 1957. Its derelict signal cabin still stands.",
+  "address": "County Armagh",
+  "lat": 54.339672,
+  "lng": -6.821365,
+  "commons_files": ["Tynan Signal Cabin (geograph 4212457).jpg"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Tynan_Signal_Cabin_%28geograph_4212457%29.jpg/960px-Tynan_Signal_Cabin_%28geograph_4212457%29.jpg", "caption": "Tynan Signal Cabin (2014)", "credit": {"author": "Milepost98", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Tynan_Signal_Cabin_(geograph_4212457).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ],
+  "wikidata": "Q7860433"
+}

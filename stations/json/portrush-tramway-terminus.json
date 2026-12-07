@@ -9,5 +9,10 @@
   "overview": "The Portrush Tramway Terminus was the western starting point of the Giant's Causeway Tramway, located in the seaside resort town of Portrush. It was distinct from the main Portrush railway station on the NCC Portrush branch.",
   "history": "The terminus opened in 1883 as the departure point for the world's first hydroelectric railway. Portrush was already a popular seaside resort served by the NCC branch from Coleraine, and the tramway extended that tourist reach along the clifftops to the Giant's Causeway. The terminus closed on 30 September 1949 along with the rest of the line.",
   "lat": 55.20082260309823,
-  "lng": -6.6448949310902865
+  "lng": -6.6448949310902865,
+  "wikidata": false,
+  "commons_files": ["Tramcars at Portrush Station.png"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tramcars_at_Portrush_Station.png/960px-Tramcars_at_Portrush_Station.png", "caption": "Giant's Causeway Tramway tramcars outside Portrush station", "credit": {"author": "Robert French", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Tramcars_at_Portrush_Station.png", "source_name": "Wikimedia Commons"} }
+  ]
 }

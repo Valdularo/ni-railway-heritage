@@ -18,5 +18,12 @@
   "connections": "Local bus connections to Lisburn and Belfast.",
   "address": "Lambeg, County Antrim",
   "lat": 54.5296586,
-  "lng": -6.0296261
+  "lng": -6.0296261,
+  "wikidata": "Q3969911",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lambeg_railway_station_in_2005.jpg", "caption": "Lambeg railway station in 2005", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Lambeg_railway_station_in_2005.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Lambeg_station_%281971%29_-_geograph.org.uk_-_991887.jpg", "caption": "Lambeg station (1971)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Lambeg_station_(1971)_-_geograph.org.uk_-_991887.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Lambeg_Station_-_geograph.org.uk_-_619710.jpg", "caption": "Lambeg Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Lambeg_Station_-_geograph.org.uk_-_619710.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Lambeg_%281%29.jpg/960px-Lambeg_%281%29.jpg", "caption": "Lambeg (1) (2014)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Lambeg_(1).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

@@ -1,0 +1,53 @@
+{
+  "id": "gnri-cookstown-branch",
+  "name": "GNR(I) Cookstown Branch",
+  "subtitle": "Great Northern Railway (Ireland)",
+  "opened": 1879,
+  "closed": 1956,
+  "length_miles": 14,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Cookstown branch left the Derry Road at Dungannon and ran north through the coal-mining district of Coalisland and the village of Stewartstown to the market town of Cookstown. It was the only branch ever built off the Portadown–Omagh line.",
+  "history": "The Great Northern Railway opened the branch in the summer of 1879: Coalisland and Stewartstown on 28 July and Cookstown on 28 August. At Cookstown the GNR station stood beside the older Belfast and Ballymena (later Northern Counties) station, which had opened in 1856. The two were run separately, with a connecting line used only for goods wagons. Coal from the Coalisland mines was an important source of traffic.",
+  "closure": "Passenger trains ended on 16 January 1956, nine years before the main line. Goods trains ran to Cookstown until 1959, and to Coalisland until 1 April 1965, a few weeks after the Derry Road itself had closed. The listed GNR station building at Cookstown survives.",
+  "stations": [
+    {
+      "name": "Dungannon",
+      "status": "closed",
+      "notes": "Junction with the Portadown–Derry main line. Closed 15 February 1965."
+    },
+    {
+      "name": "Coalisland",
+      "status": "closed",
+      "notes": "Passengers to 1956; goods to 1965. Opened 28 July 1879; closed 1 April 1965."
+    },
+    {
+      "name": "Stewartstown",
+      "status": "closed",
+      "notes": "Passengers to 1956. Opened 28 July 1879; closed 1958."
+    },
+    {
+      "name": "Cookstown (GNR)",
+      "status": "closed",
+      "notes": "Listed station building survives. Opened 28 August 1879; closed 5 October 1959."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1879,
+      "event": "Branch opens to Coalisland and Stewartstown (28 July) and Cookstown (28 August)"
+    },
+    {
+      "year": 1956,
+      "event": "Passenger services end on 16 January"
+    },
+    {
+      "year": 1959,
+      "event": "Goods traffic to Cookstown ends"
+    },
+    {
+      "year": 1965,
+      "event": "Last goods trains to Coalisland; branch closes on 1 April"
+    }
+  ],
+  "company_id": "gnri"
+}

@@ -18,5 +18,12 @@
   "connections": "Local bus services connect Mossley West to Newtownabbey and Belfast.",
   "address": "The Glade, Mossley, Newtownabbey",
   "lat": 54.6968183,
-  "lng": -5.9510752
+  "lng": -5.9510752,
+  "wikidata": "Q3970237",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mossley_West_%281%29.jpg/960px-Mossley_West_%281%29.jpg", "caption": "Mossley West (1) (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Mossley_West_(1).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Mossley_West_station%2C_Newtownabbey_%281%29_-_geograph.org.uk_-_2984730.jpg", "caption": "Mossley West station, Newtownabbey (1) (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Mossley_West_station,_Newtownabbey_(1)_-_geograph.org.uk_-_2984730.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Train%2C_Mossley_West%2C_Newtownabbey_-_geograph.org.uk_-_2984938.jpg", "caption": "Train, Mossley West, Newtownabbey (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Mossley_West,_Newtownabbey_-_geograph.org.uk_-_2984938.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%22999%22_sign%2C_Mossley_West_station%2C_Newtownabbey_%28December_2016%29_-_geograph.org.uk_-_5240115.jpg", "caption": "\"999\" sign, Mossley West station, Newtownabbey (December 2016)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:%22999%22_sign,_Mossley_West_station,_Newtownabbey_(December_2016)_-_geograph.org.uk_-_5240115.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

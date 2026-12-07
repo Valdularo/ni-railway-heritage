@@ -1,0 +1,21 @@
+{
+  "id": "omagh",
+  "name": "Omagh",
+  "opened": "13 September 1852",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry", "GNR(I) Omagh–Enniskillen"],
+  "overview": "Omagh was the GNR(I)'s main junction in the west, where the Portadown line met the Londonderry and Enniskillen Railway.",
+  "history": "The Londonderry and Enniskillen Railway opened the first station at Omagh on 13 September 1852, when its line from Derry reached the town. The Portadown, Dungannon and Omagh Junction Railway arrived from the east in September 1861. Temporary stations near the junction were used until 3 March 1863, when a new joint station opened there. On 24 November 1950 five permanent-way workers were killed when a passenger train struck them in heavy fog as it entered the station; the Omagh rail tragedy is remembered with a memorial stone and garden. Trains to Enniskillen ended on 1 October 1957, and the station closed when the Derry Road closed on 15 February 1965.",
+  "address": "County Tyrone",
+  "lat": 54.59847,
+  "lng": -7.30955,
+  "wikidata": "Q7089390",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Omagh_Station_-_geograph.org.uk_-_332912.jpg", "caption": "Omagh Station (1957)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Omagh_Station_-_geograph.org.uk_-_332912.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Omagh_Railway_Station_-_front_view._-_geograph.org.uk_-_336543.jpg", "caption": "Omagh Railway Station - front view. (2006)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Omagh_Railway_Station_-_front_view._-_geograph.org.uk_-_336543.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Location_of_old_Railway_Station%2C_Omagh_-_geograph.org.uk_-_334042.jpg", "caption": "Location of old Railway Station, Omagh (2007)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Location_of_old_Railway_Station,_Omagh_-_geograph.org.uk_-_334042.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Former_railway_goods_building%2C_Omagh_%28geograph_6621300%29.jpg/960px-Former_railway_goods_building%2C_Omagh_%28geograph_6621300%29.jpg", "caption": "Former railway goods building, Omagh (2020)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_goods_building,_Omagh_(geograph_6621300).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

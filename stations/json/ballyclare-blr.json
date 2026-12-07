@@ -1,0 +1,16 @@
+{
+  "id": "ballyclare-blr",
+  "name": "Ballyclare (B&LR)",
+  "opened": "24 August 1878",
+  "closed": "3 July 1950",
+  "status": "closed",
+  "operator": "Ballymena & Larne Railway",
+  "lines": ["Ballymena & Larne Railway (Doagh branch)"],
+  "overview": "Ballyclare was the main town on the branch, and its paper mill kept goods trains running from Larne until 1950.",
+  "history": "The Ballymena and Larne Railway reached Ballyclare in 1877, and Wikipedia gives 24 August 1878 for the station's opening. It was a separate station from the Northern Counties' broad-gauge Ballyclare terminus. Passenger trains ended on 1 October 1930. Goods traffic, mostly for the town's paper mill, carried on until the Ulster Transport Authority closed the last part of the line, Larne to Ballyclare, on 3 July 1950, after the mill shut.",
+  "address": "County Antrim",
+  "lat": 54.75085,
+  "lng": -5.99779,
+  "wikidata": "Q4852033"
+}
+

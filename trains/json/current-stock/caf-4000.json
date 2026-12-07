@@ -1,26 +1,37 @@
 {
   "id": "caf-4000",
-  "name": "CAF Class 4000",
+  "name": "NIR Class 4000 (C4K)",
   "type": "Diesel Multiple Unit",
   "manufacturer": "CAF (Construcciones y Auxiliar de Ferrocarriles), Spain",
-  "introduced": 2004,
-  "retired": null,
-  "status": "active",
   "operator": "NI Railways",
   "era": "modern",
-  "lines": ["Belfast-Newry", "Belfast-Bangor", "Belfast-Larne", "Belfast-L/Derry", "Coleraine-Portrush"],
-  "overview": "The CAF Class 4000 is the flagship fleet of NI Railways, introduced in 2004 as a major upgrade to passenger services across the network. Built by the Spanish manufacturer CAF, the Class 4000 units are modern, air-conditioned diesel multiple units that form the backbone of NI Railways operations and are used on all principal routes.",
-  "history": "The Class 4000 units were ordered as part of a significant investment in the NI Railways network in the early 2000s, funded by the Department for Regional Development. Built at CAF's factory in Beasain in the Basque Country of Spain, they were delivered from 2004 and entered service progressively across the network. The introduction of the Class 4000 represented a step change in passenger experience, offering air conditioning, improved accessibility, and greater reliability compared to the older Class 3000 fleet. The units operate in 3-car formations and can be coupled together for higher capacity services. They have been well regarded by passengers and operators and have significantly improved the attractiveness of rail travel in Northern Ireland.",
+  "introduced": 2011,
+  "retired": null,
+  "status": "active",
+  "number_built": "20 trains (81 carriages)",
+  "fleet_numbers": "4001–4013 (3-car), 4014–4020 (6-car)",
+  "summary": "Twenty CAF diesel trains that entered service in 2011–12. Seven were lengthened to six carriages from 2021, making them the longest trains on the network.",
+  "lines": ["belfast-newry", "belfast-bangor", "belfast-larne", "belfast-derry", "coleraine-portrush"],
+  "overview": "The Class 4000, or \"C4K\", is the newest train in the NI Railways fleet. Built by CAF, which also supplied the Class 3000, it is a diesel multiple unit with more seats and better fuel economy than its predecessor. Twenty trains entered service in 2011–12 to replace the last of the Class 80 and Class 450 trains, and seven of them have since been extended from three to six carriages.",
+  "history": "Under the \"New Trains Two\" programme, Translink set out to replace its remaining Class 80 and Class 450 trains and to grow the fleet so it could run more frequent services. Bombardier, Hyundai Rotem and CAF bid for the contract, and in March 2009 CAF won it with a development of the Class 3000. The first train arrived in March 2011 and entered passenger service on 29 September 2011; the last was delivered in July 2012. In 2018 Translink took up an option in the original order for 21 extra carriages, costing £50 million, to lengthen seven trains to six carriages. The first six-car train entered service in September 2021.",
   "specifications": {
-    "wheel_arrangement": "3-car sets",
-    "top_speed_mph": 100,
-    "seats": 164,
-    "power": "Diesel",
-    "formation": "3-car sets",
-    "traction": "Diesel electric",
-    "air_conditioning": true,
-    "accessibility": true
+    "formation": "13 three-car trains and 7 six-car trains",
+    "seats": "212 (3-car) or 442 (6-car)",
+    "top_speed": "90 mph (145 km/h)",
+    "engine": "MTU 6H 1800 R84 diesel, 390 kW (523 hp) each",
+    "transmission": "ZF Ecomat 6-speed automatic",
+    "gauge": "5 ft 3 in (Irish gauge)"
   },
   "individual_locomotives": [],
-  "images": []
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/C4K_train%2C_Coleraine_-_geograph.org.uk_-_2865071.jpg", "caption": "A Class 4000 at Coleraine (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:C4K_train,_Coleraine_-_geograph.org.uk_-_2865071.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Translink_NI_Railways_Class_4000_%284013%29_at_Lanyon_Place_Platform_4.jpg/960px-Translink_NI_Railways_Class_4000_%284013%29_at_Lanyon_Place_Platform_4.jpg", "caption": "Unit 4013 at Lanyon Place (2023)", "credit": {"author": "davwheat", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Translink_NI_Railways_Class_4000_(4013)_at_Lanyon_Place_Platform_4.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/NIR_Class_4000_no._4020_at_Portrush%2C_06-08-2025.jpg/960px-NIR_Class_4000_no._4020_at_Portrush%2C_06-08-2025.jpg", "caption": "Six-car unit 4020 at Portrush (August 2025)", "credit": {"author": "Cutlass", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:NIR_Class_4000_no._4020_at_Portrush,_06-08-2025.jpg", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/NIR_C4K_4013_interior.jpg/960px-NIR_C4K_4013_interior.jpg", "caption": "Inside unit 4013 (2023)", "credit": {"author": "TL9027", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_C4K_4013_interior.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ],
+  "sources": [
+    { "title": "NIR Class 4000 — Wikipedia", "url": "https://en.wikipedia.org/wiki/NIR_Class_4000" }
+  ],
+  "commons_files": ["NIR Class 4000 no. 4020 at Portrush, 06-08-2025.jpg", "NIR C4K 4013 interior.jpg", "Translink NI Railways Class 4000 (4013) at Lanyon Place Platform 4.jpg", "C4K train, Coleraine - geograph.org.uk - 2865071.jpg"],
+  "commons_category": "NIR Class 4000"
 }

@@ -18,5 +18,11 @@
   "connections": "Limited local connections. Portrush town centre is nearby.",
   "address": "Portrush, County Antrim",
   "lat": 55.1962242,
-  "lng": -6.6611895
+  "lng": -6.6611895,
+  "commons_files": ["Dhu Varren railway station 1.jpg", "Dhu Varren Halt - geograph.org.uk - 222925.jpg", "Dhu Varren station (2) - geograph.org.uk - 785584.jpg", "Train approaching Dhu Varren station - geograph.org.uk - 2425410.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Dhu_Varren_railway_station_1.jpg", "caption": "Dhu Varren station (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dhu_Varren_railway_station_1.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Dhu_Varren_Halt_-_geograph.org.uk_-_222925.jpg", "caption": "Dhu Varren Halt (2006)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dhu_Varren_Halt_-_geograph.org.uk_-_222925.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Train_approaching_Dhu_Varren_station_-_geograph.org.uk_-_2425410.jpg", "caption": "Train approaching Dhu Varren station (1990)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_approaching_Dhu_Varren_station_-_geograph.org.uk_-_2425410.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

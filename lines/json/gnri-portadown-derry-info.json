@@ -1,121 +1,165 @@
 {
   "id": "gnri-portadown-derry",
-  "name": "GNR(I) Portadown–Dungannon–L/Derry",
+  "name": "GNR(I) Portadown–L/Derry",
   "subtitle": "Great Northern Railway (Ireland)",
-  "opened": 1858,
+  "opened": "1847–1861",
   "closed": 1965,
-  "length_miles": 73,
+  "length_miles": 75,
   "gauge": "5ft 3in (Irish standard gauge)",
-  "overview": "The Portadown to Londonderry line via Dungannon was one of the most strategically important routes operated by the Great Northern Railway (Ireland). Stretching across mid-Ulster, it connected communities that had no alternative rail access and served both passenger and freight traffic for over a century before its closure in 1965. Together with its Cookstown Branch from Dungannon Junction, the line served a large swathe of County Tyrone and Londonderry.",
-  "history": "The line was built in stages, with the section from Portadown to Dungannon opening in 1858. The route was extended progressively westward through Donaghmore, Pomeroy and Carrickmore before reaching Omagh in 1861, where it connected with the broader GNR(I) network, then onwards via Newtownstewart and Strabane to L/Derry. A 14-mile branch from Dungannon Junction north to the market town of Cookstown opened in 1879, serving Stewartstown and the agricultural communities of mid-Tyrone. The line carried livestock, goods and passengers across some of the most rural parts of Northern Ireland, climbing through the Sperrin foothills before descending into the Strule valley at Omagh.",
-  "closure": "The Cookstown Branch closed in 1956 ahead of the main line. The Portadown to L/Derry route itself was closed on 15 February 1965 as part of the Ulster Transport Authority's programme of railway closures, which mirrored the Beeching cuts taking place across Britain at the same time. The closures were controversial and their economic impact on rural communities was significant and long-lasting — mid-Ulster has had no rail connection since.",
+  "overview": "The \"Derry Road\" was the Great Northern Railway (Ireland) route from Portadown through Dungannon, Pomeroy and Omagh to Strabane and Derry. It crossed the hills of mid-Tyrone, where it reached the highest point on any Irish-gauge railway in Ireland, then followed the Strule and Mourne valleys and ran down the west bank of the Foyle through County Donegal to its terminus at Derry Foyle Road. It was a rival to the Northern Counties line via Coleraine: slower for passengers, but carrying more of the goods traffic between the two cities. Its closure in 1965 left Tyrone without a railway.",
+  "history": "The line was built by two companies from opposite ends. The Londonderry and Enniskillen Railway opened from a temporary terminus at Cow Market in Derry to Strabane on 19 April 1847, moved to its permanent Foyle Road terminus in 1850, and reached Newtownstewart and Omagh in 1852. Working from the east, the Portadown, Dungannon and Omagh Junction Railway opened from Portadown to Dungannon on 5 April 1858. Viscount Northland objected to smoky locomotives crossing his land, so the line beyond Dungannon had to go through a half-mile tunnel. The tunnel and the rest of the route to Omagh, including an iron lattice viaduct over the River Blackwater, opened on 2 September 1861 and completed the through route. The PD&O was leased to the Ulster Railway, which became part of the Great Northern Railway in 1876; the GNR absorbed the L&ER in 1883. As traffic grew, the GNR doubled the track between Portadown and Annaghmore, between Dungannon and Donaghmore, and between Derry and St Johnston. Road competition after the First World War meant most of that was singled again from 1932. To cut costs the GNR opened wayside halts for its railbuses, and in the 1950s introduced BUT diesel railcars on Derry Road services. In 1879 a branch was opened from Dungannon to Cookstown. On 24 November 1950 five railwaymen were killed in fog at Omagh.",
+  "closure": "When most of the GNR's cross-border lines closed in 1957, the Derry Road was kept open and even gained some traffic from them. The Ulster Transport Authority took over the GNR's lines in Northern Ireland in 1958 and closed the whole route on 15 February 1965, as part of a programme of closures that mirrored the Beeching cuts in Britain. The closure was controversial. It left Dungannon, Omagh and Strabane, and much of mid-Ulster, without a railway, as they still are today. Reopening parts of the route has been proposed in recent all-island rail reviews.",
   "stations": [
     {
       "name": "Portadown",
       "status": "open",
-      "notes": "Still served by NI Railways on the Belfast–Newry line"
+      "notes": "Still open on the Belfast–Newry line. Start of the Derry Road."
     },
     {
       "name": "Annakeera Crossing",
       "status": "closed",
-      "notes": "Crossing point, no station"
+      "notes": "Request halt at a level crossing by June 1938; closed 13 June 1960."
     },
     {
       "name": "Annaghmore",
       "status": "closed",
-      "notes": ""
+      "notes": "Double track to Portadown 1902–1959. Opened 5 April 1858; closed 15 February 1965."
     },
     {
       "name": "Vernersbridge",
       "status": "closed",
-      "notes": ""
+      "notes": "Built to match the Verner family home. Opened 1858; closed 1954."
     },
     {
       "name": "Trew and Moy",
       "status": "closed",
-      "notes": ""
+      "notes": "Busy with horses from the Moy horse fair. Opened 1858; closed 15 February 1965."
     },
     {
       "name": "Dungannon",
       "status": "closed",
-      "notes": "Junction for the Cookstown branch"
-    },
-    {
-      "name": "Stewartstown",
-      "status": "closed",
-      "notes": "On the Cookstown branch"
-    },
-    {
-      "name": "Cookstown",
-      "status": "closed",
-      "notes": "Terminus of the Cookstown branch"
+      "notes": "Junction for Coalisland and Cookstown; reached by tunnel. Opened 5 April 1858; closed 15 February 1965."
     },
     {
       "name": "Donaghmore",
       "status": "closed",
-      "notes": ""
+      "notes": "Double track to Dungannon 1906–1932. Opened 2 September 1861; closed 15 February 1965."
     },
     {
       "name": "Pomeroy",
       "status": "closed",
-      "notes": ""
+      "notes": "Highest station on the Irish-gauge network. Opened 2 September 1861; closed 15 February 1965."
     },
     {
       "name": "Carrickmore",
       "status": "closed",
-      "notes": ""
+      "notes": "Opened 2 September 1861; closed 15 February 1965."
     },
     {
       "name": "Sixmilecross",
       "status": "closed",
-      "notes": ""
+      "notes": "Added after the line opened. Opened 1 January 1863; closed 15 February 1965."
     },
     {
       "name": "Beragh",
       "status": "closed",
-      "notes": ""
+      "notes": "Opened 2 September 1861; closed 15 February 1965."
     },
     {
       "name": "Omagh",
       "status": "closed",
-      "notes": "Junction with the GNR(I) Derry–Enniskillen line"
+      "notes": "Junction for Enniskillen; joint station from 1863. Opened 13 September 1852; closed 15 February 1965."
+    },
+    {
+      "name": "Mountjoy",
+      "status": "closed",
+      "notes": "Small halt; opening and closing dates not known."
     },
     {
       "name": "Newtownstewart",
       "status": "closed",
-      "notes": ""
+      "notes": "Opened 9 May 1852; closed 15 February 1965."
+    },
+    {
+      "name": "Victoria Bridge",
+      "status": "closed",
+      "notes": "Junction for the Castlederg tramway, 1884–1933. Opened 9 May 1852; closed 15 February 1965."
+    },
+    {
+      "name": "Sion Mills",
+      "status": "closed",
+      "notes": "Opened 9 May 1852; closed 15 February 1965."
     },
     {
       "name": "Strabane",
       "status": "closed",
-      "notes": "Junction with County Donegal Railways"
+      "notes": "Interchange with the County Donegal Railways. Opened 19 April 1847; closed 15 February 1965."
     },
     {
-      "name": "L/Derry",
-      "status": "open",
-      "notes": "Still served by NI Railways"
+      "name": "Porthall",
+      "status": "closed",
+      "notes": "In County Donegal. Opened 1 May 1848; closed 15 February 1965."
+    },
+    {
+      "name": "St Johnston",
+      "status": "closed",
+      "notes": "In County Donegal; double track to Derry 1907–1932. Opened 19 April 1847; closed 15 February 1965."
+    },
+    {
+      "name": "Carrigans",
+      "status": "closed",
+      "notes": "In County Donegal. Opened 19 April 1847; closed 15 February 1965."
+    },
+    {
+      "name": "Derry Foyle Road",
+      "status": "closed",
+      "notes": "GNR(I) terminus, demolished after 1965. Opened 18 April 1850; closed 15 February 1965."
     }
   ],
   "timeline": [
     {
+      "year": 1847,
+      "event": "Londonderry and Enniskillen Railway opens from Derry (Cow Market) to Strabane on 19 April"
+    },
+    {
+      "year": 1850,
+      "event": "Derry Foyle Road terminus opens on 18 April"
+    },
+    {
+      "year": 1852,
+      "event": "L&ER reaches Newtownstewart (9 May) and Omagh (13 September)"
+    },
+    {
       "year": 1858,
-      "event": "Portadown to Dungannon section opens"
+      "event": "Portadown, Dungannon and Omagh Junction Railway opens from Portadown to Dungannon on 5 April"
     },
     {
       "year": 1861,
-      "event": "Line extended to Omagh"
+      "event": "Dungannon tunnel and the line to Omagh open on 2 September, completing the \"Derry Road\""
+    },
+    {
+      "year": 1876,
+      "event": "Great Northern Railway (Ireland) formed; it works the PD&O"
     },
     {
       "year": 1879,
-      "event": "Cookstown Branch opens from Dungannon Junction"
+      "event": "GNR opens the branch from Dungannon to Cookstown"
     },
     {
-      "year": 1956,
-      "event": "Cookstown Branch closes"
+      "year": 1883,
+      "event": "GNR absorbs the Londonderry and Enniskillen Railway"
+    },
+    {
+      "year": 1950,
+      "event": "Omagh rail tragedy: five permanent-way workers killed in fog on 24 November"
+    },
+    {
+      "year": 1958,
+      "event": "Ulster Transport Authority takes over the GNR's Northern Ireland lines"
     },
     {
       "year": 1965,
-      "event": "Main line closes on 15 February as part of UTA rationalisation"
+      "event": "Whole line closes on 15 February"
     }
   ],
   "company_id": "gnri"

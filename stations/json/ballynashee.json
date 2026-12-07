@@ -1,0 +1,16 @@
+{
+  "id": "ballynashee",
+  "name": "Ballynashee",
+  "opened": "1 May 1879",
+  "closed": "3 June 1940",
+  "status": "closed",
+  "operator": "Ballymena & Larne Railway",
+  "lines": ["Ballymena & Larne Railway"],
+  "overview": "Ballynashee stood near the summit of the line, the highest point between Larne and Ballymena.",
+  "history": "The station opened on 1 May 1879. From Larne the line climbed, in places as steeply as 1 in 36, to its summit at Ballynashee. Passenger trains ended on 31 January 1933, and the station closed completely on 3 June 1940.",
+  "address": "County Antrim",
+  "lat": 54.80011,
+  "lng": -6.02809,
+  "wikidata": "Q4852255"
+}
+

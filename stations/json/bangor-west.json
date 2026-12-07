@@ -18,5 +18,12 @@
   "connections": "Local bus services connect Bangor West to Bangor town centre and surrounding areas.",
   "address": "Bangor West, County Down",
   "lat": 54.659554,
-  "lng": -5.6929309
+  "lng": -5.6929309,
+  "wikidata": "Q3968969",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bangor_West_railway_station_in_2008.jpg", "caption": "Bangor West railway station in 2008", "credit": {"author": "Ross", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bangor_West_railway_station_in_2008.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/MED_set_at_Bangor_West_-_1975_%281%29_%28geograph_3759877%29.jpg", "caption": "MED set at Bangor West - 1975 (1)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_set_at_Bangor_West_-_1975_(1)_(geograph_3759877).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Suburban_liveried_80-class_approaching_Bangor_West_-_1989_%28geograph_3760302%29.jpg/960px-Suburban_liveried_80-class_approaching_Bangor_West_-_1989_%28geograph_3760302%29.jpg", "caption": "Suburban liveried 80-class approaching Bangor West - 1989", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Suburban_liveried_80-class_approaching_Bangor_West_-_1989_(geograph_3760302).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Train%2C_Bangor_West_-_geograph.org.uk_-_6303792.jpg/960px-Train%2C_Bangor_West_-_geograph.org.uk_-_6303792.jpg", "caption": "Train, Bangor West (2019)", "credit": {"author": "Rossographer", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Bangor_West_-_geograph.org.uk_-_6303792.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

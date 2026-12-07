@@ -1,0 +1,19 @@
+{
+  "id": "vernersbridge",
+  "name": "Vernersbridge",
+  "opened": "1858",
+  "closed": "1954",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Vernersbridge stood just east of the iron lattice viaduct that carried the line over the River Blackwater, the boundary between counties Armagh and Tyrone.",
+  "history": "The station opened in 1858 as \"Verner's\", named after the local landowner William Verner. He did not want a standard company building, so at his request the station was built to match his home at Churchill. There was no signal box; the signals were worked from a ground frame. The GNR doubled the track through the station in 1899–1902. The nationalised GNR Board closed the station in 1954, eleven years before the line. The station building survives as a private house, with the goods shed as its outbuilding.",
+  "address": "County Armagh",
+  "lat": 54.4727,
+  "lng": -6.64187,
+  "wikidata": "Q7922000",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vernersbridge_railway_station_drawing.jpg/960px-Vernersbridge_railway_station_drawing.jpg", "caption": "Vernersbridge railway station drawing (2010)", "credit": {"author": "Motacilla", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Vernersbridge_railway_station_drawing.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Vernersbridge_railway_station.jpg/960px-Vernersbridge_railway_station.jpg", "caption": "Vernersbridge railway station (2010)", "credit": {"author": "Motacilla", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Vernersbridge_railway_station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} }
+  ]
+}

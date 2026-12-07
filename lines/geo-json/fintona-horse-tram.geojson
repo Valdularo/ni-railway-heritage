@@ -1,0 +1,49 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fintona Horse Tram",
+        "color": "#a1887f",
+        "year_opened": 1853,
+        "year_closed": 1957,
+        "operator": "Great Northern Railway (Ireland)",
+        "description": "The short Fintona branch ran from Fintona Junction on the Omagh–Enniskillen line into the village of Fintona. From 1883 until the line closed in 1957, passengers were carried in a horse-drawn tram. The horse was always called \"Dick\"."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7.326423,
+            54.50452
+          ],
+          [
+            -7.326890927627363,
+            54.5038674145718
+          ],
+          [
+            -7.327089218994849,
+            54.50281852917678
+          ],
+          [
+            -7.327089218994849,
+            54.501634297668915
+          ],
+          [
+            -7.325475162359322,
+            54.500231353639236
+          ],
+          [
+            -7.322619766667512,
+            54.49840892183241
+          ],
+          [
+            -7.320307654226799,
+            54.49700301363484
+          ]
+        ]
+      }
+    }
+  ]
+}

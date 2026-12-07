@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Portadown",
+        "status": "open",
+        "type": "station",
+        "line": "gnri-portadown-tynan",
+        "notes": "Still open on the Belfast–Newry line. Start of the line to Armagh."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4454404,
+          54.4250835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Richhill",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-tynan",
+        "notes": "Opened 1 March 1848; closed October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.57166,
+          54.384914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Retreat Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-portadown-tynan",
+        "notes": "A late addition by the GNR. Opened 1 November 1936; closed October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.603812,
+          54.386464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Armagh",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-tynan",
+        "notes": "Junction for Newry and Keady. Opened 1 March 1848; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.657243,
+          54.35701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Killylea",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-tynan",
+        "notes": "Opened 25 May 1858; closed October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.766122,
+          54.353093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tynan",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-tynan",
+        "notes": "Junction with the Clogher Valley Railway. Opened 25 May 1858; closed October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.821365,
+          54.339672
+        ]
+      }
+    }
+  ]
+}

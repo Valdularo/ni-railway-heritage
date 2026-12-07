@@ -1,0 +1,16 @@
+{
+  "id": "dromore-road",
+  "name": "Dromore Road",
+  "opened": "16 January 1854",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Omagh–Enniskillen"],
+  "overview": "Dromore Road served the village of Dromore in west Tyrone. The station was some distance from the village, as the name suggests.",
+  "history": "The Londonderry and Enniskillen Railway opened the station on 16 January 1854, during the extension of its line from Fintona towards Enniskillen. The Great Northern Railway took it over in 1883. It closed with the line on 1 October 1957.",
+  "address": "County Tyrone",
+  "lat": 54.49524,
+  "lng": -7.46119,
+  "wikidata": "Q5308303"
+}
+

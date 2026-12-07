@@ -5,6 +5,14 @@
   "opened": 1848,
   "status": "operational",
   "length_miles": 13,
+  "trains": [
+    {
+      "id": "caf-3000"
+    },
+    {
+      "id": "caf-4000"
+    }
+  ],
   "gauge": "5ft 3in (Irish standard gauge)",
   "overview": "The Belfast to Bangor line is one of the busiest commuter routes in Northern Ireland, running east from Belfast Grand Central through the city centre stops of City Hospital, Botanic and Lanyon Place before continuing via Titanic Quarter and Sydenham along the southern shore of Belfast Lough through Holywood to the seaside town of Bangor in County Down.",
   "history": "The line was originally built by the Belfast & County Down Railway, with the section to Holywood opening in 1848. The route to Bangor was completed in 1865. When the BCDR was closed in 1950 by the Ulster Transport Authority, the Bangor line was one of the few sections retained due to its high commuter traffic. It was transferred to the newly formed NI Railways in 1967 and has remained one of the most heavily used lines on the network ever since.",
@@ -33,7 +41,7 @@
     {
       "name": "Titanic Quarter",
       "status": "open",
-      "notes": "Serves the Titanic Belfast museum quarter"
+      "notes": "Opened as Bridge End in 1977; renamed in 2012. Serves the Titanic Belfast museum quarter."
     },
     {
       "name": "Sydenham",

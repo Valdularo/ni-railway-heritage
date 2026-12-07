@@ -4,7 +4,7 @@
   "opened": 1848,
   "status": "open",
   "operator": "Translink NI Railways",
-  "lines": ["Belfast-L/Derry"],
+  "lines": ["Belfast-L/Derry", "Ballymena, Cushendall & Red Bay Railway", "Ballymena & Larne Railway"],
   "overview": "Ballymena is a major station on the Belfast to L/Derry line, serving one of the largest towns in County Antrim. The town is an important commercial and retail centre for mid-Antrim.",
   "history": "Ballymena has been served by rail since the opening of the Belfast & Ballymena Railway in 1848. The town is known as the hub of mid-Antrim and was the birthplace of actor Liam Neeson. It was previously home to a significant manufacturing base including the Michelin tyre plant.",
   "facilities": {
@@ -18,5 +18,13 @@
   "connections": "Bus services connect Ballymena to Larne, Antrim, Coleraine, Ballymoney and surrounding areas. The town centre is a short walk from the station.",
   "address": "Galgorm Road, Ballymena",
   "lat": 54.8640702,
-  "lng": -6.2846354
+  "lng": -6.2846354,
+  "wikidata": "Q3968964",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ballymena_%282%29.jpg/960px-Ballymena_%282%29.jpg", "caption": "Ballymena (2) (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymena_(2).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ballymena_railway_station_-_geograph.org.uk_-_2357186.jpg", "caption": "Ballymena railway station (1979)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymena_railway_station_-_geograph.org.uk_-_2357186.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Charter_train%2C_Ballymena_-_geograph.org.uk_-_1085965.jpg", "caption": "Charter train, Ballymena (1983)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Charter_train,_Ballymena_-_geograph.org.uk_-_1085965.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/NIR_MPV_no._11_at_Ballymena.jpg/960px-NIR_MPV_no._11_at_Ballymena.jpg", "caption": "NIR MPV no. 11 at Ballymena (2022)", "credit": {"author": "WakefulNI", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_MPV_no._11_at_Ballymena.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }
+

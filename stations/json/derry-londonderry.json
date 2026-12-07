@@ -18,5 +18,11 @@
   "connections": "Bus services connect Waterside to the city centre across the Foyle Bridge and Craigavon Bridge. Ulsterbus services connect to Letterkenny, Omagh and surrounding areas.",
   "address": "Railway Road, Waterside, Derry~Londonderry",
   "lat": 54.9930871,
-  "lng": -7.3128166
+  "lng": -7.3128166,
+  "wikidata": "Q3969982",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DerryLondonderryStation.jpg/960px-DerryLondonderryStation.jpg", "caption": "DerryLondonderryStation (2023)", "credit": {"author": "BevLDY", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:DerryLondonderryStation.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Derry~Londonderry_Station_2019_01.jpg/960px-Derry~Londonderry_Station_2019_01.jpg", "caption": "Derry~Londonderry Station 2019 01", "credit": {"author": "Samuel McKittrick", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Derry~Londonderry_Station_2019_01.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Londonderry_Station_10.jpg/960px-Londonderry_Station_10.jpg", "caption": "Londonderry Station 10 (2019)", "credit": {"author": "Samuel McKittrick", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Londonderry_Station_10.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

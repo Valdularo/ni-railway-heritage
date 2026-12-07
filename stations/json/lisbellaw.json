@@ -1,0 +1,19 @@
+{
+  "id": "lisbellaw",
+  "name": "Lisbellaw",
+  "opened": "16 August 1858",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Enniskillen–Newtownbutler"],
+  "overview": "Lisbellaw station served the village of Lisbellaw, east of Enniskillen.",
+  "history": "The Dundalk and Enniskillen Railway opened the station on 16 August 1858, and for a few months it was the end of the line; the railway reached Enniskillen in February 1859. The company was renamed the Irish North Western Railway in 1862 and became part of the Great Northern Railway (Ireland) in 1876. The station closed on 1 October 1957.",
+  "address": "County Fermanagh",
+  "lat": 54.318062,
+  "lng": -7.532537,
+  "wikidata": "Q6558569",
+  "commons_files": ["Waiting for the train that will never come... - Flickr - National Library of Ireland on The Commons.jpg"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Waiting_for_the_train_that_will_never_come..._-_Flickr_-_National_Library_of_Ireland_on_The_Commons.jpg/960px-Waiting_for_the_train_that_will_never_come..._-_Flickr_-_National_Library_of_Ireland_on_The_Commons.jpg", "caption": "Waiting for the train that will never come... - Flickr - National Library of Ireland on The Commons (1959)", "credit": {"author": "National Library of Ireland on The Commons", "license": "No restrictions", "source": "https://commons.wikimedia.org/wiki/File:Waiting_for_the_train_that_will_never_come..._-_Flickr_-_National_Library_of_Ireland_on_The_Commons.jpg", "source_name": "Wikimedia Commons", "license_url": "https://www.flickr.com/commons/usage/"} }
+  ]
+}

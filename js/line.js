@@ -40,6 +40,8 @@ const lineId = params.get('id');
 // Build a registry of line ID → historical station GeoJSON path
 // from LINES_CONFIG so we know which lines have station data to fetch.
 const historicalStationFiles = {};
+const closedLineIds = new Set([...LINES_CONFIG.historical, ...LINES_CONFIG.tramway].map(l => l.id));
+function isClosedLine(id) { return closedLineIds.has(id); }
 [...LINES_CONFIG.historical, ...LINES_CONFIG.tramway].forEach(function(line) {
   if (line.stationFile) historicalStationFiles[line.id] = line.stationFile;
 });
@@ -99,6 +101,7 @@ if (!lineId) {
     document.getElementById('line-content').innerHTML = buildPage(data, stationCoords);
     initMiniMap(data);  // render the inline Leaflet mini-map in the hero
     initGallery();      // wire up gallery lightbox
+    fillTrainLinks();   // train names and years from trains/json
     initBackButton();   // inject back button into hero
   })
   .catch(err => {
@@ -116,6 +119,7 @@ if (!lineId) {
 // the station JSON filename.
 // -------------------------------------------------------
 const stationIdOverrides = {
+  'Kilwaughter Halt':     'killwaughter',
   'L/Derry':          'derry-londonderry',
   'Derry~Londonderry':'derry-londonderry',
   'Troopers Lane':    'trooperslane'
@@ -137,42 +141,6 @@ function stationId(name) {
     .replace(/\s+/g, '-')        // spaces to hyphens
     .replace(/[^a-z0-9-]/g, '') // strip remaining special characters
     .replace(/-+/g, '-');        // collapse multiple hyphens
-}
-
-// -------------------------------------------------------
-// buildGallery(images, type)
-// -------------------------------------------------------
-// Builds the gallery section HTML and the lightbox overlay.
-// Returns an empty string if no images are provided.
-//
-// images — array of { file, caption } objects from the JSON
-// type   — subfolder under images/ (e.g. "lines")
-// -------------------------------------------------------
-function buildGallery(images, type) {
-  if (!images || images.length === 0) return '';
-
-  const items = images.map(function(img) {
-    return '<figure class="gallery-item">' +
-      '<img src="images/' + type + '/' + img.file + '" alt="' + img.caption +
-      '" class="gallery-img" />' +
-      '<figcaption>' + img.caption + '</figcaption>' +
-      '</figure>';
-  }).join('');
-
-  return '<section class="line-section">' +
-    '<h2>Gallery</h2>' +
-    '<div class="gallery">' + items + '</div>' +
-    '</section>' +
-    '<div class="lightbox" id="lightbox">' +
-    '<div class="lightbox-backdrop"></div>' +
-    '<div class="lightbox-content">' +
-    '<img class="lightbox-img" id="lightbox-img" src="" alt="" />' +
-    '<p class="lightbox-caption" id="lightbox-caption"></p>' +
-    '<button class="lightbox-prev" id="lightbox-prev">&#8592;</button>' +
-    '<button class="lightbox-next" id="lightbox-next">&#8594;</button>' +
-    '<button class="lightbox-close" id="lightbox-close">&#10005;</button>' +
-    '</div>' +
-    '</div>';
 }
 
 // -------------------------------------------------------
@@ -233,30 +201,18 @@ function buildPage(d, stationCoords = {}) {
         <p>${d.closure}</p>
       </section>`;
 
-  // Human-readable names for train IDs — used to label rolling stock links.
-  // Kept local to this file as line.js doesn't depend on lines-config.js.
-  const trainNameMap = {
-    'caf-3000':          'CAF Class 3000',
-    'caf-4000':          'CAF Class 4000',
-    'de-dietrich':       'De Dietrich Mark 4 Coaches',
-    'bcdr-4-4-2t':       'BCDR Beyer Peacock 4-4-2T',
-    'bcdr-4-6-4t':       'BCDR 4-6-4T Baltic Tanks',
-    'bcdr-heavy-4-4-2t': 'BCDR Heavy 4-4-2T',
-    'bcdr-0-6-0':        'BCDR Beyer Peacock 0-6-0',
-    'bcdr-2-4-2t':       'BCDR Beyer Peacock 2-4-2T',
-    'bcdr-early':        'BCDR Early Locomotives'
-  };
-
   // Rolling stock section — only rendered if the JSON includes a trains array
   const trainsHtml = d.trains && d.trains.length > 0
     ? '<section class="line-section">' +
       '<h2>Rolling Stock</h2>' +
       '<div class="line-trains-list">' +
       d.trains.map(function(t) {
-        const name = trainNameMap[t.id] || t.id;
-        return '<a class="line-train-item" href="train.html?id=' + t.id + '">' +
-          '<span class="line-train-name">' + name + '</span>' +
-          '<span class="line-train-years">' + t.years + '</span>' +
+        // Name and years are filled in from the train's own JSON by
+        // fillTrainLinks() once the page is on screen; the id and the
+        // optional "years" in the line JSON are only a fallback.
+        return '<a class="line-train-item" data-train-id="' + escapeHtml(t.id) + '" href="train.html?id=' + encodeURIComponent(t.id) + '">' +
+          '<span class="line-train-name">' + escapeHtml(t.id) + '</span>' +
+          '<span class="line-train-years">' + escapeHtml(t.years || '') + '</span>' +
           '<span class="line-train-arrow">→</span>' +
           '</a>';
       }).join('') +
@@ -285,6 +241,9 @@ function buildPage(d, stationCoords = {}) {
         </div>
         ${operatorRow}
         <a href="index.html?highlight=${d.id}" class="btn-view-map">View on map</a>
+        ${isClosedLine(d.id)
+          ? `<a href="index.html?highlight=${d.id}&amp;oldmap=1" class="btn-view-map btn-old-map" title="Show the line over the Ordnance Survey map of 1898–1902">See it on the 1900 map</a>`
+          : ''}
       </div>
       <div id="line-mini-map"></div>
     </div>
@@ -343,14 +302,16 @@ function initMiniMap(d) {
   // Create a locked-down mini map with all interaction disabled
   const miniMap = L.map('line-mini-map', {
     zoomControl: false,
-    attributionControl: false,
+    attributionControl: true,
     dragging: false,
     scrollWheelZoom: false,
     doubleClickZoom: false,
     touchZoom: false
   });
 
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(miniMap);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+  }).addTo(miniMap);
 
   const isHistorical = d.status !== 'operational';
 
@@ -360,6 +321,8 @@ function initMiniMap(d) {
       .then(r => r.json())
       .then(data => {
         const layer = L.geoJSON(data, {
+          // Credit for the route trace, where its source requires one
+          attribution: data.features[0].properties.attribution || null,
           style: {
             color: data.features[0].properties.color,
             weight: 3,
@@ -455,72 +418,6 @@ function initMiniMap(d) {
 }
 
 // -------------------------------------------------------
-// initGallery()
-// -------------------------------------------------------
-// Wires up click-to-open lightbox behaviour for all
-// .gallery-img elements. Handles prev/next navigation
-// and keyboard shortcuts (Escape, arrow keys).
-// Safe to call when no gallery images exist.
-// -------------------------------------------------------
-function initGallery() {
-  const imgs = document.querySelectorAll('.gallery-img');
-  if (imgs.length === 0) return;
-
-  const lightbox        = document.getElementById('lightbox');
-  const lightboxImg     = document.getElementById('lightbox-img');
-  const lightboxCaption = document.getElementById('lightbox-caption');
-  const closeBtn        = document.getElementById('lightbox-close');
-  const prevBtn         = document.getElementById('lightbox-prev');
-  const nextBtn         = document.getElementById('lightbox-next');
-  const backdrop        = document.querySelector('.lightbox-backdrop');
-
-  let currentIndex = 0;
-
-  function openLightbox(index) {
-    currentIndex = index;
-    const img = imgs[currentIndex];
-    lightboxImg.src = img.src;
-    lightboxImg.alt = img.alt;
-    lightboxCaption.textContent = img.alt;
-    lightbox.classList.add('active');
-    document.body.style.overflow = 'hidden';
-    updateArrows();
-  }
-
-  function closeLightbox() {
-    lightbox.classList.remove('active');
-    document.body.style.overflow = '';
-  }
-
-  function updateArrows() {
-    prevBtn.style.display = currentIndex === 0 ? 'none' : '';
-    nextBtn.style.display = currentIndex === imgs.length - 1 ? 'none' : '';
-  }
-
-  imgs.forEach(function(img, index) {
-    img.addEventListener('click', function() { openLightbox(index); });
-  });
-
-  closeBtn.addEventListener('click', closeLightbox);
-  backdrop.addEventListener('click', closeLightbox);
-
-  prevBtn.addEventListener('click', function() {
-    if (currentIndex > 0) openLightbox(currentIndex - 1);
-  });
-
-  nextBtn.addEventListener('click', function() {
-    if (currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
-  });
-
-  document.addEventListener('keydown', function(e) {
-    if (!lightbox.classList.contains('active')) return;
-    if (e.key === 'Escape')     closeLightbox();
-    if (e.key === 'ArrowLeft'  && currentIndex > 0)               openLightbox(currentIndex - 1);
-    if (e.key === 'ArrowRight' && currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
-  });
-}
-
-// -------------------------------------------------------
 // initBackButton()
 // -------------------------------------------------------
 // Prepends a "← Back" button to the line hero area if
@@ -538,4 +435,20 @@ function initBackButton() {
     const hero = document.querySelector('.line-hero-inner');
     if (hero) hero.prepend(backBtn);
   }
+}
+
+// -------------------------------------------------------
+// fillTrainLinks()
+// -------------------------------------------------------
+// Replaces the placeholder name/years in the Rolling Stock
+// list with values from each train's JSON (trains-data.js),
+// so they always match the train pages.
+// -------------------------------------------------------
+function fillTrainLinks() {
+  document.querySelectorAll('.line-train-item[data-train-id]').forEach(function(a) {
+    loadTrain(a.dataset.trainId).then(function(d) {
+      a.querySelector('.line-train-name').textContent = d.name;
+      a.querySelector('.line-train-years').textContent = trainYears(d);
+    }).catch(function() { /* keep the fallback text */ });
+  });
 }

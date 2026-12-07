@@ -1,0 +1,16 @@
+{
+  "id": "newtownstewart",
+  "name": "Newtownstewart",
+  "opened": "9 May 1852",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Newtownstewart station served the town of Newtownstewart, in the valley of the River Strule.",
+  "history": "The Londonderry and Enniskillen Railway opened the station on 9 May 1852 as its line was extended south from Strabane. The Great Northern Railway took over the L&ER in 1883. The station closed when the Derry Road closed on 15 February 1965.",
+  "address": "County Tyrone",
+  "lat": 54.72253,
+  "lng": -7.37488,
+  "wikidata": "Q7020812"
+}
+

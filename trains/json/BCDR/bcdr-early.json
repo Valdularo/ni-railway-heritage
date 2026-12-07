@@ -1,13 +1,15 @@
 {
   "id": "bcdr-early",
-  "name": "BCDR Early Steam Locomotives (1848–1895)",
+  "name": "BCDR Early Steam Locomotives",
   "type": "Steam Locomotives (various)",
   "manufacturer": "Various — Bury Curtis & Kennedy, Fairbairn, Beyer Peacock, Vulcan Foundry, Sharp Stewart",
-  "introduced": 1848,
-  "retired": 1904,
-  "status": "scrapped",
   "operator": "Belfast & County Down Railway",
   "era": "steam",
+  "introduced": 1848,
+  "retired": 1920,
+  "status": "scrapped",
+  "number_built": "Various classes",
+  "summary": "The varied early fleet of the BCDR, from the original Bury 2-2-2 singles of 1848 to the troublesome compound engines of the 1890s.",
   "lines": ["bcdr-belfast-newcastle"],
   "overview": "The early locomotive fleet of the Belfast and County Down Railway encompassed a wide variety of types from numerous manufacturers, reflecting the experimental nature of railway operation in the Victorian era. From the original Bury 2-2-2 singles of 1848 through to the Worsdell-von Borries compound tanks of the early 1890s, the BCDR tried numerous designs before settling on the standardised Beyer Peacock tanks that defined the mature railway. This period also saw the absorption of the Belfast, Holywood and Bangor Railway in 1884 and its mixed fleet of saddle tanks.",
   "history": "The BCDR opened in 1848 with four 2-2-2 tender singles from Bury, Curtis and Kennedy of Liverpool — the same firm that supplied most early Irish trunk railways. These were supplemented over the following decades by well tanks from Fairbairn, 0-4-2 freight engines, and the first tentative Beyer Peacock products in 1857-59 — among the earliest from that Manchester works anywhere. The absorption of the Belfast, Holywood and Bangor Railway in 1884 brought in a family of 2-4-0 saddle tanks from Vulcan Foundry and Yorkshire Engine Co. Miller's early attempts at modern passenger power produced the ill-fated Worsdell-von Borries 2-cylinder compound 2-4-2Ts of 1891, which rode poorly on curves and were rebuilt as 4-4-2Ts before being scrapped in 1920. Their matching 2-4-0 tender companions met the same fate. From this period of experimentation emerged Miller's preference for simple, reliable Beyer Peacock tanks that would define the BCDR for the rest of its existence.",
@@ -17,11 +19,14 @@
     "notes": "Wide variety of cylinder and wheel dimensions across numerous classes"
   },
   "individual_locomotives": [
-    { "number": "1-4", "works_number": "Various", "year": 1848, "notes": "Bury Curtis & Kennedy 2-2-2 tender singles. Opening stock. All withdrawn by 1883." },
-    { "number": "Various", "works_number": "53,55,104", "year": 1857, "notes": "Beyer Peacock 2-4-0 tank engines — among the earliest Beyer Peacock products anywhere. Withdrawn 1880-1896." },
-    { "number": "Various", "works_number": "Various", "year": 1864, "notes": "Vulcan Foundry 2-4-0 saddle tanks from BHBR. Absorbed 1884. Various withdrawal dates." },
-    { "number": "18,19,20,22", "works_number": "3358-61", "year": 1891, "notes": "Worsdell-von Borries 2-cylinder compound 2-4-2Ts. Rebuilt as 4-4-2Ts c.1893. Scrapped 1920." },
-    { "number": "23,24,25", "works_number": "3511-13", "year": 1892, "notes": "Worsdell-von Borries 2-cylinder compound 2-4-0 tender engines. Scrapped 1920." }
+    { "number": "1-4", "works_number": "Various", "year": 1848, "notes": "Bury Curtis & Kennedy 2-2-2 tender singles. Opening stock. All withdrawn by 1883.", "fate": "" },
+    { "number": "Various", "works_number": "53,55,104", "year": 1857, "notes": "Beyer Peacock 2-4-0 tank engines — among the earliest Beyer Peacock products anywhere. Withdrawn 1880-1896.", "fate": "" },
+    { "number": "Various", "works_number": "Various", "year": 1864, "notes": "Vulcan Foundry 2-4-0 saddle tanks from BHBR. Absorbed 1884. Various withdrawal dates.", "fate": "" },
+    { "number": "18,19,20,22", "works_number": "3358-61", "year": 1891, "notes": "Worsdell-von Borries 2-cylinder compound 2-4-2Ts. Rebuilt as 4-4-2Ts c.1893.", "fate": "Scrapped 1920" },
+    { "number": "23,24,25", "works_number": "3511-13", "year": 1892, "notes": "Worsdell-von Borries 2-cylinder compound 2-4-0 tender engines.", "fate": "Scrapped 1920" }
   ],
-  "images": []
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/BCDR_2-4-2T_compound_photographic_grey_-_britishsteamrail00ahro_p306.png/960px-BCDR_2-4-2T_compound_photographic_grey_-_britishsteamrail00ahro_p306.png", "caption": "One of the 1891 Worsdell-von Borries compound 2-4-2Ts, in the builder’s grey photographic finish", "credit": {"author": "The Engineer", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:BCDR_2-4-2T_compound_photographic_grey_-_britishsteamrail00ahro_p306.png", "source_name": "Wikimedia Commons"} }
+  ],
+  "commons_files": ["BCDR 2-4-2T compound photographic grey - britishsteamrail00ahro p306.png"]
 }

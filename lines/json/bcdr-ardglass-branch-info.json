@@ -1,0 +1,67 @@
+{
+  "id": "bcdr-ardglass-branch",
+  "name": "BCDR Ardglass Branch",
+  "subtitle": "Downpatrick, Killough and Ardglass Railway / BCDR",
+  "opened": 1892,
+  "closed": 1950,
+  "length_miles": 8,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Ardglass branch ran eight miles from the triangle south of Downpatrick through Ballynoe and Killough to the fishing port of Ardglass. It was the only \"Balfour line\" built in what is now Northern Ireland.",
+  "history": "The Downpatrick, Killough and Ardglass Railway was authorised in 1890 under the Light Railways (Ireland) Act 1889, which provided state aid for railways in poorer districts. It was meant to help the herring fishery at Ardglass, which lacked a railway to get its catch to market. The BCDR's engineer supervised its construction and the BCDR worked it. Fish traffic began on 31 May 1892 and passenger trains on 8 July. The line crossed the head of Killough harbour on an embankment. Bright Halt was added in 1925 and Coney Island Halt in 1929.",
+  "closure": "The branch closed on 16 January 1950, when the Ulster Transport Authority shut the BCDR south of Comber.",
+  "stations": [
+    {
+      "name": "Downpatrick Loop Platform",
+      "status": "closed",
+      "notes": "Start of the Ardglass branch, on the triangle south of Downpatrick."
+    },
+    {
+      "name": "Ballynoe",
+      "status": "closed",
+      "notes": "Opened 8 July 1892; closed 16 January 1950."
+    },
+    {
+      "name": "Bright Halt",
+      "status": "closed",
+      "notes": "Opened 12 October 1925; closed 16 January 1950."
+    },
+    {
+      "name": "Killough",
+      "status": "closed",
+      "notes": "Opened 8 July 1892; closed 16 January 1950."
+    },
+    {
+      "name": "Coney Island",
+      "status": "closed",
+      "notes": "Opened 1929; closed 16 January 1950."
+    },
+    {
+      "name": "Ardglass",
+      "status": "closed",
+      "notes": "Terminus for the herring port. Opened 8 July 1892; closed 16 January 1950."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1890,
+      "event": "Downpatrick, Killough and Ardglass Light Railway authorised"
+    },
+    {
+      "year": 1892,
+      "event": "Fish traffic begins 31 May; passengers from 8 July"
+    },
+    {
+      "year": 1925,
+      "event": "Bright Halt opens"
+    },
+    {
+      "year": 1929,
+      "event": "Coney Island Halt opens"
+    },
+    {
+      "year": 1950,
+      "event": "Branch closes on 16 January"
+    }
+  ],
+  "company_id": "bcdr"
+}

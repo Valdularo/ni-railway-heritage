@@ -3,6 +3,14 @@
   "features": [
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena & Larne Railway",
+        "color": "#33691e",
+        "year_opened": 1877,
+        "year_closed": 1950,
+        "operator": "Ballymena & Larne Railway / NCC",
+        "description": "A 3 ft narrow-gauge line from Larne Harbour inland via Ballyboley Junction, Ballynashee and Kells to Ballymena, built mainly for iron ore. Passenger trains ended in 1933; goods between Ballymena and Ballyboley in 1940, and from Larne to Ballyclare in 1950."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -103,18 +111,18 @@
             54.84044962010813
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena & Larne Railway",
-        "color": "#16a085",
-        "year_opened": 1878,
-        "year_closed": 1940,
-        "operator": "Ballymena & Larne Railway / NCC",
-        "description": "A 3ft narrow gauge line connecting Larne with Ballymena via Ballyclare and Doagh Junction, providing an inland route through east Antrim. Goods traffic continued until 1940."
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena & Larne Railway",
+        "color": "#33691e",
+        "year_opened": 1877,
+        "year_closed": 1950,
+        "operator": "Ballymena & Larne Railway / NCC",
+        "description": "A 3 ft narrow-gauge line from Larne Harbour inland via Ballyboley Junction, Ballynashee and Kells to Ballymena, built mainly for iron ore. Passenger trains ended in 1933; goods between Ballymena and Ballyboley in 1940, and from Larne to Ballyclare in 1950."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -163,18 +171,18 @@
             54.82562275918136
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena & Larne Railway",
-        "color": "#16a085",
-        "year_opened": 1878,
-        "year_closed": 1940,
-        "operator": "Ballymena & Larne Railway / NCC",
-        "description": "A 3ft narrow gauge line connecting Larne with Ballymena via Ballyclare and Doagh Junction, providing an inland route through east Antrim. Goods traffic continued until 1940."
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena & Larne Railway",
+        "color": "#33691e",
+        "year_opened": 1877,
+        "year_closed": 1950,
+        "operator": "Ballymena & Larne Railway / NCC",
+        "description": "A 3 ft narrow-gauge line from Larne Harbour inland via Ballyboley Junction, Ballynashee and Kells to Ballymena, built mainly for iron ore. Passenger trains ended in 1933; goods between Ballymena and Ballyboley in 1940, and from Larne to Ballyclare in 1950."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -387,18 +395,18 @@
             54.78593709085678
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena & Larne Railway",
-        "color": "#16a085",
-        "year_opened": 1878,
-        "year_closed": 1940,
-        "operator": "Ballymena & Larne Railway / NCC",
-        "description": "A 3ft narrow gauge line connecting Larne with Ballymena via Ballyclare and Doagh Junction, providing an inland route through east Antrim. Goods traffic continued until 1940."
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena & Larne Railway",
+        "color": "#33691e",
+        "year_opened": 1877,
+        "year_closed": 1950,
+        "operator": "Ballymena & Larne Railway / NCC",
+        "description": "A 3 ft narrow-gauge line from Larne Harbour inland via Ballyboley Junction, Ballynashee and Kells to Ballymena, built mainly for iron ore. Passenger trains ended in 1933; goods between Ballymena and Ballyboley in 1940, and from Larne to Ballyclare in 1950."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -795,146 +803,58 @@
             54.85918541104874
           ],
           [
-            -6.278561872440738,
-            54.85954455566221
+            -6.278136,
+            54.859939
+          ],
+          [
+            -6.278413,
+            54.860106
+          ],
+          [
+            -6.278792,
+            54.860498
+          ],
+          [
+            -6.279195,
+            54.860948
+          ],
+          [
+            -6.279464,
+            54.86123
+          ],
+          [
+            -6.280312,
+            54.86186
+          ],
+          [
+            -6.281314,
+            54.862463
+          ],
+          [
+            -6.282324,
+            54.863028
+          ],
+          [
+            -6.284056,
+            54.864022
+          ],
+          [
+            -6.284635,
+            54.86407
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena & Larne Railway",
-        "color": "#16a085",
-        "year_opened": 1878,
-        "year_closed": 1940,
-        "operator": "Ballymena & Larne Railway / NCC",
-        "description": "A 3ft narrow gauge line connecting Larne with Ballymena via Ballyclare and Doagh Junction, providing an inland route through east Antrim. Goods traffic continued until 1940."
       }
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -6.041179255458819,
-            54.73632113974011
-          ],
-          [
-            -6.035733577226527,
-            54.738235985911956
-          ],
-          [
-            -6.033329384134513,
-            54.738760613469964
-          ],
-          [
-            -6.028543845808806,
-            54.73870345593352
-          ],
-          [
-            -6.02516018679029,
-            54.7396341401807
-          ],
-          [
-            -6.022696426067644,
-            54.74059856213697
-          ],
-          [
-            -6.019006496948256,
-            54.74128033274019
-          ],
-          [
-            -6.014503564870158,
-            54.74310262316902
-          ],
-          [
-            -6.009685658745161,
-            54.74469105467364
-          ],
-          [
-            -6.001084256080969,
-            54.74845047639627
-          ],
-          [
-            -5.997606485646022,
-            54.75098733150088
-          ],
-          [
-            -5.99415482704916,
-            54.75313427213092
-          ],
-          [
-            -5.990217923461217,
-            54.754301329989346
-          ],
-          [
-            -5.9868231125118525,
-            54.75606103580452
-          ],
-          [
-            -5.982907152794039,
-            54.75857716765691
-          ],
-          [
-            -5.980356080612796,
-            54.76153398380279
-          ],
-          [
-            -5.979734292468397,
-            54.764811183196855
-          ],
-          [
-            -5.977839824215666,
-            54.76762475230342
-          ],
-          [
-            -5.974995537852594,
-            54.76976814327497
-          ],
-          [
-            -5.963381481869349,
-            54.77910767173972
-          ],
-          [
-            -5.961358086416071,
-            54.78172338862305
-          ],
-          [
-            -5.95789364389848,
-            54.784504255242524
-          ],
-          [
-            -5.9555620743561395,
-            54.786608639807525
-          ],
-          [
-            -5.953325976221797,
-            54.78850385673675
-          ],
-          [
-            -5.951425796004486,
-            54.78973639015268
-          ],
-          [
-            -5.9482695275759605,
-            54.790780540356536
-          ],
-          [
-            -5.941926254909495,
-            54.79321939955247
-          ]
-        ]
-      },
       "properties": {
         "name": "Ballymena & Larne Railway",
-        "color": "#16a085",
-        "year_opened": 1878,
-        "year_closed": 1940,
+        "color": "#33691e",
+        "year_opened": 1877,
+        "year_closed": 1950,
         "operator": "Ballymena & Larne Railway / NCC",
-        "description": "A 3ft narrow gauge line connecting Larne with Ballymena via Ballyclare and Doagh Junction, providing an inland route through east Antrim. Goods traffic continued until 1940."
-      }
-    },
-    {
-      "type": "Feature",
+        "description": "A 3 ft narrow-gauge line from Larne Harbour inland via Ballyboley Junction, Ballynashee and Kells to Ballymena, built mainly for iron ore. Passenger trains ended in 1933; goods between Ballymena and Ballyboley in 1940, and from Larne to Ballyclare in 1950."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -951,14 +871,6 @@
             54.8470848463607
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena & Larne Railway",
-        "color": "#16a085",
-        "year_opened": 1878,
-        "year_closed": 1940,
-        "operator": "Ballymena & Larne Railway / NCC",
-        "description": "A 3ft narrow gauge line connecting Larne with Ballymena via Ballyclare and Doagh Junction, providing an inland route through east Antrim. Goods traffic continued until 1940."
       }
     }
   ]

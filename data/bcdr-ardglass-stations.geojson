@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Downpatrick Loop Platform",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-ardglass-branch",
+        "notes": "Start of the Ardglass branch, on the triangle south of Downpatrick."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.730058,
+          54.324006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballynoe",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-ardglass-branch",
+        "notes": "Opened 8 July 1892; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.719363,
+          54.288717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bright Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "bcdr-ardglass-branch",
+        "notes": "Opened 12 October 1925; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676238,
+          54.276164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Killough",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-ardglass-branch",
+        "notes": "Opened 8 July 1892; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.643263,
+          54.258907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Coney Island",
+        "status": "closed",
+        "type": "halt",
+        "line": "bcdr-ardglass-branch",
+        "notes": "Opened 1929; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.63472,
+          54.263322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ardglass",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-ardglass-branch",
+        "notes": "Terminus for the herring port. Opened 8 July 1892; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.611889,
+          54.263362
+        ]
+      }
+    }
+  ]
+}

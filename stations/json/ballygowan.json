@@ -1,0 +1,21 @@
+{
+  "id": "ballygowan",
+  "name": "Ballygowan",
+  "opened": "10 September 1858",
+  "closed": "January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Ballygowan station served the village of Ballygowan, south of Comber.",
+  "history": "The BCDR opened the station on 10 September 1858, when its line from Comber to Ballynahinch opened. It closed when the Ulster Transport Authority shut the line south of Comber in January 1950.",
+  "address": "County Down",
+  "lat": 54.501708,
+  "lng": -5.793699,
+  "wikidata": "Q4852145",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Former_goods_shed%2C_Ballygowan_-_geograph.org.uk_-_1554155.jpg", "caption": "Former goods shed, Ballygowan (2009)", "credit": {"author": "Dean Molyneaux", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_goods_shed,_Ballygowan_-_geograph.org.uk_-_1554155.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Former_railway_station%2C_Ballygowan_%281%29_-_geograph.org.uk_-_2773502.jpg", "caption": "Former railway station, Ballygowan (1) (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Ballygowan_(1)_-_geograph.org.uk_-_2773502.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Former_railway_station%2C_Ballygowan_%283%29_-_geograph.org.uk_-_2773531.jpg", "caption": "Former railway station, Ballygowan (3) (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Ballygowan_(3)_-_geograph.org.uk_-_2773531.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Former_railway_shed%2C_Ballygowan_-_Geograph-4341552-by-Albert-Bridge.jpg", "caption": "Former railway shed, Ballygowan - Geograph-4341552-by-Albert-Bridge (2015)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_shed,_Ballygowan_-_Geograph-4341552-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "donaghadee",
+  "name": "Donaghadee",
+  "opened": "3 June 1861",
+  "closed": "24 April 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Donaghadee Branch"],
+  "overview": "Donaghadee was the end of the BCDR line from Belfast through Comber and Newtownards.",
+  "history": "The BCDR opened the line from Newtownards to Donaghadee on 3 June 1861. The station closed on 24 April 1950.",
+  "address": "County Down",
+  "lat": 54.642963,
+  "lng": -5.531957,
+  "wikidata": "Q5293836",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Old_railway%2C_Donaghadee_-_geograph.org.uk_-_183058.jpg", "caption": "Old railway, Donaghadee (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway,_Donaghadee_-_geograph.org.uk_-_183058.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Donaghadee_station_-_Geograph-3128685-by-Albert-Bridge.jpg", "caption": "Donaghadee station - Geograph-3128685-by-Albert-Bridge (1979)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Donaghadee_station_-_Geograph-3128685-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Site_of_Donaghadee_station_-_geograph.org.uk_-_204289.jpg", "caption": "Site of Donaghadee station (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Site_of_Donaghadee_station_-_geograph.org.uk_-_204289.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

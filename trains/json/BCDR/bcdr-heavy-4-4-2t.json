@@ -3,14 +3,17 @@
   "name": "BCDR Heavy 4-4-2T",
   "type": "Steam Tank Locomotive",
   "manufacturer": "Beyer Peacock & Co, Manchester",
+  "operator": "Belfast & County Down Railway",
+  "era": "steam",
   "introduced": 1924,
   "retired": 1956,
   "status": "scrapped",
-  "operator": "Belfast & County Down Railway",
-  "era": "steam",
+  "number_built": "3",
+  "fleet_numbers": "8, 9, 16",
+  "summary": "Three enlarged 4-4-2T tank engines built between 1924 and 1945, the last new locomotives the BCDR bought.",
   "lines": ["bcdr-belfast-newcastle"],
-  "overview": "The BCDR Heavy 4-4-2T class were essentially enlarged versions of the standard Miller 4-4-2T, featuring the same wheel sizes but a longer wheelbase and Baltic-style boilers. Three were built between 1924 and 1945, the last of which arrived just days before the Ballymacarrett rail disaster that ultimately sealed the fate of the Belfast and County Down Railway. All three were scrapped in 1956.",
-  "history": "The heavy 4-4-2Ts were developed by locomotive superintendent John L. Crosthwait as a more powerful version of Miller's successful standard 4-4-2T design. The first two, Nos. 8 and 16, arrived in 1924 but their 66-ton weight restricted them to the main line only beyond Comber until 1939 when track improvements allowed wider deployment. The third and final example, No. 9, arrived in January 1945 — just days before the catastrophic Ballymacarrett rail crash of 10 January 1945 in which a railmotor car collided with a stationary passenger train, killing 23 people and injuring 27. The disaster, combined with wartime damage to the system, accelerated the Ulster Transport Authority takeover and effectively sealed the fate of the BCDR as an independent railway. All three heavy 4-4-2Ts were withdrawn in 1956.",
+  "overview": "The BCDR Heavy 4-4-2T class were essentially enlarged versions of the standard Miller 4-4-2T, featuring the same wheel sizes but a longer wheelbase and Baltic-style boilers. Three were built between 1924 and 1945, the last of which arrived just days before the Ballymacarrett rail crash that helped seal the fate of the Belfast and County Down Railway. All three were scrapped in 1956.",
+  "history": "The heavy 4-4-2Ts were developed by locomotive superintendent John L. Crosthwait as a more powerful version of Miller's successful standard 4-4-2T design. The first two, Nos. 8 and 16, arrived in 1924 but their 66-ton weight restricted them to the main line only beyond Comber until 1939 when track improvements allowed wider deployment. The third and final example, No. 9, arrived in January 1945 — just days before the Ballymacarrett rail crash of 10 January 1945, in which a railmotor train running too fast in thick fog ran into the back of a stationary Bangor to Belfast train, killing 22 people and injuring 27. The disaster, combined with wartime damage to the system, accelerated the Ulster Transport Authority takeover and effectively sealed the fate of the BCDR as an independent railway. All three heavy 4-4-2Ts were withdrawn in 1956.",
   "specifications": {
     "wheel_arrangement": "4-4-2T",
     "cylinders": "17 × 24in inside",
@@ -22,9 +25,12 @@
     "wheelbase": "29ft 3in"
   },
   "individual_locomotives": [
-    { "number": "8", "works_number": "6201", "year": 1924, "notes": "Scrapped 1956" },
-    { "number": "16", "works_number": "6202", "year": 1924, "notes": "Scrapped 1956" },
-    { "number": "9", "works_number": "7139", "year": 1945, "notes": "Delivered days before the Ballymacarrett disaster. Scrapped 1956." }
+    { "number": "8", "works_number": "6201", "year": 1924, "notes": "", "fate": "Scrapped 1956" },
+    { "number": "16", "works_number": "6202", "year": 1924, "notes": "", "fate": "Scrapped 1956" },
+    { "number": "9", "works_number": "7139", "year": 1945, "notes": "Delivered days before the Ballymacarrett disaster.", "fate": "Scrapped 1956" }
   ],
-  "images": []
+  "images": [],
+  "sources": [
+    { "title": "Ballymacarrett rail crash — Wikipedia", "url": "https://en.wikipedia.org/wiki/Ballymacarrett_rail_crash" }
+  ]
 }

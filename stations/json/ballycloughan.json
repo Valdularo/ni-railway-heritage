@@ -1,0 +1,16 @@
+{
+  "id": "ballycloughan",
+  "name": "Ballycloughan",
+  "opened": "5 April 1886",
+  "closed": "3 June 1940",
+  "status": "closed",
+  "operator": "Ballymena, Cushendall & Red Bay Railway",
+  "lines": ["Ballymena, Cushendall & Red Bay Railway"],
+  "overview": "Ballycloughan station stood about four miles from Ballymena.",
+  "history": "Ballycloughan opened on 5 April 1886, when passenger trains were first introduced on what had been a mineral railway. It closed to passengers on 1 October 1930, and goods traffic ended when the line closed on 3 June 1940.",
+  "address": "County Antrim",
+  "lat": 54.90778,
+  "lng": -6.24116,
+  "wikidata": "Q4852046"
+}
+

@@ -18,5 +18,12 @@
   "connections": "Bus services connect Ballymoney to Ballycastle, Coleraine and surrounding areas.",
   "address": "Seymour Street, Ballymoney",
   "lat": 55.066495,
-  "lng": -6.5138808
+  "lng": -6.5138808,
+  "wikidata": "Q3968962",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ballymoney_railway_station_in_2004.jpg", "caption": "Ballymoney railway station in 2004", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymoney_railway_station_in_2004.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ballymoney_railway_station_-_geograph.org.uk_-_2422723.jpg", "caption": "Ballymoney railway station (1979)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymoney_railway_station_-_geograph.org.uk_-_2422723.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ballymoney_Railway_Station_-_geograph.org.uk_-_3494667.jpg/960px-Ballymoney_Railway_Station_-_geograph.org.uk_-_3494667.jpg", "caption": "Ballymoney Railway Station (2013)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymoney_Railway_Station_-_geograph.org.uk_-_3494667.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ballymoney_Station_and_car_park_-_geograph.org.uk_-_7250431.jpg/960px-Ballymoney_Station_and_car_park_-_geograph.org.uk_-_7250431.jpg", "caption": "Ballymoney Station and car park (2022)", "credit": {"author": "Colin Pyle", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymoney_Station_and_car_park_-_geograph.org.uk_-_7250431.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

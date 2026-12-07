@@ -18,5 +18,12 @@
   "connections": "Limited local connections in the Bellarena area.",
   "address": "Seacoast Road, Bellarena",
   "lat": 55.1270333,
-  "lng": -6.9510654
+  "lng": -6.9510654,
+  "wikidata": "Q3969014",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/New_Station%2C_Bellarena.JPG/960px-New_Station%2C_Bellarena.JPG", "caption": "New Station, Bellarena (2016)", "credit": {"author": "FNO1", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:New_Station,_Bellarena.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Steam_train_at_Bellarena_-_1970_%281%29_%28geograph_3492541%29.jpg/960px-Steam_train_at_Bellarena_-_1970_%281%29_%28geograph_3492541%29.jpg", "caption": "Steam train at Bellarena - 1970 (1)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train_at_Bellarena_-_1970_(1)_(geograph_3492541).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bellarena_Railway_Station_-_geograph.org.uk_-_342143.jpg", "caption": "Bellarena Railway Station (2007)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bellarena_Railway_Station_-_geograph.org.uk_-_342143.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bellarena_Sign.JPG/960px-Bellarena_Sign.JPG", "caption": "Bellarena Sign (2016)", "credit": {"author": "FNO1", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Bellarena_Sign.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

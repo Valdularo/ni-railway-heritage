@@ -1,0 +1,16 @@
+{
+  "id": "clough-road",
+  "name": "Clough Road",
+  "opened": "5 April 1886",
+  "closed": "1 October 1930",
+  "status": "closed",
+  "operator": "Ballymena, Cushendall & Red Bay Railway",
+  "lines": ["Ballymena, Cushendall & Red Bay Railway"],
+  "overview": "Clough Road station was at the crossing of the road to Clough, just north of Rathkenny.",
+  "history": "Clough Road opened to passengers on 5 April 1886 and closed completely on 1 October 1930, when passenger services ended.",
+  "address": "County Antrim",
+  "lat": 54.94199,
+  "lng": -6.25075,
+  "wikidata": "Q5135803"
+}
+

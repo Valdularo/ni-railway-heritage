@@ -1,0 +1,18 @@
+{
+  "id": "moorfields",
+  "name": "Moorfields",
+  "opened": "14 December 1878",
+  "closed": "3 June 1940",
+  "status": "closed",
+  "operator": "Ballymena & Larne Railway",
+  "lines": ["Ballymena & Larne Railway"],
+  "overview": "Moorfields station served the village of Moorfields, beside its beetling and dye works.",
+  "history": "The station opened on 14 December 1878. It became an unstaffed halt in July 1924, closed to passengers on 31 January 1933, and closed completely on 3 June 1940.",
+  "address": "County Antrim",
+  "lat": 54.82592,
+  "lng": -6.14798,
+  "wikidata": "Q6908380",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Moorsfield_Railway_Station_-_geograph.org.uk_-_664967.jpg", "caption": "Moorsfield Railway Station (2008)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Moorsfield_Railway_Station_-_geograph.org.uk_-_664967.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

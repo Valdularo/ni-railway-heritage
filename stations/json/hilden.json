@@ -18,5 +18,12 @@
   "connections": "Local bus connections to Lisburn town centre.",
   "address": "Grand Street, Hilden, Lisburn",
   "lat": 54.5222969,
-  "lng": -6.0293849
+  "lng": -6.0293849,
+  "wikidata": "Q3969788",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Hilden_railway_station_in_2004.jpg", "caption": "Hilden railway station in 2004", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Hilden_railway_station_in_2004.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Train_at_Hilden_-_geograph.org.uk_-_2360078.jpg", "caption": "Train at Hilden (1977)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Hilden_-_geograph.org.uk_-_2360078.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Railway_at_Hilden_-_geograph.org.uk_-_1040208.jpg", "caption": "Railway at Hilden (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway_at_Hilden_-_geograph.org.uk_-_1040208.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Hilden_%281%29.jpg/960px-Hilden_%281%29.jpg", "caption": "Hilden (1) (2013)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Hilden_(1).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

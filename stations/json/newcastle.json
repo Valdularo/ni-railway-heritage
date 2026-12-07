@@ -1,0 +1,20 @@
+{
+  "id": "newcastle",
+  "name": "Newcastle",
+  "opened": "25 March 1869",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Newcastle was the southern end of the BCDR main line, at the foot of the Mourne Mountains.",
+  "history": "The station opened on 25 March 1869 with the Downpatrick, Dundrum and Newcastle Railway. From 24 March 1906 a line to Castlewellan connected it with the Great Northern Railway to Banbridge, and the GNR had running powers into Newcastle. BCDR trains to Belfast ended on 16 January 1950, but GNR trains from Castlewellan kept the station open until 2 May 1955. A Lidl supermarket now stands on the site.",
+  "address": "County Down",
+  "lat": 54.215284,
+  "lng": -5.887098,
+  "wikidata": "Q7017546",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Former_railway_station%2C_Newcastle_-_geograph.org.uk_-_1000456.jpg", "caption": "Former railway station, Newcastle (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Newcastle_-_geograph.org.uk_-_1000456.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Former_railway_station%2C_Newcastle_-_1979_-_geograph.org.uk_-_3151387.jpg/960px-Former_railway_station%2C_Newcastle_-_1979_-_geograph.org.uk_-_3151387.jpg", "caption": "Former railway station, Newcastle - 1979", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Newcastle_-_1979_-_geograph.org.uk_-_3151387.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Maintenance_work_on_the_tower_of_the_Newcastle_Lidl_Store_-_geograph.org.uk_-_6780961.jpg/960px-Maintenance_work_on_the_tower_of_the_Newcastle_Lidl_Store_-_geograph.org.uk_-_6780961.jpg", "caption": "Maintenance work on the tower of the Newcastle Lidl Store (2021)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Maintenance_work_on_the_tower_of_the_Newcastle_Lidl_Store_-_geograph.org.uk_-_6780961.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

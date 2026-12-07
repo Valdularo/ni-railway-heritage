@@ -1,0 +1,22 @@
+{
+  "id": "fintona",
+  "name": "Fintona",
+  "opened": "5 June 1853",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["Fintona Horse Tram"],
+  "overview": "Fintona was the terminus of a one-mile branch from Fintona Junction, famous for its horse-drawn tram.",
+  "history": "The Londonderry and Enniskillen Railway opened Fintona station on 5 June 1853, when it was briefly the end of the line from Derry. Once the line was extended to Enniskillen from a junction north of the town, Fintona was left at the end of a short branch. From 1883 the branch was worked by a horse-drawn tram, known locally as \"the van\". The horse was always called \"Dick\", whatever its sex. First- and second-class passengers sat inside; third class rode on the open top deck. The tram made its last trip on 30 September 1957, the day before the line closed. It is now preserved at the Ulster Folk and Transport Museum at Cultra, and the village's welcome signs show the tram and Dick.",
+  "address": "County Tyrone",
+  "lat": 54.49715,
+  "lng": -7.31945,
+  "wikidata": "Q5450991",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Fintona_Horse_Tram.jpg", "caption": "The Fintona horse tram, from a postcard of about 1930", "credit": {"author": "Unknown", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Fintona_Horse_Tram.jpg", "source_name": "Wikimedia Commons"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Fintona_Station_-_geograph.org.uk_-_333213.jpg", "caption": "Fintona Station (1957)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Fintona_Station_-_geograph.org.uk_-_333213.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Public_Toilets%2C_Fintona_-_geograph.org.uk_-_552343.jpg", "caption": "Site of the former station and goods yard, Fintona (2007)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Public_Toilets,_Fintona_-_geograph.org.uk_-_552343.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ],
+  "commons_files": ["Fintona Horse Tram.jpg"]
+}
+

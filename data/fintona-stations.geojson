@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fintona Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "fintona-horse-tram",
+        "notes": "Change here for the Fintona horse tram. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.326450, 54.504530]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fintona",
+        "status": "closed",
+        "type": "station",
+        "line": "fintona-horse-tram",
+        "notes": "Terminus of the horse tram, 1883–1957. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.319450, 54.497150]
+      }
+    }
+  ]
+}

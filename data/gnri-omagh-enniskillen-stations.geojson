@@ -1,0 +1,117 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Omagh",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-omagh-enniskillen",
+        "notes": "Junction for Enniskillen; joint station from 1863. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.309550, 54.598470]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fintona Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-omagh-enniskillen",
+        "notes": "Change here for the Fintona horse tram. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.326450, 54.504530]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dromore Road",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-omagh-enniskillen",
+        "notes": "Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.461190, 54.495240]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trillick",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-omagh-enniskillen",
+        "notes": "Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.534810, 54.461060]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bundoran Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-omagh-enniskillen",
+        "notes": "Junction for Bundoran; signal cabin preserved at Downpatrick. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.555850, 54.445950]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballinamallard",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-omagh-enniskillen",
+        "notes": "Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.596060, 54.418810]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gortaloughan Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-omagh-enniskillen",
+        "notes": "Wartime halt. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.620050, 54.382100]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Enniskillen",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-omagh-enniskillen",
+        "notes": "Junction for Dundalk and Sligo. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.627060, 54.344970]
+      }
+    }
+  ]
+}

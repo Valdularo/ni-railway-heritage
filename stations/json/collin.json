@@ -1,0 +1,16 @@
+{
+  "id": "collin",
+  "name": "Collin",
+  "opened": "1887",
+  "closed": "31 January 1933",
+  "status": "closed",
+  "operator": "Ballymena & Larne Railway",
+  "lines": ["Ballymena & Larne Railway"],
+  "overview": "Collin was a small stop below Collin mountain, between Ballynashee and Moorfields.",
+  "history": "The station opened in 1887 and closed on 31 January 1933, when passenger services ended.",
+  "address": "County Antrim",
+  "lat": 54.82188,
+  "lng": -6.09862,
+  "wikidata": "Q5147258"
+}
+

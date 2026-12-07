@@ -1,0 +1,16 @@
+{
+  "id": "ballynure",
+  "name": "Ballynure",
+  "opened": "24 August 1878",
+  "closed": "1 October 1930",
+  "status": "closed",
+  "operator": "Ballymena & Larne Railway",
+  "lines": ["Ballymena & Larne Railway (Doagh branch)"],
+  "overview": "Ballynure was the first station on the branch from Ballyboley Junction towards Ballyclare.",
+  "history": "The station opened on 24 August 1878 and closed on 1 October 1930, when passenger trains on the branch ended.",
+  "address": "County Antrim",
+  "lat": 54.77422,
+  "lng": -5.96946,
+  "wikidata": "Q4852264"
+}
+

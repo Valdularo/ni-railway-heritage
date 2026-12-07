@@ -1,0 +1,16 @@
+{
+  "id": "sixmilecross",
+  "name": "Sixmilecross",
+  "opened": "1 January 1863",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Sixmilecross station served the village of Sixmilecross, between Carrickmore and Beragh.",
+  "history": "Sixmilecross was not one of the original stations. The Portadown, Dungannon and Omagh Junction Railway opened it on 1 January 1863, about sixteen months after the line through the village. It closed with the line on 15 February 1965.",
+  "address": "County Tyrone",
+  "lat": 54.55521,
+  "lng": -7.11906,
+  "wikidata": "Q17017091"
+}
+

@@ -1,0 +1,15 @@
+{
+  "id": "enniskillen",
+  "name": "Enniskillen",
+  "opened": "19 August 1854",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Omagh–Enniskillen", "GNR(I) Enniskillen–Newtownbutler"],
+  "overview": "Enniskillen was the GNR(I)'s hub in Fermanagh, where lines from Derry, Dundalk and Sligo met.",
+  "history": "The Londonderry and Enniskillen Railway opened the first station in the town on 19 August 1854. The Dundalk and Enniskillen Railway opened a station slightly further south on 15 February 1859, and from 1 June 1860 the L&ER's trains used that station too. The Sligo, Leitrim and Northern Counties Railway arrived in 1879 and began sharing the station in 1883. All the lines to Enniskillen closed on 1 October 1957, when the Northern Ireland government made the GNR close most of its cross-border routes. Fermanagh has had no railway since.",
+  "address": "County Fermanagh",
+  "lat": 54.34497,
+  "lng": -7.62706,
+  "wikidata": "Q5379215"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "annaghmore",
+  "name": "Annaghmore",
+  "opened": "5 April 1858",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Annaghmore was the first station west of Portadown on the \"Derry Road\", serving the rural district of Annaghmore in north County Armagh.",
+  "history": "The Portadown, Dungannon and Omagh Junction Railway opened the station on 5 April 1858 with the first section of its line, from Portadown to Dungannon. The Great Northern Railway doubled the track between Portadown and Annaghmore in 1899–1902 as traffic grew. It was singled again in 1959 under the Ulster Transport Authority, and the station closed with the whole line on 15 February 1965.",
+  "address": "County Armagh",
+  "lat": 54.4608,
+  "lng": -6.58455,
+  "wikidata": "Q4767778",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Annaghmore_railway_station_house.jpg/960px-Annaghmore_railway_station_house.jpg", "caption": "Annaghmore railway station house (2010)", "credit": {"author": "Motacilla", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Annaghmore_railway_station_house.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Annaghmore_railway_station_bridge.jpg/960px-Annaghmore_railway_station_bridge.jpg", "caption": "Annaghmore railway station bridge (2010)", "credit": {"author": "Motacilla", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Annaghmore_railway_station_bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} }
+  ]
+}

@@ -11,5 +11,6 @@
   "connections": "Ulsterbus services run through Armoy connecting it with Ballymoney, Ballycastle and Coleraine.",
   "address": "Main Street, Armoy",
   "lat": 55.132937,
-  "lng": -6.335677
+  "lng": -6.335677,
+  "wikidata": "Q4793825"
 }

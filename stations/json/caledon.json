@@ -1,0 +1,15 @@
+{
+  "id": "caledon",
+  "name": "Caledon",
+  "opened": "2 May 1887",
+  "closed": "1 January 1942",
+  "status": "closed",
+  "operator": "Clogher Valley Railway",
+  "lines": ["Clogher Valley Railway"],
+  "overview": "Caledon station served the village of Caledon. Like a street tramway, the line ran down the middle of the village's main street.",
+  "history": "The station opened with the line in May 1887. Caledon was one of two places, with Fivemiletown, where the trains ran along the main street itself rather than beside the road. The line closed on 1 January 1942.",
+  "address": "County Tyrone",
+  "lat": 54.35103,
+  "lng": -6.838442
+}
+

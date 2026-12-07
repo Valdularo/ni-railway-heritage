@@ -18,5 +18,12 @@
   "connections": "Bus services connect Coleraine to Portstewart, Portrush, Limavady, Ballymoney and surrounding areas. Ulster University Coleraine campus is nearby.",
   "address": "Railway Place, Coleraine",
   "lat": 55.1339557,
-  "lng": -6.6626658
+  "lng": -6.6626658,
+  "wikidata": "Q3969452",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Coleraine_station_-_geograph.org.uk_-_2223803.jpg", "caption": "Coleraine station (2011)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Coleraine_station_-_geograph.org.uk_-_2223803.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Train_entering_Coleraine_station_-_geograph.org.uk_-_2425373.jpg", "caption": "Train entering Coleraine station (1975)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_entering_Coleraine_station_-_geograph.org.uk_-_2425373.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Portrush_train%2C_Coleraine_-_geograph.org.uk_-_2825611.jpg", "caption": "Portrush train, Coleraine (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Portrush_train,_Coleraine_-_geograph.org.uk_-_2825611.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Coleraine_railway_station_4.jpg/960px-Coleraine_railway_station_4.jpg", "caption": "Coleraine railway station 4 (2021)", "credit": {"author": "Mx. Granger", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Coleraine_railway_station_4.jpg", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} }
+  ]
 }

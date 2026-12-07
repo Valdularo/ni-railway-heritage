@@ -5,12 +5,16 @@
   "closed": 1956,
   "status": "closed",
   "operator": "NCC / Ulster Transport Authority",
-  "lines": [
-    "Belfast-L/Derry (closed station)",
-    "Portstewart Tramway (closed 1926)"
-  ],
+  "lines": ["Belfast-L/Derry (closed station)", "Portstewart Tramway (closed 1926)"],
   "overview": "Portstewart was a station on the NCC main Belfast to Londonderry line, and the junction point for the Portstewart Tramway which ran into the nearby seaside town. The station lay some distance from the town itself, which is why the tramway existed. It was later renamed Cromore before finally closing.",
   "history": "The station served as the interchange point for travellers wishing to reach Portstewart town. The Portstewart Tramway connected the station to the town from 1882 until the tramway's closure in 1926. After the tramway closed, the station continued in use but was renamed Cromore. It closed to passengers in 1956 as part of the rationalisation of intermediate stations on the main line.",
   "lat": 55.178207944461064,
-  "lng": -6.688073226273853
+  "lng": -6.688073226273853,
+  "wikidata": "Q5187631",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Cromore_station_near_Portstewart_%282%29_-_geograph.org.uk_-_1085573.jpg", "caption": "Cromore station near Portstewart (2) (1983)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cromore_station_near_Portstewart_(2)_-_geograph.org.uk_-_1085573.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Train_at_Cromore_station_-_geograph.org.uk_-_2425393.jpg", "caption": "Train at Cromore station (1974)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Cromore_station_-_geograph.org.uk_-_2425393.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Cromore_-_geograph-3369322-by-Albert-Bridge.jpg", "caption": "Cromore (1983)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cromore_-_geograph-3369322-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Cromore_station_near_Portstewart_-_geograph.org.uk_-_219758.jpg", "caption": "Cromore station near Portstewart (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cromore_station_near_Portstewart_-_geograph.org.uk_-_219758.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

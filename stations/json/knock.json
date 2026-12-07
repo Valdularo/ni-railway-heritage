@@ -1,0 +1,20 @@
+{
+  "id": "knock",
+  "name": "Knock",
+  "opened": "6 May 1850",
+  "closed": "24 April 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Knock station served Knock and Ballyhackamore in east Belfast.",
+  "history": "The BCDR opened the station on 6 May 1850 as Ballycloghan, after the neighbouring townland. In 1869 its temporary booking office was replaced by a brick station building and it was renamed Knock. It closed on 24 April 1950. The trackbed is now the Comber Greenway.",
+  "address": "Belfast",
+  "lat": 54.590447,
+  "lng": -5.855504,
+  "wikidata": "Q6422799",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Former_Knock_station%2C_Belfast_%281%29_-_geograph.org.uk_-_744102.jpg", "caption": "Former Knock station, Belfast (1) (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Knock_station,_Belfast_(1)_-_geograph.org.uk_-_744102.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Former_Knock_station%2C_Belfast_%282013%29_-_geograph.org.uk_-_3471343.jpg", "caption": "Former Knock station, Belfast (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Knock_station,_Belfast_(2013)_-_geograph.org.uk_-_3471343.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Knock_-_geograph-4355346-by-Albert-Bridge.jpg", "caption": "Knock (2015)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Knock_-_geograph-4355346-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

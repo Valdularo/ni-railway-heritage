@@ -13,6 +13,7 @@
   "lat": 55.201126,
   "lng": -6.248227,
   "images": [
-    { "file": "../../images/stations/ballycastle/ballycastle_1.webp", "caption": "A Train arrives with passengers for the Lamas Fair on the narrow gauge railway at Ballycastle Station." }
-  ]
+    { "file": "ballycastle/ballycastle_1.webp", "caption": "A Train arrives with passengers for the Lamas Fair on the narrow gauge railway at Ballycastle Station." }
+  ],
+  "wikidata": "Q4852027"
 }

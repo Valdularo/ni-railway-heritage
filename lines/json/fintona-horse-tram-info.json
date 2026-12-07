@@ -1,0 +1,43 @@
+{
+  "id": "fintona-horse-tram",
+  "name": "Fintona Horse Tram",
+  "subtitle": "Great Northern Railway (Ireland)",
+  "opened": 1853,
+  "closed": 1957,
+  "length_miles": 0.75,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "For more than seventy years, passengers from Fintona to the main line travelled the last three-quarters of a mile behind a horse. The double-deck tram ran between Fintona Junction, on the Omagh–Enniskillen line, and Fintona station in the village. It became one of the best-loved oddities on Ireland's railways.",
+  "history": "Fintona was briefly the end of the Londonderry and Enniskillen Railway, which arrived on 5 June 1853. When the line was extended to Enniskillen it left from a junction just north of the village, and Fintona was left on a short branch. From 1883 that branch was worked by a horse-drawn tram, known locally as \"the van\". The horse was always called \"Dick\", whatever its sex. First- and second-class passengers rode inside, and third class sat on the open top deck. When it was withdrawn, only one other horse tram in public service in the British Isles was still running: the one on the promenade at Douglas, Isle of Man.",
+  "closure": "The tram made its last trip on 30 September 1957, the day before the Omagh–Enniskillen line closed. It is preserved at the Ulster Folk and Transport Museum at Cultra, and Fintona's welcome signs still show the tram with Dick in front.",
+  "stations": [
+    {
+      "name": "Fintona Junction",
+      "status": "closed",
+      "notes": "Change here for the Fintona horse tram. Opened 1 May 1856; closed 1 October 1957."
+    },
+    {
+      "name": "Fintona",
+      "status": "closed",
+      "notes": "Terminus of the horse tram, 1883–1957. Opened 5 June 1853; closed 1 October 1957."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1853,
+      "event": "Fintona station opens on 5 June as the end of the line from Derry"
+    },
+    {
+      "year": 1856,
+      "event": "Fintona Junction opens; Fintona becomes a branch"
+    },
+    {
+      "year": 1883,
+      "event": "Horse working begins"
+    },
+    {
+      "year": 1957,
+      "event": "Last trip on 30 September; line closes 1 October"
+    }
+  ],
+  "company_id": "gnri"
+}

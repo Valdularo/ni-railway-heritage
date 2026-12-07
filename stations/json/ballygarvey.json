@@ -1,0 +1,16 @@
+{
+  "id": "ballygarvey",
+  "name": "Ballygarvey",
+  "opened": "1 October 1888",
+  "closed": "1 October 1930",
+  "status": "closed",
+  "operator": "Ballymena, Cushendall & Red Bay Railway",
+  "lines": ["Ballymena, Cushendall & Red Bay Railway"],
+  "overview": "Ballygarvey was the first stop out of Ballymena on the BC&RB, about two miles along the line.",
+  "history": "Passenger trains called at Ballygarvey from 1 October 1888 until the end of passenger services on 1 October 1930, when the station closed.",
+  "address": "County Antrim",
+  "lat": 54.88955,
+  "lng": -6.24453,
+  "wikidata": "Q4852126"
+}
+

@@ -1,0 +1,19 @@
+{
+  "id": "derry-foyle-road",
+  "name": "Derry Foyle Road",
+  "opened": "18 April 1850",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Foyle Road was the GNR(I) terminus in Derry, on the west bank of the River Foyle. It is a different station from today's Derry~Londonderry station, which was the rival Northern Counties line's Waterside terminus.",
+  "history": "The Londonderry and Enniskillen Railway opened Foyle Road on 18 April 1850, replacing a temporary terminus at Cow Market that had been used since 1847. From here GNR trains ran to Belfast Great Victoria Street via Omagh and Portadown (the \"Derry Road\"), and south to Enniskillen and Dundalk. The Northern Counties route via Coleraine was shorter and quicker and carried most passengers between the two cities, but the GNR route carried more goods. Foyle Road closed on 15 February 1965, when the Ulster Transport Authority controversially closed the Derry Road, and it was demolished soon afterwards. The Foyle Valley Railway later had its terminus close to the site.",
+  "address": "County Londonderry",
+  "lat": 54.99069,
+  "lng": -7.32071,
+  "wikidata": "Q6671201",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Foyle_Valley_Railway_station_and_sheds%2C_Derry%2C_Co._Londonderry_-_geograph.org.uk_-_1494676.jpg", "caption": "Foyle Valley Railway station and sheds, Derry, Co. Londonderry (1999)", "credit": {"author": "nick macneill", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Foyle_Valley_Railway_station_and_sheds,_Derry,_Co._Londonderry_-_geograph.org.uk_-_1494676.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Londonderry_across_River_Foyle_from_Craigavon_Bridge%2C_1960_geograph-3774455-by-Ben-Brooksbank.jpg/960px-Londonderry_across_River_Foyle_from_Craigavon_Bridge%2C_1960_geograph-3774455-by-Ben-Brooksbank.jpg", "caption": "Londonderry across River Foyle from Craigavon Bridge, 1960 geograph-3774455-by-Ben-Brooksbank", "credit": {"author": "Ben Brooksbank", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Londonderry_across_River_Foyle_from_Craigavon_Bridge,_1960_geograph-3774455-by-Ben-Brooksbank.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

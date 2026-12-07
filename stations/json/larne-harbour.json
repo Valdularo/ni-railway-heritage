@@ -4,7 +4,7 @@
   "opened": 1862,
   "status": "open",
   "operator": "Translink NI Railways",
-  "lines": ["Belfast-Larne"],
+  "lines": ["Belfast-Larne", "Ballymena & Larne Railway"],
   "overview": "Larne Harbour is the terminus of the Belfast to Larne line, situated directly at the ferry terminal for Stena Line services to Cairnryan in Scotland. It is one of the few remaining rail connections to a working ferry port in Ireland.",
   "history": "Larne Harbour station was built to serve the port of Larne, which has been a major gateway between Ireland and Scotland for centuries. The rail connection to the harbour makes it one of the most convenient cross-channel ferry connections in Ireland, allowing passengers to travel by train directly to the ferry terminal.",
   "facilities": {
@@ -18,5 +18,13 @@
   "connections": "Direct connection to Stena Line ferry services to Cairnryan, Scotland. Services to Belfast take approximately 1 hour 10 minutes by train.",
   "address": "Olderfleet Road, Larne",
   "lat": 54.8478421,
-  "lng": -5.7986555
+  "lng": -5.7986555,
+  "wikidata": "Q3969921",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Larne_Harbour_railway_station_1.jpg", "caption": "Larne Harbour railway station 1 (2008)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Larne_Harbour_railway_station_1.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Larne_Harbour_railway_station_-_1973_%28geograph_3386346%29.jpg", "caption": "Larne Harbour railway station - 1973", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Larne_Harbour_railway_station_-_1973_(geograph_3386346).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Larne_-_geograph-2322941-by-Albert-Bridge.jpg", "caption": "Larne (1985)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Larne_-_geograph-2322941-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Railway_near_Larne_Harbour.jpg", "caption": "Railway near Larne Harbour (2010)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway_near_Larne_Harbour.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }
+

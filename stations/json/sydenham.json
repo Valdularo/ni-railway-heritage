@@ -18,5 +18,12 @@
   "connections": "Walking distance from George Best Belfast City Airport. Metro bus services serve the Sydenham area.",
   "address": "Sydenham, Belfast",
   "lat": 54.6093151,
-  "lng": -5.8773106
+  "lng": -5.8773106,
+  "wikidata": "Q3971066",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Sydenham_railway_station%2C_Northern_Ireland_in_2007.jpg", "caption": "Sydenham railway station, Northern Ireland in 2007", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Sydenham_railway_station,_Northern_Ireland_in_2007.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bangor_bound_train_approaching_Sydenham_station_-_1990_%28geograph_3748583%29.jpg", "caption": "Bangor bound train approaching Sydenham station - 1990 (1980)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bangor_bound_train_approaching_Sydenham_station_-_1990_(geograph_3748583).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sydenham_station%2C_Belfast_%282012-2%29_-_geograph.org.uk_-_2937517.jpg", "caption": "Sydenham station, Belfast (2012-2)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Sydenham_station,_Belfast_(2012-2)_-_geograph.org.uk_-_2937517.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sydenham_Railway_Station_2024.jpg/960px-Sydenham_Railway_Station_2024.jpg", "caption": "Sydenham Railway Station 2024", "credit": {"author": "SamuelLennox", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Sydenham_Railway_Station_2024.jpg", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} }
+  ]
 }

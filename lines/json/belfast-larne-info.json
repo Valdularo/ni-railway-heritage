@@ -5,6 +5,14 @@
   "opened": 1848,
   "status": "operational",
   "length_miles": 25,
+  "trains": [
+    {
+      "id": "caf-3000"
+    },
+    {
+      "id": "caf-4000"
+    }
+  ],
   "gauge": "5ft 3in (Irish standard gauge)",
   "overview": "The Belfast to Larne line runs from Belfast Grand Central through the city centre stops of City Hospital, Botanic and Lanyon Place before heading north via York Street along the Antrim coast to the port town of Larne. The line is strategically important as it connects Belfast with Larne Harbour, the busiest port in Northern Ireland and a major gateway for ferry services to Scotland.",
   "history": "The line was built by the Belfast & Ballymena Railway, later becoming part of the Belfast & Northern Counties Railway and subsequently the Midland Railway (NCC). It was one of the earliest railways in Ireland and has remained continuously open since 1848. The Larne Harbour branch serves the port directly, making it one of the few remaining rail connections to a working ferry port in Ireland.",

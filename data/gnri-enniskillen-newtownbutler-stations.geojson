@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Enniskillen",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-enniskillen-newtownbutler",
+        "notes": "Junction with the lines to Omagh and Derry, and to Sligo. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.62706,
+          54.34497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lisbellaw",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-enniskillen-newtownbutler",
+        "notes": "Opened 16 August 1858; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.532537,
+          54.318062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maguiresbridge",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-enniskillen-newtownbutler",
+        "notes": "Junction with the Clogher Valley Railway. Opened 1 March 1859; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.471534,
+          54.293344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lisnaskea",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-enniskillen-newtownbutler",
+        "notes": "Opened 26 August 1858; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.452491,
+          54.258888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newtownbutler",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-enniskillen-newtownbutler",
+        "notes": "Last station before the border. Opened 26 June 1858; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.356766,
+          54.183622
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "aughnacloy",
+  "name": "Aughnacloy",
+  "opened": "2 May 1887",
+  "closed": "1 January 1942",
+  "status": "closed",
+  "operator": "Clogher Valley Railway",
+  "lines": ["Clogher Valley Railway"],
+  "overview": "Aughnacloy was the most important station on the Clogher Valley Railway: the company's headquarters and works were here.",
+  "history": "The station opened with the line in May 1887. As well as the head office, which is the largest building on the line, Aughnacloy had the company's engine shed, workshops, stores, a goods shed, a turntable and a gasworks. The line closed on 1 January 1942. The main station building survives as a private house.",
+  "address": "County Tyrone",
+  "lat": 54.416243,
+  "lng": -6.971165,
+  "commons_files": ["Aughnacloy Railway Station - geograph.org.uk - 261896.jpg", "Plaque dated 1887, Aughnacloy Railway Station - geograph.org.uk - 4129344.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aughnacloy_Railway_Station_-_geograph.org.uk_-_261896.jpg", "caption": "Aughnacloy Railway Station (2006)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Aughnacloy_Railway_Station_-_geograph.org.uk_-_261896.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Plaque_dated_1887%2C_Aughnacloy_Railway_Station_-_geograph.org.uk_-_4129344.jpg", "caption": "Plaque dated 1887, Aughnacloy Railway Station (2014)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Plaque_dated_1887,_Aughnacloy_Railway_Station_-_geograph.org.uk_-_4129344.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

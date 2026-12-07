@@ -1,23 +1,37 @@
 {
   "id": "caf-3000",
-  "name": "CAF Class 3000",
+  "name": "NIR Class 3000 (C3K)",
   "type": "Diesel Multiple Unit",
   "manufacturer": "CAF (Construcciones y Auxiliar de Ferrocarriles), Spain",
-  "introduced": 1994,
-  "retired": null,
-  "status": "active",
   "operator": "NI Railways",
   "era": "modern",
-  "lines": ["Belfast-Newry", "Belfast-Bangor", "Belfast-Larne", "Belfast-L/Derry", "Coleraine-Portrush"],
-  "overview": "The CAF Class 3000 is a fleet of diesel multiple units built by the Spanish manufacturer CAF and introduced on the NI Railways network in 1994. They represent the first major fleet renewal for NI Railways in the modern era and remain in service alongside the newer Class 4000 units, primarily on outer suburban and rural services.",
-  "history": "The Class 3000 units were ordered by NI Railways in the early 1990s as part of a major programme to replace the ageing fleet of locomotive-hauled coaches and older multiple units that had served the network since the 1970s. Built at CAF's Beasain factory in the Basque Country of Spain, they were delivered in 1994 and entered service across all NI Railways routes. The units significantly improved passenger comfort and reliability compared to the stock they replaced. Following the introduction of the Class 4000 units from 2004, the Class 3000s were cascaded to secondary duties though they continue to operate on all routes.",
+  "introduced": 2004,
+  "retired": null,
+  "status": "active",
+  "number_built": "23 three-car trains",
+  "fleet_numbers": "3001–3023",
+  "summary": "Twenty-three three-car diesel trains built by CAF in Spain, which replaced the 1970s Class 80s from 2004–05 and still run on every NI Railways line.",
+  "lines": ["belfast-newry", "belfast-bangor", "belfast-larne", "belfast-derry", "coleraine-portrush"],
+  "overview": "The Class 3000, nicknamed the \"C3K\", is a diesel multiple unit built for NI Railways by the Spanish manufacturer CAF. Each train is three carriages long, with a driving cab at each end and an engine under every carriage, so no separate locomotive is needed. Twenty-three were delivered in 2004–05 and they still operate across the whole network alongside the newer Class 4000.",
+  "history": "By 2000 most Northern Ireland services were still worked by Class 80 trains dating from the 1970s, which were becoming hard to keep running. Following the Railways Task Force report, the Northern Ireland Assembly funded a major investment programme, and in 2002 NIR ordered 23 three-car trains from CAF for £80 million, then the largest single rolling stock investment in its history. The trains entered service in 2004 and 2005, replacing most of the Class 80s; Belfast–Larne services kept their older Class 450 trains for a few more years. The first six units, 3001–3006, carry safety and radio equipment compatible with the network in the Republic of Ireland, so they can stand in on cross-border Enterprise services. The fleet was re-liveried in 2009–10 and fully refurbished between 2018 and 2021.",
   "specifications": {
-    "wheel_arrangement": "2-car and 3-car sets",
-    "top_speed_mph": 90,
-    "power": "Diesel",
-    "formation": "2-car and 3-car sets",
-    "traction": "Diesel hydraulic"
+    "formation": "3 carriages, every carriage powered",
+    "seats": "201 (including 15 tip-up seats), plus standing room for about 280",
+    "top_speed": "90 mph (145 km/h)",
+    "engine": "MAN D2876 diesel, one per carriage",
+    "gauge": "5 ft 3 in (Irish gauge)",
+    "cross_border_equipment": "Units 3001–3006 only"
   },
   "individual_locomotives": [],
-  "images": []
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/NIR_Class_3000_no._3007.jpg/960px-NIR_Class_3000_no._3007.jpg", "caption": "Unit 3007 (2021)", "credit": {"author": "WakefulNI", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_Class_3000_no._3007.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/NIR_class_3000_at_Lisburn_-_geograph.org.uk_-_5729016.jpg/960px-NIR_class_3000_at_Lisburn_-_geograph.org.uk_-_5729016.jpg", "caption": "A Class 3000 at Lisburn (2018)", "credit": {"author": "Gareth James", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_class_3000_at_Lisburn_-_geograph.org.uk_-_5729016.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/NIR_Class_3000_unit_departs_Holywood_-_geograph.org.uk_-_7686419.jpg/960px-NIR_Class_3000_unit_departs_Holywood_-_geograph.org.uk_-_7686419.jpg", "caption": "A Class 3000 leaving Holywood (2024)", "credit": {"author": "Gareth James", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_Class_3000_unit_departs_Holywood_-_geograph.org.uk_-_7686419.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/NIR_C3K_3009_interior.jpg/960px-NIR_C3K_3009_interior.jpg", "caption": "Inside unit 3009 after refurbishment (2023)", "credit": {"author": "TL9027", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_C3K_3009_interior.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ],
+  "sources": [
+    { "title": "NIR Class 3000 — Wikipedia", "url": "https://en.wikipedia.org/wiki/NIR_Class_3000" }
+  ],
+  "commons_files": ["NIR Class 3000 no. 3007.jpg", "NIR C3K 3009 interior.jpg", "NIR class 3000 at Lisburn - geograph.org.uk - 5729016.jpg", "NIR Class 3000 unit departs Holywood - geograph.org.uk - 7686419.jpg"],
+  "commons_category": "NIR Class 3000"
 }

@@ -18,5 +18,12 @@
   "connections": "Translink Metro bus services connect to the surrounding south Belfast area.",
   "address": "Stockman's Lane, Belfast",
   "lat": 54.5686302,
-  "lng": -5.9685874
+  "lng": -5.9685874,
+  "wikidata": "Q568784",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Balmoral_railway_station_in_2007.jpg", "caption": "Balmoral railway station in 2007", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Balmoral_railway_station_in_2007.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Dublin_bound_train_near_Balmoral_station_%28geograph_3460208%29.jpg/960px-Dublin_bound_train_near_Balmoral_station_%28geograph_3460208%29.jpg", "caption": "Dublin bound train near Balmoral station (1987)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dublin_bound_train_near_Balmoral_station_(geograph_3460208).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Railway%2C_Balmoral%2C_Belfast_-_geograph.org.uk_-_2002424.jpg", "caption": "Railway, Balmoral, Belfast (2010)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway,_Balmoral,_Belfast_-_geograph.org.uk_-_2002424.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Balmoral_Station_Platform_2_Feb_25.jpg/960px-Balmoral_Station_Platform_2_Feb_25.jpg", "caption": "Balmoral Station Platform 2 Feb 25 (2025)", "credit": {"author": "RooneyDonal21", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Balmoral_Station_Platform_2_Feb_25.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

@@ -1,0 +1,53 @@
+{
+  "id": "ballymena-larne-doagh-branch",
+  "name": "Ballymena & Larne Railway (Doagh branch)",
+  "subtitle": "Ballymena & Larne Railway Company",
+  "opened": 1877,
+  "closed": 1950,
+  "length_miles": 6,
+  "gauge": "3ft (narrow gauge)",
+  "overview": "The Doagh branch left the Ballymena and Larne Railway's main line at Ballyboley Junction and ran south through Ballynure to Ballyclare and Doagh. It was the last part of the B&LR to close: goods trains from Larne served Ballyclare's paper mill until 1950.",
+  "history": "The line from Larne to Ballyclare opened in 1877; the station at Ballyboley Junction (called Ballyclare Junction until 1890) opened when the main line to Ballymena followed in 1878. The branch was extended from Ballyclare to Doagh in 1884. The B&LR's Ballyclare station was separate from the Northern Counties' broad-gauge Ballyclare terminus, which was reached by a branch from the Belfast–Antrim line.",
+  "closure": "Passenger trains ended on 1 October 1930, and Doagh and Ballynure closed. Goods trains between Larne and Ballyclare carried on, mainly for the paper mill, until the Ulster Transport Authority closed the line on 3 July 1950, after the mill had shut.",
+  "stations": [
+    {
+      "name": "Ballyboley Junction",
+      "status": "closed",
+      "notes": "Junction with the Larne–Ballymena main line. Closed 3 June 1940."
+    },
+    {
+      "name": "Ballynure",
+      "status": "closed",
+      "notes": "Opened 24 August 1878; closed 1 October 1930."
+    },
+    {
+      "name": "Ballyclare (B&LR)",
+      "status": "closed",
+      "notes": "Last station open; goods to the paper mill until 1950. Opened 24 August 1878; closed 3 July 1950."
+    },
+    {
+      "name": "Doagh (B&LR)",
+      "status": "closed",
+      "notes": "End of the branch. Opened 1884; closed 1 October 1930."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1877,
+      "event": "Larne to Ballyclare opens"
+    },
+    {
+      "year": 1884,
+      "event": "Extended to Doagh"
+    },
+    {
+      "year": 1930,
+      "event": "Passenger trains end on 1 October"
+    },
+    {
+      "year": 1950,
+      "event": "Goods to Ballyclare end on 3 July"
+    }
+  ],
+  "company_id": "ballymena-larne-railway"
+}

@@ -1,0 +1,145 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tynan",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Eastern terminus; shared the GNR station. Closed 1 January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.821365, 54.339672]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Caledon",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Trains ran down the main street. Closed 1 January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.838442, 54.351030]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aughnacloy",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Company headquarters and works. Closed 1 January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.971165, 54.416243]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballygawley",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Passing loop; planned junction for Dungannon. Closed 1 January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.034422, 54.456752]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Augher",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Red-brick station building survives. Closed 1 January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.132241, 54.428577]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clogher",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Station building and goods store survive. Closed 1 January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.163926, 54.418282]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fivemiletown",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Second-largest station; trains ran along the main street. Closed 1 January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.321115, 54.376063]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Colebrooke",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Reduced to a halt; closed 1926. Closed 1926."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.374196, 54.335585]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brookeborough",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Restored station with a short section of track. Closed 1 January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.408400, 54.314304]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maguiresbridge",
+        "status": "closed",
+        "type": "station",
+        "line": "clogher-valley-railway",
+        "notes": "Western terminus; shared the GNR station. Closed 1 January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.471534, 54.293344]
+      }
+    }
+  ]
+}

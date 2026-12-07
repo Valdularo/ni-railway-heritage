@@ -1,0 +1,15 @@
+{
+  "id": "dundrum",
+  "name": "Dundrum",
+  "opened": "1869",
+  "closed": "1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Dundrum station served the village of Dundrum, on Dundrum Bay.",
+  "history": "The station opened in March 1869 with the Downpatrick, Dundrum and Newcastle Railway, which the BCDR worked from the start and took over in 1871. It closed with the line in January 1950.",
+  "address": "County Down",
+  "lat": 54.258933,
+  "lng": -5.841214,
+  "wikidata": false
+}

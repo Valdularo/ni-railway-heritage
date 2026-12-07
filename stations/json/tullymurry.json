@@ -1,0 +1,21 @@
+{
+  "id": "tullymurry",
+  "name": "Tullymurry",
+  "opened": "7 August 1871",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Tullymurry station was a country station between Downpatrick and Dundrum.",
+  "history": "The BCDR opened the station on 7 August 1871 and moved it about 500 metres south-west in 1896. Until Ballykinlar Halt opened in 1914 it was the station for Ballykinlar army camp. It closed on 16 January 1950.",
+  "address": "County Down",
+  "lat": 54.300621,
+  "lng": -5.79991,
+  "wikidata": "Q7852281",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Tullymurry_Railway_Station_%28ex%29_-_geograph.org.uk_-_199561.jpg", "caption": "Tullymurry Railway Station (ex) (2006)", "credit": {"author": "Brian Shaw", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Tullymurry_Railway_Station_(ex)_-_geograph.org.uk_-_199561.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Tullymurry_Station_-_geograph.org.uk_-_348310.jpg", "caption": "Tullymurry Station (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Tullymurry_Station_-_geograph.org.uk_-_348310.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tullymurry_Station_-_geograph.org.uk_-_348319.jpg", "caption": "Tullymurry Station (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Tullymurry_Station_-_geograph.org.uk_-_348319.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Tullymurry_Station_and_Signal_Box_-_geograph.org.uk_-_348295.jpg", "caption": "Tullymurry Station and Signal Box (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Tullymurry_Station_and_Signal_Box_-_geograph.org.uk_-_348295.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

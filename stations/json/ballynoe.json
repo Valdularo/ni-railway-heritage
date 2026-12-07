@@ -1,0 +1,21 @@
+{
+  "id": "ballynoe",
+  "name": "Ballynoe",
+  "opened": "8 July 1892",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Ardglass Branch"],
+  "overview": "Ballynoe station served the village of Ballynoe on the Ardglass branch.",
+  "history": "The station opened to passengers on 8 July 1892 with the Downpatrick, Killough and Ardglass Railway, worked by the BCDR. It closed with the branch on 16 January 1950. The Ballynoe stone circle is nearby.",
+  "address": "County Down",
+  "lat": 54.288717,
+  "lng": -5.719363,
+  "wikidata": "Q4852259",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ballynoe_%2859%29%2C_September_2009.JPG/960px-Ballynoe_%2859%29%2C_September_2009.JPG", "caption": "Ballynoe (59), September 2009", "credit": {"author": "Ardfern", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Ballynoe_(59),_September_2009.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Former_Ballynoe_station_near_Downpatrick_-_geograph.org.uk_-_875145.jpg", "caption": "Former Ballynoe station near Downpatrick (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Ballynoe_station_near_Downpatrick_-_geograph.org.uk_-_875145.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/The_Disused_Belfast_and_Co_Down_Railway_Station_at_Ballynoe_-_geograph.org.uk_-_2636723.jpg/960px-The_Disused_Belfast_and_Co_Down_Railway_Station_at_Ballynoe_-_geograph.org.uk_-_2636723.jpg", "caption": "The Disused Belfast and Co Down Railway Station at Ballynoe (2011)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_Disused_Belfast_and_Co_Down_Railway_Station_at_Ballynoe_-_geograph.org.uk_-_2636723.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/The_former_Ballynoe_Railway_Station_%28geograph_4200135%29.jpg/960px-The_former_Ballynoe_Railway_Station_%28geograph_4200135%29.jpg", "caption": "The former Ballynoe Railway Station (2014)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_former_Ballynoe_Railway_Station_(geograph_4200135).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

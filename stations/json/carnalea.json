@@ -18,5 +18,12 @@
   "connections": "Local bus services connect Carnalea to Bangor town centre.",
   "address": "Carnalea, Bangor",
   "lat": 54.6660686,
-  "lng": -5.7056262
+  "lng": -5.7056262,
+  "wikidata": "Q3969230",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Carnalea_station%2C_Northern_Ireland_Railways_-_geograph.org.uk_-_221598.jpg", "caption": "Carnalea station, Northern Ireland Railways (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Carnalea_station,_Northern_Ireland_Railways_-_geograph.org.uk_-_221598.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Bangor_bound_train_at_Carnalea_-_1980_%28geograph_3757675%29.jpg", "caption": "Bangor bound train at Carnalea - 1980", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bangor_bound_train_at_Carnalea_-_1980_(geograph_3757675).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Steps%2C_Carnalea_railway_halt_-_geograph.org.uk_-_795778.jpg", "caption": "Steps, Carnalea railway halt (2008)", "credit": {"author": "Ross", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steps,_Carnalea_railway_halt_-_geograph.org.uk_-_795778.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Carnalea_%281%29.jpg/960px-Carnalea_%281%29.jpg", "caption": "Carnalea (1) (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Carnalea_(1).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

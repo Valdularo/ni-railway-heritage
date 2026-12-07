@@ -16,10 +16,9 @@
 // loaded before this script.
 //
 // On page load:
-//   • All current network lines are shown by default
-//   • Historical lines are hidden; toggled via sidebar
-//   • Historical station markers are loaded immediately
-//     and stay visible until a specific line is hidden
+//   • Every line (current, historical, tramway) is shown
+//     by default; each can be toggled via the sidebar
+//   • Stations show only while a line they are on is shown
 //   • URL params ?highlight=<id>, ?lat=, ?lng=, ?zoom=
 //     allow external links to open the map pre-focused
 //     on a specific line or location
@@ -40,9 +39,54 @@ const map = L.map('map', {
   minZoom: 6               // don't allow zooming out too far
 }).setView([54.7, -6.7], 8); // default centre: approximately mid-Ulster
 
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  attribution: '© OpenStreetMap contributors'
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
 }).addTo(map);
+
+// -------------------------------------------------------
+// OLD MAP OVERLAY — Ordnance Survey One-Inch, 1898–1902
+// -------------------------------------------------------
+// Georeferenced tiles from the National Library of Scotland
+// (CC BY: credit NLS with a link). Off by default; toggled
+// from the "Old Map" sidebar section or opened with ?oldmap=1.
+// Sits in the tile pane, so railway lines draw on top of it.
+const oldMapLayer = L.tileLayer(
+  'https://mapseries-tilesets.s3.amazonaws.com/os/ireland_1inch_2nd_outline/{z}/{x}/{y}.png', {
+    attribution: 'Old map: <a href="https://maps.nls.uk/geo/explore/" target="_blank" rel="noopener">' +
+                 'Reproduced with the permission of the National Library of Scotland</a>',
+    bounds: [[51.265, -10.762], [55.554, -4.903]],
+    maxNativeZoom: 16, // NLS has no tiles past 16; Leaflet enlarges them beyond that
+    maxZoom: 19,
+    opacity: 0.85
+  }
+);
+
+function setOldMap(on) {
+  const btn      = document.getElementById('oldmap-btn');
+  const controls = document.getElementById('oldmap-controls');
+  if (on) oldMapLayer.addTo(map); else map.removeLayer(oldMapLayer);
+  if (btn) {
+    btn.classList.toggle('active', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  if (controls) controls.hidden = !on;
+  updateResetButton();
+}
+
+function initOldMap() {
+  const btn    = document.getElementById('oldmap-btn');
+  const slider = document.getElementById('oldmap-opacity');
+  if (!btn) return;
+  btn.addEventListener('click', function() {
+    setOldMap(!map.hasLayer(oldMapLayer));
+  });
+  if (slider) {
+    slider.addEventListener('input', function() {
+      oldMapLayer.setOpacity(slider.value / 100);
+    });
+  }
+  if (new URLSearchParams(window.location.search).get('oldmap') === '1') setOldMap(true);
+}
 
 // -------------------------------------------------------
 // PANES — stations always render above line layers
@@ -58,10 +102,10 @@ map.getPane('stationsPane').style.zIndex = 450;
 // -------------------------------------------------------
 // These objects act as registries so we can add/remove
 // layers by key (name or id) without keeping global refs.
-const historicalLayers        = {}; // id → L.layerGroup (historical lines)
-const currentLayers           = {}; // name → L.layerGroup (current network lines)
+const historicalLayers        = {}; // id → L.featureGroup (historical lines)
+const currentLayers           = {}; // name → L.featureGroup (current network lines)
 const historicalStationLayers = {}; // id → L.geoJSON (historical station markers)
-const tramwayLayers           = {}; // id → L.layerGroup (tramway lines)
+const tramwayLayers           = {}; // id → L.featureGroup (tramway lines)
 
 // -------------------------------------------------------
 // LEGEND
@@ -232,6 +276,37 @@ function addSidebarButton(name, type, color, onClick, infoId) {
 }
 
 // -------------------------------------------------------
+// borderArrows(conf)
+// -------------------------------------------------------
+// Builds the "To Rep. of Ireland" markers for a line whose
+// LINES_CONFIG entry has a border list. Each is a circle in
+// the line's colour holding an arrow turned to point along
+// the track into the Republic, with a label beside it saying
+// where the line went next. The label sits on the side the
+// arrow points to. Returned markers are added to the line's
+// layer group so they show and hide with the line.
+function borderArrows(conf) {
+  if (!conf || !conf.border) return [];
+  return conf.border.map(function(b) {
+    const labelLeft = Math.sin(b.bearing * Math.PI / 180) < 0;
+    const html =
+      '<div class="border-arrow' + (labelLeft ? ' label-left' : '') + '" style="--line-color:' + conf.colour + '">' +
+        '<span class="border-arrow-icon" style="transform:rotate(' + b.bearing + 'deg)">' +
+          '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L20 13 H15 V21 H9 V13 H4 Z"/></svg>' +
+        '</span>' +
+        '<span class="border-arrow-label"><strong>To Rep. of Ireland</strong>' +
+          (b.to ? '<span>' + b.to + '</span>' : '') +
+        '</span>' +
+      '</div>';
+    return L.marker([b.lat, b.lng], {
+      icon: L.divIcon({ className: 'border-arrow-marker', html: html, iconSize: [26, 26], iconAnchor: [13, 13] }),
+      interactive: false,
+      keyboard: false
+    });
+  });
+}
+
+// -------------------------------------------------------
 // CURRENT NETWORK
 // -------------------------------------------------------
 
@@ -275,8 +350,9 @@ const currentPromise = fetch('data/current-network.geojson')
         }
       });
 
-      // Group both layers so they can be toggled together
-      const trackGroup = L.layerGroup([outerLayer, innerLayer]);
+      // Group both layers (and any border arrows) so they toggle together
+      const conf = LINES_CONFIG.current.find(function(l) { return l.mapName === name; });
+      const trackGroup = L.featureGroup([outerLayer, innerLayer].concat(borderArrows(conf))); // featureGroup so getBounds() works
       currentLayers[name] = trackGroup;
 
       addLegendEntry(name, colour);
@@ -318,8 +394,12 @@ const historicalPromises = historicalLines.map(function(line) {
         style: { color: '#1a1a2e', weight: 7, opacity: 0.45, dashArray: dash, lineJoin: 'round', lineCap: 'round' }
       });
 
-      // Inner coloured dashed layer with popup showing operator and open/close years
+      // Inner coloured dashed layer with popup showing operator and open/close years.
+      // A route traced from a source that needs credit carries an "attribution"
+      // property; Leaflet shows it in the map corner while the line is visible.
+      const routeCredit = (data.features[0] && data.features[0].properties.attribution) || null;
       const innerLayer = L.geoJSON(data, {
+        attribution: routeCredit,
         style: { color: line.colour, weight: 2.5, opacity: 1, dashArray: dash, lineJoin: 'round', lineCap: 'round' },
         onEachFeature: function(feature, lyr) {
           lyr.bindPopup(
@@ -332,7 +412,7 @@ const historicalPromises = historicalLines.map(function(line) {
         }
       });
 
-      const trackGroup = L.layerGroup([outerLayer, innerLayer]);
+      const trackGroup = L.featureGroup([outerLayer, innerLayer].concat(borderArrows(line))); // featureGroup so getBounds() works
 
       // Store in the appropriate registry and add a legend entry
       if (line.tramway) {
@@ -421,7 +501,7 @@ function loadHistoricalStations(lineId, file, colour) {
       });
 
       historicalStationLayers[lineId] = layer;
-      layer.addTo(map); // historical stations are shown on load (unlike their parent lines)
+      syncStationsToLines(); // shown only while its line is shown
     });
 }
 
@@ -443,6 +523,7 @@ const stationsVisible = { value: true };
 // Explicit name → ID slug overrides for stations whose
 // GeoJSON name can't be derived by the generic algorithm
 const stationNameOverrides = {
+  'Kilwaughter Halt':     'killwaughter',
   'Derry~Londonderry':  'derry-londonderry',
   'Belfast Lanyon Place': 'lanyon-place',
   'Trooperslane':         'trooperslane',
@@ -472,6 +553,18 @@ function stationToId(name) {
     .replace(/[^a-z0-9-]/g, '') // strip other special characters
     .replace(/-+/g, '-');        // collapse consecutive hyphens
 }
+
+// Station id → map names of the current lines that call there,
+// so a station can be hidden once all of its lines are hidden
+const currentStationLines = {};
+LINES_CONFIG.current.forEach(function(line) {
+  (line.stations || []).forEach(function(stnId) {
+    (currentStationLines[stnId] = currentStationLines[stnId] || []).push(line.mapName);
+  });
+});
+
+// Every current station marker, kept so hidden ones can be re-added
+const currentStationMarkers = [];
 
 // Create the current stations GeoJSON layer (initially empty)
 // and populate it after the stations.geojson fetch below
@@ -506,6 +599,8 @@ const stationLayer = L.geoJSON(null, {
 
     const displayName = stationDisplayNames[rawName] || rawName;
     const id = stationToId(rawName);
+    layer.stationLines = currentStationLines[id] || [];
+    currentStationMarkers.push(layer);
 
     layer.bindTooltip(displayName, {
       permanent: false,
@@ -530,7 +625,40 @@ fetch('data/stations.geojson')
   .then(data => {
     stationLayer.addData(data);
     stationLayer.addTo(map);
+    syncStationsToLines();
   });
+
+// -------------------------------------------------------
+// syncStationsToLines()
+// -------------------------------------------------------
+// Shows each station only while at least one line it is on
+// is shown. Historical and tramway station layers follow
+// their own line; a current station follows the current
+// lines that call there (from LINES_CONFIG station lists).
+// A current station on no listed line follows the network
+// as a whole. Called after any line is shown or hidden.
+function syncStationsToLines() {
+  Object.keys(historicalStationLayers).forEach(function(id) {
+    const line = historicalLayers[id] || tramwayLayers[id];
+    const on = !!line && map.hasLayer(line);
+    const stations = historicalStationLayers[id];
+    if (on && !map.hasLayer(stations)) stations.addTo(map);
+    if (!on && map.hasLayer(stations)) map.removeLayer(stations);
+  });
+
+  const anyCurrentOn = Object.keys(currentLayers).some(function(name) {
+    return map.hasLayer(currentLayers[name]);
+  });
+  currentStationMarkers.forEach(function(marker) {
+    const on = marker.stationLines.length
+      ? marker.stationLines.some(function(name) {
+          return currentLayers[name] && map.hasLayer(currentLayers[name]);
+        })
+      : anyCurrentOn;
+    if (on && !stationLayer.hasLayer(marker)) stationLayer.addLayer(marker);
+    if (!on && stationLayer.hasLayer(marker)) stationLayer.removeLayer(marker);
+  });
+}
 
 // -------------------------------------------------------
 // RESET BUTTON
@@ -540,26 +668,30 @@ fetch('data/stations.geojson')
 // isDefaultState()
 // -------------------------------------------------------
 // Returns true if the map is in the default state:
-// all current lines visible, no historical lines visible.
+// every current, historical and tramway line visible.
 // Used to decide whether the Reset button should show.
 function isDefaultState() {
   const allCurrentOn = Object.keys(currentLayers).every(function(name) {
     return map.hasLayer(currentLayers[name]);
   });
 
-  const noHistoricalOn = Object.keys(historicalLayers).every(function(id) {
-    return !map.hasLayer(historicalLayers[id]);
+  const allHistoricalOn = Object.keys(historicalLayers).every(function(id) {
+    return map.hasLayer(historicalLayers[id]);
+  }) && Object.keys(tramwayLayers).every(function(id) {
+    return map.hasLayer(tramwayLayers[id]);
   });
 
-  return allCurrentOn && noHistoricalOn;
+  return allCurrentOn && allHistoricalOn && !map.hasLayer(oldMapLayer);
 }
 
 // -------------------------------------------------------
 // updateResetButton()
 // -------------------------------------------------------
 // Shows or hides the Reset button depending on whether the
-// map has been modified from the default state.
+// map has been modified from the default state. Every line
+// toggle ends here, so it also syncs station visibility.
 function updateResetButton() {
+  syncStationsToLines(); // keep stations in step with their lines
   const btn = document.getElementById('reset-btn');
   if (!btn) return;
   btn.style.display = isDefaultState() ? 'none' : 'block';
@@ -569,42 +701,35 @@ function updateResetButton() {
 // initResetButton()
 // -------------------------------------------------------
 // Wires up the Reset button click handler. On click:
-//   • removes all historical layers
-//   • re-adds all current layers
-//   • resets all sidebar button active states
+//   • shows every line (current, historical, tramway)
+//   • marks every sidebar button active
 //   • resets the map view to the default NI overview
 function initResetButton() {
   const btn = document.getElementById('reset-btn');
   btn.style.display = 'none'; // hidden initially (we're in default state)
 
   btn.addEventListener('click', function() {
-    // Remove all currently-visible historical layers
-    Object.keys(historicalLayers).forEach(function(id) {
-      if (map.hasLayer(historicalLayers[id])) {
-        map.removeLayer(historicalLayers[id]);
-      }
-    });
-
-    // Re-add all current network layers (remove first to avoid duplicates)
-    Object.keys(currentLayers).forEach(function(name) {
-      if (map.hasLayer(currentLayers[name])) {
-        map.removeLayer(currentLayers[name]);
-      }
-      currentLayers[name].addTo(map);
-    });
-
-    // Reset all sidebar button active states
-    document.querySelectorAll('.line-btn').forEach(function(b) {
-      b.classList.remove('active');
-    });
-
-    // Re-activate current network sidebar buttons
-    document.querySelectorAll('.sidebar-current .line-btn').forEach(function(b) {
-      b.classList.add('active');
-    });
-
+    showAllLines();
+    setOldMap(false); // turn the old map off too
     map.setView([54.7, -6.7], 8); // return to default NI overview
     updateResetButton();
+  });
+}
+
+// -------------------------------------------------------
+// showAllLines()
+// -------------------------------------------------------
+// Turns on every current, historical and tramway line and
+// marks every sidebar button active (stations follow when
+// updateResetButton runs). This is the map's default state.
+function showAllLines() {
+  [currentLayers, historicalLayers, tramwayLayers].forEach(function(store) {
+    Object.keys(store).forEach(function(key) {
+      if (!map.hasLayer(store[key])) store[key].addTo(map);
+    });
+  });
+  document.querySelectorAll('.line-btn:not(.oldmap-btn)').forEach(function(btn) {
+    btn.classList.add('active');
   });
 }
 
@@ -617,33 +742,11 @@ function initResetButton() {
 // -------------------------------------------------------
 // Wires up the "Show All" and "Hide All" sidebar buttons.
 //
-// Show All: turns on all current and historical layers,
-//           including historical station markers.
+// Show All: turns on every line; their stations follow.
 // Hide All: turns off all layers and deactivates all buttons.
 function initToggleAll() {
   document.getElementById('toggle-all-on').addEventListener('click', function() {
-    // Turn on all current layers
-    Object.keys(currentLayers).forEach(function(name) {
-      if (!map.hasLayer(currentLayers[name])) {
-        currentLayers[name].addTo(map);
-      }
-    });
-
-    // Turn on all historical line layers + their station markers
-    Object.keys(historicalLayers).forEach(function(id) {
-      if (!map.hasLayer(historicalLayers[id])) {
-        historicalLayers[id].addTo(map);
-      }
-      if (historicalStationLayers[id] && !map.hasLayer(historicalStationLayers[id])) {
-        historicalStationLayers[id].addTo(map);
-      }
-    });
-
-    // Mark all sidebar buttons as active
-    document.querySelectorAll('.line-btn').forEach(function(btn) {
-      btn.classList.add('active');
-    });
-
+    showAllLines();
     updateResetButton();
   });
 
@@ -655,18 +758,16 @@ function initToggleAll() {
       }
     });
 
-    // Turn off all historical line layers + their station markers
-    Object.keys(historicalLayers).forEach(function(id) {
-      if (map.hasLayer(historicalLayers[id])) {
-        map.removeLayer(historicalLayers[id]);
-      }
-      if (historicalStationLayers[id] && map.hasLayer(historicalStationLayers[id])) {
-        map.removeLayer(historicalStationLayers[id]);
+    // Turn off all historical and tramway layers (stations follow via updateResetButton)
+    Object.keys(historicalLayers).concat(Object.keys(tramwayLayers)).forEach(function(id) {
+      const layer = historicalLayers[id] || tramwayLayers[id];
+      if (map.hasLayer(layer)) {
+        map.removeLayer(layer);
       }
     });
 
     // Deactivate all sidebar buttons
-    document.querySelectorAll('.line-btn').forEach(function(btn) {
+    document.querySelectorAll('.line-btn:not(.oldmap-btn)').forEach(function(btn) {
       btn.classList.remove('active');
     });
 
@@ -681,23 +782,24 @@ function initToggleAll() {
 // and handle URL parameters that request a specific view.
 
 Promise.all([currentPromise, ...historicalPromises]).then(function() {
-  // Default state: all current network lines visible
-  Object.keys(currentLayers).forEach(function(name) {
-    currentLayers[name].addTo(map);
-
-    // Activate the corresponding sidebar button
-    const buttons = document.querySelectorAll('.sidebar-current .line-btn');
-    buttons.forEach(function(btn) {
-      const btnName = btn.querySelector('.line-btn-main span:last-child').textContent;
-      if (btnName === name) {
-        btn.classList.add('active');
-      }
+  // Default state: every line visible. A ?highlight= link instead
+  // opens with the current network plus the requested line only.
+  if (new URLSearchParams(window.location.search).get('highlight')) {
+    Object.keys(currentLayers).forEach(function(name) {
+      currentLayers[name].addTo(map);
     });
-  });
+    document.querySelectorAll('.sidebar-current .line-btn').forEach(function(btn) {
+      btn.classList.add('active');
+    });
+  } else {
+    showAllLines();
+  }
 
-  highlightLineOnLoad(); // handle any ?highlight= / ?lat= params
   initResetButton();
   initToggleAll();
+  initOldMap();
+  highlightLineOnLoad(); // handle any ?highlight= / ?lat= params
+  updateResetButton();   // also brings stations in line with the lines shown
 });
 
 // -------------------------------------------------------
@@ -727,14 +829,10 @@ function highlightLineOnLoad() {
 
   if (!highlightId) return; // nothing to do
 
-  // Check historical layers first
-  if (historicalLayers[highlightId]) {
-    const layer = historicalLayers[highlightId];
+  // Check historical and tramway layers first
+  if (historicalLayers[highlightId] || tramwayLayers[highlightId]) {
+    const layer = historicalLayers[highlightId] || tramwayLayers[highlightId];
     layer.addTo(map);
-    // Also show historical stations for this line
-    if (historicalStationLayers[highlightId]) {
-      historicalStationLayers[highlightId].addTo(map);
-    }
     activateSidebarButton(highlightId);
     if (lat && lng) {
       map.setView([parseFloat(lat), parseFloat(lng)], parseInt(zoom) || 14);
@@ -773,7 +871,8 @@ function highlightLineOnLoad() {
 function activateSidebarButton(id) {
   const infoLinks = document.querySelectorAll('.line-btn-info');
   infoLinks.forEach(function(link) {
-    if (link.href.includes('id=' + id)) {
+    // Compare the exact id: one line id can be the start of another
+    if (new URL(link.href).searchParams.get('id') === id) {
       const btn = link.closest('.line-btn');
       if (btn) btn.classList.add('active');
     }

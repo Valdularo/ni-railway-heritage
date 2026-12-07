@@ -6,57 +6,97 @@
   "closed": 1942,
   "length_miles": 37,
   "gauge": "3ft (narrow gauge)",
-  "overview": "The Clogher Valley Railway was a narrow gauge tramway running 37 miles through the Clogher Valley in Counties Tyrone and Fermanagh, connecting Tynan in the east with Maguiresbridge in the west. Unusually for a railway it ran along public roads for much of its route, operating as a roadside tramway through several towns and villages.",
-  "history": "The CVR opened in 1887 and served the agricultural communities of the Clogher Valley for over 50 years. The line passed through Aughnacloy, Clogher, Fivemiletown and several other villages, providing a vital link for farmers transporting livestock and produce to market. Because it ran along public roads it was subject to speed restrictions and had to give way to road traffic, making it one of the slower railway journeys in Ireland. The line was never financially strong and struggled throughout its existence.",
-  "closure": "The Clogher Valley Railway closed in 1942 after the board concluded it could no longer operate economically. The closure was made easier by wartime restrictions on travel. Unlike many closures this one was relatively uncontroversial as the line had been loss-making for many years. Much of the route through the towns is now unrecognisable as a former railway.",
+  "overview": "The Clogher Valley Railway was a 3 ft narrow-gauge line running 37 miles through the Clogher Valley, from Tynan in County Armagh to Maguiresbridge in County Fermanagh, with standard-gauge GNR stations at both ends. It was built as a roadside tramway: for almost all its length it ran alongside the public road, and in Caledon and Fivemiletown it ran down the middle of the main street. Aughnacloy was its headquarters and principal station. As well as the main stations it had many small halts along the road.",
+  "history": "The line opened on 2 May 1887 as the Clogher Valley Tramway, and it changed its name to the Clogher Valley Railway in 1894. It got off to a poor start: the company needed a £44,000 loan from the Board of Works to finish it. Branches to Dungannon and to the Bessbrook and Newry Tramway were planned but never built. The line was worked by six Sharp Stewart tank engines. It lost money in almost every year, and ratepayers had to cover the deficit; its best-ever profit, in 1904, was £791. After partition the line lay entirely in Northern Ireland, but close to the border for most of its route. In 1928 a committee appointed by the Tyrone and Fermanagh county councils took over its management. One member was Henry Forbes of the County Donegal Railways, who introduced diesel traction: a railbus in 1932 and a rail lorry in 1933.",
+  "closure": "Road competition and wartime cost-cutting finished the railway. The last trains ran on 31 December 1941, and the line formally closed on 1 January 1942. The railbus and the diesel locomotive \"Phoenix\" went to the County Donegal Railways; Phoenix is now preserved at the Ulster Folk and Transport Museum. The restored station at Brookeborough and station buildings at Aughnacloy, Augher, Clogher and Fivemiletown still survive.",
   "stations": [
     {
       "name": "Tynan",
       "status": "closed",
-      "notes": "Eastern terminus"
+      "notes": "Eastern terminus; shared the GNR station. Opened 2 May 1887; closed 1 January 1942."
+    },
+    {
+      "name": "Caledon",
+      "status": "closed",
+      "notes": "Trains ran down the main street. Opened 2 May 1887; closed 1 January 1942."
     },
     {
       "name": "Aughnacloy",
       "status": "closed",
-      "notes": ""
+      "notes": "Company headquarters and works. Opened 2 May 1887; closed 1 January 1942."
+    },
+    {
+      "name": "Ballygawley",
+      "status": "closed",
+      "notes": "Passing loop; planned junction for Dungannon. Opened 2 May 1887; closed 1 January 1942."
+    },
+    {
+      "name": "Augher",
+      "status": "closed",
+      "notes": "Red-brick station building survives. Opened 2 May 1887; closed 1 January 1942."
     },
     {
       "name": "Clogher",
       "status": "closed",
-      "notes": "Gave the railway its name"
+      "notes": "Station building and goods store survive. Opened 2 May 1887; closed 1 January 1942."
     },
     {
       "name": "Fivemiletown",
       "status": "closed",
-      "notes": ""
+      "notes": "Second-largest station; trains ran along the main street. Opened 2 May 1887; closed 1 January 1942."
+    },
+    {
+      "name": "Colebrooke",
+      "status": "closed",
+      "notes": "Reduced to a halt; closed 1926. Opened 2 May 1887; closed 1926."
     },
     {
       "name": "Brookeborough",
       "status": "closed",
-      "notes": ""
+      "notes": "Restored station with a short section of track. Opened 2 May 1887; closed 1 January 1942."
     },
     {
       "name": "Maguiresbridge",
       "status": "closed",
-      "notes": "Western terminus, connection with GNR(I)"
+      "notes": "Western terminus; shared the GNR station. Opened 2 May 1887; closed 1 January 1942."
     }
   ],
   "timeline": [
     {
+      "year": 1884,
+      "event": "Clogher Valley Tramway authorised"
+    },
+    {
       "year": 1887,
-      "event": "Clogher Valley Railway opens"
+      "event": "Line opens from Tynan to Maguiresbridge on 2 May"
+    },
+    {
+      "year": 1894,
+      "event": "Renamed the Clogher Valley Railway"
+    },
+    {
+      "year": 1904,
+      "event": "Best year ever: a profit of £791"
+    },
+    {
+      "year": 1926,
+      "event": "Colebrooke closes"
     },
     {
       "year": 1928,
-      "event": "Passenger numbers peak before road competition increases"
+      "event": "Management taken over by a committee of the Tyrone and Fermanagh county councils"
+    },
+    {
+      "year": 1932,
+      "event": "Diesel railbus introduced, followed by a rail lorry in 1933"
     },
     {
       "year": 1941,
-      "event": "Board votes to close the railway"
+      "event": "Last trains run on 31 December"
     },
     {
       "year": 1942,
-      "event": "Line closes on 31 December"
+      "event": "Line formally closed on 1 January"
     }
   ],
   "company_id": "clogher-valley-railway"

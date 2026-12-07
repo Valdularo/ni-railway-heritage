@@ -1,0 +1,15 @@
+{
+  "id": "fraser-street-halt",
+  "name": "Fraser Street Halt",
+  "opened": "1 July 1935",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Fraser Street Halt was a small halt in east Belfast, opened for workers at the shipyards and engineering works.",
+  "history": "The BCDR opened the halt on 1 July 1935, though a stop here for workmen's trains from Donaghadee had been discussed as early as 1928. It closed in January 1950.",
+  "address": "Belfast",
+  "lat": 54.602136,
+  "lng": -5.90545,
+  "wikidata": "Q5493681"
+}

@@ -18,5 +18,11 @@
   "connections": "Bus services connect Portrush to the Giant's Causeway, Bushmills, Portstewart and Coleraine. Royal Portrush Golf Club is adjacent. The town centre and beaches are a short walk away.",
   "address": "Eglinton Street, Portrush",
   "lat": 55.2031155,
-  "lng": -6.6533861
+  "lng": -6.6533861,
+  "wikidata": "Q3970584",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Portrush_Railway_Station%2C_Ulster_-_geograph.org.uk_-_1553018.jpg", "caption": "Portrush Railway Station, Ulster (2000)", "credit": {"author": "nick macneill", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Portrush_Railway_Station,_Ulster_-_geograph.org.uk_-_1553018.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Portrush_Rly_Station%2C_1890s.jpg/960px-Portrush_Rly_Station%2C_1890s.jpg", "caption": "Portrush Rly Station, 1890s", "credit": {"author": "W. Lawrence", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Portrush_Rly_Station,_1890s.jpg", "source_name": "Wikimedia Commons"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Train%2C_Portrush_%282012-2%29.jpg", "caption": "Train, Portrush (2012-2)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Portrush_(2012-2).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

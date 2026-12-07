@@ -30,9 +30,14 @@
 //   lng         number   — WGS84 longitude for mini-map
 //   facilities  object?  — { ticket_office: bool, car_park: bool, ... }
 //   services    object?  — per-line service overrides { lineName: string }
-//   formerly    object?  — { name, line, line_id, opened, closed, history }
-//   images      array?   — [{ file, caption }]
+//   formerly    object?  — { name, line, line_id, opened, closed | renamed, history }
+//                            (renamed: the same station under an earlier name)
+//   images      array?   — [{ file or url, caption, credit? }] (see gallery.js)
 // -------------------------------------------------------
+
+// Lines this station sits on, resolved by buildPage() and used by
+// initStationLineNav() (station-nav.js) to draw the route strip
+let lineNavContexts = [];
 
 // Read the station ID from the URL query string
 const params = new URLSearchParams(window.location.search);
@@ -57,16 +62,44 @@ if (!stationId) {
       // Render the Leaflet mini-map pinned to the station's coordinates
       initMiniMap(data);
       // Wire up gallery click-to-lightbox behaviour
-      initGallery();
+      initGallery('.stn-gallery-img');
       // Inject a back button into the hero
       initBackButton();
       // Wire up "All Stations" line tab switcher (multi-line stations)
       initOtlTabs();
+      // Interactive previous/next route strip (station-nav.js)
+      initStationLineNav(data, lineNavContexts);
+      // Swap the id-derived labels in the "All Stations" list for real names
+      fillStationNames();
     })
     .catch(err => {
       document.getElementById('station-content').innerHTML =
         '<p class="error">Could not load station information.</p>';
     });
+}
+
+// -------------------------------------------------------
+// fillStationNames()
+// -------------------------------------------------------
+// The "All Stations" list is first drawn with names guessed
+// from station ids ("neills-hill" → "Neills Hill"). This
+// fetches each listed station's JSON and puts in its real
+// name ("Neill's Hill", "Ballyclare (B&LR)"). A station whose
+// file can't be read keeps the guessed label.
+function fillStationNames() {
+  const spans = document.querySelectorAll('[data-stn-label]');
+  const byId = {};
+  spans.forEach(function(el) {
+    (byId[el.dataset.stnLabel] = byId[el.dataset.stnLabel] || []).push(el);
+  });
+  Object.keys(byId).forEach(function(id) {
+    fetch('stations/json/' + encodeURIComponent(id) + '.json')
+      .then(r => r.ok ? r.json() : null)
+      .then(s => {
+        if (s && s.name) byId[id].forEach(function(el) { el.textContent = s.name; });
+      })
+      .catch(function() {});
+  });
 }
 
 // -------------------------------------------------------
@@ -152,7 +185,11 @@ function buildPage(d) {
   // Converts a hyphen-separated station ID slug into a
   // capitalised display label, e.g. "larne-harbour" → "Larne Harbour".
   function idToLabel(id) {
-    return id.replace(/-/g, ' ').replace(/\b\w/g, function(c) { return c.toUpperCase(); });
+    return id.split('-').map(function(w, i) {
+      if (i > 0 && (w === 'and' || w === 'of')) return w;  // "Trew and Moy"
+      if (w === 'gnr') return '(GNR)';                      // "Cookstown (GNR)"
+      return w.charAt(0).toUpperCase() + w.slice(1);
+    }).join(' ');
   }
 
   // ── Rolling stock ──────────────────────────────────────
@@ -226,14 +263,17 @@ function buildPage(d) {
     : '<span>Status: <strong class="stn-status-open">Open</strong></span>';
 
   // ── Line Information card (prev / next navigation) ─────
-  // For each line the station serves, render a prev/next row
-  // showing the adjacent stations on that line. If the station
-  // is at one end of the line, "Terminus" is shown instead.
+  // Resolve each line this station serves to its LINES_CONFIG entry
+  // and this station's position in its ordered station list. The
+  // interactive route strip is drawn by station-nav.js once the
+  // page is on screen (it needs the neighbours' JSON for names and
+  // photos); until then the card shows plain previous/next links.
   // Lines without a stations array in LINES_CONFIG are skipped.
-  const prevNextRows = d.lines.map(function(lineName) {
+  lineNavContexts = d.lines.map(function(lineName) {
     let stations = lineNameToStations[lineName];
     let colour   = lineNameToColour[lineName];
     let lineId   = lineNameToId[lineName];
+    let lineConf = null;
 
     // Resolve via fuzzy match if exact lookup failed
     if (!stations && typeof LINES_CONFIG !== 'undefined') {
@@ -242,47 +282,36 @@ function buildPage(d) {
         return (l.name    && (lineName.startsWith(l.name)    || l.name.startsWith(lineName)))    ||
                (l.mapName && (lineName.startsWith(l.mapName) || l.mapName.startsWith(lineName)));
       });
-      if (match) { stations = match.stations; colour = match.colour; lineId = match.id; }
+      if (match) { stations = match.stations; colour = match.colour; lineId = match.id; lineConf = match; }
     }
 
-    if (!stations) return null; // no station list for this line — skip
-
+    if (!stations) return null;               // no station list for this line — skip
     const idx = stations.indexOf(d.id);
-    if (idx === -1) return null; // this station not found in the list — skip
+    if (idx === -1) return null;              // this station not in the list — skip
+    if (stations.length < 2) return null;     // only station on the line — skip
 
-    const prevId = idx > 0 ? stations[idx - 1] : null;
-    const nextId = idx < stations.length - 1 ? stations[idx + 1] : null;
-    if (!prevId && !nextId) return null; // only station on the line — skip
+    return {
+      label:    lineName,
+      name:     lineConf ? lineConf.name : lineName,
+      id:       lineId,
+      colour:   colour || '#1a1a2e',
+      stations: stations,
+      idx:      idx
+    };
+  }).filter(Boolean);
 
-    // Build the prev and next columns
-    const prevCol = prevId
-      ? '<div class="stn-li-prev"><a href="station.html?id=' + prevId + '">← ' + idToLabel(prevId) + '</a></div>'
-      : '<div class="stn-li-prev"><span class="stn-li-terminus">Terminus</span></div>';
+  // Fallback content (replaced by initStationLineNav)
+  const lineInfoFallback = lineNavContexts.map(function(x) {
+    const p = x.stations[x.idx - 1], n = x.stations[x.idx + 1];
+    return '<p class="stn-nav-fallback">' +
+      (p ? '<a href="station.html?id=' + encodeURIComponent(p) + '">← ' + escapeHtml(idToLabel(p)) + '</a>' : '') +
+      (p && n ? ' · ' : '') +
+      (n ? '<a href="station.html?id=' + encodeURIComponent(n) + '">' + escapeHtml(idToLabel(n)) + ' →</a>' : '') +
+      '</p>';
+  }).join('');
 
-    const nextCol = nextId
-      ? '<div class="stn-li-next"><a href="station.html?id=' + nextId + '">' + idToLabel(nextId) + ' →</a></div>'
-      : '<div class="stn-li-next"><span class="stn-li-terminus">Terminus</span></div>';
-
-    // Coloured rail bar and line badge in the centre column
-    const railStyle  = colour ? ' style="background:' + colour + '"' : '';
-    const badgeStyle = colour ? ' style="background:' + colour + '"' : '';
-    const badge = lineId
-      ? '<a class="stn-li-badge" href="line.html?id=' + lineId + '"' + badgeStyle + '>' + lineName + '</a>'
-      : '<span class="stn-li-badge"' + badgeStyle + '>' + lineName + '</span>';
-
-    return '<div class="stn-line-row">' +
-      prevCol +
-      '<div class="stn-li-centre">' +
-        '<div class="stn-li-rail"' + railStyle + '></div>' +
-        badge +
-        '<div class="stn-li-rail"' + railStyle + '></div>' +
-      '</div>' +
-      nextCol +
-    '</div>';
-  }).filter(Boolean); // remove null entries (lines with no station data)
-
-  const lineInfoCardHtml = prevNextRows.length > 0
-    ? '<div class="stn-card stn-card-lineinfo"><h2>Line Information</h2><div class="stn-line-info">' + prevNextRows.join('') + '</div></div>'
+  const lineInfoCardHtml = lineNavContexts.length > 0
+    ? '<div class="stn-card stn-card-lineinfo"><h2>Line Information</h2><div id="stn-line-nav">' + lineInfoFallback + '</div></div>'
     : '';
 
   // ── Services card ──────────────────────────────────────
@@ -338,32 +367,14 @@ function buildPage(d) {
 
   // ── Gallery card ───────────────────────────────────────
   // Renders a grid of thumbnail images with a lightbox overlay.
-  // initGallery() wires up the click handlers after the HTML is injected.
+  // Item/lightbox markup and escaping live in gallery.js; initGallery()
+  // wires up the click handlers after the HTML is injected.
   let galleryCardHtml = '';
   if (d.images && d.images.length > 0) {
-    const galleryItems = d.images.map(function(img) {
-      return '<figure>' +
-        '<img src="images/stations/' + img.file + '" alt="' + img.caption + '" class="stn-gallery-img" />' +
-        '<figcaption>' + img.caption + '</figcaption>' +
-        '</figure>';
-    }).join('');
-
-    const lightboxHtml =
-      '<div class="lightbox" id="lightbox">' +
-        '<div class="lightbox-backdrop"></div>' +
-        '<div class="lightbox-content">' +
-          '<img class="lightbox-img" id="lightbox-img" src="" alt="" />' +
-          '<p class="lightbox-caption" id="lightbox-caption"></p>' +
-          '<button class="lightbox-prev" id="lightbox-prev">&#8592;</button>' +
-          '<button class="lightbox-next" id="lightbox-next">&#8594;</button>' +
-          '<button class="lightbox-close" id="lightbox-close">&#10005;</button>' +
-        '</div>' +
-      '</div>';
-
     galleryCardHtml =
       '<div class="stn-card stn-card-gallery"><h2>Gallery</h2>' +
-        '<div class="stn-gallery">' + galleryItems + '</div>' +
-        lightboxHtml +
+        '<div class="stn-gallery">' + buildGalleryItems(d.images, 'stations', 'stn-gallery-img') + '</div>' +
+        buildLightboxHtml() +
       '</div>';
   }
 
@@ -410,7 +421,7 @@ function buildPage(d) {
             '<div class="stn-route-dot"' + dotStyle + '></div>' +
             trackBottom +
           '</div>' +
-          '<span>' + label + '</span>';
+          '<span data-stn-label="' + stnId + '">' + escapeHtml(label) + '</span>';
         return isCurrent
           ? '<div class="stn-route-item current">' + inner + '</div>'
           : '<a class="stn-route-item" href="station.html?id=' + stnId + '">' + inner + '</a>';
@@ -484,9 +495,11 @@ function buildPage(d) {
     ? `<div class="stn-card stn-card-formerly">
         <h2>Formerly: ${d.formerly.name}</h2>
         <div style="font-size:13px;color:#666;display:flex;gap:20px;margin-bottom:12px;flex-wrap:wrap">
-          <span>Line: <a href="line.html?id=${d.formerly.line_id}">${d.formerly.line}</a></span>
+          ${d.formerly.line_id ? `<span>Line: <a href="line.html?id=${d.formerly.line_id}">${d.formerly.line}</a></span>` : ''}
           <span>Opened: <strong>${d.formerly.opened}</strong></span>
-          <span>Closed: <strong>${d.formerly.closed}</strong></span>
+          ${d.formerly.renamed
+            ? `<span>Renamed: <strong>${d.formerly.renamed}</strong></span>`
+            : `<span>Closed: <strong>${d.formerly.closed}</strong></span>`}
         </div>
         <p>${d.formerly.history}</p>
       </div>`
@@ -557,23 +570,34 @@ function buildPage(d) {
 // Renders a small, non-interactive Leaflet map in the
 // station hero area. Centred on the station's lat/lng,
 // zoomed to street level, with a circle marker pinned
-// at the station location.
+// at the station location and the railway lines drawn
+// underneath so the route through the station is visible.
 // -------------------------------------------------------
 function initMiniMap(d) {
   const miniMap = L.map('line-mini-map', {
     zoomControl: false,
-    attributionControl: false,
+    attributionControl: true,
     dragging: false,
     scrollWheelZoom: false,
     doubleClickZoom: false,
     touchZoom: false
   });
 
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(miniMap);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+  }).addTo(miniMap);
   miniMap.setView([d.lat, d.lng], 15); // zoom 15 = good street-level detail
+
+  addMiniMapLines(miniMap);
+
+  // The station marker gets its own pane so railway lines,
+  // which load afterwards, never draw over it
+  miniMap.createPane('stationPane');
+  miniMap.getPane('stationPane').style.zIndex = 650;
 
   // White circle marker with dark border — matches the main map station style
   L.circleMarker([d.lat, d.lng], {
+    pane: 'stationPane',
     radius: 8,
     fillColor: 'white',
     color: '#1a1a2e',
@@ -584,70 +608,50 @@ function initMiniMap(d) {
 }
 
 // -------------------------------------------------------
-// initGallery()
+// addMiniMapLines(miniMap)
 // -------------------------------------------------------
-// Wires up click-to-open lightbox behaviour for all
-// .stn-gallery-img elements rendered by buildPage().
-// Note: this uses .stn-gallery-img (not .gallery-img as
-// used in line.js / company.js) to target the station-
-// specific gallery class.
-// Handles prev/next navigation and keyboard shortcuts.
+// Draws every railway line on the station mini-map, styled
+// as on the main map: current lines solid, closed lines and
+// tramways dashed. All lines are drawn, not just this
+// station's, so junctions and nearby routes show too.
+// Lines outside the small map view are simply clipped.
 // -------------------------------------------------------
-function initGallery() {
-  const imgs = document.querySelectorAll('.stn-gallery-img');
-  if (imgs.length === 0) return;
+function addMiniMapLines(miniMap) {
+  if (typeof LINES_CONFIG === 'undefined') return;
 
-  const lightbox        = document.getElementById('lightbox');
-  const lightboxImg     = document.getElementById('lightbox-img');
-  const lightboxCaption = document.getElementById('lightbox-caption');
-  const closeBtn        = document.getElementById('lightbox-close');
-  const prevBtn         = document.getElementById('lightbox-prev');
-  const nextBtn         = document.getElementById('lightbox-next');
-  const backdrop        = document.querySelector('.lightbox-backdrop');
+  // Current network: one file, one feature per line
+  const currentColours = {};
+  LINES_CONFIG.current.forEach(function(l) { currentColours[l.mapName] = l.colour; });
 
-  let currentIndex = 0;
+  fetch('data/current-network.geojson')
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      data.features.forEach(function(f) {
+        if (f.geometry.type !== 'MultiLineString' && f.geometry.type !== 'LineString') return;
+        // The Enterprise shares track with Belfast–Newry; skip it as the main map does
+        if (f.properties.name === 'Enterprise Dublin - Belfast') return;
+        const colour = currentColours[f.properties.name] || '#1D9E75';
+        L.geoJSON(f, { interactive: false, style: { color: '#1a1a2e', weight: 9, opacity: 0.5, lineJoin: 'round', lineCap: 'round' } }).addTo(miniMap);
+        L.geoJSON(f, { interactive: false, style: { color: colour, weight: 4, opacity: 1, lineJoin: 'round', lineCap: 'round' } }).addTo(miniMap);
+      });
+    })
+    .catch(function() {}); // the map still works without the lines
 
-  function openLightbox(index) {
-    currentIndex = index;
-    const img = imgs[currentIndex];
-    lightboxImg.src = img.src;
-    lightboxImg.alt = img.alt;
-    lightboxCaption.textContent = img.alt;
-    lightbox.classList.add('active');
-    document.body.style.overflow = 'hidden';
-    updateArrows();
-  }
-
-  function closeLightbox() {
-    lightbox.classList.remove('active');
-    document.body.style.overflow = '';
-  }
-
-  function updateArrows() {
-    prevBtn.style.display = currentIndex === 0 ? 'none' : '';
-    nextBtn.style.display = currentIndex === imgs.length - 1 ? 'none' : '';
-  }
-
-  imgs.forEach(function(img, index) {
-    img.addEventListener('click', function() { openLightbox(index); });
-  });
-
-  closeBtn.addEventListener('click', closeLightbox);
-  backdrop.addEventListener('click', closeLightbox);
-
-  prevBtn.addEventListener('click', function() {
-    if (currentIndex > 0) openLightbox(currentIndex - 1);
-  });
-
-  nextBtn.addEventListener('click', function() {
-    if (currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
-  });
-
-  document.addEventListener('keydown', function(e) {
-    if (!lightbox.classList.contains('active')) return;
-    if (e.key === 'Escape')     closeLightbox();
-    if (e.key === 'ArrowLeft'  && currentIndex > 0)               openLightbox(currentIndex - 1);
-    if (e.key === 'ArrowRight' && currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
+  // Historical lines and tramways: one file per line
+  [...LINES_CONFIG.historical, ...LINES_CONFIG.tramway].forEach(function(line) {
+    fetch(line.file)
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+        const dash = '10 6';
+        const credit = (data.features[0] && data.features[0].properties.attribution) || null;
+        L.geoJSON(data, { interactive: false, style: { color: '#1a1a2e', weight: 7, opacity: 0.45, dashArray: dash, lineJoin: 'round', lineCap: 'round' } }).addTo(miniMap);
+        const inner = L.geoJSON(data, { interactive: false, style: { color: line.colour, weight: 3, opacity: 1, dashArray: dash, lineJoin: 'round', lineCap: 'round' } }).addTo(miniMap);
+        // Credit the route's source only when the line is in view
+        if (credit && miniMap.getBounds().intersects(inner.getBounds())) {
+          miniMap.attributionControl.addAttribution(credit);
+        }
+      })
+      .catch(function() {});
   });
 }
 

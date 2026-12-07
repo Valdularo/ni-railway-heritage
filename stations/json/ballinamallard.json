@@ -1,0 +1,16 @@
+{
+  "id": "ballinamallard",
+  "name": "Ballinamallard",
+  "opened": "19 August 1854",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Omagh–Enniskillen"],
+  "overview": "Ballinamallard station served the village of Ballinamallard, north of Enniskillen.",
+  "history": "The Londonderry and Enniskillen Railway opened the station on 19 August 1854. The Great Northern Railway took it over in 1883. It closed with the line on 1 October 1957.",
+  "address": "County Fermanagh",
+  "lat": 54.41881,
+  "lng": -7.59606,
+  "wikidata": "Q4851706"
+}
+

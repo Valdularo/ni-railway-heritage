@@ -1,0 +1,19 @@
+{
+  "id": "dungannon",
+  "name": "Dungannon",
+  "opened": "5 April 1858",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry", "GNR(I) Cookstown Branch"],
+  "overview": "Dungannon was the most important intermediate station on the Portadown–Omagh line and the junction for the GNR's branch to Coalisland and Cookstown.",
+  "history": "The Portadown, Dungannon and Omagh Junction Railway reached Dungannon on 5 April 1858, using a temporary terminus. The line could not continue west until a half-mile tunnel was built, because Viscount Northland objected to smoky locomotives crossing his land. When the tunnel and the extension to Omagh opened on 2 September 1861, the station moved to its permanent site. In 1879 the Great Northern Railway opened its branch north from Dungannon to Cookstown. The station closed on 15 February 1965 when the Ulster Transport Authority closed the Derry Road. Reopening the line from Portadown to Dungannon has been proposed in recent rail reviews.",
+  "address": "County Tyrone",
+  "lat": 54.5014,
+  "lng": -6.77251,
+  "wikidata": "Q5315090",
+  "commons_files": ["Former Dungannon station.jpg"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Former_Dungannon_station.jpg/960px-Former_Dungannon_station.jpg", "caption": "Former Dungannon station (2022)", "credit": {"author": "WakefulNI", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Dungannon_station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
+}

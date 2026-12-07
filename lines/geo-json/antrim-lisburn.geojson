@@ -4,12 +4,12 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Antrim\u2013Lisburn Line",
-        "color": "#8e44ad",
+        "name": "Antrim–Lisburn Line",
+        "color": "#c2185b",
         "year_opened": 1871,
         "year_closed": 2003,
         "operator": "Translink NI Railways",
-        "description": "The Antrim\u2013Lisburn line connected Knockmore Junction near Lisburn on the Belfast\u2013Dublin main line to Antrim on the Belfast\u2013Londonderry main line. Opened in 1871, the line provided a cross-country link through the Antrim countryside and was used as a passenger and diversionary route for over 130 years. Regular passenger services ceased in 2003 and the line has since been disused, though much of the infrastructure remains in place."
+        "description": "The Antrim–Lisburn line connected Knockmore Junction near Lisburn on the Belfast–Dublin main line to Antrim on the Belfast–Londonderry main line. Opened in 1871, the line provided a cross-country link through the Antrim countryside and was used as a passenger and diversionary route for over 130 years. Regular passenger services ceased in 2003 and the line has since been disused, though much of the infrastructure remains in place."
       },
       "geometry": {
         "type": "LineString",

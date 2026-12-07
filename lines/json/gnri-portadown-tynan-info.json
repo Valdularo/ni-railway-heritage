@@ -1,0 +1,79 @@
+{
+  "id": "gnri-portadown-tynan",
+  "name": "GNR(I) Portadown–Armagh–Tynan",
+  "subtitle": "Ulster Railway / Great Northern Railway (Ireland)",
+  "opened": 1848,
+  "closed": 1957,
+  "length_miles": 17,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "This was the Ulster Railway's line from Portadown to the city of Armagh, later extended west past Killylea and Tynan towards Monaghan and Clones. In Northern Ireland it ran 17 miles from Portadown to Tynan, then crossed the border to Glaslough. Armagh was a junction for lines to Newry and to Keady and Castleblayney, and at Tynan the line met the narrow-gauge Clogher Valley Railway.",
+  "history": "The Ulster Railway, which had reached Portadown from Belfast in 1842, opened its extension to Armagh on 1 March 1848. It continued west to Monaghan in 1858, with stations at Killylea and Tynan, and reached Clones in 1863, where it met the Dundalk and Enniskillen Railway. In 1876 the Ulster Railway merged with other companies to form the Great Northern Railway (Ireland). The Clogher Valley Railway opened from Tynan in 1887, and the GNR added Retreat Halt in 1936. After partition the line crossed the border just west of Tynan.",
+  "closure": "In 1957 the Government of Northern Ireland made the GNR close its cross-border lines other than the Dublin–Belfast main line, together with its remaining lines to Armagh. The line from Portadown through Armagh to the border closed on 1 October 1957. Short stubs at the Portadown end were kept as sidings. Reopening the line from Portadown to Armagh has been proposed several times since.",
+  "stations": [
+    {
+      "name": "Portadown",
+      "status": "open",
+      "notes": "Still open on the Belfast–Newry line. Start of the line to Armagh."
+    },
+    {
+      "name": "Richhill",
+      "status": "closed",
+      "notes": "Opened 1 March 1848; closed October 1957."
+    },
+    {
+      "name": "Retreat Halt",
+      "status": "closed",
+      "notes": "A late addition by the GNR. Opened 1 November 1936; closed October 1957."
+    },
+    {
+      "name": "Armagh",
+      "status": "closed",
+      "notes": "Junction for Newry and Keady. Opened 1 March 1848; closed 1 October 1957."
+    },
+    {
+      "name": "Killylea",
+      "status": "closed",
+      "notes": "Opened 25 May 1858; closed October 1957."
+    },
+    {
+      "name": "Tynan",
+      "status": "closed",
+      "notes": "Junction with the Clogher Valley Railway. Opened 25 May 1858; closed October 1957."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1848,
+      "event": "Ulster Railway reaches Armagh from Portadown on 1 March"
+    },
+    {
+      "year": 1858,
+      "event": "Line extended past Killylea and Tynan to Monaghan"
+    },
+    {
+      "year": 1863,
+      "event": "Line reaches Clones"
+    },
+    {
+      "year": 1876,
+      "event": "Ulster Railway becomes part of the Great Northern Railway (Ireland)"
+    },
+    {
+      "year": 1887,
+      "event": "Clogher Valley Railway opens from Tynan"
+    },
+    {
+      "year": 1889,
+      "event": "Armagh rail disaster on the Newry line: 80 killed"
+    },
+    {
+      "year": 1936,
+      "event": "Retreat Halt opens"
+    },
+    {
+      "year": 1957,
+      "event": "Line closes on 1 October"
+    }
+  ],
+  "company_id": "gnri"
+}

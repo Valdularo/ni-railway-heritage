@@ -1,0 +1,21 @@
+{
+  "id": "beragh",
+  "name": "Beragh",
+  "opened": "2 September 1861",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Beragh was the last station before Omagh on the line from Portadown.",
+  "history": "The Portadown, Dungannon and Omagh Junction Railway opened the station on 2 September 1861. It closed with the line on 15 February 1965.",
+  "address": "County Tyrone",
+  "lat": 54.55107,
+  "lng": -7.1537,
+  "wikidata": "Q4890976",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Former_Railway_Station%2C_Beragh_-_geograph.org.uk_-_1059097.jpg", "caption": "Former Railway Station, Beragh (2008)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Railway_Station,_Beragh_-_geograph.org.uk_-_1059097.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Beragh_Station_-_geograph.org.uk_-_343380.jpg", "caption": "Beragh Station (1991)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Beragh_Station_-_geograph.org.uk_-_343380.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Signal_box%2C_Beragh_Railway_Station_-_geograph.org.uk_-_2779736.jpg", "caption": "Signal box, Beragh Railway Station (2012)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Signal_box,_Beragh_Railway_Station_-_geograph.org.uk_-_2779736.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Former_railway_station%2C_Beragh_-_geograph.org.uk_-_2779728.jpg", "caption": "Former railway station, Beragh (2012)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Beragh_-_geograph.org.uk_-_2779728.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

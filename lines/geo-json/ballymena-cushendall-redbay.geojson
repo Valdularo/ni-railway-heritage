@@ -3,6 +3,14 @@
   "features": [
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena, Cushendall & Red Bay Railway",
+        "color": "#7cb342",
+        "year_opened": 1875,
+        "year_closed": 1940,
+        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -311,18 +319,18 @@
             55.01435405482772
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena, Cushendall & Red Bay Railway",
-        "color": "#27ae60",
-        "year_opened": 1875,
-        "year_closed": 1930,
-        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3ft narrow gauge line climbing from Ballymena through the Braid Valley to Retreat on the Antrim plateau. Despite its name, the line never reached Cushendall or Red Bay \u2014 the coastal extension was planned but never constructed."
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena, Cushendall & Red Bay Railway",
+        "color": "#7cb342",
+        "year_opened": 1875,
+        "year_closed": 1940,
+        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -387,18 +395,18 @@
             55.05165745140607
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena, Cushendall & Red Bay Railway",
-        "color": "#27ae60",
-        "year_opened": 1875,
-        "year_closed": 1930,
-        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3ft narrow gauge line climbing from Ballymena through the Braid Valley to Retreat on the Antrim plateau. Despite its name, the line never reached Cushendall or Red Bay \u2014 the coastal extension was planned but never constructed."
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena, Cushendall & Red Bay Railway",
+        "color": "#7cb342",
+        "year_opened": 1875,
+        "year_closed": 1940,
+        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -463,18 +471,18 @@
             55.0114955950865
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena, Cushendall & Red Bay Railway",
-        "color": "#27ae60",
-        "year_opened": 1875,
-        "year_closed": 1930,
-        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3ft narrow gauge line climbing from Ballymena through the Braid Valley to Retreat on the Antrim plateau. Despite its name, the line never reached Cushendall or Red Bay \u2014 the coastal extension was planned but never constructed."
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena, Cushendall & Red Bay Railway",
+        "color": "#7cb342",
+        "year_opened": 1875,
+        "year_closed": 1940,
+        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -567,18 +575,18 @@
             55.00722641762357
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena, Cushendall & Red Bay Railway",
-        "color": "#27ae60",
-        "year_opened": 1875,
-        "year_closed": 1930,
-        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3ft narrow gauge line climbing from Ballymena through the Braid Valley to Retreat on the Antrim plateau. Despite its name, the line never reached Cushendall or Red Bay \u2014 the coastal extension was planned but never constructed."
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena, Cushendall & Red Bay Railway",
+        "color": "#7cb342",
+        "year_opened": 1875,
+        "year_closed": 1940,
+        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -611,18 +619,18 @@
             54.99229364769272
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena, Cushendall & Red Bay Railway",
-        "color": "#27ae60",
-        "year_opened": 1875,
-        "year_closed": 1930,
-        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3ft narrow gauge line climbing from Ballymena through the Braid Valley to Retreat on the Antrim plateau. Despite its name, the line never reached Cushendall or Red Bay \u2014 the coastal extension was planned but never constructed."
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena, Cushendall & Red Bay Railway",
+        "color": "#7cb342",
+        "year_opened": 1875,
+        "year_closed": 1940,
+        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -715,18 +723,18 @@
             54.97040816021888
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena, Cushendall & Red Bay Railway",
-        "color": "#27ae60",
-        "year_opened": 1875,
-        "year_closed": 1930,
-        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3ft narrow gauge line climbing from Ballymena through the Braid Valley to Retreat on the Antrim plateau. Despite its name, the line never reached Cushendall or Red Bay \u2014 the coastal extension was planned but never constructed."
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "name": "Ballymena, Cushendall & Red Bay Railway",
+        "color": "#7cb342",
+        "year_opened": 1875,
+        "year_closed": 1940,
+        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+      },
       "geometry": {
         "type": "LineString",
         "coordinates": [
@@ -739,14 +747,6 @@
             54.96964960859026
           ]
         ]
-      },
-      "properties": {
-        "name": "Ballymena, Cushendall & Red Bay Railway",
-        "color": "#27ae60",
-        "year_opened": 1875,
-        "year_closed": 1930,
-        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3ft narrow gauge line climbing from Ballymena through the Braid Valley to Retreat on the Antrim plateau. Despite its name, the line never reached Cushendall or Red Bay \u2014 the coastal extension was planned but never constructed."
       }
     }
   ]

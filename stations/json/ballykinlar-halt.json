@@ -1,0 +1,15 @@
+{
+  "id": "ballykinlar-halt",
+  "name": "Ballykinlar Halt",
+  "opened": "October 1914",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Ballykinlar Halt served the British Army camp at Ballykinlar.",
+  "history": "The BCDR opened the halt in October 1914, early in the First World War, mainly for the army camp. It closed on 16 January 1950.",
+  "address": "County Down",
+  "lat": 54.28609,
+  "lng": -5.81632,
+  "wikidata": "Q4852183"
+}

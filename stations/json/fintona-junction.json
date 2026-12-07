@@ -1,0 +1,16 @@
+{
+  "id": "fintona-junction",
+  "name": "Fintona Junction",
+  "opened": "1 May 1856",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Omagh–Enniskillen", "Fintona Horse Tram"],
+  "overview": "Fintona Junction was where the horse-drawn Fintona tram met the trains on the Omagh–Enniskillen line.",
+  "history": "The Londonderry and Enniskillen Railway first reached Fintona in 1853, with the town as its terminus. When the line was extended to Enniskillen in 1854 it left from a point just north of the town, and Fintona Junction station opened there on 1 May 1856, turning the last stretch into Fintona into a short branch. From 1883 passengers made the final mile into Fintona in a horse-drawn tram. The station closed with the line on 1 October 1957.",
+  "address": "County Tyrone",
+  "lat": 54.50453,
+  "lng": -7.32645,
+  "wikidata": "Q5450988"
+}
+

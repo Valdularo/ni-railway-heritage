@@ -1,0 +1,19 @@
+{
+  "id": "fivemiletown",
+  "name": "Fivemiletown",
+  "opened": "2 May 1887",
+  "closed": "1 January 1942",
+  "status": "closed",
+  "operator": "Clogher Valley Railway",
+  "lines": ["Clogher Valley Railway"],
+  "overview": "Fivemiletown was the second-largest station on the Clogher Valley Railway. The trains ran right along the town's main street.",
+  "history": "The station opened with the line in May 1887. It was a passing point with two platforms, water tanks, a goods store, engine and carriage sheds and a turntable. The line closed on 1 January 1942. The station building is now a private house.",
+  "address": "County Tyrone",
+  "lat": 54.376063,
+  "lng": -7.321115,
+  "commons_files": ["Fivemiletown Railway Station - geograph.org.uk - 309195.jpg", "The former Fivemiletown Railway Station, Co Tyrone - geograph.org.uk - 123381.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_former_Fivemiletown_Railway_Station%2C_Co_Tyrone_-_geograph.org.uk_-_123381.jpg", "caption": "The former Fivemiletown Railway Station, Co Tyrone (2005)", "credit": {"author": "Mervyn Greer", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_former_Fivemiletown_Railway_Station,_Co_Tyrone_-_geograph.org.uk_-_123381.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Fivemiletown_Railway_Station_-_geograph.org.uk_-_309195.jpg", "caption": "Fivemiletown Railway Station (2007)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Fivemiletown_Railway_Station_-_geograph.org.uk_-_309195.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

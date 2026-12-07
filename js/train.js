@@ -1,325 +1,274 @@
 // -------------------------------------------------------
 // TRAIN.JS — rolling stock detail page controller
 // -------------------------------------------------------
-// Drives train.html. Reads the ?id= query parameter,
-// determines the correct JSON subfolder, fetches the
-// data, builds the page HTML, then initialises the
-// gallery lightbox and back button.
+// Drives train.html. Reads the ?id= query parameter, loads
+// the train through trains-data.js (which finds its folder
+// in trains/index.json), builds the page, then initialises
+// the gallery lightbox and back button.
 //
-// JSON subfolders under trains/json/:
-//   current-stock/  — active and retired modern traction
-//   bcdr/           — Belfast & County Down Railway stock
-//                     (identified by ids prefixed "bcdr")
+// Depends on (load first): gallery.js, trains-data.js,
+// lines-config.js.
 //
-// Expected JSON shape (trains/json/<subfolder>/<id>.json):
+// Expected JSON shape (trains/json/<folder>/<id>.json):
+//   id                    string   — URL slug, matches the filename
 //   name                  string   — class/type name
+//   type                  string   — a key of TRAIN_GLOSSARY, e.g. "Diesel Multiple Unit"
+//   manufacturer          string   — builder
 //   operator              string   — operating company
-//   type                  string   — e.g. "DMU", "Steam Locomotive"
-//   era                   string   — "steam" | "diesel" | "electric"
+//   era                   string   — "steam" | "modern"
 //   introduced            number   — year entered service
-//   retired               number?  — year withdrawn (omit if still active)
+//   retired               number?  — year the last one was withdrawn (null if in service)
 //   status                string   — "active" | "preserved" | "scrapped"
-//   overview              string   — short introductory paragraph
-//   history               string   — full history paragraph
-//   lines                 array    — line IDs this stock served
-//   specifications        object   — key/value pairs for the spec table
-//   individual_locomotives array?  — [{ number, works_number, year, notes }]
-//   images                array?   — [{ file, caption }] gallery images
+//   number_built          string?  — e.g. "12" or "23 three-car trains"
+//   fleet_numbers         string?  — e.g. "3001–3023"
+//   summary               string   — one or two sentences for listing cards
+//   lines                 array    — line ids from LINES_CONFIG
+//   overview              string   — introductory paragraph
+//   history               string   — full history
+//   specifications        object   — key/value pairs; keys become labels
+//   preserved             array?   — [{ number, location, notes? }] survivors
+//   individual_locomotives array?  — [{ number, works_number, year, notes, fate }]
+//   images                array?   — gallery images (see gallery.js)
+//   sources               array?   — [{ title, url }]
 // -------------------------------------------------------
 
-// Read the rolling stock ID from the URL query string
 const params = new URLSearchParams(window.location.search);
 const trainId = params.get('id');
+const trainContent = document.getElementById('train-content');
 
 if (!trainId) {
-  // No ID provided — show a user-friendly error
-  document.getElementById('train-content').innerHTML = '<p class="error">No train specified.</p>';
+  trainContent.innerHTML = '<p class="error">No train specified. <a href="trains.html">Browse all trains</a>.</p>';
 } else {
-  // BCDR stock lives in its own subfolder; everything else is current-stock
-  const subfolder = trainId.startsWith('bcdr') ? 'bcdr' : 'current-stock';
-
-  fetch('trains/json/' + subfolder + '/' + trainId + '.json')
-    .then(response => {
-      if (!response.ok) throw new Error('Train not found');
-      return response.json();
-    })
-    .then(data => {
-      // Update the browser tab title
-      document.title = data.name + ' — Northern Ireland Railway Heritage';
-      document.getElementById('train-content').innerHTML = buildPage(data);
-      // Wire up gallery click-to-lightbox behaviour
+  loadAllTrains()
+    .then(function(all) {
+      const d = all.trains.find(function(t) { return t.id === trainId; });
+      if (!d) throw new Error('Train not found');
+      document.title = d.name + ' — Northern Ireland Railway Heritage';
+      trainContent.innerHTML = buildPage(d, all);
       initGallery();
-      // Inject a back button into the hero if there is history
       initBackButton();
     })
-    .catch(err => {
-      document.getElementById('train-content').innerHTML =
-        '<p class="error">Could not load train information.</p>';
+    .catch(function() {
+      trainContent.innerHTML =
+        '<p class="error">Could not load train information. <a href="trains.html">Browse all trains</a>.</p>';
     });
 }
 
-// -------------------------------------------------------
-// buildGallery(images, type)
-// -------------------------------------------------------
-// Builds the gallery section HTML and the lightbox overlay.
-// Returns an empty string if no images are provided.
-//
-// images — array of { file, caption } objects from the JSON
-// type   — subfolder under images/ (e.g. "trains")
-// -------------------------------------------------------
-function buildGallery(images, type) {
-  if (!images || images.length === 0) return '';
+// Labels for specification keys. Anything not listed is
+// converted from snake_case to sentence case.
+const SPEC_LABELS = {
+  wheel_arrangement: 'Wheel arrangement',
+  driving_wheels:    'Driving wheel diameter',
+  boiler_pressure:   'Boiler pressure',
+  tractive_effort:   'Tractive effort (pulling power)',
+  heating_surface:   'Boiler heating surface',
+  grate_area:        'Firegrate area',
+  valve_gear:        'Valve gear',
+  top_speed:         'Top speed',
+  top_speed_mph:     'Top speed'
+};
 
-  const items = images.map(function(img) {
-    return '<figure class="gallery-item">' +
-      '<img src="images/' + type + '/' + img.file + '" alt="' + img.caption +
-      '" class="gallery-img" />' +
-      '<figcaption>' + img.caption + '</figcaption>' +
-      '</figure>';
+function specLabel(key) {
+  if (SPEC_LABELS[key]) return SPEC_LABELS[key];
+  const s = key.replace(/_/g, ' ');
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+function specValue(key, value) {
+  if (typeof value === 'boolean') return value ? 'Yes' : 'No';
+  if (key === 'top_speed_mph') return value + ' mph';
+  return escapeHtml(value);
+}
+
+// Line id → { name, colour } from LINES_CONFIG
+function lineLookup() {
+  const map = {};
+  if (typeof LINES_CONFIG === 'undefined') return map;
+  Object.keys(LINES_CONFIG).forEach(function(group) {
+    LINES_CONFIG[group].forEach(function(l) { map[l.id] = l; });
+  });
+  return map;
+}
+
+// Split long text into paragraphs on blank lines, if any
+function paragraphs(text) {
+  return String(text || '').split(/\n\s*\n/).map(function(p) {
+    return '<p>' + escapeHtml(p.trim()) + '</p>';
   }).join('');
-
-  // Lightbox overlay is hidden by default; initGallery() activates it
-  return '<section class="line-section">' +
-    '<h2>Gallery</h2>' +
-    '<div class="gallery">' + items + '</div>' +
-    '</section>' +
-    '<div class="lightbox" id="lightbox">' +
-    '<div class="lightbox-backdrop"></div>' +
-    '<div class="lightbox-content">' +
-    '<img class="lightbox-img" id="lightbox-img" src="" alt="" />' +
-    '<p class="lightbox-caption" id="lightbox-caption"></p>' +
-    '<button class="lightbox-prev" id="lightbox-prev">&#8592;</button>' +
-    '<button class="lightbox-next" id="lightbox-next">&#8594;</button>' +
-    '<button class="lightbox-close" id="lightbox-close">&#10005;</button>' +
-    '</div>' +
-    '</div>';
 }
 
 // -------------------------------------------------------
-// buildPage(d)
+// buildPage(d, all)
 // -------------------------------------------------------
-// Generates the full inner HTML for a rolling stock page.
-// Called once with the parsed JSON data object.
-// Returns a template-literal string of HTML.
-// -------------------------------------------------------
-function buildPage(d) {
+function buildPage(d, all) {
+  const status = trainStatus(d);
+  const typeExplained = TRAIN_GLOSSARY[d.type] || '';
+  const specs = d.specifications || {};
 
-  // Colour-code the status badge based on service state
-  const statusColour = d.status === 'active'
-    ? '#1D9E75'
-    : d.status === 'preserved'
-    ? '#2980b9'
-    : '#c0392b'; // scrapped
+  // ── Hero ──────────────────────────────────────────────
+  const heroHtml =
+    '<div class="line-hero train-hero">' +
+      '<div class="line-hero-inner">' +
+        '<p class="line-operator">' + escapeHtml(d.operator) + '</p>' +
+        '<h1>' + escapeHtml(d.name) + '</h1>' +
+        '<p class="train-hero-type">' + escapeHtml(d.type) +
+          (d.manufacturer ? ' · built by ' + escapeHtml(d.manufacturer) : '') + '</p>' +
+        '<div class="train-hero-badges">' +
+          '<span class="train-status-badge" style="background:' + status.colour + '">' + escapeHtml(status.label) + '</span>' +
+          '<span class="train-years-badge">' + (d.retired ? 'In service ' : 'Since ') +
+            escapeHtml(d.retired ? trainYears(d) : d.introduced) + '</span>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
 
-  const statusLabel = d.status === 'active'
-    ? 'In Service'
-    : d.status === 'preserved'
-    ? 'Preserved'
-    : 'Scrapped';
+  // ── At a glance ───────────────────────────────────────
+  const facts = [
+    ['Type', escapeHtml(d.type)],
+    ['Built by', escapeHtml(d.manufacturer)],
+    ['Operator', escapeHtml(d.operator)],
+    ['In service', escapeHtml(trainYears(d))],
+    ['Number built', escapeHtml(d.number_built)],
+    ['Fleet numbers', escapeHtml(d.fleet_numbers)],
+    ['Status', escapeHtml(status.label)]
+  ].filter(function(f) { return f[1]; });
 
-  // Show retirement year in meta row for withdrawn stock, or "In Service" for active
-  const retiredOrCurrent = d.retired
-    ? '<span>Retired: <strong>' + d.retired + '</strong></span>'
-    : '<span>Status: <strong style="color:#1D9E75">In Service</strong></span>';
+  const glanceHtml =
+    '<section class="line-section train-glance">' +
+      '<h2>At a glance</h2>' +
+      '<dl class="train-facts">' +
+        facts.map(function(f) { return '<div><dt>' + f[0] + '</dt><dd>' + f[1] + '</dd></div>'; }).join('') +
+      '</dl>' +
+      (typeExplained
+        ? '<p class="train-explainer"><strong>In plain English:</strong> ' + escapeHtml(typeExplained) + '</p>'
+        : '') +
+      wheelHtml(specs.wheel_arrangement) +
+    '</section>';
 
-  // Build the specification table rows from the specifications object.
-  // Boolean values are skipped (they are not suitable for table display).
-  // Underscore-separated keys are converted to title case for labels.
-  const specRows = Object.keys(d.specifications).map(function(key) {
-    const label = key
-      .replace(/_/g, ' ')
-      .replace(/\b\w/g, l => l.toUpperCase());
-    const value = d.specifications[key];
-    if (typeof value === 'boolean') return ''; // skip boolean flags
-    return '<tr>' +
-      '<td class="spec-label">' + label + '</td>' +
-      '<td class="spec-value">' + value + '</td>' +
-      '</tr>';
-  }).filter(Boolean).join('');
-
-  // Human-readable names for line IDs used in this file.
-  // These mirror the id values in LINES_CONFIG but are kept
-  // local here to avoid a dependency on lines-config.js in
-  // pages that load train.js without it.
-  const lineNameMap = {
-    'belfast-newry':          'Belfast–Newry',
-    'belfast-bangor':         'Belfast–Bangor',
-    'belfast-larne':          'Belfast–Larne',
-    'belfast-derry':          'Belfast–L/Derry',
-    'coleraine-portrush':     'Coleraine–Portrush',
-    'enterprise':             'Enterprise Belfast–Dublin',
-    'bcdr-belfast-newcastle': 'Belfast & County Down Railway'
-  };
-
-  // Build linked tags for each line this stock served
-  const linesHtml = d.lines.map(function(lineId) {
-    const name = lineNameMap[lineId] || lineId;
-    return '<a class="train-line-tag" href="line.html?id=' + lineId + '">' +
-      '<span class="train-line-tag-name">' + name + '</span>' +
-      '<span class="train-line-tag-arrow">→</span>' +
-      '</a>';
+  // ── Specifications ────────────────────────────────────
+  const specRows = Object.keys(specs).map(function(key) {
+    return '<tr><td class="spec-label">' + escapeHtml(specLabel(key)) + '</td>' +
+      '<td class="spec-value">' + specValue(key, specs[key]) + '</td></tr>';
   }).join('');
 
-  // Individual locomotives table — only rendered if the JSON
-  // includes an individual_locomotives array with at least one entry
-  const locoRows = d.individual_locomotives && d.individual_locomotives.length > 0
-    ? '<section class="line-section">' +
-      '<h2>Individual Locomotives</h2>' +
-      '<table class="loco-table">' +
-      '<thead><tr>' +
-      '<th>Number</th>' +
-      '<th>Works No.</th>' +
-      '<th>Year Built</th>' +
-      '<th>Notes</th>' +
-      '</tr></thead>' +
-      '<tbody>' +
-      d.individual_locomotives.map(function(loco) {
-        return '<tr>' +
-          '<td><strong>' + loco.number + '</strong></td>' +
-          '<td>' + loco.works_number + '</td>' +
-          '<td>' + loco.year + '</td>' +
-          '<td>' + loco.notes + '</td>' +
-          '</tr>';
-      }).join('') +
-      '</tbody></table>' +
+  // ── Lines served ──────────────────────────────────────
+  const lines = lineLookup();
+  const linesHtml = (d.lines || []).map(function(id) {
+    const l = lines[id];
+    const name = l ? l.name : id;
+    const dot = l && l.colour ? '<span class="train-line-dot" style="background:' + l.colour + '"></span>' : '';
+    return '<a class="train-line-tag" href="line.html?id=' + encodeURIComponent(id) + '">' +
+      '<span class="train-line-tag-name">' + dot + escapeHtml(name) + '</span>' +
+      '<span class="train-line-tag-arrow">→</span></a>';
+  }).join('');
+
+  // ── Survivors ─────────────────────────────────────────
+  const preservedHtml = d.preserved && d.preserved.length
+    ? '<section class="line-section train-preserved">' +
+        '<h2>See one today</h2>' +
+        d.preserved.map(function(p) {
+          return '<p><strong>No. ' + escapeHtml(p.number) + '</strong> is preserved at ' + escapeHtml(p.location) + '.' +
+            (p.notes ? ' ' + escapeHtml(p.notes) : '') + '</p>';
+        }).join('') +
       '</section>'
     : '';
 
-  return `
-    <div class="line-hero train-hero">
-      <div class="line-hero-inner">
-        <p class="line-operator">${d.operator}</p>
-        <h1>${d.name}</h1>
-        <div class="line-meta-row">
-          <span>Introduced: <strong>${d.introduced}</strong></span>
-          ${retiredOrCurrent}
-          <span>Type: <strong>${d.type}</strong></span>
-          <span>Era: <strong>${d.era.charAt(0).toUpperCase() + d.era.slice(1)}</strong></span>
-        </div>
-        <div class="train-status-badge" style="background:${statusColour}">${statusLabel}</div>
-      </div>
-    </div>
+  // ── Fleet list ────────────────────────────────────────
+  const locos = d.individual_locomotives || [];
+  const fleetHtml = locos.length
+    ? '<section class="line-section">' +
+        '<h2>The locomotives</h2>' +
+        '<p class="train-table-intro">Each engine in the class, with its running number, the builder\'s works number and what became of it.</p>' +
+        '<div class="loco-table-wrap"><table class="loco-table">' +
+          '<thead><tr><th>No.</th><th>Works no.</th><th>Built</th><th>Fate</th><th>Notes</th></tr></thead>' +
+          '<tbody>' + locos.map(function(l) {
+            const fate = l.fate || '';
+            const fateClass = /preserved/i.test(fate) ? 'fate-preserved' : (fate ? 'fate-scrapped' : '');
+            return '<tr>' +
+              '<td><strong>' + escapeHtml(l.number) + '</strong></td>' +
+              '<td>' + escapeHtml(l.works_number) + '</td>' +
+              '<td>' + escapeHtml(l.year) + '</td>' +
+              '<td>' + (fate ? '<span class="fate-pill ' + fateClass + '">' + escapeHtml(fate) + '</span>' : '') + '</td>' +
+              '<td>' + escapeHtml(l.notes) + '</td>' +
+            '</tr>';
+          }).join('') + '</tbody>' +
+        '</table></div>' +
+      '</section>'
+    : '';
 
-    <div class="line-body">
+  // ── Sources ───────────────────────────────────────────
+  const sourcesHtml = d.sources && d.sources.length
+    ? '<section class="line-section train-sources">' +
+        '<h2>Sources and further reading</h2><ul>' +
+        d.sources.map(function(s) {
+          const url = safeUrl(s.url);
+          return '<li>' + (url
+            ? '<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener">' + escapeHtml(s.title) + '</a>'
+            : escapeHtml(s.title)) + '</li>';
+        }).join('') +
+        '</ul></section>'
+    : '';
 
-      <section class="line-section">
-        <h2>Overview</h2>
-        <p>${d.overview}</p>
-      </section>
-
-      ${buildGallery(d.images, 'trains')}
-
-      <section class="line-section">
-        <h2>History</h2>
-        <p>${d.history}</p>
-      </section>
-
-      <div class="line-columns">
-
-        <section class="line-section">
-          <h2>Specifications</h2>
-          <table class="spec-table">
-            <tbody>${specRows}</tbody>
-          </table>
-        </section>
-
-        <section class="line-section">
-          <h2>Lines Served</h2>
-          <div class="train-lines-list">${linesHtml}</div>
-        </section>
-
-      </div>
-
-      ${locoRows}
-
-    </div>
-  `;
+  return heroHtml +
+    '<div class="line-body">' +
+      '<div class="line-columns train-intro">' +
+        '<section class="line-section"><h2>Overview</h2>' + paragraphs(d.overview) + '</section>' +
+        glanceHtml +
+      '</div>' +
+      buildGallery(d.images, 'trains') +
+      '<section class="line-section"><h2>History</h2>' + paragraphs(d.history) + '</section>' +
+      preservedHtml +
+      '<div class="line-columns">' +
+        '<section class="line-section"><h2>Specifications</h2>' +
+          '<table class="spec-table"><tbody>' + specRows + '</tbody></table></section>' +
+        '<section class="line-section"><h2>Lines served</h2>' +
+          '<div class="train-lines-list">' + linesHtml + '</div></section>' +
+      '</div>' +
+      fleetHtml +
+      sourcesHtml +
+      buildSiblingNav(d, all) +
+    '</div>';
 }
 
-// -------------------------------------------------------
-// initGallery()
-// -------------------------------------------------------
-// Wires up click-to-open lightbox behaviour for all
-// .gallery-img elements. Handles prev/next navigation
-// and keyboard shortcuts (Escape, arrow keys).
-// Safe to call when no gallery images exist.
-// -------------------------------------------------------
-function initGallery() {
-  const imgs = document.querySelectorAll('.gallery-img');
-  if (imgs.length === 0) return;
+// Wheel arrangement explainer for steam classes
+function wheelHtml(value) {
+  const w = parseWheelArrangement(value);
+  if (!w) return '';
+  return '<div class="train-wheels">' +
+    '<p><strong>Wheel arrangement ' + escapeHtml(value.replace(/\s*tender$/i, '')) + '</strong></p>' +
+    wheelDiagramSvg(w) +
+    '<p class="train-wheels-text">' + escapeHtml(wheelExplanation(w)) + '</p>' +
+  '</div>';
+}
 
-  const lightbox        = document.getElementById('lightbox');
-  const lightboxImg     = document.getElementById('lightbox-img');
-  const lightboxCaption = document.getElementById('lightbox-caption');
-  const closeBtn        = document.getElementById('lightbox-close');
-  const prevBtn         = document.getElementById('lightbox-prev');
-  const nextBtn         = document.getElementById('lightbox-next');
-  const backdrop        = document.querySelector('.lightbox-backdrop');
-
-  let currentIndex = 0;
-
-  function openLightbox(index) {
-    currentIndex = index;
-    const img = imgs[currentIndex];
-    lightboxImg.src = img.src;
-    lightboxImg.alt = img.alt;
-    lightboxCaption.textContent = img.alt;
-    lightbox.classList.add('active');
-    document.body.style.overflow = 'hidden'; // lock page scroll
-    updateArrows();
-  }
-
-  function closeLightbox() {
-    lightbox.classList.remove('active');
-    document.body.style.overflow = '';
-  }
-
-  // Hide prev arrow on first image, next arrow on last image
-  function updateArrows() {
-    prevBtn.style.display = currentIndex === 0 ? 'none' : '';
-    nextBtn.style.display = currentIndex === imgs.length - 1 ? 'none' : '';
-  }
-
-  imgs.forEach(function(img, index) {
-    img.addEventListener('click', function() {
-      openLightbox(index);
-    });
-  });
-
-  closeBtn.addEventListener('click', closeLightbox);
-  backdrop.addEventListener('click', closeLightbox); // click outside to close
-
-  prevBtn.addEventListener('click', function() {
-    if (currentIndex > 0) openLightbox(currentIndex - 1);
-  });
-
-  nextBtn.addEventListener('click', function() {
-    if (currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
-  });
-
-  document.addEventListener('keydown', function(e) {
-    if (!lightbox.classList.contains('active')) return;
-    if (e.key === 'Escape')     closeLightbox();
-    if (e.key === 'ArrowLeft'  && currentIndex > 0)               openLightbox(currentIndex - 1);
-    if (e.key === 'ArrowRight' && currentIndex < imgs.length - 1) openLightbox(currentIndex + 1);
-  });
+// Previous / next train in the same group, plus a link to all trains
+function buildSiblingNav(d, all) {
+  const group = d.indexEntry.group;
+  const siblings = all.trains.filter(function(t) { return t.indexEntry.group === group; });
+  const i = siblings.findIndex(function(t) { return t.id === d.id; });
+  const prev = siblings[i - 1], next = siblings[i + 1];
+  const link = function(t, label, cls) {
+    return t
+      ? '<a class="train-sibling ' + cls + '" href="train.html?id=' + encodeURIComponent(t.id) + '">' +
+          '<span class="train-sibling-label">' + label + '</span>' +
+          '<span class="train-sibling-name">' + escapeHtml(t.name) + '</span></a>'
+      : '<span class="train-sibling ' + cls + ' empty"></span>';
+  };
+  return '<nav class="train-siblings" aria-label="More trains">' +
+    link(prev, '← Previous', 'prev') +
+    '<a class="train-sibling all" href="trains.html">All trains</a>' +
+    link(next, 'Next →', 'next') +
+  '</nav>';
 }
 
 // -------------------------------------------------------
 // initBackButton()
 // -------------------------------------------------------
-// Prepends a "← Back" button to the hero area if the
-// browser has navigable history. Returns the user to
-// wherever they came from (trains list, line page, etc.).
-// -------------------------------------------------------
 function initBackButton() {
   if (window.history.length > 1) {
     const backBtn = document.createElement('button');
     backBtn.className = 'back-btn';
-    backBtn.innerHTML = '← Back';
-    backBtn.addEventListener('click', function() {
-      window.history.back();
-    });
+    backBtn.textContent = '← Back';
+    backBtn.addEventListener('click', function() { window.history.back(); });
     const hero = document.querySelector('.line-hero-inner');
     if (hero) hero.prepend(backBtn);
   }

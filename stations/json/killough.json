@@ -1,0 +1,18 @@
+{
+  "id": "killough",
+  "name": "Killough",
+  "opened": "8 July 1892",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Ardglass Branch"],
+  "overview": "Killough station served the harbour village of Killough.",
+  "history": "The line opened for fish traffic on 31 May 1892 and for passengers on 8 July 1892. The station closed with the branch on 16 January 1950.",
+  "address": "County Down",
+  "lat": 54.258907,
+  "lng": -5.643263,
+  "wikidata": "Q6407892",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Old_railway_station_at_Killough_-_geograph.org.uk_-_502797.jpg", "caption": "Old railway station at Killough (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway_station_at_Killough_-_geograph.org.uk_-_502797.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

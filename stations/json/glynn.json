@@ -18,5 +18,10 @@
   "connections": "Limited local connections in the Glynn area.",
   "address": "Glynn, County Antrim",
   "lat": 54.827144,
-  "lng": -5.8070885
+  "lng": -5.8070885,
+  "wikidata": "Q3969738",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Glynn_railway_station_in_2006.jpg", "caption": "Glynn railway station in 2006", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Glynn_railway_station_in_2006.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Glynn_station%2C_Northern_Ireland_Railways_%282%29_-_geograph.org.uk_-_248499.jpg", "caption": "Glynn station, Northern Ireland Railways (2) (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Glynn_station,_Northern_Ireland_Railways_(2)_-_geograph.org.uk_-_248499.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

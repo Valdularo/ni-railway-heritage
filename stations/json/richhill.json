@@ -1,0 +1,21 @@
+{
+  "id": "richhill",
+  "name": "Richhill",
+  "opened": "1 March 1848",
+  "closed": "October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–Armagh–Tynan"],
+  "overview": "Richhill station served the village of Richhill, on the line between Portadown and Armagh.",
+  "history": "The Ulster Railway opened the station on 1 March 1848, when its line from Portadown reached Armagh. The Ulster Railway became part of the Great Northern Railway (Ireland) in 1876. The line closed on 1 October 1957.",
+  "address": "County Armagh",
+  "lat": 54.384914,
+  "lng": -6.57166,
+  "wikidata": "Q7330453",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Refurbished_Richhill_Railway_Station%2C_Sandymount_Road._-_geograph.org.uk_-_552244.jpg", "caption": "Refurbished Richhill Railway Station, Sandymount Road. (2007)", "credit": {"author": "P Flannagan", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Refurbished_Richhill_Railway_Station,_Sandymount_Road._-_geograph.org.uk_-_552244.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Former_Richhill_railway_station%2C_%283_of_3%29_-_geograph.org.uk_-_2608016.jpg", "caption": "Former Richhill railway station, (3 of 3) (1981)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Richhill_railway_station,_(3_of_3)_-_geograph.org.uk_-_2608016.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Former_Richhill_railway_station_%281_of_3%29_-_geograph.org.uk_-_2607985.jpg", "caption": "Former Richhill railway station (1 of 3) (1981)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Richhill_railway_station_(1_of_3)_-_geograph.org.uk_-_2607985.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Old_Richhill_Station_Master%27s_House%2C_refurbished_and_now_a_modern_dwelling._-_geograph.org.uk_-_552247.jpg", "caption": "Old Richhill Station Master's House, refurbished and now a modern dwelling. (2007)", "credit": {"author": "P Flannagan", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_Richhill_Station_Master%27s_House,_refurbished_and_now_a_modern_dwelling._-_geograph.org.uk_-_552247.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

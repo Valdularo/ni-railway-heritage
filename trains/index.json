@@ -1,0 +1,25 @@
+{
+  "groups": [
+    {
+      "id": "current",
+      "title": "Current fleet",
+      "intro": "The trains you can ride today on NI Railways and the cross-border Enterprise."
+    },
+    {
+      "id": "bcdr",
+      "title": "Belfast & County Down Railway steam locomotives",
+      "intro": "The engines that worked the BCDR's lines across County Down from 1848 until the network was largely closed in 1950."
+    }
+  ],
+  "trains": [
+    { "id": "caf-3000", "group": "current", "folder": "current-stock" },
+    { "id": "caf-4000", "group": "current", "folder": "current-stock" },
+    { "id": "de-dietrich", "group": "current", "folder": "current-stock" },
+    { "id": "bcdr-early", "group": "bcdr", "folder": "BCDR" },
+    { "id": "bcdr-2-4-2t", "group": "bcdr", "folder": "BCDR" },
+    { "id": "bcdr-0-6-0", "group": "bcdr", "folder": "BCDR" },
+    { "id": "bcdr-4-4-2t", "group": "bcdr", "folder": "BCDR" },
+    { "id": "bcdr-4-6-4t", "group": "bcdr", "folder": "BCDR" },
+    { "id": "bcdr-heavy-4-4-2t", "group": "bcdr", "folder": "BCDR" }
+  ]
+}

@@ -18,5 +18,12 @@
   "connections": "Close to Belfast City Hospital and the Donegall Road area. Metro bus services connect to the wider city.",
   "address": "Donegall Road, Belfast",
   "lat": 54.5886397,
-  "lng": -5.9398358
+  "lng": -5.9398358,
+  "wikidata": "Q3969429",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/City_Hospital_%281%29.jpg/960px-City_Hospital_%281%29.jpg", "caption": "City Hospital (1) (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:City_Hospital_(1).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Trains_at_City_Hospital_station_-_1987_%28geograph_3795046%29.jpg/960px-Trains_at_City_Hospital_station_-_1987_%28geograph_3795046%29.jpg", "caption": "Trains at City Hospital station - 1987", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Trains_at_City_Hospital_station_-_1987_(geograph_3795046).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/City_Hospital_station%2C_Belfast_%282%29_-_geograph.org.uk_-_1596451.jpg", "caption": "City Hospital station, Belfast (2) (2009)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:City_Hospital_station,_Belfast_(2)_-_geograph.org.uk_-_1596451.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bangor_bound_train_at_Belfast_City_Hospital_Railway_station.png/960px-Bangor_bound_train_at_Belfast_City_Hospital_Railway_station.png", "caption": "Bangor bound train at Belfast City Hospital Railway station (2025)", "credit": {"author": "RooneyDonal21", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Bangor_bound_train_at_Belfast_City_Hospital_Railway_station.png", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

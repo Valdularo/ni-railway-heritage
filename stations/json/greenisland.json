@@ -18,5 +18,12 @@
   "connections": "Local bus services connect Greenisland to Carrickfergus and Newtownabbey.",
   "address": "Station Road, Greenisland",
   "lat": 54.7002769,
-  "lng": -5.8729098
+  "lng": -5.8729098,
+  "wikidata": "Q3969756",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Greenisland_Station_%282005%29_-_geograph.org.uk_-_368425.jpg", "caption": "Greenisland Station (2005)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Greenisland_Station_(2005)_-_geograph.org.uk_-_368425.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Greenisland_Station_%281980%29_-_geograph.org.uk_-_350795.jpg", "caption": "Greenisland Station (1980)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Greenisland_Station_(1980)_-_geograph.org.uk_-_350795.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/%22Sealink%22_train_at_Greenisland_-_geograph.org.uk_-_881797.jpg", "caption": "\"Sealink\" train at Greenisland (1985)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:%22Sealink%22_train_at_Greenisland_-_geograph.org.uk_-_881797.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Greenisland_%28geograph_4249102%29.jpg/960px-Greenisland_%28geograph_4249102%29.jpg", "caption": "Greenisland (2014)", "credit": {"author": "Milepost98", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Greenisland_(geograph_4249102).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

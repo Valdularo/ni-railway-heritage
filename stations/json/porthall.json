@@ -1,0 +1,19 @@
+{
+  "id": "porthall",
+  "name": "Porthall",
+  "opened": "1 May 1848",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Porthall was the first station north of Strabane, just across the border in County Donegal, on the west bank of the River Foyle.",
+  "history": "The Londonderry and Enniskillen Railway opened Porthall on 1 May 1848, a year after its line from Derry to Strabane. North of Strabane the line ran through County Donegal, so after partition in 1921 trains between Strabane and Derry crossed the border twice. The station closed with the line on 15 February 1965.",
+  "address": "County Donegal",
+  "lat": 54.87163,
+  "lng": -7.4568,
+  "wikidata": "Q7231746",
+  "commons_files": ["North End of Corkan Island - geograph.org.uk - 306278.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/North_End_of_Corkan_Island_-_geograph.org.uk_-_306278.jpg", "caption": "North End of Corkan Island (2006)", "credit": {"author": "Gordon Dunn", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:North_End_of_Corkan_Island_-_geograph.org.uk_-_306278.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

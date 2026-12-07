@@ -18,5 +18,12 @@
   "connections": "Limited local connections in the Ballycarry area.",
   "address": "Lough Road, Ballycarry",
   "lat": 54.77722,
-  "lng": -5.7256392
+  "lng": -5.7256392,
+  "wikidata": "Q3968956",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Ballycarry_station%2C_2009_%285%29_-_geograph.org.uk_-_1419753.jpg", "caption": "Ballycarry station, 2009 (5)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballycarry_station,_2009_(5)_-_geograph.org.uk_-_1419753.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Ballycarry_station_%281977%29_-_geograph.org.uk_-_1014074.jpg", "caption": "Ballycarry station (1977)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballycarry_station_(1977)_-_geograph.org.uk_-_1014074.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ballycarry_Station_-_geograph.org.uk_-_312053.jpg", "caption": "Ballycarry Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballycarry_Station_-_geograph.org.uk_-_312053.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ballycarry_%282%29.jpg/960px-Ballycarry_%282%29.jpg", "caption": "Ballycarry (2) (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Ballycarry_(2).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

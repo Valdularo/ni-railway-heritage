@@ -1,0 +1,21 @@
+{
+  "id": "downpatrick",
+  "name": "Downpatrick",
+  "opened": "23 March 1859",
+  "closed": "1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Downpatrick was the BCDR's main station in County Down, a terminus on a short spur beside the line to Newcastle.",
+  "history": "The BCDR opened the station in March 1859 as the end of its line from Belfast. The line on to Dundrum and Newcastle opened in 1869, and the Ardglass branch in 1892. At the same time a direct curve was built so that Belfast–Newcastle trains no longer had to run into Downpatrick and reverse; passengers changed at the new Loop Platform instead. The station had a large brick building with a glass roof, an engine shed and a turntable. It closed in 1950, was used as a bus station, and was later demolished; The Grove shopping centre stands on the site. The heritage Downpatrick and County Down Railway now runs trains from a new station nearby.",
+  "address": "Market Street, Downpatrick",
+  "lat": 54.3253,
+  "lng": -5.72332,
+  "wikidata": "Q5303248",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Downpatrick_station%2C_March_2011.JPG/960px-Downpatrick_station%2C_March_2011.JPG", "caption": "The heritage railway's Downpatrick station, near the original site (2011)", "credit": {"author": "Ardfern", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Downpatrick_station,_March_2011.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Downpatrick_Station_-_geograph.org.uk_-_324490.jpg", "caption": "The heritage railway's Downpatrick station, near the original site (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Downpatrick_Station_-_geograph.org.uk_-_324490.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Downpatrick_Station%2C_February_2010_%2804%29.JPG/960px-Downpatrick_Station%2C_February_2010_%2804%29.JPG", "caption": "The heritage railway's Downpatrick station, near the original site (2010)", "credit": {"author": "Ardfern", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Downpatrick_Station,_February_2010_(04).JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Downpatrick_railway_station%2C_County_Down_-_geograph.org.uk_-_5699929.jpg/960px-Downpatrick_railway_station%2C_County_Down_-_geograph.org.uk_-_5699929.jpg", "caption": "The heritage railway's Downpatrick station, near the original site (2017)", "credit": {"author": "Nigel Thompson", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Downpatrick_railway_station,_County_Down_-_geograph.org.uk_-_5699929.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

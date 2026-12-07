@@ -1,0 +1,15 @@
+{
+  "id": "bright-halt",
+  "name": "Bright Halt",
+  "opened": "12 October 1925",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Ardglass Branch"],
+  "overview": "Bright Halt served the scattered parish of Bright on the Ardglass branch.",
+  "history": "The BCDR added the halt on 12 October 1925. It closed with the branch on 16 January 1950.",
+  "address": "County Down",
+  "lat": 54.276164,
+  "lng": -5.676238,
+  "wikidata": "Q4967418"
+}

@@ -18,5 +18,12 @@
   "connections": "Translink bus services connect Newry to Armagh, Dundalk, Warrenpoint and surrounding areas. Cross-border bus services are also available.",
   "address": "Newry, County Down",
   "lat": 54.1887352,
-  "lng": -6.3628351
+  "lng": -6.3628351,
+  "wikidata": "Q2057783",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Enterprise_train_Newry.JPG/960px-Enterprise_train_Newry.JPG", "caption": "Enterprise train Newry (2006)", "credit": {"author": "BrianG", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Enterprise_train_Newry.JPG", "source_name": "Wikimedia Commons"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/The_%22Enterprise%22_at_Newry_%281984%29_-_geograph.org.uk_-_3250664.jpg", "caption": "The \"Enterprise\" at Newry (1984)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_%22Enterprise%22_at_Newry_(1984)_-_geograph.org.uk_-_3250664.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/The_Dublin-bound_Enterprise_Train_arriving_at_Newry_Railway_Station_-_geograph.org.uk_-_3758792.jpg/960px-The_Dublin-bound_Enterprise_Train_arriving_at_Newry_Railway_Station_-_geograph.org.uk_-_3758792.jpg", "caption": "The Dublin-bound Enterprise Train arriving at Newry Railway Station (2012)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_Dublin-bound_Enterprise_Train_arriving_at_Newry_Railway_Station_-_geograph.org.uk_-_3758792.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/An_Irish_Rail_29000_Class_railcar_at_Newry_Railway_Station_in_August_2024..webp/960px-An_Irish_Rail_29000_Class_railcar_at_Newry_Railway_Station_in_August_2024..webp", "caption": "An Irish Rail 29000 Class railcar at Newry Railway Station in August 2024.", "credit": {"author": "Irishtrainscenes", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:An_Irish_Rail_29000_Class_railcar_at_Newry_Railway_Station_in_August_2024..webp", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

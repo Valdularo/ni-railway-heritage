@@ -1,0 +1,299 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Portadown",
+        "status": "open",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Still open on the Belfast–Newry line. Start of the Derry Road."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.445440, 54.425083]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Annakeera Crossing",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-portadown-derry",
+        "notes": "Request halt at a level crossing from 1938. Closed 13 June 1960."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.484651, 54.436428]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Annaghmore",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Double track to Portadown 1902–1959. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.584550, 54.460800]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vernersbridge",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Built to match the Verner family home. Closed 1954."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.641870, 54.472700]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trew and Moy",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Busy with horses from the Moy horse fair. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.677170, 54.480090]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dungannon",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Junction for Coalisland and Cookstown; reached by tunnel. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.772510, 54.501400]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Donaghmore",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Double track to Dungannon 1906–1932. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.819660, 54.526340]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pomeroy",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Highest station on the Irish-gauge network. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.922250, 54.589440]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carrickmore",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.035170, 54.581660]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sixmilecross",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Added after the line opened. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.119060, 54.555210]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Beragh",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.153700, 54.551070]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Omagh",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Junction for Enniskillen; joint station from 1863. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.309550, 54.598470]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mountjoy",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-portadown-derry",
+        "notes": "Small halt; opening and closing dates not known."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.345100, 54.642540]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newtownstewart",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.374880, 54.722530]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Victoria Bridge",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Junction for the Castlederg tramway, 1884–1933. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.455670, 54.762900]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sion Mills",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.467130, 54.785560]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Strabane",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Interchange with the County Donegal Railways. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.470280, 54.830350]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Porthall",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "In County Donegal. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.456800, 54.871630]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "St Johnston",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "In County Donegal; double track to Derry 1907–1932. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.456350, 54.934080]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carrigans",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "In County Donegal. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.420450, 54.947150]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Derry Foyle Road",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "GNR(I) terminus, demolished after 1965. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.320710, 54.990690]
+      }
+    }
+  ]
+}

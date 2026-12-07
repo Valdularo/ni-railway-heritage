@@ -18,5 +18,12 @@
   "connections": "Adjacent to the Ulster Folk Museum and Ulster Transport Museum. Local bus connections to Holywood and Bangor.",
   "address": "Cultra, County Down",
   "lat": 54.6523133,
-  "lng": -5.8049808
+  "lng": -5.8049808,
+  "wikidata": "Q776320",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Cultra_railway_station_1.jpg", "caption": "Cultra railway station 1 (2008)", "credit": {"author": "Ross", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cultra_railway_station_1.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/MED_approaching_Cultra_station_-_1975_%28geograph_3752757%29.jpg/960px-MED_approaching_Cultra_station_-_1975_%28geograph_3752757%29.jpg", "caption": "MED approaching Cultra station - 1975", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_approaching_Cultra_station_-_1975_(geograph_3752757).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Train%2C_Cultra_station_-_geograph.org.uk_-_3309994.jpg", "caption": "Train, Cultra station (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Cultra_station_-_geograph.org.uk_-_3309994.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Cultra_railway_station%2C_County_Down_-_geograph.org.uk_-_5699696.jpg/960px-Cultra_railway_station%2C_County_Down_-_geograph.org.uk_-_5699696.jpg", "caption": "Cultra railway station, County Down (2017)", "credit": {"author": "Nigel Thompson", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cultra_railway_station,_County_Down_-_geograph.org.uk_-_5699696.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

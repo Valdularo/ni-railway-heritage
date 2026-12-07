@@ -1,0 +1,145 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Larne Harbour",
+        "status": "open",
+        "type": "station",
+        "line": "ballymena-larne-doagh",
+        "notes": "Still open. Narrow-gauge boat trains ran from here to Ballymena."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.798655, 54.847842]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Larne Town",
+        "status": "open",
+        "type": "station",
+        "line": "ballymena-larne-doagh",
+        "notes": "Still open. The narrow-gauge station opened alongside in 1877."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.813805, 54.849989]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kilwaughter Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "ballymena-larne-doagh",
+        "notes": "Halt below Kilwaughter. Closed 31 January 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.883002, 54.825241]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Headwood",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh",
+        "notes": "Closed 31 January 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.912950, 54.806530]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballyboley Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh",
+        "notes": "Junction for the Doagh branch; originally Ballyclare Junction. Closed 3 June 1940."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-5.940270, 54.794430]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballynashee",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh",
+        "notes": "Near the summit of the line. Closed 3 June 1940."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.028090, 54.800110]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Collin",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh",
+        "notes": "Closed 31 January 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.098620, 54.821880]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moorfields",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh",
+        "notes": "Unstaffed halt from 1924. Closed 3 June 1940."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.147980, 54.825920]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kells",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-larne-doagh",
+        "notes": "Closed 3 June 1940."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.219730, 54.812660]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballymena",
+        "status": "open",
+        "type": "station",
+        "line": "ballymena-larne-doagh",
+        "notes": "Still open. Junction for the narrow-gauge lines to Larne and Retreat."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.284635, 54.864070]
+      }
+    }
+  ]
+}

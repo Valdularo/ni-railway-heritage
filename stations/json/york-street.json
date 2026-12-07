@@ -18,5 +18,12 @@
   "connections": "Metro bus services connect York Street to north Belfast, the city centre and surrounding areas. Close to the north Belfast bus interchange.",
   "address": "York Street, Belfast",
   "lat": 54.6102271,
-  "lng": -5.9222171
+  "lng": -5.9222171,
+  "wikidata": "Q3971374",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Yorkgate_railway_station.jpg", "caption": "Yorkgate railway station (2009)", "credit": {"author": "Keresaspa", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Yorkgate_railway_station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Weir_and_cross-harbour_bridges%2C_Belfast_%2856%29_-_geograph.org.uk_-_2654104.jpg", "caption": "Weir and cross-harbour bridges, Belfast (56) (1992)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Weir_and_cross-harbour_bridges,_Belfast_(56)_-_geograph.org.uk_-_2654104.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Yorkgate_station%2C_Belfast_-_geograph.org.uk_-_1611531.jpg", "caption": "Yorkgate station, Belfast (1994)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Yorkgate_station,_Belfast_-_geograph.org.uk_-_1611531.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Train_at_Yorkgate_Station_-_geograph.org.uk_-_5474679.jpg", "caption": "Train at Yorkgate Station (2017)", "credit": {"author": "David Dixon", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Yorkgate_Station_-_geograph.org.uk_-_5474679.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

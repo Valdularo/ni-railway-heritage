@@ -2,7 +2,7 @@
   "id": "gnri",
   "name": "Great Northern Railway (Ireland)",
   "type": "historical",
-  "colour": "#c0392b",
+  "colour": "#8e1b1b",
   "founded": 1876,
   "large_logo": true,
   "year_closure": 1965,
@@ -46,6 +46,22 @@
     {
       "id": "gnri-omagh-enniskillen",
       "name": "GNR(I) Omagh–Enniskillen"
+    },
+    {
+      "id": "gnri-cookstown-branch",
+      "name": "GNR(I) Cookstown Branch"
+    },
+    {
+      "id": "fintona-horse-tram",
+      "name": "Fintona Horse Tram"
+    },
+    {
+      "id": "gnri-portadown-tynan",
+      "name": "GNR(I) Portadown–Armagh–Tynan"
+    },
+    {
+      "id": "gnri-enniskillen-newtownbutler",
+      "name": "GNR(I) Enniskillen–Newtownbutler"
     }
   ]
 }

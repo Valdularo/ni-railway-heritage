@@ -1,0 +1,15 @@
+{
+  "id": "retreat-halt",
+  "name": "Retreat Halt",
+  "opened": "1 November 1936",
+  "closed": "October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–Armagh–Tynan"],
+  "overview": "Retreat Halt was a small halt between Richhill and Armagh, added by the Great Northern Railway in the 1930s.",
+  "history": "The Great Northern Railway (Ireland) opened the halt on 1 November 1936. It closed with the line in October 1957. It is not connected with Retreat on the Ballymena, Cushendall and Red Bay Railway.",
+  "address": "County Armagh",
+  "lat": 54.386464,
+  "lng": -6.603812,
+  "wikidata": "Q7316917"
+}

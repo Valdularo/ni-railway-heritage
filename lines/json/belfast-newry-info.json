@@ -7,12 +7,10 @@
   "length_miles": 38,
   "trains": [
     {
-      "id": "caf-3000",
-      "years": "1994–present"
+      "id": "caf-3000"
     },
     {
-      "id": "caf-4000",
-      "years": "2004–present"
+      "id": "caf-4000"
     }
   ],
   "gauge": "5ft 3in (Irish standard gauge)",

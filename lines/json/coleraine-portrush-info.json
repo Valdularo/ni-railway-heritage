@@ -5,6 +5,14 @@
   "opened": 1855,
   "status": "operational",
   "length_miles": 6,
+  "trains": [
+    {
+      "id": "caf-3000"
+    },
+    {
+      "id": "caf-4000"
+    }
+  ],
   "gauge": "5ft 3in (Irish standard gauge)",
   "overview": "The Coleraine to Portrush branch is a short but historically significant line running from Coleraine to the seaside resort of Portrush on the north Antrim coast. At just 6 miles long it is one of the shortest lines on the NI Railways network but carries significant tourist traffic particularly during summer months.",
   "history": "The Portrush branch has the distinction of being the site of the world's first electric railway, when in 1883 a 2 mile section of the line was electrified using hydroelectric power generated from the River Bann at Portrush. This was a pioneering moment in railway history. The line has continued to serve Portrush ever since and was upgraded significantly ahead of The Open golf championship in 2019.",

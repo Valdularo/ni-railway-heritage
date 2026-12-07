@@ -3,11 +3,14 @@
   "name": "BCDR Beyer Peacock 2-4-2T",
   "type": "Steam Tank Locomotive",
   "manufacturer": "Beyer Peacock & Co, Manchester",
+  "operator": "Belfast & County Down Railway",
+  "era": "steam",
   "introduced": 1896,
   "retired": 1950,
   "status": "scrapped",
-  "operator": "Belfast & County Down Railway",
-  "era": "steam",
+  "number_built": "6",
+  "fleet_numbers": "5, 7, 8, 27, 28, 29",
+  "summary": "Six passenger tank engines of 1896–97 that set the 5 ft 6 in driving wheel the BCDR used for every later passenger engine.",
   "lines": ["bcdr-belfast-newcastle"],
   "overview": "The Beyer Peacock 2-4-2T class were Miller's mid-life standard passenger tank engines for the BCDR, establishing the 5ft 6in driving wheel that remained standard for all subsequent passenger engines on the railway. Six were built in 1896 and 1897 and most survived into the 1940s, forming an important part of the passenger fleet alongside the 4-4-2T Atlantics.",
   "history": "The 2-4-2T class were developed by locomotive superintendent Robert G. Miller in the mid-1890s as a replacement for the earlier and less successful compound designs. The six engines, delivered in two batches in 1896 and 1897, proved reliable and capable performers. Their 5ft 6in driving wheels established the standard that Miller carried forward into the 4-4-2T Atlantic design. Most survived into the 1940s, though all were withdrawn and scrapped by 1950 following the UTA takeover. They had been largely superseded in main line work by the larger 4-4-2Ts but continued to handle secondary duties until the end.",
@@ -17,12 +20,15 @@
     "boiler_pressure": "160 psi"
   },
   "individual_locomotives": [
-    { "number": "5", "works_number": "3853", "year": 1896, "notes": "Scrapped 1949" },
-    { "number": "7", "works_number": "3854", "year": 1896, "notes": "Scrapped 1949" },
-    { "number": "8", "works_number": "3868", "year": 1897, "notes": "Scrapped 1949" },
-    { "number": "27", "works_number": "3869", "year": 1897, "notes": "Scrapped October 1950" },
-    { "number": "28", "works_number": "3882", "year": 1897, "notes": "Scrapped 1949" },
-    { "number": "29", "works_number": "3883", "year": 1897, "notes": "Scrapped 1949" }
+    { "number": "5", "works_number": "3853", "year": 1896, "notes": "Propelling the railmotor train that ran into the back of a stationary train in the Ballymacarrett crash, 10 January 1945.", "fate": "Scrapped 1949" },
+    { "number": "7", "works_number": "3854", "year": 1896, "notes": "", "fate": "Scrapped 1949" },
+    { "number": "8", "works_number": "3868", "year": 1897, "notes": "", "fate": "Scrapped 1949" },
+    { "number": "27", "works_number": "3869", "year": 1897, "notes": "", "fate": "Scrapped October 1950" },
+    { "number": "28", "works_number": "3882", "year": 1897, "notes": "", "fate": "Scrapped 1949" },
+    { "number": "29", "works_number": "3883", "year": 1897, "notes": "", "fate": "Scrapped 1949" }
   ],
-  "images": []
+  "images": [],
+  "sources": [
+    { "title": "Ballymacarrett rail crash — Wikipedia", "url": "https://en.wikipedia.org/wiki/Ballymacarrett_rail_crash" }
+  ]
 }

@@ -1,0 +1,15 @@
+{
+  "id": "ballygrainey",
+  "name": "Ballygrainey",
+  "opened": "3 June 1861",
+  "closed": "24 April 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Donaghadee Branch"],
+  "overview": "Ballygrainey station was a country station on the Donaghadee line.",
+  "history": "The BCDR opened the station on 3 June 1861 with the extension to Donaghadee. It closed on 24 April 1950.",
+  "address": "County Down",
+  "lat": 54.632782,
+  "lng": -5.630167,
+  "wikidata": "Q4852146"
+}

@@ -18,5 +18,12 @@
   "connections": "Local bus connections to Ballymena and Ballymoney.",
   "address": "Station Road, Cullybackey",
   "lat": 54.8881287,
-  "lng": -6.3445252
+  "lng": -6.3445252,
+  "wikidata": "Q3969505",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cullybackey_railway_station_in_1979.jpg", "caption": "Cullybackey railway station in 1979", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cullybackey_railway_station_in_1979.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Steam_train_at_Cullybackey_station_-_geograph.org.uk_-_2407352.jpg", "caption": "Steam train at Cullybackey station (1974)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train_at_Cullybackey_station_-_geograph.org.uk_-_2407352.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Cullybackey_Station_17_years_later_-_geograph.org.uk_-_344176.jpg", "caption": "Cullybackey Station 17 years later (1996)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cullybackey_Station_17_years_later_-_geograph.org.uk_-_344176.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Train%2C_Cullybackey_-_April_2014%283%29_-_geograph.org.uk_-_3925743.jpg", "caption": "Train, Cullybackey - April 2014(3)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Cullybackey_-_April_2014(3)_-_geograph.org.uk_-_3925743.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

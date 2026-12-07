@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dungannon",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-cookstown-branch",
+        "notes": "Junction for Coalisland and Cookstown; reached by tunnel. Closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.772510, 54.501400]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Coalisland",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-cookstown-branch",
+        "notes": "Passengers to 1956; goods to 1965. Closed 1 April 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.707300, 54.539500]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stewartstown",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-cookstown-branch",
+        "notes": "Passengers to 1956. Closed 1958."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.682340, 54.574060]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cookstown (GNR)",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-cookstown-branch",
+        "notes": "Listed station building survives. Closed 5 October 1959."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.739570, 54.646250]
+      }
+    }
+  ]
+}

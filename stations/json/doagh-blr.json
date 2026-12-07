@@ -1,0 +1,16 @@
+{
+  "id": "doagh-blr",
+  "name": "Doagh (B&LR)",
+  "opened": "1884",
+  "closed": "1 October 1930",
+  "status": "closed",
+  "operator": "Ballymena & Larne Railway",
+  "lines": ["Ballymena & Larne Railway (Doagh branch)"],
+  "overview": "Doagh was the end of the Ballymena and Larne Railway's branch, reached by an extension from Ballyclare in 1884.",
+  "history": "The line was extended from Ballyclare to Doagh in 1884. Passenger trains between Ballyclare and Doagh ended in October 1930, and the station closed.",
+  "address": "County Antrim",
+  "lat": 54.73664,
+  "lng": -6.04029,
+  "wikidata": "Q5286461"
+}
+

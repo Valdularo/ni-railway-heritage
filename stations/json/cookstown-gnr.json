@@ -1,0 +1,19 @@
+{
+  "id": "cookstown-gnr",
+  "name": "Cookstown (GNR)",
+  "opened": "28 August 1879",
+  "closed": "5 October 1959",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Cookstown Branch"],
+  "overview": "Cookstown was the terminus of the GNR's branch from Dungannon, next door to the separate Northern Counties station.",
+  "history": "The Great Northern Railway opened its Cookstown station on 28 August 1879. The GNR was the second railway to reach the town: the Belfast and Ballymena Railway had arrived in 1856 via Randalstown and Magherafelt. The two stations stood side by side on Molesworth Street, but they were run separately. A rail connection between them was used only for goods wagons, and there were no through passenger trains. The GNR station closed to passengers on 16 January 1956 and to goods on 5 October 1959. The station building, in William Henry Mills's typical red and yellow brick, was listed in 1975 and is now used by the town's hockey club. The listed goods shed and a gateway arch reading \"Great Northern\" also survive.",
+  "address": "County Tyrone",
+  "lat": 54.64625,
+  "lng": -6.73957,
+  "wikidata": "Q5167212",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Cookstown_Railway_Station_-_geograph.org.uk_-_871673.jpg", "caption": "Cookstown Railway Station (2008)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cookstown_Railway_Station_-_geograph.org.uk_-_871673.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Former_railway_station_buildings%2C_Cookstown_-_geograph.org.uk_-_871681.jpg", "caption": "Former railway station buildings, Cookstown (2008)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station_buildings,_Cookstown_-_geograph.org.uk_-_871681.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "parkmore",
+  "name": "Parkmore",
+  "opened": "1 September 1888",
+  "closed": "1 October 1930",
+  "status": "closed",
+  "operator": "Ballymena, Cushendall & Red Bay Railway",
+  "lines": ["Ballymena, Cushendall & Red Bay Railway"],
+  "overview": "Parkmore, high on the Antrim plateau, was as far as passenger trains ran. From here visitors went on by road to Glenariff and Cushendall.",
+  "history": "The line was built for iron ore, and passenger trains were only introduced in 1886, after the Belfast and Northern Counties Railway took over. Parkmore became the end of the passenger line; Wikipedia gives 1 September 1888 for its opening to passengers. The railway never reached Cushendall or Red Bay, so tourists hired road transport from here for the descent into Glenariff. The station closed on 1 October 1930, when passenger trains ended. Just beyond Parkmore, at Essathohan, the line reached the highest point of any railway in Ireland.",
+  "address": "County Antrim",
+  "lat": 55.01419,
+  "lng": -6.14764,
+  "wikidata": "Q7138618",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Parkmore_Station_-_geograph.org.uk_-_345783.jpg", "caption": "Parkmore Station (1997)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Parkmore_Station_-_geograph.org.uk_-_345783.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Parkmore_Station_-_geograph.org.uk_-_345786.jpg", "caption": "Parkmore Station (1997)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Parkmore_Station_-_geograph.org.uk_-_345786.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Water_Tower%2C_Parkmore_-_geograph.org.uk_-_345784.jpg", "caption": "Water Tower, Parkmore (1997)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Water_Tower,_Parkmore_-_geograph.org.uk_-_345784.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

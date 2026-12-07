@@ -1,0 +1,20 @@
+{
+  "id": "neills-hill",
+  "name": "Neill's Hill",
+  "opened": "1 March 1890",
+  "closed": "1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Neill's Hill was a small suburban station in east Belfast, beside a level crossing on the line to Comber.",
+  "history": "The BCDR opened the station on 1 March 1890, after doubling the line to Knock. It cost about £250: two small platforms with a shelter on each and a booking office. A larger building followed in 1904. It was downgraded to a halt in 1946 and closed in 1950. The trackbed is now the Comber Greenway.",
+  "address": "Belfast",
+  "lat": 54.590566,
+  "lng": -5.865149,
+  "wikidata": "Q6989545",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Former_Neill%27s_Hill_station%2C_Belfast_%281%29_-_geograph.org.uk_-_685560.jpg", "caption": "Former Neill's Hill station, Belfast (1) (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Neill%27s_Hill_station,_Belfast_(1)_-_geograph.org.uk_-_685560.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Former_Neill%27s_Hill_station%2C_Belfast_%282%29_-_geograph.org.uk_-_685604.jpg", "caption": "Former Neill's Hill station, Belfast (2) (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Neill%27s_Hill_station,_Belfast_(2)_-_geograph.org.uk_-_685604.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Former_Neill%27s_Hill_station%2C_Belfast_%283%29_-_geograph.org.uk_-_685626.jpg", "caption": "Former Neill's Hill station, Belfast (3) (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Neill%27s_Hill_station,_Belfast_(3)_-_geograph.org.uk_-_685626.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

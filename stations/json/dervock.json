@@ -10,12 +10,13 @@
   "history": "Dervock opened with the Ballycastle Railway on 18th Ocotber 1880 alongwith a signal cabin and frame as well as having siding accomodation, all of which was removed furing the NCC days. The village had a strong connection with the United States through its 19th century emigrants — Dervock is the ancestral home of US President William McKinley — and the station handled significant passenger traffic in the years when the line was busy with excursions. The station had a stone-built booking office, a passing loop and a goods siding for agricultural traffic. Like the rest of the line, Dervock closed on 3 July 1950. The site has since been cleared, though sections of the trackbed through the village are still traceable.",
   "connections": "Ulsterbus services between Ballymoney and Ballycastle pass through Dervock.",
   "address": "Main Street, Dervock",
-  "lat": 55.121470,
-  "lng": -6.466370,
+  "lat": 55.12147,
+  "lng": -6.46637,
   "images": [
-    { "file": "../../images/stations/ballycastle/dervock.jpg", "caption": "Dervock Railway Station 1920.<br/>By Ballymoney Community Archive <a href='https://niarchive.org/archiveitems/dervock-railway-station/' target='_blank'><br/>View on NI Heritage Archive</a>" },
-    { "file": "../../images/stations/ballycastle/dervock2.jpg", "caption": "Dervock Railway Station 1950.<br/>By Unknown <br/><a href='https://niarchive.org/archiveitems/dervock-station/' target='_blank'><br/>View on NI Heritage Archive</a>" },
-    { "file": "../../images/stations/ballycastle/dervock3.jpg", "caption": "Dervock Railway Station being demolished.<br/>By Ballymoney Community Archive <br/><a href='https://niarchive.org/archiveitems/dervock-railway-station-on-the-old-stroan-road-off-main-street-being-demolished-the-railway-opened-in-1880-and-closed-in-1950-3433/' target='_blank'><br/>View on NI Heritage Archive</a>" },
-    { "file": "../../images/stations/ballycastle/dervock4.jpg", "caption": "The last remnants of Dervock Railway Station.<br/>By Ballymoney Community Archive <br/><a href='https://niarchive.org/archiveitems/the-last-of-dervock-old-railway-station-6095/' target='_blank'><br/>View on NI Heritage Archive</a>" }
-]
+    { "file": "ballycastle/dervock.jpg", "caption": "Dervock Railway Station, 1920.", "credit": {"author": "Ballymoney Community Archive", "source": "https://niarchive.org/archiveitems/dervock-railway-station/", "source_name": "NI Heritage Archive"} },
+    { "file": "ballycastle/dervock2.jpg", "caption": "Dervock Railway Station, 1950.", "credit": {"author": "Unknown", "source": "https://niarchive.org/archiveitems/dervock-station/", "source_name": "NI Heritage Archive"} },
+    { "file": "ballycastle/dervock3.jpg", "caption": "Dervock Railway Station being demolished.", "credit": {"author": "Ballymoney Community Archive", "source": "https://niarchive.org/archiveitems/dervock-railway-station-on-the-old-stroan-road-off-main-street-being-demolished-the-railway-opened-in-1880-and-closed-in-1950-3433/", "source_name": "NI Heritage Archive"} },
+    { "file": "ballycastle/dervock4.jpg", "caption": "The last remnants of Dervock Railway Station.", "credit": {"author": "Ballymoney Community Archive", "source": "https://niarchive.org/archiveitems/the-last-of-dervock-old-railway-station-6095/", "source_name": "NI Heritage Archive"} }
+  ],
+  "wikidata": "Q5263305"
 }

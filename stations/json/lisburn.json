@@ -18,5 +18,12 @@
   "connections": "Translink bus services connect Lisburn to surrounding towns and villages. The station has a large Park and Ride facility.",
   "address": "Bachelors Walk, Lisburn",
   "lat": 54.5139104,
-  "lng": -6.0453218
+  "lng": -6.0453218,
+  "wikidata": "Q3969969",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Enterprise_Train_Lisburn_2007.jpg/960px-Enterprise_Train_Lisburn_2007.jpg", "caption": "Enterprise Train Lisburn 2007", "credit": {"author": "BrianG", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Enterprise_Train_Lisburn_2007.jpg", "source_name": "Wikimedia Commons"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Lisburn_railway_station_%281972%29_%28geograph_1648137%29.jpg", "caption": "Lisburn railway station (1972)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Lisburn_railway_station_(1972)_(geograph_1648137).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Lisburn_railway_station_%281%29_-_geograph.org.uk_-_487683.jpg", "caption": "Lisburn railway station (1) (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Lisburn_railway_station_(1)_-_geograph.org.uk_-_487683.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Class_4000_4009_at_Lisburn.jpg/960px-Class_4000_4009_at_Lisburn.jpg", "caption": "Class 4000 4009 at Lisburn (2023)", "credit": {"author": "TL9027", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Class_4000_4009_at_Lisburn.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

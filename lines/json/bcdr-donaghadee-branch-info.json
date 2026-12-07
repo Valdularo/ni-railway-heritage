@@ -1,0 +1,71 @@
+{
+  "id": "bcdr-donaghadee-branch",
+  "name": "BCDR Donaghadee Branch",
+  "subtitle": "Belfast and County Down Railway",
+  "opened": 1850,
+  "closed": 1950,
+  "length_miles": 14,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Donaghadee branch left the BCDR main line at Comber and ran north-east through Newtownards, Conlig and Ballygrainey to the harbour town of Donaghadee on the Irish Sea coast.",
+  "history": "The first BCDR line, opened on 6 May 1850, ran from Belfast through Comber to Newtownards. It was extended to Donaghadee on 3 June 1861, with a new station at Newtownards. The BCDR added Millisle Road Halt in 1928.",
+  "closure": "The Donaghadee branch outlived the rest of the BCDR south of Comber by three months. It closed on 24 April 1950, together with the main line from Belfast to Comber.",
+  "stations": [
+    {
+      "name": "Comber",
+      "status": "closed",
+      "notes": "Junction with the main line. Closed 24 April 1950."
+    },
+    {
+      "name": "Newtownards",
+      "status": "closed",
+      "notes": "Opened 1850; moved 1861; closed 24 April 1950."
+    },
+    {
+      "name": "Conlig",
+      "status": "closed",
+      "notes": "Open only from 1861 to 1865."
+    },
+    {
+      "name": "Ballygrainey",
+      "status": "closed",
+      "notes": "Opened 3 June 1861; closed 24 April 1950."
+    },
+    {
+      "name": "Millisle Road Halt",
+      "status": "closed",
+      "notes": "Opened 1 June 1928; closed 24 April 1950."
+    },
+    {
+      "name": "Donaghadee",
+      "status": "closed",
+      "notes": "Opened 3 June 1861; closed 24 April 1950."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1850,
+      "event": "Belfast to Comber and Newtownards opens on 6 May"
+    },
+    {
+      "year": 1861,
+      "event": "Extended to Donaghadee on 3 June"
+    },
+    {
+      "year": 1865,
+      "event": "Conlig station closes"
+    },
+    {
+      "year": 1928,
+      "event": "Millisle Road Halt opens"
+    },
+    {
+      "year": 1948,
+      "event": "BCDR taken over by the Ulster Transport Authority"
+    },
+    {
+      "year": 1950,
+      "event": "Line closes on 24 April"
+    }
+  ],
+  "company_id": "bcdr"
+}

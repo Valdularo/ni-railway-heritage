@@ -1,19 +1,21 @@
 {
   "id": "titanic-quarter",
   "name": "Titanic Quarter",
-  "opened": 2018,
+  "opened": "9 May 1977",
   "status": "open",
   "operator": "Translink NI Railways",
-  "lines": ["Belfast-Bangor"],
-  "overview": "Titanic Quarter station serves the regenerated Titanic Quarter area of Belfast, home to the Titanic Belfast museum, the Titanic Studios film complex and a growing residential and commercial district. The station occupies a site with deep railway history, having served as Bridge End station on the Belfast & County Down Railway from 1848 until the line's closure in 1950.",
-  "history": "The station was rebranded as Titanic Quarter to reflect the major regeneration of the surrounding area, which was previously the site of the Harland and Wolff shipyard where RMS Titanic was built. The area has been transformed into one of Belfast's most visited tourist destinations. The current station opened in 2018 as part of efforts to improve rail access to the quarter.",
+  "lines": [
+    "Belfast-Bangor"
+  ],
+  "overview": "Titanic Quarter station serves the regenerated Titanic Quarter of east Belfast, home to Titanic Belfast, the SS Nomadic and Titanic Studios. It opened in 1977 as Bridge End and was renamed in 2012.",
+  "history": "Northern Ireland Railways opened the station as Bridge End on 9 May 1977. A year earlier Bangor trains had stopped using the old BCDR terminus at Queen's Quay and begun running over a new link to Belfast Central, and Bridge End replaced Ballymacarrett Halt, a short distance away, which the Belfast and County Down Railway had opened in 1905. The station was refurbished in 2008, and on 28 March 2012 it was renamed Titanic Quarter to coincide with the opening of new developments in the area, the former Harland and Wolff shipyard where RMS Titanic was built.",
   "formerly": {
     "name": "Bridge End",
-    "line": "Belfast & County Down Railway",
-    "line_id": "bcdr-belfast-newcastle",
-    "opened": 1848,
-    "closed": 1950,
-    "history": "Bridge End was one of the earliest stations on the Belfast & County Down Railway, opening with the line's inaugural service from Queen's Quay in 1848. Situated at the eastern edge of the River Lagan crossing, it served the working communities of east Belfast and acted as a gateway to the County Down network. The station took its name from the Queen's Bridge nearby. When the Ulster Transport Authority closed the entire BCDR network on 24 January 1950, Bridge End closed along with it — one of the largest single railway closures in Irish history. The site lay largely dormant for decades, its railway heritage buried beneath the industrial and commercial redevelopment of the docklands, until the regeneration of the Titanic Quarter brought passenger trains back to this stretch of the waterfront."
+    "line": "Belfast-Bangor",
+    "line_id": "belfast-bangor",
+    "opened": "9 May 1977",
+    "renamed": "28 March 2012",
+    "history": "The same station under its original name, used from its opening in 1977 until it was renamed Titanic Quarter on 28 March 2012."
   },
   "facilities": {
     "ticket_office": false,
@@ -26,5 +28,52 @@
   "connections": "Close to Titanic Belfast museum, the SS Nomadic, Titanic Studios and the Titanic Quarter development. Metro bus services connect to the city centre.",
   "address": "Queens Road, Titanic Quarter, Belfast",
   "lat": 54.6018934,
-  "lng": -5.9064967
+  "lng": -5.9064967,
+  "wikidata": "Q936393",
+  "images": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bridge_End_railway_station_in_2007.jpg",
+      "caption": "Bridge End railway station in 2007",
+      "credit": {
+        "author": "Aubrey Dale",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bridge_End_railway_station_in_2007.jpg",
+        "source_name": "Wikimedia Commons",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/PW_train_approaching_Bridge_End_-_1976_%28geograph_3803508%29.jpg/960px-PW_train_approaching_Bridge_End_-_1976_%28geograph_3803508%29.jpg",
+      "caption": "PW train approaching Bridge End - 1976",
+      "credit": {
+        "author": "The Carlisle Kid",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:PW_train_approaching_Bridge_End_-_1976_(geograph_3803508).jpg",
+        "source_name": "Wikimedia Commons",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Bridge_End_station%2C_Belfast_%281%29_-_geograph.org.uk_-_598611.jpg",
+      "caption": "Bridge End station, Belfast (1) (2007)",
+      "credit": {
+        "author": "Albert Bridge",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bridge_End_station,_Belfast_(1)_-_geograph.org.uk_-_598611.jpg",
+        "source_name": "Wikimedia Commons",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Titanic_Quarter_station_-_geograph.org.uk_-_7882240.jpg/960px-Titanic_Quarter_station_-_geograph.org.uk_-_7882240.jpg",
+      "caption": "Titanic Quarter station (2024)",
+      "credit": {
+        "author": "Marathon",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Titanic_Quarter_station_-_geograph.org.uk_-_7882240.jpg",
+        "source_name": "Wikimedia Commons",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    }
+  ]
 }

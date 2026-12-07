@@ -23,8 +23,13 @@
   "lat": 54.5784108,
   "lng": -5.9550177,
   "images": [
-  { "file": "../../images/stations/adelaide/adelaide-1.jpg", "caption": "The entrance to Adelaide Station." },
-  { "file": "../../images/stations/adelaide/adelaide-2.jpg", "caption": "A CAF4K at Adelaide Station on Platform 2." },
-  { "file": "../../images/stations/adelaide/adelaide-3.jpg", "caption": "A CAF3K at Adelaide Station on Platform 1." }
-]
+    { "file": "adelaide/adelaide-1.jpg", "caption": "The entrance to Adelaide Station." },
+    { "file": "adelaide/adelaide-2.jpg", "caption": "A CAF4K at Adelaide Station on Platform 2." },
+    { "file": "adelaide/adelaide-3.jpg", "caption": "A CAF3K at Adelaide Station on Platform 1." },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Adelaide_station%2C_Belfast_-_geograph.org.uk_-_1392357.jpg", "caption": "Adelaide station, Belfast (2009)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Adelaide_station,_Belfast_-_geograph.org.uk_-_1392357.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Shunting_at_Adelaide%2C_Belfast_-_geograph.org.uk_-_1392306.jpg", "caption": "Shunting at Adelaide, Belfast (1973)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Shunting_at_Adelaide,_Belfast_-_geograph.org.uk_-_1392306.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Former_goods_yard%2C_Adelaide%2C_Belfast_-_geograph.org.uk_-_1392333.jpg", "caption": "Former goods yard, Adelaide, Belfast (2009)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_goods_yard,_Adelaide,_Belfast_-_geograph.org.uk_-_1392333.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Adelaide_Train_Station_and_Depot_in_background.jpg/960px-Adelaide_Train_Station_and_Depot_in_background.jpg", "caption": "Adelaide Train Station and Depot in background (2025)", "credit": {"author": "RooneyDonal21", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Adelaide_Train_Station_and_Depot_in_background.jpg", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} }
+  ],
+  "wikidata": "Q3968825"
 }

@@ -1,0 +1,18 @@
+{
+  "id": "comber",
+  "name": "Comber",
+  "opened": "6 May 1850",
+  "closed": "24 April 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle", "BCDR Donaghadee Branch"],
+  "overview": "Comber was the junction where the Donaghadee line left the BCDR main line to Downpatrick and Newcastle.",
+  "history": "The BCDR opened the station on 6 May 1850 on its first line, from Belfast to Newtownards. It became a junction in 1858 when the line south to Ballygowan, Saintfield and Ballynahinch opened, later extended to Downpatrick and Newcastle. Trains south of Comber ended in January 1950, and the station closed with the Donaghadee line on 24 April 1950. Part of the trackbed through the station now carries the A22 bypass, the old engine shed is Comber fire station, and the line towards Belfast is the Comber Greenway.",
+  "address": "County Down",
+  "lat": 54.552298,
+  "lng": -5.755277,
+  "wikidata": "Q5150778",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Comber_Fire_Station%2C_June_2010_%2805%29.JPG/960px-Comber_Fire_Station%2C_June_2010_%2805%29.JPG", "caption": "Comber fire station, in the BCDR's old engine shed (2010)", "credit": {"author": "Ardfern", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Comber_Fire_Station,_June_2010_(05).JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} }
+  ]
+}

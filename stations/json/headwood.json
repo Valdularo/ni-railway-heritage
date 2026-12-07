@@ -1,0 +1,16 @@
+{
+  "id": "headwood",
+  "name": "Headwood",
+  "opened": "1 February 1882",
+  "closed": "31 January 1933",
+  "status": "closed",
+  "operator": "Ballymena & Larne Railway",
+  "lines": ["Ballymena & Larne Railway"],
+  "overview": "Headwood was a small station on the climb inland from Larne.",
+  "history": "The Ballymena and Larne Railway opened Headwood on 1 February 1882, a few years after the line. It closed on 31 January 1933, when a railway strike ended passenger services on the line for good.",
+  "address": "County Antrim",
+  "lat": 54.80653,
+  "lng": -5.91295,
+  "wikidata": "Q5690122"
+}
+

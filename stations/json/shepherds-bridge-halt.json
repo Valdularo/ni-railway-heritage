@@ -1,0 +1,15 @@
+{
+  "id": "shepherds-bridge-halt",
+  "name": "Shepherd's Bridge Halt",
+  "opened": "24 November 1930",
+  "closed": "January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Shepherd's Bridge Halt was a small halt between Ballygowan and Saintfield.",
+  "history": "The BCDR opened the halt on 24 November 1930, one of several added in its later years to win local traffic back from buses. It closed in January 1950.",
+  "address": "County Down",
+  "lat": 54.483706,
+  "lng": -5.81502,
+  "wikidata": "Q7494443"
+}

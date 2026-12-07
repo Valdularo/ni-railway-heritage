@@ -1,0 +1,20 @@
+{
+  "id": "carrickmore",
+  "name": "Carrickmore",
+  "opened": "2 September 1861",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Carrickmore station served the village of Carrickmore in the hills of central County Tyrone.",
+  "history": "The Portadown, Dungannon and Omagh Junction Railway opened the station on 2 September 1861, when its line was completed to Omagh. It closed with the line on 15 February 1965.",
+  "address": "County Tyrone",
+  "lat": 54.58166,
+  "lng": -7.03517,
+  "wikidata": "Q5046177",
+  "commons_files": ["Former railway station at Carrickmore (geograph 3039528).jpg", "Panel, Carrickmore Train Station - geograph.org.uk - 7154029.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Former_railway_station_at_Carrickmore_%28geograph_3039528%29.jpg", "caption": "Former railway station at Carrickmore (1974)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station_at_Carrickmore_(geograph_3039528).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Panel%2C_Carrickmore_Train_Station_-_geograph.org.uk_-_7154029.jpg/960px-Panel%2C_Carrickmore_Train_Station_-_geograph.org.uk_-_7154029.jpg", "caption": "Panel, Carrickmore Train Station (2022)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Panel,_Carrickmore_Train_Station_-_geograph.org.uk_-_7154029.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

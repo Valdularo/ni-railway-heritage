@@ -1,0 +1,21 @@
+{
+  "id": "queens-quay",
+  "name": "Queen's Quay",
+  "opened": "1848",
+  "closed": "10 April 1976",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Queen's Quay was the Belfast terminus of the Belfast and County Down Railway, on the east bank of the Lagan.",
+  "history": "The Belfast, Holywood and Bangor Railway opened a station here in 1848, and the BCDR opened its own beside it in 1850; the two were merged after the BCDR took over the Bangor company in 1884, and the station was rebuilt between 1910 and 1914. At its height it had five platforms, with trains to Bangor, Comber, Donaghadee, Downpatrick, Newcastle and Ardglass. The Ulster Transport Authority closed every line except the Bangor line in 1950. Queen's Quay then served Bangor trains alone until 10 April 1976, when they were diverted over a new link to Belfast Central.",
+  "address": "Belfast",
+  "lat": 54.601836,
+  "lng": -5.91705,
+  "wikidata": "Q16899029",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Queen%27s_Quay_station_in_1971.jpg/960px-Queen%27s_Quay_station_in_1971.jpg", "caption": "Queen's Quay station in 1971", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Queen%27s_Quay_station_in_1971.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Queen%27s_Quay_railway_station_-_geograph.org.uk_-_2413328.jpg", "caption": "Queen's Quay railway station (1974)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Queen%27s_Quay_railway_station_-_geograph.org.uk_-_2413328.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Queen%27s_Quay_-_Geograph-3787659-by-The-Carlisle-Kid.jpg/960px-Queen%27s_Quay_-_Geograph-3787659-by-The-Carlisle-Kid.jpg", "caption": "Queen's Quay - Geograph-3787659-by-The-Carlisle-Kid (1976)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Queen%27s_Quay_-_Geograph-3787659-by-The-Carlisle-Kid.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Site_of_former_Queen%27s_Quay_station%2C_Belfast_-_geograph.org.uk_-_587551.jpg", "caption": "Site of former Queen's Quay station, Belfast (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Site_of_former_Queen%27s_Quay_station,_Belfast_-_geograph.org.uk_-_587551.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

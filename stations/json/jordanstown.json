@@ -18,5 +18,12 @@
   "connections": "Close to Ulster University Jordanstown campus. Local bus services connect to Newtownabbey and Belfast.",
   "address": "Jordanstown Road, Jordanstown",
   "lat": 54.686973,
-  "lng": -5.8952955
+  "lng": -5.8952955,
+  "wikidata": "Q3969841",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Jordanstown_station%2C_Northern_Ireland_Railways_-_geograph.org.uk_-_267232.jpg", "caption": "Jordanstown station, Northern Ireland Railways (2006)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Jordanstown_station,_Northern_Ireland_Railways_-_geograph.org.uk_-_267232.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Jordanstown_station_and_level_crossing_-_geograph.org.uk_-_511778.jpg", "caption": "Jordanstown station and level crossing (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Jordanstown_station_and_level_crossing_-_geograph.org.uk_-_511778.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Jordanstown_Station_-_geograph.org.uk_-_368470.jpg", "caption": "Jordanstown Station (2005)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Jordanstown_Station_-_geograph.org.uk_-_368470.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Station_Entrance_-_geograph.org.uk_-_609322.jpg", "caption": "Station Entrance (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Station_Entrance_-_geograph.org.uk_-_609322.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

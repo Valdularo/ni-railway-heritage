@@ -1,0 +1,145 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballymena",
+        "status": "open",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "Still open. Junction for the narrow-gauge lines to Larne and Retreat."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.284635, 54.864070]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballygarvey",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "Closed 1 October 1930."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.244530, 54.889550]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballycloughan",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "Opened with the passenger service in 1886. Closed 3 June 1940."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.241160, 54.907780]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rathkenny",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "Closed 3 June 1940."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.254930, 54.935100]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clough Road",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "Closed 1 October 1930."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.250750, 54.941990]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Knockanally",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "Renamed Martinstown in 1920; mineral line to Crooknahaya. Closed 12 April 1937."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.225070, 54.962290]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cross Roads",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "Originally Carrowcowan. Closed 1 October 1930."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.204620, 54.978730]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cargan",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "Centre of the Glenravel iron mines. Closed 12 April 1937."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.180750, 54.996230]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parkmore",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "End of the passenger line; road connection to Glenariff. Closed 1 October 1930."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.147640, 55.014190]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Retreat",
+        "status": "closed",
+        "type": "station",
+        "line": "ballymena-cushendall-redbay",
+        "notes": "Goods only; terminus of the line. Closed 1940."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.116250, 55.049760]
+      }
+    }
+  ]
+}

@@ -18,5 +18,12 @@
   "connections": "Local bus services connect Holywood to Belfast and Bangor. The town centre and seafront are a short walk from the station.",
   "address": "Holywood Bypass, Holywood",
   "lat": 54.6409881,
-  "lng": -5.8398138
+  "lng": -5.8398138,
+  "wikidata": "Q389962",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Holywood.jpg", "caption": "Holywood (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Holywood.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Bus%2C_Holywood_station_-_geograph.org.uk_-_1440096.jpg", "caption": "Bus, Holywood station (1984)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bus,_Holywood_station_-_geograph.org.uk_-_1440096.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Railway_renewal%2C_Holywood_-_geograph.org.uk_-_1711627.jpg", "caption": "Railway renewal, Holywood (2002)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway_renewal,_Holywood_-_geograph.org.uk_-_1711627.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/NIR_C4k_no._4002.jpg/960px-NIR_C4k_no._4002.jpg", "caption": "NIR C4k no. 4002 (2022)", "credit": {"author": "WakefulNI", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_C4k_no._4002.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
 }

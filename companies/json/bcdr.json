@@ -2,7 +2,7 @@
   "id": "bcdr",
   "name": "Belfast & County Down Railway",
   "type": "historical",
-  "colour": "#8e44ad",
+  "colour": "#00838f",
   "founded": 1846,
   "large_logo": true,
   "year_closure": 1948,
@@ -18,34 +18,66 @@
     },
     {
       "year": 1848,
-      "event": "First section opens: Belfast to Comber"
+      "event": "First section opens: Belfast Queen's Quay to Holywood"
+    },
+    {
+      "year": 1850,
+      "event": "Belfast to Comber and Newtownards opens"
+    },
+    {
+      "year": 1858,
+      "event": "Comber to Ballynahinch opens"
+    },
+    {
+      "year": 1859,
+      "event": "Main line reaches Downpatrick"
+    },
+    {
+      "year": 1861,
+      "event": "Newtownards line extended to Donaghadee"
+    },
+    {
+      "year": 1865,
+      "event": "Belfast, Holywood and Bangor Railway reaches Bangor (absorbed by the BCDR in 1884)"
     },
     {
       "year": 1869,
-      "event": "Line extended to Downpatrick and Newcastle"
+      "event": "Line extended to Dundrum and Newcastle"
     },
     {
       "year": 1892,
-      "event": "Bangor line opens"
+      "event": "Ardglass branch opens"
     },
     {
       "year": 1923,
-      "event": "BCDR remains independent at the grouping — one of few Irish companies to do so"
+      "event": "BCDR remains independent at the grouping"
     },
     {
       "year": 1948,
-      "event": "BCDR absorbed by Ulster Transport Authority"
+      "event": "BCDR absorbed by the Ulster Transport Authority"
     },
     {
       "year": 1950,
-      "event": "Entire BCDR network closed by UTA on 24 January"
+      "event": "Everything except the Bangor line closed: south of Comber on 16 January, Belfast–Comber–Donaghadee on 24 April"
     }
   ],
   "logo": "Logo_BCDR.jpg",
   "lines": [
     {
       "id": "bcdr-belfast-newcastle",
-      "name": "Belfast & County Down Railway (BCDR)"
+      "name": "BCDR Belfast–Newcastle"
+    },
+    {
+      "id": "bcdr-donaghadee-branch",
+      "name": "BCDR Donaghadee Branch"
+    },
+    {
+      "id": "bcdr-ballynahinch-branch",
+      "name": "BCDR Ballynahinch Branch"
+    },
+    {
+      "id": "bcdr-ardglass-branch",
+      "name": "BCDR Ardglass Branch"
     }
   ]
 }

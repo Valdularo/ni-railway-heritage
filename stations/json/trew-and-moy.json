@@ -1,0 +1,21 @@
+{
+  "id": "trew-and-moy",
+  "name": "Trew and Moy",
+  "opened": "1858",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Trew and Moy station stood near Trew Mount, north of the village of Moy in County Tyrone.",
+  "history": "The Portadown, Dungannon and Omagh Junction Railway opened the station in 1858. It became important for exporting horses from Moy's week-long annual horse fair. It closed with the line on 15 February 1965. The site is now a mushroom distribution business: the main station building is used as offices and the goods shed as a staff facility. Old signals and a wooden platform shelter have been kept in a garden beside the station.",
+  "address": "County Tyrone",
+  "lat": 54.48009,
+  "lng": -6.67717,
+  "wikidata": "Q7839524",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Trew%26Moy_station_down_platform_building.jpg/960px-Trew%26Moy_station_down_platform_building.jpg", "caption": "Trew&Moy station down platform building (2010)", "credit": {"author": "Motacilla", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Trew%26Moy_station_down_platform_building.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Trew%26Moy_station_goods_shed.jpg/960px-Trew%26Moy_station_goods_shed.jpg", "caption": "Trew&Moy station goods shed (2010)", "credit": {"author": "Motacilla", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Trew%26Moy_station_goods_shed.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Trew%26Moy_station_up_platform_shelter.jpg/960px-Trew%26Moy_station_up_platform_shelter.jpg", "caption": "Trew&Moy station up platform shelter (2010)", "credit": {"author": "Motacilla", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Trew%26Moy_station_up_platform_shelter.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Trew%26Moy_station_wallbox.jpg/960px-Trew%26Moy_station_wallbox.jpg", "caption": "Trew&Moy station wallbox (2010)", "credit": {"author": "Motacilla", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Trew%26Moy_station_wallbox.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} }
+  ]
+}

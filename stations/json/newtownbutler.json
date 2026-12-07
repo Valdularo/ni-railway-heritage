@@ -1,0 +1,20 @@
+{
+  "id": "newtownbutler",
+  "name": "Newtownbutler",
+  "opened": "26 June 1858",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Enniskillen–Newtownbutler"],
+  "overview": "Newtownbutler was the last station in Northern Ireland on the line from Enniskillen to Clones.",
+  "history": "The Dundalk and Enniskillen Railway opened the station on 26 June 1858. The company was renamed the Irish North Western Railway in 1862 and became part of the Great Northern Railway (Ireland) in 1876. After partition the border lay just to the south-east, between Newtownbutler and Clones. The station closed on 1 October 1957, and the station building was still standing in 2013.",
+  "address": "County Fermanagh",
+  "lat": 54.183622,
+  "lng": -7.356766,
+  "wikidata": "Q7020790",
+  "commons_files": ["27.04.13 Newtownbutler Station (8689438853).jpg"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/27.04.13_Newtownbutler_Station_%288689438853%29.jpg/960px-27.04.13_Newtownbutler_Station_%288689438853%29.jpg", "caption": "27.04.13 Newtownbutler Station (2013)", "credit": {"author": "Phil Richards from London, UK", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:27.04.13_Newtownbutler_Station_(8689438853).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/27.04.13_Newtownbutler_Station_%288689439937%29.jpg/960px-27.04.13_Newtownbutler_Station_%288689439937%29.jpg", "caption": "The old station and platform, looking towards Clones (2013)", "credit": {"author": "Phil Richards from London, UK", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:27.04.13_Newtownbutler_Station_(8689439937).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

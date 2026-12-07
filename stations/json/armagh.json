@@ -1,0 +1,18 @@
+{
+  "id": "armagh",
+  "name": "Armagh",
+  "opened": "1 March 1848",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–Armagh–Tynan"],
+  "overview": "Armagh station was the city's railway junction, where the line from Portadown met lines from Newry and Castleblayney.",
+  "history": "The Ulster Railway opened the station on 1 March 1848, linking Armagh with Portadown and Belfast. The line was extended towards Monaghan in 1858 and reached Clones in 1863. The Newry and Armagh Railway began using the station in 1865, and the Castleblayney, Keady and Armagh Railway was completed in 1910. On 12 June 1889 a Sunday school excursion to Warrenpoint ran away backwards on the steep climb out of Armagh on the Newry line, and 80 people were killed: the worst railway disaster in Irish history. Passenger trains to Keady ended in 1932, and the Newry line closed as far as Markethill in 1933. The station closed on 1 October 1957, when the Government of Northern Ireland made the GNR close its remaining lines to Armagh.",
+  "address": "County Armagh",
+  "lat": 54.35701,
+  "lng": -6.657243,
+  "wikidata": "Q4792597",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Loughgall_Road%2C_Armagh_-_geograph.org.uk_-_1414969.jpg", "caption": "Loughgall Road: the GNR station stood where the Ulsterbus depot is now (2009)", "credit": {"author": "Dean Molyneaux", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Loughgall_Road,_Armagh_-_geograph.org.uk_-_1414969.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

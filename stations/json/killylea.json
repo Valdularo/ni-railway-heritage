@@ -1,0 +1,15 @@
+{
+  "id": "killylea",
+  "name": "Killylea",
+  "opened": "25 May 1858",
+  "closed": "October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–Armagh–Tynan"],
+  "overview": "Killylea station served the village of Killylea, west of Armagh.",
+  "history": "The Ulster Railway opened the station on 25 May 1858, when it extended its line from Armagh towards Monaghan. The Ulster Railway became part of the Great Northern Railway (Ireland) in 1876. The station closed with the line in October 1957.",
+  "address": "County Armagh",
+  "lat": 54.353093,
+  "lng": -6.766122,
+  "wikidata": "Q6407925"
+}

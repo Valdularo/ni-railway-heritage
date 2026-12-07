@@ -44,6 +44,22 @@
     <div class="sidebar-section-title">Tramways</div>
     <div class="sidebar-tramway"></div>
   </div>
+  <div class="sidebar-section">
+    <div class="sidebar-section-title">Old Map</div>
+    <div class="sidebar-oldmap">
+      <button type="button" id="oldmap-btn" class="line-btn oldmap-btn" aria-pressed="false">
+        <span class="line-btn-main">
+          <span class="oldmap-icon" aria-hidden="true"></span>
+          <span>Ordnance Survey, 1898–1902</span>
+        </span>
+      </button>
+      <div id="oldmap-controls" class="oldmap-controls" hidden>
+        <label for="oldmap-opacity">See-through</label>
+        <input type="range" id="oldmap-opacity" min="20" max="100" step="5" value="85">
+        <p class="oldmap-note">One-inch map from the <a href="https://maps.nls.uk/" target="_blank" rel="noopener">National Library of Scotland</a>. Slide left to see today's map underneath.</p>
+      </div>
+    </div>
+  </div>
   <div class="sidebar-spacer"></div>
   <div class="sidebar-copyright">© Christopher Sanderson</div>
 </aside>
@@ -109,6 +125,78 @@
   </div>
 </div>
 
+<div class="line-hint" id="line-hint" role="dialog" aria-label="Map tip" hidden>
+  <button class="line-hint-close" id="line-hint-close" aria-label="Close tip">&times;</button>
+  <p class="line-hint-text"><strong>All lines are showing.</strong> Click a line to hide it, and click it again to bring it back.</p>
+  <label class="line-hint-remember">
+    <input type="checkbox" id="line-hint-dont-show" />
+    Don't show this again
+  </label>
+</div>
+
+<script>
+  // -------------------------------------------------------
+  // Line hint popout
+  // -------------------------------------------------------
+  // A small tip pointing at the sidebar's line buttons. It
+  // appears once the welcome box is out of the way, and
+  // "Don't show this again" keeps it hidden on later visits.
+  // It also closes as soon as a line button is clicked.
+  const lineHint = (function() {
+    const box      = document.getElementById('line-hint');
+    const dontShow = document.getElementById('line-hint-dont-show');
+    const sidebar  = document.querySelector('.sidebar');
+    let target = null;
+
+    function place() {
+      if (!target || box.hidden) return;
+      const r = target.getBoundingClientRect();
+      if (window.innerWidth < 600) {
+        // Narrow screens: sit below the button, arrow pointing up
+        box.classList.add('below');
+        box.style.left = Math.max(8, r.left + 12) + 'px';
+        box.style.top  = (r.bottom + 10) + 'px';
+      } else {
+        // Beside the sidebar, arrow pointing left at the button
+        box.classList.remove('below');
+        box.style.left = (r.right + 12) + 'px';
+        box.style.top  = (r.top + r.height / 2) + 'px';
+      }
+    }
+
+    function close() {
+      if (box.hidden) return;
+      if (dontShow.checked) localStorage.setItem('line-hint-dismissed', 'true');
+      box.hidden = true;
+    }
+
+    function show() {
+      if (localStorage.getItem('line-hint-dismissed') === 'true') return;
+      // Sidebar buttons are built once the line data loads; wait for the first one
+      const started = Date.now();
+      (function waitForButton() {
+        target = document.querySelector('.sidebar-current .line-btn');
+        if (!target) {
+          if (Date.now() - started < 10000) setTimeout(waitForButton, 150);
+          return;
+        }
+        box.hidden = false;
+        place();
+      })();
+    }
+
+    document.getElementById('line-hint-close').addEventListener('click', close);
+    // Clicking a line means the tip has done its job (the info link doesn't count)
+    sidebar.addEventListener('click', function(e) {
+      if (e.target.closest('.line-btn') && !e.target.closest('.line-btn-info')) close();
+    });
+    window.addEventListener('resize', place);
+    sidebar.addEventListener('scroll', place);
+
+    return { show: show };
+  })();
+</script>
+
 <script>
   const overlay = document.getElementById('welcome-overlay');
   const closeBtn = document.getElementById('welcome-close');
@@ -117,6 +205,7 @@
   // Only show if user hasn't dismissed it permanently
   if (localStorage.getItem('welcome-dismissed') === 'true') {
     overlay.style.display = 'none';
+    lineHint.show();
   }
 
   closeBtn.addEventListener('click', function() {
@@ -126,6 +215,7 @@
     overlay.classList.add('welcome-hiding');
     setTimeout(function() {
       overlay.style.display = 'none';
+      lineHint.show();
     }, 300);
   });
 
@@ -135,6 +225,7 @@
       overlay.classList.add('welcome-hiding');
       setTimeout(function() {
         overlay.style.display = 'none';
+        lineHint.show();
       }, 300);
     }
   });

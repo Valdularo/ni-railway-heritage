@@ -1,0 +1,16 @@
+{
+  "id": "pomeroy",
+  "name": "Pomeroy",
+  "opened": "2 September 1861",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Pomeroy was the highest station on any Irish-gauge railway in Ireland.",
+  "history": "The Portadown, Dungannon and Omagh Junction Railway opened the station on 2 September 1861. Just west of Pomeroy the line reached its summit, 561 feet (171 m) above sea level, the highest point anywhere on Ireland's Irish-gauge network. The station closed on 15 February 1965. A retaining wall from the railway still stands beside a bus shelter at Cavankeeran.",
+  "address": "County Tyrone",
+  "lat": 54.58944,
+  "lng": -6.92225,
+  "wikidata": "Q7227293"
+}
+

@@ -1,0 +1,16 @@
+{
+  "id": "donaghmore",
+  "name": "Donaghmore",
+  "opened": "2 September 1861",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Donaghmore was the first station west of Dungannon, serving the village of Donaghmore in County Tyrone.",
+  "history": "The station opened on 2 September 1861, when the Portadown, Dungannon and Omagh Junction Railway completed its line through to Omagh. The GNR doubled the track between Dungannon and Donaghmore in 1905–06, then singled it again after 1932 as road competition took traffic away. The station closed with the line on 15 February 1965.",
+  "address": "County Tyrone",
+  "lat": 54.52634,
+  "lng": -6.81966,
+  "wikidata": "Q5293842"
+}
+

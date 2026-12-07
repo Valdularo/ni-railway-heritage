@@ -4,18 +4,88 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "Queens Quay",
+        "name": "Queen's Quay",
         "status": "closed",
         "type": "station",
         "line": "bcdr-belfast-newcastle",
-        "notes": "Original BCDR terminus in Belfast"
+        "notes": "BCDR terminus; Bangor trains used it until 10 April 1976."
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-5.917626, 54.601369]
+        "coordinates": [
+          -5.91705,
+          54.601836
+        ]
       }
     },
-
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fraser Street Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 1 July 1935 for shipyard workers; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.90545,
+          54.602136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bloomfield",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 12 May 1879; closed 24 April 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.883152,
+          54.595236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Neill's Hill",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 1 March 1890; closed 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.865149,
+          54.590566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Knock",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 6 May 1850; closed 24 April 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.855504,
+          54.590447
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -23,11 +93,235 @@
         "status": "closed",
         "type": "station",
         "line": "bcdr-belfast-newcastle",
-        "notes": ""
+        "notes": "Opened 6 May 1850; closed 24 April 1950."
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-5.800320, 54.586455]
+        "coordinates": [
+          -5.800923,
+          54.586579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Comber",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Junction for Donaghadee. Opened 6 May 1850; closed 24 April 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.755277,
+          54.552298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballygowan",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 10 September 1858; closed January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.793699,
+          54.501708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shepherd's Bridge Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 24 November 1930; closed January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.81502,
+          54.483706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saintfield",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 10 September 1858; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.825671,
+          54.461255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballynahinch Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Junction for Ballynahinch. Opened 10 September 1858; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.82129,
+          54.4267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Crossgar",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 23 March 1859; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.762102,
+          54.395337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "King's Bridge Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 1 November 1929; closed January 1942."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.754538,
+          54.358266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Downpatrick",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Terminus on a spur off the main line. Opened 1859; closed 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.72332,
+          54.3253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Downpatrick Loop Platform",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Interchange for Downpatrick and Ardglass. Opened 8 July 1892; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.730058,
+          54.324006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tullymurry",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 7 August 1871; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.79991,
+          54.300621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballykinlar Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened October 1914 for Ballykinlar camp; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.81632,
+          54.28609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dundrum",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Opened 1869; closed 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.841214,
+          54.258933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newcastle",
+        "status": "closed",
+        "type": "station",
+        "line": "bcdr-belfast-newcastle",
+        "notes": "Belfast trains ended 16 January 1950; GNR trains to 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.887098,
+          54.215284
+        ]
       }
     }
   ]

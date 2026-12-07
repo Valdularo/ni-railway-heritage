@@ -1,0 +1,19 @@
+{
+  "id": "augher",
+  "name": "Augher",
+  "opened": "2 May 1887",
+  "closed": "1 January 1942",
+  "status": "closed",
+  "operator": "Clogher Valley Railway",
+  "lines": ["Clogher Valley Railway"],
+  "overview": "Augher station stood beside the road in the village of Augher.",
+  "history": "The Clogher Valley Railway opened the station on 2 May 1887. It was a typical CVR red-brick station building. The line closed on 1 January 1942. The building survives and has been used as a coffee shop.",
+  "address": "County Tyrone",
+  "lat": 54.428577,
+  "lng": -7.132241,
+  "commons_files": ["Augher Railway Station - geograph.org.uk - 1009976.jpg", "Augher Railway Station (side view) - geograph.org.uk - 1009982.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Augher_Railway_Station_%28side_view%29_-_geograph.org.uk_-_1009982.jpg", "caption": "Augher Railway Station (side view) (2008)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Augher_Railway_Station_(side_view)_-_geograph.org.uk_-_1009982.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Augher_Railway_Station_-_geograph.org.uk_-_1009976.jpg", "caption": "Augher Railway Station (2008)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Augher_Railway_Station_-_geograph.org.uk_-_1009976.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

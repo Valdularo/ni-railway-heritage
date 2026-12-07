@@ -1,0 +1,18 @@
+{
+  "id": "clogher",
+  "name": "Clogher",
+  "opened": "2 May 1887",
+  "closed": "1 January 1942",
+  "status": "closed",
+  "operator": "Clogher Valley Railway",
+  "lines": ["Clogher Valley Railway"],
+  "overview": "Clogher, which gave the valley and the railway their names, had its station a little way out of the town.",
+  "history": "The station opened with the line in May 1887. The line closed on 1 January 1942. The station building, opposite the cattle mart, is now two houses, and the goods store also survives.",
+  "address": "County Tyrone",
+  "lat": 54.418282,
+  "lng": -7.163926,
+  "commons_files": ["Clogher Railway Station - geograph.org.uk - 782632.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Clogher_Railway_Station_-_geograph.org.uk_-_782632.jpg", "caption": "Clogher Railway Station (2008)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Clogher_Railway_Station_-_geograph.org.uk_-_782632.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

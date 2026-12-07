@@ -9,5 +9,11 @@
   "overview": "Legatiriff Halt was a small rural stopping point on the Antrim–Lisburn line, situated between Glenavy and Ballinderry in the west Antrim countryside. As a halt rather than a full station, it had minimal infrastructure and served the scattered rural population of the surrounding townlands.",
   "history": "Legatiriff Halt provided a basic stopping point for passengers in the sparsely populated countryside between Glenavy and Ballinderry. Rural halts of this type were common on cross-country branches in Ireland, where the dispersed nature of rural settlement made it impractical to build full stations at every community. The halt closed in 2003 alongside all other stations on the Antrim–Lisburn branch when Translink withdrew passenger services.",
   "lat": 54.55969,
-  "lng": -6.21604
+  "lng": -6.21604,
+  "wikidata": "Q110722831",
+  "commons_files": ["Disused railway, Legatiriff near Glenavy (1) - geograph.org.uk - 2590525.jpg", "Disused railway, Legatiriff near Glenavy (3) - geograph.org.uk - 2590559.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Disused_railway%2C_Legatiriff_near_Glenavy_%281%29_-_geograph.org.uk_-_2590525.jpg", "caption": "The disused line at Legatiriff, near Glenavy, looking towards Lisburn (2011)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Disused_railway,_Legatiriff_near_Glenavy_(1)_-_geograph.org.uk_-_2590525.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Disused_railway%2C_Legatiriff_near_Glenavy_%283%29_-_geograph.org.uk_-_2590559.jpg", "caption": "The disused line at Legatiriff, near Glenavy (2011)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Disused_railway,_Legatiriff_near_Glenavy_(3)_-_geograph.org.uk_-_2590559.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

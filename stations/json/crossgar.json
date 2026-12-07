@@ -1,0 +1,15 @@
+{
+  "id": "crossgar",
+  "name": "Crossgar",
+  "opened": "23 March 1859",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Belfast–Newcastle"],
+  "overview": "Crossgar station served the village of Crossgar on the line to Downpatrick.",
+  "history": "The BCDR opened the station on 23 March 1859, when it extended its line from Ballynahinch Junction to Downpatrick. It closed on 16 January 1950.",
+  "address": "County Down",
+  "lat": 54.395337,
+  "lng": -5.762102,
+  "wikidata": "Q5188607"
+}
