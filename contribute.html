@@ -50,17 +50,7 @@
           <h2 id="formTitle">Submit a Photo</h2>
           <span class="contrib-moderated-badge">Moderated</span>
         </div>
-        <form class="contrib-form-body" id="contribForm" method="POST"
-              action="https://formsubmit.co/valdularo@icloud.com"
-              enctype="multipart/form-data" onsubmit="return submitForm(event)">
-
-          <!-- FormSubmit settings (see https://formsubmit.co) -->
-          <input type="hidden" name="_subject" id="fsSubject" value="New contribution" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_next" id="fsNext" value="" />
-          <input type="hidden" name="Type" id="fsType" value="Photo submission" />
-          <!-- Spam trap: real people never see or fill this -->
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+        <div class="contrib-form-body">
 
           <!-- MODERATION NOTICE -->
           <div class="contrib-mod-notice">
@@ -71,7 +61,7 @@
           <!-- SUBJECT -->
           <div class="contrib-form-group">
             <label class="contrib-label" for="relatedType">Related to <span class="req">*</span></label>
-            <select class="contrib-select" id="relatedType" name="Related to" onchange="updateRelatedFields()">
+            <select class="contrib-select" id="relatedType" onchange="updateRelatedFields()">
               <option value="">— Select type —</option>
               <option value="station">A Station</option>
               <option value="line">A Line</option>
@@ -82,14 +72,14 @@
 
           <div class="contrib-form-group" id="stationGroup" style="display:none;">
             <label class="contrib-label" for="stationSelect">Station <span class="req">*</span></label>
-            <select class="contrib-select" id="stationSelect" name="Station">
+            <select class="contrib-select" id="stationSelect">
               <option value="">— Select a station —</option>
             </select>
           </div>
 
           <div class="contrib-form-group" id="lineGroup" style="display:none;">
             <label class="contrib-label" for="lineSelect">Line <span class="req">*</span></label>
-            <select class="contrib-select" id="lineSelect" name="Line">
+            <select class="contrib-select" id="lineSelect">
               <option value="">— Select a line —</option>
             </select>
           </div>
@@ -98,34 +88,24 @@
           <div id="photoSection">
             <div class="contrib-section-title">Photo</div>
 
-            <div class="contrib-form-group">
-              <label class="contrib-label">Image File <span class="req">*</span></label>
-              <div class="contrib-file-drop" id="fileDrop">
-                <input type="file" name="attachment" accept="image/jpeg,image/png,image/webp" id="fileInput" onchange="handleFile(this)" />
-                <div class="contrib-file-icon">🖼️</div>
-                <div class="contrib-file-drop-label">Drop a file here, or <span>browse</span></div>
-                <div class="contrib-file-drop-hint">JPG, PNG or WEBP · Max 5 MB</div>
-              </div>
-              <div class="contrib-file-preview" id="filePreview">
-                <span class="contrib-file-preview-name" id="fileName">—</span>
-                <span class="contrib-file-preview-size" id="fileSize">—</span>
-                <button type="button" class="contrib-file-remove" onclick="clearFile()" title="Remove">✕</button>
-              </div>
+            <div class="contrib-mod-notice">
+              <span class="mod-icon">🖼️</span>
+              <p><strong>You'll attach the photo in your email.</strong> When you press Send, your email app will open with these details filled in. Attach the image there (JPG, PNG or WEBP, up to 10 MB) before sending.</p>
             </div>
 
             <div class="contrib-form-group">
               <label class="contrib-label" for="caption">Caption <span class="req">*</span></label>
-              <input class="contrib-input" type="text" id="caption" name="Caption" placeholder="e.g. A train arrives at Ballycastle for the Lammas Fair, c.1935" />
+              <input class="contrib-input" type="text" id="caption" placeholder="e.g. A train arrives at Ballycastle for the Lammas Fair, c.1935" />
             </div>
 
             <div class="contrib-form-group">
               <label class="contrib-label" for="photoDate">Approximate Date <span class="opt">(optional)</span></label>
-              <input class="contrib-input" type="text" id="photoDate" name="Approximate date" placeholder="e.g. 1935, c.1920s, Unknown" />
+              <input class="contrib-input" type="text" id="photoDate" placeholder="e.g. 1935, c.1920s, Unknown" />
             </div>
 
             <div class="contrib-form-group">
               <label class="contrib-label" for="source">Source / Credit <span class="opt">(optional)</span></label>
-              <input class="contrib-input" type="text" id="source" name="Source / credit" placeholder="e.g. Personal collection, National Railway Museum, Public domain" />
+              <input class="contrib-input" type="text" id="source" placeholder="e.g. Personal collection, National Railway Museum, Public domain" />
             </div>
           </div>
 
@@ -134,7 +114,7 @@
             <div class="contrib-section-title">Suggested Edit</div>
             <div class="contrib-form-group">
               <label class="contrib-label" for="editBody">What needs changing? <span class="req">*</span></label>
-              <textarea class="contrib-textarea" id="editBody" name="Suggested edit" rows="5" placeholder="Describe the correction or addition. For example: 'The opening date listed is 1880 but it should be 1882 — see the Belfast Newsletter archive, 14 June 1882.'"></textarea>
+              <textarea class="contrib-textarea" id="editBody" rows="5" placeholder="Describe the correction or addition. For example: 'The opening date listed is 1880 but it should be 1882 — see the Belfast Newsletter archive, 14 June 1882.'"></textarea>
             </div>
           </div>
 
@@ -143,36 +123,37 @@
           <div class="contrib-form-row">
             <div class="contrib-form-group">
               <label class="contrib-label" for="contribName">Your Name <span class="opt">(optional)</span></label>
-              <input class="contrib-input" type="text" id="contribName" name="Name" placeholder="e.g. John McAllister" />
+              <input class="contrib-input" type="text" id="contribName" placeholder="e.g. John McAllister" />
             </div>
             <div class="contrib-form-group">
               <label class="contrib-label" for="contribEmail">Email Address <span class="req">*</span></label>
-              <input class="contrib-input" type="email" id="contribEmail" name="email" placeholder="you@example.com" />
+              <input class="contrib-input" type="email" id="contribEmail" placeholder="you@example.com" />
             </div>
           </div>
 
           <div class="contrib-form-group">
             <label class="contrib-label" for="contribNotes">Anything else to add? <span class="opt">(optional)</span></label>
-            <textarea class="contrib-textarea" id="contribNotes" name="Notes" rows="3" placeholder="Any additional context, notes, or questions for the editor…"></textarea>
+            <textarea class="contrib-textarea" id="contribNotes" rows="3" placeholder="Any additional context, notes, or questions for the editor…"></textarea>
           </div>
 
           <!-- ACTIONS -->
           <div class="contrib-form-actions">
             <a href="index.html" class="contrib-btn-cancel">Cancel</a>
-            <button type="submit" class="contrib-btn-submit" id="submitBtn">
+            <button class="contrib-btn-submit" onclick="submitForm(event)">
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1.5 7h11M8 2.5l5 4.5-5 4.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
               Send Contribution
             </button>
           </div>
 
-        </form>
+        </div>
       </div>
 
       <!-- SUCCESS STATE -->
       <div class="contrib-success" id="successState">
         <div class="contrib-success-icon">✅</div>
-        <h2>Thanks for your contribution!</h2>
-        <p>Your submission has been sent and will be reviewed. We'll be in touch at your email address if we have any questions.</p>
+        <h2>Nearly there!</h2>
+        <p>Your email app should now be open with your contribution filled in. Check it over<span id="successAttachNote">, attach your photo</span> and press send.</p>
+        <p>If nothing opened, email your contribution to <a href="mailto:valdularo@icloud.com">valdularo@icloud.com</a>.</p>
         <a href="index.html" class="contrib-btn-return">Return to the site</a>
       </div>
 
@@ -251,7 +232,7 @@
 
   stationIds.forEach(function(id) {
     var opt = document.createElement('option');
-    opt.value = toTitleCase(id);
+    opt.value = id;
     opt.textContent = toTitleCase(id);
     stationSelect.appendChild(opt);
   });
@@ -262,7 +243,7 @@
     group.label = label;
     lines.forEach(function(line) {
       var opt = document.createElement('option');
-      opt.value = line.name;
+      opt.value = line.id;
       opt.textContent = line.name;
       group.appendChild(opt);
     });
@@ -288,7 +269,7 @@ function updateRelatedFields() {
   document.getElementById('lineGroup').style.display = val === 'line' ? '' : 'none';
 }
 
-var MAX_FILE_MB = 5;
+var CONTRIBUTE_EMAIL = 'valdularo@icloud.com';
 
 function val(id) {
   return document.getElementById(id).value.trim();
@@ -307,97 +288,66 @@ function requireField(id, message) {
   return false;
 }
 
-// Turn off the fields in hidden sections so they aren't sent
-function setSectionEnabled(sectionId, on) {
-  document.querySelectorAll('#' + sectionId + ' input, #' + sectionId + ' select, #' + sectionId + ' textarea')
-    .forEach(function(el) { el.disabled = !on; });
-}
-
-function handleFile(input) {
-  if (!input.files.length) { clearFile(); return; }
-  var file = input.files[0];
-  if (file.size > MAX_FILE_MB * 1024 * 1024) {
-    alert('That image is ' + (file.size / 1024 / 1024).toFixed(1) + ' MB. Please choose one under ' + MAX_FILE_MB + ' MB.');
-    clearFile();
-    return;
-  }
-  document.getElementById('fileName').textContent = file.name;
-  document.getElementById('fileSize').textContent = (file.size / 1024 / 1024).toFixed(1) + ' MB';
-  document.getElementById('filePreview').classList.add('show');
-}
-
-function clearFile() {
-  document.getElementById('fileInput').value = '';
-  document.getElementById('filePreview').classList.remove('show');
-}
-
-// Drag-and-drop highlight on the drop zone
-(function() {
-  var drop = document.getElementById('fileDrop');
-  ['dragenter', 'dragover'].forEach(function(ev) {
-    drop.addEventListener(ev, function() { drop.classList.add('dragover'); });
-  });
-  ['dragleave', 'drop'].forEach(function(ev) {
-    drop.addEventListener(ev, function() { drop.classList.remove('dragover'); });
-  });
-})();
-
 function submitForm(e) {
+  e.preventDefault();
   var isPhoto = document.getElementById('typePhoto').classList.contains('selected');
   var related = val('relatedType');
 
   // Validation, in the order the fields appear on the page
-  if (!requireField('relatedType', 'Please choose what your contribution relates to.')) return false;
-  if (related === 'station' && !requireField('stationSelect', 'Please choose a station.')) return false;
-  if (related === 'line' && !requireField('lineSelect', 'Please choose a line.')) return false;
-  if (isPhoto && !document.getElementById('fileInput').files.length) {
-    alert('Please choose a photo to upload.');
-    return false;
-  }
-  if (isPhoto && !requireField('caption', 'Please add a caption for your photo.')) return false;
-  if (!isPhoto && !requireField('editBody', 'Please describe what needs changing.')) return false;
-  if (!requireField('contribEmail', 'Please enter your email address so we can follow up.')) return false;
+  if (!requireField('relatedType', 'Please choose what your contribution relates to.')) return;
+  if (related === 'station' && !requireField('stationSelect', 'Please choose a station.')) return;
+  if (related === 'line' && !requireField('lineSelect', 'Please choose a line.')) return;
+  if (isPhoto && !requireField('caption', 'Please add a caption for your photo.')) return;
+  if (!isPhoto && !requireField('editBody', 'Please describe what needs changing.')) return;
+  if (!requireField('contribEmail', 'Please enter your email address so we can follow up.')) return;
   if (!document.getElementById('contribEmail').checkValidity()) {
     alert('Please enter a valid email address.');
     document.getElementById('contribEmail').focus();
-    return false;
+    return;
   }
 
+  // Work out a readable subject ("Brookmount", "Belfast–Bangor Line", etc.)
   var subjectName = selectedText('relatedType');
   if (related === 'station') subjectName = selectedText('stationSelect') + ' station';
   if (related === 'line') subjectName = selectedText('lineSelect');
 
-  document.getElementById('fsType').value = isPhoto ? 'Photo submission' : 'Suggested edit';
-  document.getElementById('fsSubject').value =
-    (isPhoto ? 'Photo submission: ' : 'Suggested edit: ') + subjectName;
-  // After sending, FormSubmit brings the visitor back here to see the thank-you
-  document.getElementById('fsNext').value =
-    location.origin + location.pathname + '?sent=1';
+  var lines = [];
+  lines.push('Type: ' + (isPhoto ? 'Photo submission' : 'Suggested edit'));
+  lines.push('Related to: ' + subjectName);
+  lines.push('');
 
-  setSectionEnabled('photoSection', isPhoto);
-  setSectionEnabled('editSection', !isPhoto);
-  document.getElementById('stationSelect').disabled = related !== 'station';
-  document.getElementById('lineSelect').disabled = related !== 'line';
+  if (isPhoto) {
+    lines.push('Caption: ' + val('caption'));
+    lines.push('Approximate date: ' + (val('photoDate') || '—'));
+    lines.push('Source / credit: ' + (val('source') || '—'));
+    lines.push('');
+    lines.push('[Please attach the photo to this email]');
+  } else {
+    lines.push('What needs changing:');
+    lines.push(val('editBody'));
+  }
 
-  var btn = document.getElementById('submitBtn');
-  btn.disabled = true;
-  btn.lastChild.textContent = ' Sending…';
-  return true; // let the browser post the form
-}
+  lines.push('');
+  lines.push('Name: ' + (val('contribName') || '—'));
+  lines.push('Email: ' + val('contribEmail'));
+  if (val('contribNotes')) {
+    lines.push('');
+    lines.push('Notes:');
+    lines.push(val('contribNotes'));
+  }
 
-// Back from FormSubmit: show the thank-you message
-if (new URLSearchParams(location.search).get('sent') === '1') {
+  var subject = (isPhoto ? 'Photo submission: ' : 'Suggested edit: ') + subjectName;
+  var body = lines.join('\r\n');
+
+  window.location.href = 'mailto:' + CONTRIBUTE_EMAIL +
+    '?subject=' + encodeURIComponent(subject) +
+    '&body=' + encodeURIComponent(body);
+
+  document.getElementById('successAttachNote').style.display = isPhoto ? '' : 'none';
   document.getElementById('formCard').style.display = 'none';
   document.getElementById('successState').classList.add('show');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
-
-// Coming back with the browser's Back button: re-enable the form
-window.addEventListener('pageshow', function() {
-  var btn = document.getElementById('submitBtn');
-  btn.disabled = false;
-  btn.lastChild.textContent = ' Send Contribution';
-  document.querySelectorAll('#contribForm [disabled]').forEach(function(el) { el.disabled = false; });
-});
 </script>
 </body>
 </html>
