@@ -99,6 +99,34 @@ map.createPane('stationsPane');
 map.getPane('stationsPane').style.zIndex = 450;
 
 // -------------------------------------------------------
+// TOUCH TARGETS FOR STATION DOTS
+// -------------------------------------------------------
+// The dots are only ~10px across, far smaller than a fingertip,
+// and an SVG circle only reacts to taps on its painted area, so
+// on phones most taps missed and hit the line underneath. On
+// touch screens each dot gets an invisible 28px circle on top
+// that opens the dot's popup. Desktop (mouse) is unchanged.
+const coarsePointer = window.matchMedia('(pointer: coarse)').matches;
+
+function addTouchTarget(marker) {
+  if (!coarsePointer) return;
+  const hit = L.circleMarker([0, 0], {
+    radius: 14,
+    stroke: false,
+    fillColor: '#000',
+    fillOpacity: 0,   // invisible, but still receives taps
+    pane: 'stationsPane'
+  });
+  hit.on('click', function(e) {
+    L.DomEvent.stop(e);
+    marker.openPopup();
+  });
+  // Follow the dot on and off the map (lines toggled, de-duplication)
+  marker.on('add', function() { hit.setLatLng(marker.getLatLng()).addTo(map); });
+  marker.on('remove', function() { hit.remove(); });
+}
+
+// -------------------------------------------------------
 // LAYER STORAGE
 // -------------------------------------------------------
 // These objects act as registries so we can add/remove
@@ -558,6 +586,7 @@ function loadHistoricalStations(lineId, file, colour) {
             '<span style="font-size:11px;color:#666;">' + (p.notes || '') + '</span><br>' +
             '<a href="station.html?id=' + id + '" style="font-size:12px;color:#1D9E75;">View station info →</a>'
           );
+          addTouchTarget(layer);
         }
 
       });
@@ -679,6 +708,7 @@ const stationLayer = L.geoJSON(null, {
         : '') +
       '<a href="station.html?id=' + id + '" style="font-size:12px;color:#1D9E75;">View station info →</a>'
     );
+    addTouchTarget(layer);
   }
 
 });
@@ -733,6 +763,7 @@ fetch('data/former-stations.geojson')
           '<span style="font-size:11px;color:#666;">' + (p.notes || '') + '</span><br>' +
           '<a href="station.html?id=' + id + '" style="font-size:12px;color:#1D9E75;">View station info →</a>'
         );
+        addTouchTarget(layer);
       }
     });
     syncStationsToLines();
