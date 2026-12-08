@@ -79,7 +79,7 @@ if (!lineId) {
     const stationsGeoJSON   = results[1]; // current stations
     const histStationsGeoJSON = results[2]; // historical stations (may be undefined)
 
-    document.title = data.name + ' — Northern Ireland Railway Heritage';
+    document.title = data.name + ' — Ireland Railway Heritage';
 
     // Build a map of station name → {lat, lng} coordinates
     // to enable "↗" map links on each station row.

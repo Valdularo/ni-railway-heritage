@@ -69,7 +69,7 @@ if (!stationId) {
     })
     .then(data => {
       // Update browser tab title
-      document.title = data.name + ' — Northern Ireland Railway Heritage';
+      document.title = data.name + ' — Ireland Railway Heritage';
       // Apply the station page background class (see style.css: body.station-page)
       document.body.classList.add('station-page');
       // Render the full page content

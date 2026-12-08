@@ -43,7 +43,7 @@ if (!trainId) {
     .then(function(all) {
       const d = all.trains.find(function(t) { return t.id === trainId; });
       if (!d) throw new Error('Train not found');
-      document.title = d.name + ' — Northern Ireland Railway Heritage';
+      document.title = d.name + ' — Ireland Railway Heritage';
       trainContent.innerHTML = buildPage(d, all);
       initGallery();
       initBackButton();

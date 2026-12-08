@@ -41,7 +41,7 @@ if (!companyId) {
     })
     .then(function(data) {
       // Update the browser tab title
-      document.title = data.name + ' — Northern Ireland Railway Heritage';
+      document.title = data.name + ' — Ireland Railway Heritage';
       // Inject the rendered HTML into the page container
       document.getElementById('company-content').innerHTML = buildPage(data);
       // Wire up gallery click-to-lightbox behaviour
