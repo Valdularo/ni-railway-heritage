@@ -88,19 +88,9 @@
           <div id="photoSection">
             <div class="contrib-section-title">Photo</div>
 
-            <div class="contrib-form-group">
-              <label class="contrib-label">Image File <span class="req">*</span></label>
-              <div class="contrib-file-drop" id="fileDrop">
-                <input type="file" accept="image/*" id="fileInput" onchange="handleFile(this)" />
-                <div class="contrib-file-icon">🖼️</div>
-                <div class="contrib-file-drop-label">Drop a file here, or <span>browse</span></div>
-                <div class="contrib-file-drop-hint">JPG, PNG or WEBP · Max 10 MB</div>
-              </div>
-              <div class="contrib-file-preview" id="filePreview">
-                <span class="contrib-file-preview-name" id="fileName">—</span>
-                <span class="contrib-file-preview-size" id="fileSize">—</span>
-                <button class="contrib-file-remove" onclick="clearFile()" title="Remove">✕</button>
-              </div>
+            <div class="contrib-mod-notice">
+              <span class="mod-icon">🖼️</span>
+              <p><strong>You'll attach the photo in your email.</strong> When you press Send, your email app will open with these details filled in. Attach the image there (JPG, PNG or WEBP, up to 10 MB) before sending.</p>
             </div>
 
             <div class="contrib-form-group">
@@ -161,8 +151,9 @@
       <!-- SUCCESS STATE -->
       <div class="contrib-success" id="successState">
         <div class="contrib-success-icon">✅</div>
-        <h2>Thanks for your contribution!</h2>
-        <p>Your submission has been received and will be reviewed by the site team. We'll be in touch at your email address if we have any questions.</p>
+        <h2>Nearly there!</h2>
+        <p>Your email app should now be open with your contribution filled in. Check it over<span id="successAttachNote">, attach your photo</span> and press send.</p>
+        <p>If nothing opened, email your contribution to <a href="mailto:valdularo@icloud.com">valdularo@icloud.com</a>.</p>
         <a href="index.html" class="contrib-btn-return">Return to the site</a>
       </div>
 
@@ -278,30 +269,81 @@ function updateRelatedFields() {
   document.getElementById('lineGroup').style.display = val === 'line' ? '' : 'none';
 }
 
-function handleFile(input) {
-  if (!input.files.length) return;
-  var file = input.files[0];
-  document.getElementById('fileName').textContent = file.name;
-  document.getElementById('fileSize').textContent = (file.size / 1024 / 1024).toFixed(1) + ' MB';
-  document.getElementById('filePreview').classList.add('show');
+var CONTRIBUTE_EMAIL = 'valdularo@icloud.com';
+
+function val(id) {
+  return document.getElementById(id).value.trim();
 }
 
-function clearFile() {
-  document.getElementById('fileInput').value = '';
-  document.getElementById('filePreview').classList.remove('show');
+function selectedText(id) {
+  var el = document.getElementById(id);
+  return el.value ? el.options[el.selectedIndex].text : '';
+}
+
+// Returns false (and focuses the field) if a required value is missing
+function requireField(id, message) {
+  if (val(id)) return true;
+  alert(message);
+  document.getElementById(id).focus();
+  return false;
 }
 
 function submitForm(e) {
   e.preventDefault();
-  // Basic validation
-  var email = document.getElementById('contribEmail').value.trim();
-  if (!email) {
-    alert('Please enter your email address so we can follow up.');
+  var isPhoto = document.getElementById('typePhoto').classList.contains('selected');
+  var related = val('relatedType');
+
+  // Validation, in the order the fields appear on the page
+  if (!requireField('relatedType', 'Please choose what your contribution relates to.')) return;
+  if (related === 'station' && !requireField('stationSelect', 'Please choose a station.')) return;
+  if (related === 'line' && !requireField('lineSelect', 'Please choose a line.')) return;
+  if (isPhoto && !requireField('caption', 'Please add a caption for your photo.')) return;
+  if (!isPhoto && !requireField('editBody', 'Please describe what needs changing.')) return;
+  if (!requireField('contribEmail', 'Please enter your email address so we can follow up.')) return;
+  if (!document.getElementById('contribEmail').checkValidity()) {
+    alert('Please enter a valid email address.');
     document.getElementById('contribEmail').focus();
     return;
   }
-  // TODO: wire up to Formspree / Netlify Forms here
-  // e.g. fetch('https://formspree.io/f/YOUR_ID', { method: 'POST', body: new FormData(...) })
+
+  // Work out a readable subject ("Brookmount", "Belfast–Bangor Line", etc.)
+  var subjectName = selectedText('relatedType');
+  if (related === 'station') subjectName = selectedText('stationSelect') + ' station';
+  if (related === 'line') subjectName = selectedText('lineSelect');
+
+  var lines = [];
+  lines.push('Type: ' + (isPhoto ? 'Photo submission' : 'Suggested edit'));
+  lines.push('Related to: ' + subjectName);
+  lines.push('');
+
+  if (isPhoto) {
+    lines.push('Caption: ' + val('caption'));
+    lines.push('Approximate date: ' + (val('photoDate') || '—'));
+    lines.push('Source / credit: ' + (val('source') || '—'));
+    lines.push('');
+    lines.push('[Please attach the photo to this email]');
+  } else {
+    lines.push('What needs changing:');
+    lines.push(val('editBody'));
+  }
+
+  lines.push('');
+  lines.push('Name: ' + (val('contribName') || '—'));
+  lines.push('Email: ' + val('contribEmail'));
+  if (val('contribNotes')) {
+    lines.push('');
+    lines.push('Notes:');
+    lines.push(val('contribNotes'));
+  }
+
+  var subject = (isPhoto ? 'Photo submission: ' : 'Suggested edit: ') + subjectName;
+  var body = lines.join('\r\n');
+
+  window.location.href = 'mailto:' + CONTRIBUTE_EMAIL +
+    '?subject=' + encodeURIComponent(subject) +
+    '&body=' + encodeURIComponent(body);
+
+  document.getElementById('successAttachNote').style.display = isPhoto ? '' : 'none';
   document.getElementById('formCard').style.display = 'none';
   document.getElementById('successState').classList.add('show');
   window.scrollTo({ top: 0, behavior: 'smooth' });
