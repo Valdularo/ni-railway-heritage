@@ -71,6 +71,14 @@
     <p>Station locations, opening and closing dates, and other factual information have been compiled from a range of historical sources. Where records are incomplete or conflicting, the best available information has been used. If you spot an error or have additional information, please feel free to get in touch.</p>
   </section>
 
+  <section class="about-section" id="credits">
+    <h2>Credits</h2>
+    <p>Base map &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors. Map display by <a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a>.</p>
+    <p>Old map overlay: Ordnance Survey one-inch map of Ireland, 1898–1902, <a href="https://maps.nls.uk/geo/explore/" target="_blank" rel="noopener">reproduced with the permission of the National Library of Scotland</a>.</p>
+    <p>Route tracings used on the map:</p>
+    <ul class="about-credits" id="route-credits"><li>Loading…</li></ul>
+  </section>
+
   <section class="about-section">
     <h2>About the Creator</h2>
     <p>This site was created by Christopher Sanderson as a personal project born from a fascination with the railways of Northern Ireland — both the network that exists today and the much larger one that came before it. It is an ongoing work, with new content and features added regularly.</p>
@@ -81,6 +89,54 @@
 <footer class="site-footer">© Christopher Sanderson</footer>
 
 
+<script src="js/lines-config.js"></script>
 <script src="js/nav.js"></script>
+<script>
+// Build the route credits from each line's GeoJSON "attribution"
+// property, so this list stays in step with what the map shows.
+(function() {
+  var list = document.getElementById('route-credits');
+  var files = [];
+  LINES_CONFIG.current.forEach(function(line) {
+    (line.formerRoutes || []).forEach(function(f) {
+      files.push({ file: f, name: line.name + ' (former route)' });
+    });
+  });
+  LINES_CONFIG.historical.concat(LINES_CONFIG.tramway).forEach(function(line) {
+    if (line.file) files.push({ file: line.file, name: line.name });
+  });
+
+  Promise.all(files.map(function(entry) {
+    return fetch(entry.file)
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+        var f = data.features && data.features[0];
+        return { name: entry.name, credit: f && f.properties.attribution };
+      })
+      .catch(function() { return { name: entry.name }; });
+  })).then(function(results) {
+    var groups = {};
+    var order = [];
+    results.forEach(function(r) {
+      if (!r.credit) return;
+      // Drop the "Route:" style prefix used in the map corner
+      var credit = r.credit.trim().replace(/^[^<:]*:\s*/, '');
+      if (!groups[credit]) { groups[credit] = []; order.push(credit); }
+      groups[credit].push(r.name);
+    });
+    list.innerHTML = '';
+    if (!order.length) {
+      list.innerHTML = '<li>See “A Note on the Data” above.</li>';
+      return;
+    }
+    order.forEach(function(credit) {
+      var li = document.createElement('li');
+      li.innerHTML = credit + ' — <span class="about-credits-lines"></span>';
+      li.querySelector('.about-credits-lines').textContent = groups[credit].join(', ');
+      list.appendChild(li);
+    });
+  });
+})();
+</script>
 </body>
 </html>

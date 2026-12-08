@@ -44,6 +44,10 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
 }).addTo(map);
 
+// Route tracings are credited on the About page rather than piling up in
+// the map corner; this link takes people there.
+map.attributionControl.addAttribution('<a href="about.html#credits">Map credits</a>');
+
 // -------------------------------------------------------
 // OLD MAP OVERLAY — Ordnance Survey One-Inch, 1898–1902
 // -------------------------------------------------------
@@ -374,12 +378,10 @@ function addFormerRoutes(conf, group) {
     fetch(file)
       .then(r => r.json())
       .then(data => {
-        const credit = (data.features[0] && data.features[0].properties.attribution) || null;
         group.addLayer(L.geoJSON(data, {
           style: { color: '#1a1a2e', weight: 7, opacity: 0.35, dashArray: '2 7', lineCap: 'round', lineJoin: 'round' }
         }));
         group.addLayer(L.geoJSON(data, {
-          attribution: credit,
           style: { color: conf.colour, weight: 3.5, opacity: 1, dashArray: '2 7', lineCap: 'round', lineJoin: 'round' },
           onEachFeature: function(feature, lyr) {
             const p = feature.properties;
@@ -484,11 +486,9 @@ const historicalPromises = historicalLines.map(function(line) {
       });
 
       // Inner coloured dashed layer with popup showing operator and open/close years.
-      // A route traced from a source that needs credit carries an "attribution"
-      // property; Leaflet shows it in the map corner while the line is visible.
-      const routeCredit = (data.features[0] && data.features[0].properties.attribution) || null;
+      // (Route source credits, the "attribution" property, are listed on
+      // about.html#credits, reached from the "Map credits" link.)
       const innerLayer = L.geoJSON(data, {
-        attribution: routeCredit,
         style: { color: line.colour, weight: 2.5, opacity: 1, dashArray: dash, lineJoin: 'round', lineCap: 'round' },
         onEachFeature: function(feature, lyr) {
           lyr.bindPopup(

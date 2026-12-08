@@ -2989,6 +2989,16 @@ a.stn-nav-stop:focus-visible .stn-nav-label { text-decoration: underline; }
   margin-bottom: 0;
 }
 
+.about-credits {
+  margin: 0 0 0 20px;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+.about-credits li { margin-bottom: 8px; }
+.about-credits-lines { color: #666; }
+#credits { scroll-margin-top: 80px; }
+
 .about-features {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
