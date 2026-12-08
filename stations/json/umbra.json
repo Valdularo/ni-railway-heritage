@@ -1,0 +1,20 @@
+{
+  "id": "umbra",
+  "name": "Umbra",
+  "opened": "1855",
+  "closed": "1861",
+  "status": "closed",
+  "operator": "Londonderry and Coleraine Railway",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Umbra was a request stop near Downhill, beside what is now the Umbra nature reserve.",
+  "history": "The Londonderry and Coleraine Railway opened the station in 1855. It was only ever a request stop, and it closed in 1861.",
+  "address": "Downhill, County Londonderry",
+  "lat": 55.161992,
+  "lng": -6.862894,
+  "wikidata": "Q7881377",
+  "commons_files": ["Train at Umbra level crossing - geograph.org.uk - 2359996.jpg", "Umbra level crossing - geograph.org.uk - 4027303.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Train_at_Umbra_level_crossing_-_geograph.org.uk_-_2359996.jpg", "caption": "Train at Umbra level crossing (1980)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Umbra_level_crossing_-_geograph.org.uk_-_2359996.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Umbra_level_crossing_-_geograph.org.uk_-_4027303.jpg", "caption": "Umbra level crossing (2013)", "credit": {"author": "Richard Webb", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Umbra_level_crossing_-_geograph.org.uk_-_4027303.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "moneycarrie",
+  "name": "Moneycarrie",
+  "opened": "1 May 1894",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Moneycarrie station was a small stop between Garvagh and Aghadowey.",
+  "history": "The station opened on 1 May 1894, fourteen years after the line. The Belfast and Northern Counties Railway bought the Derry Central Railway in 1901. The station closed on 28 August 1950, when the line north of Kilrea closed completely.",
+  "address": "County Londonderry",
+  "lat": 55.011502,
+  "lng": -6.666517,
+  "wikidata": "Q6899314"
+}

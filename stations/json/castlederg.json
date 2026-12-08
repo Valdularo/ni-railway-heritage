@@ -1,0 +1,20 @@
+{
+  "id": "castlederg",
+  "name": "Castlederg",
+  "opened": "4 July 1884",
+  "closed": "17 April 1933",
+  "status": "closed",
+  "operator": "Castlederg and Victoria Bridge Tramway",
+  "lines": ["Castlederg & Victoria Bridge Tramway"],
+  "overview": "Castlederg was the terminus and headquarters of the Castlederg and Victoria Bridge Tramway.",
+  "history": "The tramway opened on 4 July 1884. Castlederg had the station house, a goods store, the engine house and the manager's house, and in 1925 the company built its own paraffin railcar here. The last trams ran on 30 January 1933 and the line closed formally on 17 April 1933. The station house and the manager's house still stand.",
+  "address": "County Tyrone",
+  "lat": 54.708821,
+  "lng": -7.590631,
+  "wikidata": "Q5050492",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Castlederg_Railway_Station_-_geograph.org.uk_-_371768.jpg", "caption": "Castlederg Railway Station (2007)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Castlederg_Railway_Station_-_geograph.org.uk_-_371768.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Former_railway_station%2C_Castlederg_%28side_view%29_-_geograph.org.uk_-_4883972.jpg", "caption": "Former railway station, Castlederg (side view) (2016)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Castlederg_(side_view)_-_geograph.org.uk_-_4883972.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Former_Railway_Station%2C_Castlederg_-_geograph.org.uk_-_4883995.jpg", "caption": "Former Railway Station, Castlederg (2016)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Railway_Station,_Castlederg_-_geograph.org.uk_-_4883995.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

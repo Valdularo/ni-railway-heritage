@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newry Edward Street",
+        "status": "closed",
+        "type": "station",
+        "line": "bessbrook-newry-tramway",
+        "notes": "Opened 1 March 1854; closed 4 January 1965. Terminus of the Bessbrook tramway."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.344649,
+          54.178702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Craigmore",
+        "status": "closed",
+        "type": "halt",
+        "line": "bessbrook-newry-tramway",
+        "notes": "Beneath the Craigmore Viaduct. Position approximate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.372001,
+          54.192522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Millvale",
+        "status": "closed",
+        "type": "halt",
+        "line": "bessbrook-newry-tramway",
+        "notes": "Site of the tramway's power house. Position approximate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.385908,
+          54.195653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bessbrook (Tramway)",
+        "status": "closed",
+        "type": "station",
+        "line": "bessbrook-newry-tramway",
+        "notes": "Terminus by the Bessbrook mill. Opened 1 October 1885; closed 12 January 1948."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.389889,
+          54.195514
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "gnri-knockmore-banbridge",
+  "name": "GNR(I) Knockmore–Banbridge",
+  "subtitle": "Banbridge, Lisburn and Belfast Railway / Great Northern Railway (Ireland)",
+  "opened": 1863,
+  "closed": 1956,
+  "length_miles": 15,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "This line left the Belfast–Portadown main line at Knockmore Junction, just west of Lisburn, and ran south through Hillsborough and Dromore to Banbridge, giving the towns of west County Down a direct route to Lisburn and Belfast Great Victoria Street. At Banbridge it met the branch from Scarva and the line on to Ballyroney, Castlewellan and Newcastle.",
+  "history": "The Banbridge, Lisburn and Belfast Railway was authorised in 1858. It opened from Knockmore Junction to Dromore on 13 July 1863 and on to Banbridge on 1 August 1863. Its main engineering work was Dromore Viaduct, which carried the line 74 feet above the River Lagan on seven arches. The Ulster Railway, which worked the main line, became part of the Great Northern Railway (Ireland) in 1876, and the GNR took over the Banbridge company in 1877. The GNR added halts at Ballygowan and Magherabeg in 1929.",
+  "closure": "The GNR was nationalised as the GNR Board in 1953. The Board closed the lines from Banbridge to Scarva and Newcastle on 2 May 1955, and the line from Knockmore Junction to Banbridge at the end of April 1956; the stations closed on 30 April. Dromore Viaduct still stands, and reopening the line from Lisburn to Banbridge has since been proposed.",
+  "stations": [
+    {
+      "name": "Hillsborough",
+      "status": "closed",
+      "notes": "Opened 13 July 1863; closed 30 April 1956."
+    },
+    {
+      "name": "Ballygowan Halt",
+      "status": "closed",
+      "notes": "Opened 10 September 1929; closed 30 April 1956."
+    },
+    {
+      "name": "Magherabeg",
+      "status": "closed",
+      "notes": "Opened 1 October 1929; closed 30 April 1956."
+    },
+    {
+      "name": "Dromore",
+      "status": "closed",
+      "notes": "Opened 13 July 1863; closed 30 April 1956."
+    },
+    {
+      "name": "Ashfield Halt",
+      "status": "closed",
+      "notes": "Opened 1 August 1863; closed 30 April 1956."
+    },
+    {
+      "name": "Mullafernaghan",
+      "status": "closed",
+      "notes": "Opened 1 August 1863; closed 30 April 1956."
+    },
+    {
+      "name": "Banbridge",
+      "status": "closed",
+      "notes": "Terminus; junction for Scarva and Newcastle. Closed 30 April 1956."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1858,
+      "event": "Banbridge, Lisburn and Belfast Railway authorised"
+    },
+    {
+      "year": 1863,
+      "event": "Opens to Dromore on 13 July and to Banbridge on 1 August"
+    },
+    {
+      "year": 1877,
+      "event": "Taken over by the Great Northern Railway (Ireland)"
+    },
+    {
+      "year": 1929,
+      "event": "Ballygowan and Magherabeg halts open"
+    },
+    {
+      "year": 1953,
+      "event": "GNR nationalised as the GNR Board"
+    },
+    {
+      "year": 1955,
+      "event": "Banbridge's lines to Scarva and Newcastle close on 2 May"
+    },
+    {
+      "year": 1956,
+      "event": "Line closes; stations close on 30 April"
+    }
+  ],
+  "colour": "#880e4f",
+  "company_id": "gnri"
+}

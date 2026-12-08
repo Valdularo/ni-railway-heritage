@@ -75,5 +75,10 @@
       "event": "Line closes on 1 October"
     }
   ],
-  "company_id": "gnri"
+  "company_id": "gnri",
+  "trains": [
+    {
+      "id": "gnri-class-q"
+    }
+  ]
 }

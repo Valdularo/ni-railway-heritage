@@ -1,0 +1,60 @@
+{
+  "id": "dngr-newry-greenore",
+  "name": "Dundalk, Newry & Greenore Railway",
+  "subtitle": "Dundalk, Newry and Greenore Railway (London and North Western Railway)",
+  "opened": 1876,
+  "closed": 1951,
+  "length_miles": 13,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Dundalk, Newry and Greenore Railway was owned by the London and North Western Railway of England and built to feed its steamers from Greenore to Holyhead. From Newry Bridge Street the line ran south along the western side of the Newry River and crossed into County Louth opposite Narrow Water, then followed the shore of Carlingford Lough through Omeath and Carlingford to Greenore. Only the first few miles, around Newry, were in Northern Ireland.",
+  "history": "The line from Dundalk to Greenore opened in 1873 and the Newry line on 1 August 1876, at first to a temporary terminus at Bridge Street; the link through Newry to the Great Northern's lines opened on 1 July 1880. The LNWR supplied locomotives built at Crewe and ran a hotel at Greenore. The railway passed to the London, Midland and Scottish Railway in 1923, and from 1933 it was worked by the Great Northern Railway (Ireland). Because partition put a border across it, it was not taken into either the Great Southern Railways in 1925 or the Ulster Transport Authority in 1948.",
+  "closure": "The line closed on 31 December 1951, and the company was dissolved in 1957. Much of the route between Newry and Carlingford is now the Carlingford to Omeath Greenway. A DN&GR carriage is preserved at the Ulster Folk and Transport Museum at Cultra.",
+  "stations": [
+    {
+      "name": "Newry Bridge Street",
+      "status": "closed",
+      "notes": "Opened 1 August 1876; closed at the end of 1951."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1873,
+      "event": "Dundalk–Greenore line opens"
+    },
+    {
+      "year": 1876,
+      "event": "Greenore–Newry line opens to Bridge Street on 1 August"
+    },
+    {
+      "year": 1880,
+      "event": "Link through Newry opens on 1 July"
+    },
+    {
+      "year": 1923,
+      "event": "Passes to the LMS"
+    },
+    {
+      "year": 1933,
+      "event": "Worked by the GNR(I) from this year"
+    },
+    {
+      "year": 1951,
+      "event": "Line closes on 31 December"
+    }
+  ],
+  "colour": "#26a69a",
+  "sources": [
+    {
+      "name": "Wikipedia: Dundalk, Newry and Greenore Railway",
+      "url": "https://en.wikipedia.org/wiki/Dundalk,_Newry_and_Greenore_Railway"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Dundalk,_Newry_and_Greenore_Railway.map"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Armagh",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-armagh-keady",
+        "notes": "Start of the GNR(I) Armagh–Keady–Castleblayney."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.657243,
+          54.35701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Irish Street Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-armagh-keady",
+        "notes": "Opened 1 January 1913; closed 1 February 1932."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.661112,
+          54.343752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Milford",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-armagh-keady",
+        "notes": "Opened 31 May 1909; closed 1 February 1932. Position approximate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.677279,
+          54.329762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballyards",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-armagh-keady",
+        "notes": "Level-crossing halt. Opened 1 December 1909; closed 1932–33."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.683103,
+          54.307325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tassagh",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-armagh-keady",
+        "notes": "Opened 1 May 1911; closed 1 February 1932. Position approximate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.67911,
+          54.281644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Keady",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-armagh-keady",
+        "notes": "Terminus 1909–1910 and again from 1923. Closed to passengers 1 February 1932, goods 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.699452,
+          54.251698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carnagh",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-armagh-keady",
+        "notes": "Opened 1911; closed 2 April 1923 when the line south of Keady closed."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.728801,
+          54.202833
+        ]
+      }
+    }
+  ]
+}

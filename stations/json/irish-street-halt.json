@@ -1,0 +1,18 @@
+{
+  "id": "irish-street-halt",
+  "name": "Irish Street Halt",
+  "opened": "1 January 1913",
+  "closed": "1 February 1932",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Armagh–Keady–Castleblayney"],
+  "overview": "Irish Street was a suburban halt on the south side of Armagh, about a mile from Armagh station, on the line to Keady.",
+  "history": "The Great Northern Railway (Ireland) opened the halt on 1 January 1913, two years after taking over the Castleblayney, Keady and Armagh Railway. It closed when passenger trains on the line ended on 1 February 1932.",
+  "address": "County Armagh",
+  "lat": 54.343752,
+  "lng": -6.661112,
+  "wikidata": "Q6071266",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Railway_station_at_Irish_street_Halt%2C_Armagh._1909.jpg/960px-Railway_station_at_Irish_street_Halt%2C_Armagh._1909.jpg", "caption": "Railway station at Irish street Halt, Armagh. 1909 (2020)", "credit": {"author": "Public Record Office of Northern Ireland", "license": "No restrictions", "source": "https://commons.wikimedia.org/wiki/File:Railway_station_at_Irish_street_Halt,_Armagh._1909.jpg", "source_name": "Wikimedia Commons", "license_url": "https://www.flickr.com/commons/usage/"} }
+  ]
+}

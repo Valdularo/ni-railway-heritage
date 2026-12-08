@@ -1,0 +1,18 @@
+{
+  "id": "cookstown-ncc",
+  "name": "Cookstown (NCC)",
+  "opened": "10 November 1856",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Cookstown Branch"],
+  "overview": "Cookstown (NCC) was the end of the line from Cookstown Junction, and one of two railway stations in Cookstown.",
+  "history": "The Belfast and Ballymena Railway opened the station on 10 November 1856 as the terminus of its extension from Randalstown. In 1879 the Great Northern Railway reached Cookstown from Dungannon and opened its own station next door on Molesworth Street. The two were completely separate: a connecting line carried goods wagons, but there were no through passenger trains. Passenger trains on the NCC line ended on 28 August 1950, and goods on 2 May 1955. The sandstone Italianate station building, designed by Charles Lanyon, lay derelict until 1977, having been listed in 1976, and is now a restaurant. The red-brick stationmaster's house of 1910 and a lamp shed of 1897 survive and are also listed.",
+  "address": "County Tyrone",
+  "lat": 54.64654,
+  "lng": -6.739622,
+  "wikidata": "Q55608389",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Cookstown_NCC.jpg/960px-Cookstown_NCC.jpg", "caption": "Cookstown NCC (2018)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Cookstown_NCC.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
+}

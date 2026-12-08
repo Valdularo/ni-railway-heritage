@@ -106,8 +106,20 @@ function buildPage(d, all) {
   const specs = d.specifications || {};
 
   // ── Hero ──────────────────────────────────────────────
+  // The first gallery photo sits on the right, as the map does on
+  // line pages, with a short credit (the full one is in the gallery).
+  const heroImg = d.images && d.images[0];
+  const heroPhotoHtml = heroImg
+    ? '<div class="train-hero-photo">' +
+        '<img src="' + escapeHtml(galleryImageSrc(heroImg, 'trains')) + '" alt="' +
+          escapeHtml(heroImg.caption || d.name) + '" />' +
+        (heroImg.credit && heroImg.credit.author
+          ? '<span class="train-hero-credit">Photo: ' + escapeHtml(heroImg.credit.author) + '</span>'
+          : '') +
+      '</div>'
+    : '';
   const heroHtml =
-    '<div class="line-hero train-hero">' +
+    '<div class="line-hero train-hero' + (heroImg ? ' has-photo' : '') + '">' +
       '<div class="line-hero-inner">' +
         '<p class="line-operator">' + escapeHtml(d.operator) + '</p>' +
         '<h1>' + escapeHtml(d.name) + '</h1>' +
@@ -119,6 +131,7 @@ function buildPage(d, all) {
             escapeHtml(d.retired ? trainYears(d) : d.introduced) + '</span>' +
         '</div>' +
       '</div>' +
+      heroPhotoHtml +
     '</div>';
 
   // ── At a glance ───────────────────────────────────────

@@ -1,0 +1,39 @@
+{
+  "id": "ballycastle-locos",
+  "name": "Ballycastle Railway locomotives",
+  "type": "Steam Tank Locomotive",
+  "manufacturer": "Black, Hawthorn & Co, Gateshead (0-6-0ST); Kitson & Co, Leeds (4-4-2T)",
+  "operator": "Ballycastle Railway → NCC",
+  "era": "steam",
+  "introduced": 1880,
+  "retired": 1942,
+  "status": "scrapped",
+  "number_built": "5 (3 Black Hawthorn, 2 Kitson)",
+  "summary": "The little railway's own engines: three Black Hawthorn saddle tanks of 1880 and two Kitson 4-4-2 tanks of 1908. NCC compounds worked the line after 1924.",
+  "lines": [
+    "ballycastle-railway"
+  ],
+  "overview": "The Ballycastle Railway opened in 1880 with three Black Hawthorn 0-6-0 saddle tanks. In 1908 its locomotive superintendent designed two larger 4-4-2 tank engines, built by Kitson of Leeds. Its first carriages were compartment coaches painted in two shades of brown.",
+  "history": "After the company failed in 1924 and the NCC took over, the two Kitson tanks became NCC Nos. 113 and 114. They were moved to the Ballymena & Larne line for the boat expresses and cut down at York Road to fit its tighter loading gauge. They were withdrawn in 1940–42, and No. 114 ended up as a stationary boiler at Larne. From then on the Ballycastle line was worked mainly by NCC Class S compounds, and in 1933 it received the corridor coaches built for the Ballymena & Larne boat trains.",
+  "specifications": {
+    "gauge": "3 ft (914 mm)",
+    "original_engines": "0-6-0ST",
+    "kitson_engines": "4-4-2T (Kitson works nos. 4665–4666)"
+  },
+  "sources": [
+    {
+      "title": "Ballycastle Railway — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ballycastle_Railway"
+    },
+    {
+      "title": "Steam locomotives of Ireland — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steam_locomotives_of_Ireland"
+    },
+    {
+      "title": "Meccano Magazine 1937 — Ballycastle History",
+      "url": "https://www.ballycastlehistory.com/meccano-magazine-1937.html"
+    }
+  ],
+  "individual_locomotives": [],
+  "images": []
+}

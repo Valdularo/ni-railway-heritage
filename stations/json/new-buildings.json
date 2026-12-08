@@ -1,0 +1,15 @@
+{
+  "id": "new-buildings",
+  "name": "New Buildings",
+  "opened": "6 August 1900",
+  "closed": "1 January 1955",
+  "status": "closed",
+  "operator": "County Donegal Railways Joint Committee",
+  "lines": ["County Donegal Railways Strabane–Derry"],
+  "overview": "New Buildings station served the village of Newbuildings, the last stop before Derry Victoria Road.",
+  "history": "The Donegal Railway Company opened the station on 6 August 1900. It was popular for Sunday school outings and trips to the seaside, and salmon from the Foyle and rabbits went from here to the London markets. It became an unstaffed halt in July 1924 and closed with the line on 1 January 1955.",
+  "address": "County Londonderry",
+  "lat": 54.959398,
+  "lng": -7.354403,
+  "wikidata": "Q7006190"
+}

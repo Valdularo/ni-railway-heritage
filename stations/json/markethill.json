@@ -1,0 +1,20 @@
+{
+  "id": "markethill",
+  "name": "Markethill",
+  "opened": "25 August 1864",
+  "closed": "1 February 1933",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Goraghwood–Markethill–Armagh"],
+  "overview": "Markethill station served the town of Markethill, the largest place between Goraghwood and Armagh.",
+  "history": "The Newry and Armagh Railway opened the station on 25 August 1864, with the line from Goraghwood. The Great Northern Railway (Ireland) took the line over in 1879. Passenger trains ended on 1 February 1933, but Markethill stayed open for goods until 2 May 1955.",
+  "address": "County Armagh",
+  "lat": 54.296115,
+  "lng": -6.523795,
+  "wikidata": "Q111016671",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Markethill_Railway_Station_-_geograph.org.uk_-_398213.jpg", "caption": "Markethill Railway Station (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Markethill_Railway_Station_-_geograph.org.uk_-_398213.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Water_Tower%2C_Stone_base_-_geograph.org.uk_-_398215.jpg", "caption": "Water Tower, Stone base (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Water_Tower,_Stone_base_-_geograph.org.uk_-_398215.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/The_derelict_site_of_the_former_Markethill_Station_goods_yard_%28geograph_4991065%29.jpg/960px-The_derelict_site_of_the_former_Markethill_Station_goods_yard_%28geograph_4991065%29.jpg", "caption": "The derelict site of the former Markethill Station goods yard (2016)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_derelict_site_of_the_former_Markethill_Station_goods_yard_(geograph_4991065).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

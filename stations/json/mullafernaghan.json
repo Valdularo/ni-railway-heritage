@@ -1,0 +1,18 @@
+{
+  "id": "mullafernaghan",
+  "name": "Mullafernaghan",
+  "opened": "1 August 1863",
+  "closed": "30 April 1956",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Knockmore–Banbridge"],
+  "overview": "Mullafernaghan station served Mullafernaghan and the nearby villages of Blackskull and Donaghcloney.",
+  "history": "The station opened on 1 August 1863, when the line was extended from Dromore to Banbridge. It had one platform with a brick waiting room, a siding and a goods shed. It closed on 30 April 1956. The site is now privately owned: the waiting room and goods shed have been converted into homes, and part of the platform and the abutments of the bridge over the Mullafernaghan Road still stand.",
+  "address": "County Down",
+  "lat": 54.384696,
+  "lng": -6.212819,
+  "wikidata": "Q6934071",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mullafernaghan_Road.jpg/960px-Mullafernaghan_Road.jpg", "caption": "Mullafernaghan Road (2017)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Mullafernaghan_Road.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
+}

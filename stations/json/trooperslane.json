@@ -9,11 +9,14 @@
   "history": "Troopers Lane is a small halt on the Larne line serving the local community between Greenisland and Carrickfergus.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Limited local connections in the Trooperslane area.",
   "address": "Trooperslane, County Antrim",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Trooperslane_-_geograph-2357143-by-The-Carlisle-Kid.jpg", "caption": "Trooperslane (1972)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Trooperslane_-_geograph-2357143-by-The-Carlisle-Kid.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Trooperslane_-_geograph-2339034-by-Albert-Bridge.jpg", "caption": "Trooperslane (1985)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Trooperslane_-_geograph-2339034-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Trooperslane_station%2C_Northern_Ireland_Railways_-_geograph.org.uk_-_270839.jpg", "caption": "Trooperslane station, Northern Ireland Railways (2006)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Trooperslane_station,_Northern_Ireland_Railways_-_geograph.org.uk_-_270839.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/trooperslane-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000051&Name=Carrickfergus,%20Trooperslane%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

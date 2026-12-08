@@ -1,0 +1,90 @@
+{
+  "id": "gnri-bundoran-branch",
+  "name": "GNR(I) Bundoran Branch",
+  "subtitle": "Enniskillen and Bundoran Railway / Great Northern Railway (Ireland)",
+  "opened": 1866,
+  "closed": 1957,
+  "length_miles": 36,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Bundoran branch left the Omagh–Enniskillen line at Bundoran Junction and ran north-west through Irvinestown and Kesh, along the shore of Lower Lough Erne to Castlecaldwell and Belleek, and on to Ballyshannon and the resort of Bundoran in County Donegal. It carried holidaymakers to Bundoran and pilgrims to Lough Derg, whose nearest station was Pettigo.",
+  "history": "The Enniskillen and Bundoran Railway opened on 13 June 1866, worked from the start by the Irish North Western Railway. Bundoran Junction was triangular, so trains could run to Omagh and Derry as well as to Enniskillen. The company had powers to continue to Sligo but never used them, and lost that route to the Sligo, Leitrim and Northern Counties Railway. The Great Northern Railway (Ireland) took over the working in 1876 and bought the company in 1896, and it later ran the Great Northern Hotel at Bundoran. Partition in 1922 gave the line three border crossings, one each side of Pettigo and one west of Belleek, with customs stops that slowed every train. From 1941 the Bundoran Express ran non-stop through Northern Ireland from Dublin, calling only at Pettigo on the branch.",
+  "closure": "The line closed on 1 October 1957, when the Government of Northern Ireland made the GNR Board close most of its lines west of Portadown. Belleek station is now used by a children's playgroup.",
+  "stations": [
+    {
+      "name": "Bundoran Junction",
+      "status": "closed",
+      "notes": "Start of the GNR(I) Bundoran Branch."
+    },
+    {
+      "name": "Irvinestown",
+      "status": "closed",
+      "notes": "Opened 13 June 1866; closed 1 October 1957."
+    },
+    {
+      "name": "Kesh",
+      "status": "closed",
+      "notes": "Opened 13 June 1866; closed 1 October 1957."
+    },
+    {
+      "name": "Pettigo",
+      "status": "closed",
+      "notes": "In County Donegal; customs station after partition. Closed 1 October 1957."
+    },
+    {
+      "name": "Castlecaldwell",
+      "status": "closed",
+      "notes": "Opened 13 June 1866; moved 1870; closed 1 October 1957."
+    },
+    {
+      "name": "Belleek",
+      "status": "closed",
+      "notes": "Last station in Northern Ireland. Closed 1 October 1957."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1866,
+      "event": "Line opens from Bundoran Junction to Bundoran on 13 June"
+    },
+    {
+      "year": 1870,
+      "event": "Castlecaldwell station moved half a mile towards Bundoran"
+    },
+    {
+      "year": 1876,
+      "event": "GNR(I) takes over the working"
+    },
+    {
+      "year": 1896,
+      "event": "Enniskillen and Bundoran Railway absorbed by the GNR(I)"
+    },
+    {
+      "year": 1922,
+      "event": "Partition puts three border crossings on the line"
+    },
+    {
+      "year": 1941,
+      "event": "Bundoran Express introduced"
+    },
+    {
+      "year": 1957,
+      "event": "Line closes on 1 October"
+    }
+  ],
+  "colour": "#3949ab",
+  "sources": [
+    {
+      "name": "Wikipedia: Enniskillen and Bundoran Railway",
+      "url": "https://en.wikipedia.org/wiki/Enniskillen_and_Bundoran_Railway"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Great_Northern_Railway_(Ireland)_network.map"
+    }
+  ],
+  "company_id": "gnri"
+}

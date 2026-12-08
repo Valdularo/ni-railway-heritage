@@ -1,0 +1,23 @@
+{
+  "id": "york-road",
+  "name": "York Road",
+  "opened": "11 April 1848",
+  "closed": "1992",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry", "Belfast-Larne"],
+  "former_names": [
+    { "name": "Belfast York Road" }
+  ],
+  "overview": "York Road was the Belfast terminus of the Northern Counties Committee, with trains to Larne, Ballymena, Portrush and Londonderry. It was one of three Belfast termini, with Great Victoria Street and Queen's Quay.",
+  "history": "The Belfast and Ballymena Railway opened York Road on 11 April 1848 as the terminus of its line to Ballymena, with a branch to Carrickfergus. The routes grew to reach Coleraine, Londonderry and, from 1862, Larne. The station was enlarged in 1873–1875 and again in the 1890s under Berkeley Deane Wise, when the clock tower, concourse and hotel were built. Its owners became the Belfast and Northern Counties Railway, the Midland Railway's Northern Counties Committee from 1903, and the LMS from 1923. An air raid in April 1941 destroyed the Midland Hotel and the overall roofs above the platforms. The Ulster Transport Authority took over in 1949. The station was revamped in 1966 and 1975 but never regained its pre-war grandeur. It closed in 1992, when the new Yorkgate station (now York Street) took its place nearby. The railway depot at York Road is still in use.",
+  "address": "York Road, Belfast",
+  "lat": 54.611078,
+  "lng": -5.921835,
+  "wikidata": "Q8055537",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/York_Road_railway_station_-_geograph.org.uk_-_2412713.jpg", "caption": "York Road railway station (1975)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:York_Road_railway_station_-_geograph.org.uk_-_2412713.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/York_Road_BNCR.jpg/960px-York_Road_BNCR.jpg", "caption": "York Road BNCR (1903)", "credit": {"author": "J. H. Houston", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:York_Road_BNCR.jpg", "source_name": "Wikimedia Commons"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Midland_Building%2C_Belfast_-_geograph.org.uk_-_1111099.jpg", "caption": "The Midland Building, Belfast (2009)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_Midland_Building,_Belfast_-_geograph.org.uk_-_1111099.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

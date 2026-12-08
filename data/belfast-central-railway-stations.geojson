@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ormeau",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-central-railway",
+        "notes": "Opened 5 August 1878; closed 30 November 1885. Position approximate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.922227,
+          54.589652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Queen's Bridge",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-central-railway",
+        "notes": "Terminus. Closed to passengers 30 November 1885; goods until 1963."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.921091,
+          54.598528
+        ]
+      }
+    }
+  ]
+}

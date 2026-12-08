@@ -1,0 +1,17 @@
+{
+  "id": "glen-anne",
+  "name": "Glen Anne",
+  "opened": "25 August 1864",
+  "closed": "1 February 1933",
+  "former_names": [
+    { "name": "Loughgilly", "until": "1924" }
+  ],
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Goraghwood–Markethill–Armagh"],
+  "overview": "Glen Anne was a country station on the Newry and Armagh line, serving the villages of Glenanne and Loughgilly in south Armagh.",
+  "history": "The Newry and Armagh Railway opened the station on 25 August 1864 as Loughgilly. Between Goraghwood and Glen Anne the line passed through the Lissummon tunnel, 1,759 yards long. The Great Northern Railway (Ireland) took the line over in 1879 and renamed the station Glen Anne in 1924. It closed completely on 1 February 1933, when passenger trains on the line ended.",
+  "address": "County Armagh",
+  "lat": 54.274479,
+  "lng": -6.46675
+}

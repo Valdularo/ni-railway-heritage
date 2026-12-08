@@ -1,0 +1,15 @@
+{
+  "id": "desertmartin",
+  "name": "Desertmartin",
+  "opened": "20 July 1883",
+  "closed": "1 October 1930",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Draperstown Railway"],
+  "overview": "Desertmartin station served the village of Desertmartin, the only stop between Magherafelt and Draperstown.",
+  "history": "The Draperstown Railway opened on 20 July 1883. It was worked by the Belfast and Northern Counties Railway, which took the company over in July 1895. Passenger trains ended on 1 October 1930. Goods trains continued until the Ulster Transport Authority closed the line on 3 July 1950.",
+  "address": "County Londonderry",
+  "lat": 54.77102,
+  "lng": -6.67548,
+  "wikidata": "Q5264108"
+}

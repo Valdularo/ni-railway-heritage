@@ -1,0 +1,124 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Limavady Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-limavady-dungiven",
+        "notes": "Start of the NCC Limavady–Dungiven Branch."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.002379,
+          55.073433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Broighter",
+        "status": "closed",
+        "type": "halt",
+        "line": "ncc-limavady-dungiven",
+        "notes": "Closed 3 July 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.986899,
+          55.07303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Limavady",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-limavady-dungiven",
+        "notes": "Closed to passengers 3 July 1950, goods 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.948467,
+          55.054037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ardmore",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-limavady-dungiven",
+        "notes": "Opened 4 July 1883; closed 1 January 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.90154,
+          55.027938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Drumsurn",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-limavady-dungiven",
+        "notes": "Opened 4 July 1883; closed to passengers 1 January 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.881269,
+          54.995926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Derryork",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-limavady-dungiven",
+        "notes": "Opened 4 July 1883; closed to passengers 1 January 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.904232,
+          54.967501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dungiven",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-limavady-dungiven",
+        "notes": "Terminus. Closed to passengers 1 January 1933, goods 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.924338,
+          54.929832
+        ]
+      }
+    }
+  ]
+}

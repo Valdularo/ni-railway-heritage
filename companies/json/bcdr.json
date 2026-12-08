@@ -78,6 +78,11 @@
     {
       "id": "bcdr-ardglass-branch",
       "name": "BCDR Ardglass Branch"
+    },
+    {
+      "id": "belfast-bangor",
+      "name": "Belfast–Bangor",
+      "years": "1884–1948"
     }
   ]
 }

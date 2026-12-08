@@ -8,7 +8,50 @@
   "gauge": "5ft 3in (Irish standard gauge)",
   "trains": [
     {
+      "id": "ie-201"
+    },
+    {
       "id": "de-dietrich"
+    },
+    {
+      "id": "gnri-class-q",
+      "past": true
+    },
+    {
+      "id": "gnri-class-s",
+      "past": true
+    },
+    {
+      "id": "gnri-class-v",
+      "past": true
+    },
+    {
+      "id": "ncc-wt",
+      "past": true
+    },
+    {
+      "id": "gnri-class-vs",
+      "past": true
+    },
+    {
+      "id": "gnri-aec-railcars",
+      "past": true
+    },
+    {
+      "id": "gnri-but-railcars",
+      "past": true
+    },
+    {
+      "id": "nir-70-class",
+      "past": true
+    },
+    {
+      "id": "nir-101-class",
+      "past": true
+    },
+    {
+      "id": "nir-111-class",
+      "past": true
     }
   ],
   "overview": "The Enterprise is the flagship cross-border rail service connecting Belfast Grand Central with Dublin Connolly, operated jointly by NI Railways and Iarnród Éireann. Running 113 miles across both jurisdictions, it is the only regular rail service crossing the Irish border and serves as a vital economic and social link between the two largest cities on the island of Ireland.",

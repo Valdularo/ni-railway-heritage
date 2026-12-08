@@ -1,0 +1,36 @@
+{
+  "id": "nir-101-class",
+  "name": "NIR 101 Class (Hunslet) locomotives",
+  "type": "Diesel Locomotive",
+  "manufacturer": "Hunslet Engine Co (design and bogies); BREL Doncaster (assembly); English Electric (engines)",
+  "operator": "Northern Ireland Railways",
+  "era": "modern",
+  "introduced": 1970,
+  "retired": 1998,
+  "status": "preserved",
+  "number_built": "3",
+  "fleet_numbers": "101–103",
+  "summary": "Three diesel locomotives bought to bring back a locomotive-hauled Enterprise in 1970, named after GNR Class V engines. No. 102 is at Cultra.",
+  "lines": ["enterprise"],
+  "overview": "When NIR decided to run the Enterprise with proper coaches again rather than railcars, it had no suitable main-line locomotives. It ordered three from Hunslet, assembled at Doncaster with English Electric engines, to work with eight second-hand British Rail Mark 2 coaches. They took the names of the old GNR Class V compounds: Eagle, Merlin and Falcon.",
+  "history": "The new Enterprise began on 4 July 1970, normally with a locomotive at each end. From 1981 the 111 Class took over. The 101s were only about ten years old but unreliable, and they were moved to shunting at Adelaide yard. They were withdrawn between 1989 and 1998. No. 103 was scrapped in 1997 and No. 101 in 2010, for spares. No. 102 was cosmetically restored in its original maroon livery and moved to the Ulster Transport Museum in 2012.",
+  "specifications": {
+    "wheel_arrangement": "Bo-Bo",
+    "engine": "English Electric CSVT Mk II, 1,350 hp",
+    "couplings": "buckeye; air brakes"
+  },
+  "preserved": [
+    { "number": "102", "location": "Ulster Transport Museum, Cultra, County Down", "notes": "Cosmetically restored in original maroon livery." }
+  ],
+  "sources": [
+    { "title": "NIR 101 Class — Wikipedia", "url": "https://en.wikipedia.org/wiki/NIR_101_Class" }
+  ],
+  "commons_category": "NIR 101 Class",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Train_in_old_station_Portadown_-_geograph.org.uk_-_2360132.jpg", "caption": "Train in old station Portadown (1970)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_in_old_station_Portadown_-_geograph.org.uk_-_2360132.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%22Enterprise%22_at_Belfast_Central_-_1976_%28geograph_3799078%29.jpg/960px-%22Enterprise%22_at_Belfast_Central_-_1976_%28geograph_3799078%29.jpg", "caption": "\"Enterprise\" at Belfast Central - 1976", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:%22Enterprise%22_at_Belfast_Central_-_1976_(geograph_3799078).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/CIE_weed_control_train_passing_Dunloy_-_1987_%28geograph_3803542%29.jpg/960px-CIE_weed_control_train_passing_Dunloy_-_1987_%28geograph_3803542%29.jpg", "caption": "CIE weed control train passing Dunloy - 1987", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:CIE_weed_control_train_passing_Dunloy_-_1987_(geograph_3803542).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/101_NIR_enterprise_service_-_dublin_-_15-09-1980.jpg/960px-101_NIR_enterprise_service_-_dublin_-_15-09-1980.jpg", "caption": "101 NIR enterprise service - dublin - 15-09-1980", "credit": {"author": "Max Batten", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:101_NIR_enterprise_service_-_dublin_-_15-09-1980.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} }
+  ]
+}

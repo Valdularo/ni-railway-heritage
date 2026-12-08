@@ -1,0 +1,19 @@
+{
+  "id": "ballyclare-ncc",
+  "name": "Ballyclare (NCC)",
+  "opened": "3 November 1884",
+  "closed": "1 January 1938",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Ballyclare Branch"],
+  "overview": "Ballyclare (NCC) was the end of the short standard-gauge branch from Kingsbog Junction, and one of two railway stations in Ballyclare.",
+  "history": "The Belfast and Northern Counties Railway opened the station on 3 November 1884. The town already had a station on the narrow-gauge Ballymena and Larne Railway, which the B&NCR took over in 1889. The line passed to the Northern Counties Committee in 1903. Passenger trains ended on 1 January 1938 and goods on 2 May 1938, but the line reopened in about June 1940 to serve a wartime military depot, and closed for good on 3 July 1950. Its position on the map here is the end of the traced route.",
+  "address": "County Antrim",
+  "lat": 54.749232,
+  "lng": -5.996655,
+  "commons_files": ["Former railway goods shed, Ballyclare - January 2017(1) - geograph.org.uk - 5247864.jpg", "Former railway goods shed, Ballyclare - January 2017(2) - geograph.org.uk - 5247886.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Former_railway_goods_shed%2C_Ballyclare_-_January_2017%281%29_-_geograph.org.uk_-_5247864.jpg", "caption": "Former railway goods shed, Ballyclare - January 2017(1)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_goods_shed,_Ballyclare_-_January_2017(1)_-_geograph.org.uk_-_5247864.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Former_railway_goods_shed%2C_Ballyclare_-_January_2017%282%29_-_geograph.org.uk_-_5247886.jpg", "caption": "Former railway goods shed, Ballyclare - January 2017(2)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_goods_shed,_Ballyclare_-_January_2017(2)_-_geograph.org.uk_-_5247886.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

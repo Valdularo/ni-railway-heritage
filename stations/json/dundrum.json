@@ -11,5 +11,9 @@
   "address": "County Down",
   "lat": 54.258933,
   "lng": -5.841214,
-  "wikidata": false
+  "wikidata": false,
+  "commons_files": ["Former railway building, Dundrum - geograph.org.uk - 3447345.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Former_railway_building%2C_Dundrum_-_geograph.org.uk_-_3447345.jpg", "caption": "Former railway building, Dundrum (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_building,_Dundrum_-_geograph.org.uk_-_3447345.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

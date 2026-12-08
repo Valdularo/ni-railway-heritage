@@ -1,13 +1,16 @@
 {
   "id": "aldergrove",
   "name": "Aldergrove",
-  "opened": 1871,
-  "closed": 2003,
+  "opened": "13 November 1871",
+  "closed": "12 September 1960",
   "status": "closed",
   "operator": "Translink NI Railways",
   "lines": ["Antrim–Lisburn Line"],
-  "overview": "Aldergrove was a halt on the Antrim–Lisburn line, situated close to the Aldergrove area of County Antrim. The halt served the local rural community and is notable for its proximity to what is now Belfast International Airport, which was developed on the Aldergrove airfield site from the 1930s onwards.",
-  "history": "The halt at Aldergrove served passengers on the cross-country branch between Antrim and Knockmore Junction near Lisburn throughout the line's operational life. As the RAF and later civil aviation developed the adjacent Aldergrove aerodrome into one of Northern Ireland's principal airports, proposals periodically arose to use the railway line as an airport rail link — a connection that was never realised. The halt closed in 2003 when Translink withdrew all passenger services on the Antrim–Lisburn branch.",
+  "overview": "Aldergrove was one of the original stations on the Antrim–Lisburn line, on the eastern edge of the small settlement of Aldergrove in County Antrim. It is best remembered for its closeness to the Aldergrove airfield, now Belfast International Airport.",
+  "history": "Aldergrove opened with the Dublin & Antrim Junction Railway's branch on 13 November 1871. It was a single-platform station 13¼ miles north of Knockmore Junction, with a goods siding and a cattle pen. The Ulster Railway worked the trains, and the Great Northern Railway (Ireland) took over the line in 1879. In 1882 the GNR(I) put up a small brick building to William Mills's standard design. In 1916 the War Department built an aerodrome two miles away, served by a three-mile military branch that left the main line just north of the station. That branch saw little use after 1918 and was lifted in the early 1930s. Traffic peaked in the Second World War. A passing loop, a second platform and a signal box were added in 1942, and even the LMS Northern Counties Committee ran trains from Ballymena and Cookstown Junction for airfield staff. Passenger trains between Belfast and Antrim were withdrawn on 12 September 1960, and Aldergrove closed for good; the loop was taken out. When Northern Ireland Railways restored passenger services on the branch in January 1974, Aldergrove was not reopened. By then its building and platforms had gone. The aerodrome grew into Belfast International Airport, and a rail link using the branch has been proposed several times but never built.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/a/aldergrove/index.shtml", "by": "Les Fifoot & Paul Wright" }
+  ],
   "lat": 54.6452,
   "lng": -6.2413,
   "wikidata": "Q4713665",

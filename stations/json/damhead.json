@@ -1,0 +1,23 @@
+{
+  "id": "damhead",
+  "name": "Damhead",
+  "opened": "31 January 1935",
+  "closed": "2 July 1973",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Newry"],
+  "former_names": [
+    { "name": "Damhead Halt" }
+  ],
+  "overview": "Damhead Halt was near Maghaberry, between Broomhedge Halt and Moira, at the 100-mile point from Dublin.",
+  "history": "An earlier request stop called The Damhead, on the Ulster Railway, had closed by 1 January 1845. The Great Northern Railway (Ireland) opened Damhead Halt on 31 January 1935. It passed to the Ulster Transport Authority in 1958 and to NI Railways in 1967. After 28 June 1971 it was used only for excursions, and it closed to passengers on 2 July 1973.",
+  "address": "near Maghaberry, County Antrim",
+  "lat": 54.497678,
+  "lng": -6.168858,
+  "wikidata": "Q5212203",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Damhead_station.jpg", "caption": "Damhead station (1982)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Damhead_station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Damhead_Halt_-_geograph.org.uk_-_341893.jpg", "caption": "Damhead Halt (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Damhead_Halt_-_geograph.org.uk_-_341893.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Damhead_Halt_-_geograph.org.uk_-_341902.jpg", "caption": "Damhead Halt (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Damhead_Halt_-_geograph.org.uk_-_341902.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "bleach-green",
+  "name": "Bleach Green",
+  "opened": "1 June 1925",
+  "closed": "8 May 1977",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Larne"],
+  "former_names": [
+    { "name": "Bleach Green Halt" }
+  ],
+  "overview": "Bleach Green (also called Bleach Green Halt) was by the viaducts at Bleach Green Junction, where the Derry line leaves the Larne line. It only had platforms on the Larne line.",
+  "history": "The station opened in 1925. It closed in 1932 while Bleach Green Junction was being built, and reopened in 1934 on a new site. It closed for good on 8 May 1977. Little of it is left apart from a gap in the trackside trees where the platforms were.",
+  "address": "Whiteabbey, County Antrim",
+  "lat": 54.676266,
+  "lng": -5.903832,
+  "wikidata": "Q4925717",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Bleach_Green_station%2C_Whiteabbey_%28geograph_3043790%29.jpg", "caption": "Bleach Green station, Whiteabbey (1983)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bleach_Green_station,_Whiteabbey_(geograph_3043790).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Train_approaching_Bleach_Green_station_-_geograph.org.uk_-_3108796.jpg/960px-Train_approaching_Bleach_Green_station_-_geograph.org.uk_-_3108796.jpg", "caption": "Train approaching Bleach Green station (1977)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_approaching_Bleach_Green_station_-_geograph.org.uk_-_3108796.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Train_passing_Bleach_Green_Halt_-_geograph.org.uk_-_345577.jpg", "caption": "Train passing Bleach Green Halt (1995)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_passing_Bleach_Green_Halt_-_geograph.org.uk_-_345577.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

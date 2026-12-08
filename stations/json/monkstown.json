@@ -1,0 +1,23 @@
+{
+  "id": "monkstown",
+  "name": "Monkstown",
+  "opened": "1 July 1905",
+  "closed": "21 February 1981",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "former_names": [
+    { "name": "Monkstown Halt" }
+  ],
+  "overview": "Monkstown (also called Monkstown Halt) served the village of Monkstown on the line from Bleach Green to Antrim.",
+  "history": "The Belfast and Northern Counties Railway opened the station on 1 July 1905. It closed in 1978, when the Bleach Green–Antrim line was taken out of use and Derry trains were sent via Lisburn. It reopened for a short time in 1980 for stopping trains between York Road and Antrim, then closed for good on 21 February 1981 when the line was mothballed again. The line reopened to passengers in 2001, but Monkstown station did not.",
+  "address": "Monkstown, County Antrim",
+  "lat": 54.693353,
+  "lng": -5.917992,
+  "wikidata": "Q16998039",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Train_at_Monkstown_station_-_geograph.org.uk_-_2420190.jpg", "caption": "Train at Monkstown station (1975)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Monkstown_station_-_geograph.org.uk_-_2420190.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Train_south_of_Monkstown_station_%28geograph_3570772%29.jpg", "caption": "Train south of Monkstown station (1977)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_south_of_Monkstown_station_(geograph_3570772).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Train_at_Jordanstown_Road_Monkstown_-_geograph.org.uk_-_2357136.jpg", "caption": "Train at Jordanstown Road Monkstown (1990)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Jordanstown_Road_Monkstown_-_geograph.org.uk_-_2357136.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "belfast-central-railway",
+  "name": "Belfast Central Railway",
+  "subtitle": "Belfast Central Railway / Great Northern Railway (Ireland)",
+  "opened": 1878,
+  "closed": 1885,
+  "length_miles": 2,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Belfast Central Railway was built to join Belfast's separate railway terminals. It left the Ulster Railway at Ulster Junction, near today's Botanic, and ran about a mile and a half along the Lagan to a terminus at Queen's Bridge, with a branch from East Bridge Street Junction across the river to the Belfast and County Down Railway at Ballymacarrett Junction.",
+  "history": "The company was incorporated in 1864. The line opened to goods on 12 June 1876 and to passengers on 5 August 1878, with stations at Windsor, Ormeau and Queen's Bridge. A goods-only link was later built through a tunnel under Queen's Bridge to the harbour lines and so to the Belfast and Northern Counties Railway. The horse trams of the city took most of the passengers, and in 1885 the company was sold to the Great Northern Railway (Ireland).",
+  "closure": "The GNR withdrew passenger trains on 30 November 1885, closing Ormeau and Windsor; Queen's Bridge stayed in use for goods and was demolished in 1960. The Ulster Transport Authority closed the line to Donegall Quay in 1963 and the branch to Ballymacarrett Junction in 1965. In the 1970s the route from Central Junction to Ballymacarrett was relaid and reopened in April 1976 with the new Belfast Central station, now Lanyon Place, and it carries trains to Bangor, Larne and Derry today.",
+  "stations": [
+    {
+      "name": "Ormeau",
+      "status": "closed",
+      "notes": "Opened 5 August 1878; closed 30 November 1885. Position approximate."
+    },
+    {
+      "name": "Queen's Bridge",
+      "status": "closed",
+      "notes": "Terminus. Closed to passengers 30 November 1885; goods until 1963."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1864,
+      "event": "Belfast Central Railway incorporated"
+    },
+    {
+      "year": 1876,
+      "event": "Line opens to goods on 12 June"
+    },
+    {
+      "year": 1878,
+      "event": "Passenger trains begin on 5 August"
+    },
+    {
+      "year": 1885,
+      "event": "Sold to the GNR(I); passenger trains end on 30 November"
+    },
+    {
+      "year": 1960,
+      "event": "Queen's Bridge station demolished"
+    },
+    {
+      "year": 1965,
+      "event": "Ballymacarrett branch closed"
+    },
+    {
+      "year": 1976,
+      "event": "Route relaid and reopened with Belfast Central station"
+    }
+  ],
+  "colour": "#616161",
+  "sources": [
+    {
+      "name": "Wikipedia: Belfast Central Railway",
+      "url": "https://en.wikipedia.org/wiki/Belfast_Central_Railway"
+    },
+    {
+      "name": "Wikipedia: Queen's Bridge railway station",
+      "url": "https://en.wikipedia.org/wiki/Queen's_Bridge_railway_station"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Great_Northern_Railway_(Ireland)_network.map"
+    }
+  ],
+  "company_id": "gnri"
+}

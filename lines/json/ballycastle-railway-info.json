@@ -64,5 +64,13 @@
       "event": "Line closes"
     }
   ],
-  "company_id": "ballycastle-railway"
+  "company_id": "ballycastle-railway",
+  "trains": [
+    {
+      "id": "ballycastle-locos"
+    },
+    {
+      "id": "bncr-class-s"
+    }
+  ]
 }

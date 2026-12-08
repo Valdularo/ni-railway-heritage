@@ -5,15 +5,21 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Newry"],
+  "former_names": [
+    { "name": "Craigavon East" }
+  ],
   "overview": "Lurgan is a major station on the Belfast to Newry line, serving one of the larger towns in County Armagh. The town sits on the southern shore of Lough Neagh and has strong industrial heritage particularly in the linen trade.",
   "history": "Lurgan has been served by rail since the early 1840s as part of the Ulster Railway expansion. The town was an important centre of the linen industry and the railway played a key role in transporting goods to Belfast and beyond.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": false,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
     "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": true
   },
   "connections": "Translink bus services connect Lurgan to Portadown, Craigavon and surrounding areas.",
   "address": "Lurgan, County Armagh",
@@ -25,5 +31,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/MPD_train_at_Lurgan_station_-_geograph.org.uk_-_2437046.jpg", "caption": "MPD train at Lurgan station (1972)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MPD_train_at_Lurgan_station_-_geograph.org.uk_-_2437046.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lurgan_Railway_Station_Front_Entrance.jpg/960px-Lurgan_Railway_Station_Front_Entrance.jpg", "caption": "Lurgan Railway Station Front Entrance (2008)", "credit": {"author": "Denzell393", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:Lurgan_Railway_Station_Front_Entrance.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by/3.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Train%2C_Lurgan_station_%28May_2015%29_-_geograph.org.uk_-_4475050.jpg", "caption": "Train, Lurgan station (May 2015)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Lurgan_station_(May_2015)_-_geograph.org.uk_-_4475050.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/lurgan-train-station-v2",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000039&Name=Lurgan,%20Lurgan%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

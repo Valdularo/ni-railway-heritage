@@ -1,0 +1,15 @@
+{
+  "id": "draperstown",
+  "name": "Draperstown",
+  "opened": "20 July 1883",
+  "closed": "1 October 1930",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Draperstown Railway"],
+  "overview": "Draperstown was the end of the branch from Magherafelt, below the Sperrin Mountains.",
+  "history": "The Draperstown Railway opened on 20 July 1883. It was worked by the Belfast and Northern Counties Railway, which took the company over in July 1895. Passenger trains ended on 1 October 1930. Goods trains continued until the Ulster Transport Authority closed the line on 3 July 1950.",
+  "address": "County Londonderry",
+  "lat": 54.795265,
+  "lng": -6.780988,
+  "wikidata": "Q5305876"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "drumadonald",
+  "name": "Drumadonald",
+  "opened": "2 October 1932",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Banbridge–Newcastle"],
+  "overview": "Drumadonald was a halt between Ballyroney and Ballyward.",
+  "history": "The Great Northern Railway (Ireland) opened the halt on 2 October 1932, on the same day as Poland's Bridge Halt. It closed on 2 May 1955.",
+  "address": "County Down",
+  "lat": 54.278805,
+  "lng": -6.077403,
+  "wikidata": "Q5309103"
+}

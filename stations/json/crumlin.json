@@ -1,13 +1,16 @@
 {
   "id": "crumlin",
   "name": "Crumlin",
-  "opened": 1871,
-  "closed": 2003,
+  "opened": "13 November 1871",
+  "closed": "30 June 2003",
   "status": "closed",
   "operator": "Translink NI Railways",
   "lines": ["Antrim–Lisburn Line"],
   "overview": "Crumlin was the principal intermediate station on the Antrim–Lisburn line, serving the village of Crumlin in County Antrim. It was the largest intermediate stop on the branch and provided the main rail connection for the village and surrounding townlands throughout the line's 132-year history.",
-  "history": "Crumlin station opened with the line in 1871 under the Belfast & Northern Counties Railway. The village of Crumlin, situated on the edge of the Antrim plateau above the Sixmilewater valley, developed as a linen manufacturing and agricultural centre in the nineteenth century, and the railway provided an important link to both Belfast and the county town of Antrim. The station passed through the successive operators of the line — the Midland Railway (NCC), LMS (NCC), the Ulster Transport Authority, and finally Northern Ireland Railways under the Translink brand — before closing in 2003 with the withdrawal of the last passenger services on the branch.",
+  "history": "Crumlin opened with the line on 13 November 1871, on the eastern edge of the village 11 miles from Knockmore Junction. It was the busiest station on the branch from the start. It had a passing loop and two platforms, sidings, a goods shed, a crane and a cattle dock. Just to the north the line crossed the iron Crumlin Viaduct, the biggest engineering work on the route. The GNR(I) rebuilt the station in 1882 with a William Mills building, a glass-fronted shelter and a signal box. In 1942 a branch opened from a junction half a mile north of the station to the US Army Air Force depot at Langford Lodge. Crumlin became the transfer point for that traffic and was guarded by troops. Passenger trains on the branch were withdrawn on 12 September 1960, and the loop and sidings were lifted. Northern Ireland Railways reinstated the loop and reopened the station on 26 January 1974, and Derry trains used the route from 1978. On 25 May 1979 a passenger spotted a parcel bomb on a Derry-bound train just after it left Crumlin. The train was stopped and evacuated before two bombs went off, and nobody was hurt, though one carriage was destroyed. Around the same time, an old siding at Crumlin was used to break up redundant trains contaminated with blue asbestos, which were then sunk in a nearby flooded quarry. Derry services left the branch in October 2001, and the remaining local trains ended on 30 June 2003.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/c/crumlin/index.shtml", "by": "Les Fifoot & Paul Wright" }
+  ],
   "lat": 54.62092,
   "lng": -6.211895,
   "wikidata": "Q5190066",

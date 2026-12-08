@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Scarva",
+        "status": "open",
+        "type": "station",
+        "line": "gnri-scarva-banbridge",
+        "notes": "Still open on the Belfast–Newry line. Junction for Banbridge."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3665647,
+          54.3316331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Laurencetown",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-scarva-banbridge",
+        "notes": "Opened 23 March 1859; closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.311232,
+          54.377523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lenaderg",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-scarva-banbridge",
+        "notes": "Opened 1 January 1904; closed 1904–1907; closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.288961,
+          54.373346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Smyth's Siding",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-scarva-banbridge",
+        "notes": "Passenger halt c. 1903 to the 1930s. Map position approximate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.280529,
+          54.363327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Banbridge",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-scarva-banbridge",
+        "notes": "Terminus; junction for Lisburn and Newcastle. Closed 30 April 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.272447,
+          54.352727
+        ]
+      }
+    }
+  ]
+}

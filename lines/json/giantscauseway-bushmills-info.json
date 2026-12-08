@@ -52,5 +52,10 @@
       "event": "Giant's Causeway & Bushmills Railway heritage line opens on part of the route"
     }
   ],
-  "company_id": "giants-causeway-electric-railway"
+  "company_id": "giants-causeway-electric-railway",
+  "trains": [
+    {
+      "id": "giants-causeway-trams"
+    }
+  ]
 }

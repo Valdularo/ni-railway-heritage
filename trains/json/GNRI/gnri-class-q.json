@@ -1,0 +1,36 @@
+{
+  "id": "gnri-class-q",
+  "name": "GNR(I) Class Q",
+  "type": "Steam Tender Locomotive",
+  "manufacturer": "Neilson, Reid & Co (9); North British Locomotive Co (2); Beyer, Peacock & Co (2)",
+  "operator": "Great Northern Railway (Ireland) → UTA / CIÉ",
+  "era": "steam",
+  "introduced": 1899,
+  "retired": 1963,
+  "status": "preserved",
+  "number_built": "13",
+  "fleet_numbers": "120–125, 130–136",
+  "summary": "Charles Clifford's mixed-traffic 4-4-0s for the Belfast–Dublin and \"Derry Road\" lines. No. 131 is back on the main line with the RPSI.",
+  "lines": ["enterprise", "belfast-newry", "gnri-portadown-derry", "gnri-portadown-tynan"],
+  "overview": "The Q class was designed under Charles Clifford and built between 1899 and 1904. Slightly smaller than the later S class, it could still handle eight or more carriages, and it worked both passenger and goods trains on the Dublin–Belfast main line and the \"Derry Road\" via Portadown and Omagh.",
+  "history": "Under G. T. Glover in the 1920s the class was superheated and given wider cylinders, becoming Qs. In 1932 No. 135, hauling a two-coach newspaper train, averaged 67 mph from Howth Junction to Drogheda, the fastest steam run then recorded on a scheduled Irish train. When the GNR was split in 1958, five went to CIÉ and four to the Ulster Transport Authority, and the last were withdrawn in 1963. No. 131 spent its working life mostly on the old Ulster Railway main line to Clones and on the Derry Road. After decades on a plinth at Dundalk and in storage, it was bought by the RPSI in 2005 and returned to main-line service in 2018.",
+  "specifications": {
+    "wheel_arrangement": "4-4-0",
+    "designer": "Charles Clifford"
+  },
+  "preserved": [
+    { "number": "131", "location": "Railway Preservation Society of Ireland, Whitehead, County Antrim", "notes": "Returned to main-line running in 2018." }
+  ],
+  "sources": [
+    { "title": "GNRI Class Q — Wikipedia", "url": "https://en.wikipedia.org/wiki/GNRI_Class_Q" },
+    { "title": "Steam locomotives of Ireland — Wikipedia", "url": "https://en.wikipedia.org/wiki/Steam_locomotives_of_Ireland" }
+  ],
+  "commons_category": "GNRI Class Q 131 Uranus",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/131_Uranus.jpg/960px-131_Uranus.jpg", "caption": "131 Uranus (1901)", "credit": {"author": "Unknown", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:131_Uranus.jpg", "source_name": "Wikimedia Commons"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/GNR%28I%29_131%2C_RPSI_Whitehead%2C_25_July_2015_-_20005732571.jpg/960px-GNR%28I%29_131%2C_RPSI_Whitehead%2C_25_July_2015_-_20005732571.jpg", "caption": "GNR(I) 131, RPSI Whitehead, 25 July 2015 - 20005732571", "credit": {"author": "33Lima", "license": "CC BY 2.0", "source": "https://commons.wikimedia.org/wiki/File:GNR(I)_131,_RPSI_Whitehead,_25_July_2015_-_20005732571.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/131%2C_Loughside.jpg/960px-131%2C_Loughside.jpg", "caption": "131, Loughside (2017)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:131,_Loughside.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Whitehead_Railway_Museum_-_geograph.org.uk_-_6289771_%28cropped%29.jpg/960px-Whitehead_Railway_Museum_-_geograph.org.uk_-_6289771_%28cropped%29.jpg", "caption": "Whitehead Railway Museum (cropped) (2019)", "credit": {"author": "Gareth James", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Whitehead_Railway_Museum_-_geograph.org.uk_-_6289771_(cropped).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

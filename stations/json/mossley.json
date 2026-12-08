@@ -1,0 +1,20 @@
+{
+  "id": "mossley",
+  "name": "Mossley",
+  "opened": "1 May 1899",
+  "closed": "21 February 1982",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Mossley station served Mossley in Newtownabbey. It has been replaced by Mossley West, which opened nearby in 2001.",
+  "history": "The Belfast and Northern Counties Railway opened the station on 1 May 1899. It closed in 1978 with the rest of the Bleach Green–Antrim line, reopened for a short time in 1980 for stopping trains from York Road to Antrim, and closed to passengers on 21 February 1982 when the line was mothballed again. When passenger trains came back to the line in 2001, a new station was opened at Mossley West instead.",
+  "address": "Mossley, County Antrim",
+  "lat": 54.694811,
+  "lng": -5.940127,
+  "wikidata": "Q6916673",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Mossley_Station_Platform_-_geograph.org.uk_-_345551.jpg", "caption": "Mossley Station Platform (2005)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Mossley_Station_Platform_-_geograph.org.uk_-_345551.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mossley_-_geograph-2420212-by-The-Carlisle-Kid.jpg", "caption": "Mossley (1977)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Mossley_-_geograph-2420212-by-The-Carlisle-Kid.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Mossley_-_geograph-3892599-by-Albert-Bridge.jpg", "caption": "Mossley (2014)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Mossley_-_geograph-3892599-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

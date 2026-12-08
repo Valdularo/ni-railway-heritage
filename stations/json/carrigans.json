@@ -7,10 +7,12 @@
   "operator": "Great Northern Railway (Ireland)",
   "lines": ["GNR(I) Portadown–L/Derry"],
   "overview": "Carrigans was the last station before Derry, in the village of Carrigans in County Donegal.",
-  "history": "The Londonderry and Enniskillen Railway opened the station on 19 April 1847. In 1857 a cow strayed onto the line near Carrigans and was killed by the mail train to Omagh; the Board of Trade inspector who looked into it criticised the condition of track that had been laid only ten years before. The station closed with the line on 15 February 1965.",
+  "history": "The Londonderry and Enniskillen Railway opened the station on 19 April 1847, beside the River Foyle south-east of the village. A brick building that still stands may be the original 1847 station house. There was a level crossing and a goods shed. In 1857 a cow strayed onto the line near Carrigans and was killed by the mail train to Omagh; the Board of Trade inspector who looked into it criticised the condition of track that had been laid only ten years before. The GNR(I) lengthened and raised the platform around 1879. When the line from St Johnston to Derry was doubled in 1907, a second platform and a signal cabin were added. Partition left Carrigans in the Free State, half a mile from the border and five miles from Derry, so it became a customs post. As traffic fell the line was singled again in 1933, and the second platform was abandoned. In 1958 the station passed to CIÉ, although the Ulster Transport Authority still ran the trains. It closed with the line on 15 February 1965. The early station house and a 1932 building both survive.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/c/carrigans/index.shtml", "by": "Jim McBride & Paul Wright" }
+  ],
   "address": "County Donegal",
   "lat": 54.94715,
   "lng": -7.42045,
   "wikidata": "Q5046395"
 }
-

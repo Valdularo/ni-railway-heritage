@@ -1,27 +1,35 @@
 {
   "id": "antrim",
   "name": "Antrim",
-  "opened": 1848,
+  "opened": "11 April 1848",
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-L/Derry", "Antrim–Lisburn Line"],
-  "overview": "Antrim is a major station on the Belfast to L/Derry line, serving the county town of Antrim. The station is an important interchange point and is close to Belfast International Airport.",
-  "history": "Antrim station has served the county town since the opening of the Belfast & Ballymena Railway. The town sits at the northeastern corner of Lough Neagh and has grown significantly as a commuter town. The proximity of Belfast International Airport at Aldergrove adds to the station's importance.",
+  "overview": "Antrim is the station for the county town of Antrim, on the Belfast–Derry line, and an integrated bus and rail interchange close to Belfast International Airport. It was also the northern end of the line from Lisburn.",
+  "history": "The Belfast and Ballymena Railway opened the station on 11 April 1848, on its line built under the engineer Charles Lanyon; the company became the Belfast and Northern Counties Railway in 1860. Antrim became a junction in 1871, when the Dublin and Antrim Junction Railway opened its line from Lisburn, with a separate station of its own for the Great Northern Railway. The present buildings replaced the originals in 1901–1902, designed by the company engineer Berkeley Deane Wise in an Edwardian domestic revival style, with cast-iron columns and footbridge from Walter MacFarlane's Saracen Foundry in Glasgow. After the Great Northern station closed in 1960, trains on the Lisburn line used this station. When the Bleach Green route to Belfast reopened on 9 June 2001, regular passenger trains on the Lisburn line were withdrawn in June 2003 and that line was mothballed. The station was redeveloped as a bus and rail interchange in 2012–2013, keeping the 1901–1902 building, which with its platform shelter and walling has been Grade B2 listed since 1 March 2005.",
   "facilities": {
     "ticket_office": true,
     "ticket_machine": true,
     "waiting_room": true,
-    "shelter": false,
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
     "car_park": true,
-    "bicycle_storage": true,
-    "park_ride": true,
-    "accessibility": true,
-    "toilets": true
+    "bicycle_storage": true
   },
   "services": {
     "Belfast-L/Derry": "Hourly service between Belfast and L/Derry, with additional peak services. Some services extend to Portrush on the Coleraine-Portrush line."
   },
   "connections": "Bus services connect Antrim to Belfast International Airport, Ballymena, Lisburn and surrounding areas.",
+  "formerly": {
+    "name": "Antrim (GNR)",
+    "line": "Antrim–Lisburn Line",
+    "line_id": "antrim-lisburn",
+    "opened": "13 November 1871",
+    "closed": "12 September 1960",
+    "history": "The Great Northern Railway's own station in Antrim, at the end of the line from Lisburn and beside this one. It was built by the Dublin and Antrim Junction Railway, which became part of the Great Northern Railway (Ireland) in 1879. It passed to the Ulster Transport Authority in 1958, which closed it on 12 September 1960; trains from Lisburn then used this station until 2003. No separate site for it is recorded in the sources used here."
+  },
   "address": "Station Road, Antrim",
   "lat": 54.7180968,
   "lng": -6.2114756,
@@ -32,5 +40,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Railcar_at_Antrim_-_geograph.org.uk_-_1108855.jpg", "caption": "Railcar at Antrim (1974)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railcar_at_Antrim_-_geograph.org.uk_-_1108855.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Antrim_Station_-_geograph.org.uk_-_590228.jpg", "caption": "Antrim Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Antrim_Station_-_geograph.org.uk_-_590228.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
   ],
-  "wikidata": "Q3968882"
+  "wikidata": "Q3968882",
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/antrim-bus-and-rail-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000554&Name=Antrim,%2520Antrim%2520Buscentre&LocationType=&TransportMode=Bus&page=1"
 }

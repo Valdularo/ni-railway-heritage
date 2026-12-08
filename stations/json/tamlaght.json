@@ -1,0 +1,15 @@
+{
+  "id": "tamlaght",
+  "name": "Tamlaght",
+  "opened": "1 May 1917",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Tamlaght was a halt at a level crossing between Upperlands and Kilrea.",
+  "history": "The Northern Counties Committee opened the halt on 1 May 1917. It had a single platform with a concrete shelter. It closed on 28 August 1950, when the line lost its passenger trains.",
+  "address": "County Londonderry",
+  "lat": 54.911324,
+  "lng": -6.594317,
+  "wikidata": "Q7681515"
+}

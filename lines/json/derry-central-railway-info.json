@@ -1,0 +1,113 @@
+{
+  "id": "derry-central-railway",
+  "name": "Derry Central Railway",
+  "subtitle": "Derry Central Railway / Northern Counties Committee",
+  "opened": 1880,
+  "closed": 1950,
+  "length_miles": 29,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Derry Central Railway ran 29¼ miles through the farmland of County Londonderry, from Magherafelt north through Maghera, Kilrea and Garvagh to Macfin Junction on the main line between Ballymoney and Coleraine. It gave trains from Belfast a second route to Coleraine, by way of the Cookstown branch.",
+  "history": "The line was authorised in 1875 and opened in February 1880. Although nominally independent, it was funded and worked by the Belfast and Northern Counties Railway, which bought it for £85,000 in September 1901. The track followed the lie of the land, and the only large structure was a lattice girder bridge over the River Bann near Macfin. Halts were added at Moneycarrie in 1894, Curragh Bridge in 1908 and Tamlaght in 1917. In 1936 there were two trains a day from Belfast to Coleraine over the line and one from Magherafelt to Coleraine.",
+  "closure": "The Ulster Transport Authority withdrew passenger trains on 28 August 1950, and on the same day closed the line north of Kilrea to Macfin completely. The section from Magherafelt to Kilrea stayed open for goods until 1959. Every town on the line still has its station building, and eight of the line's bridges survive.",
+  "stations": [
+    {
+      "name": "Magherafelt",
+      "status": "closed",
+      "notes": "Junction for the Derry Central line and Draperstown. Closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Knockloughrim",
+      "status": "closed",
+      "notes": "Opened February 1880; closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Maghera",
+      "status": "closed",
+      "notes": "Opened February 1880; closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Upperlands",
+      "status": "closed",
+      "notes": "Opened February 1880; closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Tamlaght",
+      "status": "closed",
+      "notes": "Level-crossing halt. Opened 1 May 1917; closed 28 August 1950."
+    },
+    {
+      "name": "Kilrea",
+      "status": "closed",
+      "notes": "Opened February 1880; closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Garvagh",
+      "status": "closed",
+      "notes": "Opened February 1880; closed 28 August 1950."
+    },
+    {
+      "name": "Moneycarrie",
+      "status": "closed",
+      "notes": "Opened 1 May 1894; closed 28 August 1950."
+    },
+    {
+      "name": "Aghadowey",
+      "status": "closed",
+      "notes": "Closed 28 August 1950."
+    },
+    {
+      "name": "Curragh Bridge Halt",
+      "status": "closed",
+      "notes": "Opened 1 December 1908; closed 28 August 1950."
+    },
+    {
+      "name": "Macfin",
+      "status": "closed",
+      "notes": "Junction with the Ballymoney–Coleraine main line. Closed 20 September 1954."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1875,
+      "event": "Derry Central Railway authorised"
+    },
+    {
+      "year": 1880,
+      "event": "Line opens from Magherafelt to Macfin in February"
+    },
+    {
+      "year": 1894,
+      "event": "Moneycarrie station opens"
+    },
+    {
+      "year": 1901,
+      "event": "Bought by the Belfast and Northern Counties Railway"
+    },
+    {
+      "year": 1908,
+      "event": "Curragh Bridge Halt opens"
+    },
+    {
+      "year": 1917,
+      "event": "Tamlaght halt opens"
+    },
+    {
+      "year": 1950,
+      "event": "Passenger trains withdrawn on 28 August; Kilrea–Macfin closes"
+    },
+    {
+      "year": 1959,
+      "event": "Magherafelt–Kilrea closes to goods"
+    }
+  ],
+  "colour": "#004d40",
+  "company_id": "ncc",
+  "trains": [
+    {
+      "id": "ncc-compounds"
+    },
+    {
+      "id": "ncc-u2"
+    }
+  ]
+}

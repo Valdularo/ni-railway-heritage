@@ -1,0 +1,15 @@
+{
+  "id": "ballyards",
+  "name": "Ballyards",
+  "opened": "1 December 1909",
+  "closed": "1 February 1933",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Armagh–Keady–Castleblayney"],
+  "overview": "Ballyards was a halt at the level crossing on the Ballyards Road, between Milford and Tassagh, close to the stone viaduct over the Callan River.",
+  "history": "The halt opened on 1 December 1909. It is recorded as closing on 1 February 1933, although passenger trains on the line are generally given as ending a year earlier, on 1 February 1932.",
+  "address": "County Armagh",
+  "lat": 54.307325,
+  "lng": -6.683103,
+  "wikidata": "Q4851982"
+}

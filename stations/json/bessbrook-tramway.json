@@ -1,0 +1,14 @@
+{
+  "id": "bessbrook-tramway",
+  "name": "Bessbrook (Tramway)",
+  "opened": "1 October 1885",
+  "closed": "12 January 1948",
+  "status": "closed",
+  "operator": "Bessbrook and Newry Tramway",
+  "lines": ["Bessbrook & Newry Tramway"],
+  "overview": "Bessbrook was the upper terminus of the electric tramway from Newry, in the model mill village built by the Richardson family. It should not be confused with the main-line station called Bessbrook, which is today's Newry station.",
+  "history": "The tramway opened on 1 October 1885, carrying workers, coal and flax to and from the Bessbrook Spinning Company's mill. A reversing loop at the terminus let trains turn without uncoupling. The tramway closed on 12 January 1948. The position on the map here is the end of the traced route.",
+  "address": "County Armagh",
+  "lat": 54.195514,
+  "lng": -6.389889
+}

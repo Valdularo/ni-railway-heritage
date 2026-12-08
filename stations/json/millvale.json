@@ -1,0 +1,14 @@
+{
+  "id": "millvale",
+  "name": "Millvale",
+  "opened": "1 October 1885",
+  "closed": "12 January 1948",
+  "status": "closed",
+  "operator": "Bessbrook and Newry Tramway",
+  "lines": ["Bessbrook & Newry Tramway"],
+  "overview": "Millvale was a stop on the Bessbrook and Newry Tramway, beside the hydro-electric power house that drove the line.",
+  "history": "The stop opened with the tramway on 1 October 1885. A water turbine on the Camlough River at Millvale drove the dynamos that supplied the line's electricity. The stop closed with the tramway on 12 January 1948. Its position on the map here is approximate.",
+  "address": "County Armagh",
+  "lat": 54.195653,
+  "lng": -6.385908
+}

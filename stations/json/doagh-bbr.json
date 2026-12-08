@@ -1,0 +1,21 @@
+{
+  "id": "doagh-bbr",
+  "name": "Doagh (B&BR)",
+  "opened": "11 April 1848",
+  "closed": "29 June 1970",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "former_names": [
+    { "name": "Ballyclare and Doagh", "until": "1884" }
+  ],
+  "overview": "Doagh station on the Belfast–Ballymena main line served the village of Doagh. It is not the same as the narrow-gauge Doagh station on the Ballymena and Larne Railway's branch.",
+  "history": "The Belfast and Ballymena Railway opened the station on 11 April 1848. It was renamed Ballyclare and Doagh in October 1858, then Doagh again on 3 November 1884, the same day Ballynure Road became Ballyclare Junction. By the end it was served by very few trains, and it closed to passengers on 29 June 1970.",
+  "address": "Doagh, County Antrim",
+  "lat": 54.717682,
+  "lng": -6.022253,
+  "wikidata": "Q5286462",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Weed-spraying_train%2C_Doagh_station.jpg", "caption": "Weed-spraying train, Doagh station (1983)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Weed-spraying_train,_Doagh_station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

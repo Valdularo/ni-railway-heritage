@@ -1,0 +1,88 @@
+{
+  "id": "gnri-banbridge-newcastle",
+  "name": "GNR(I) Banbridge–Newcastle",
+  "subtitle": "Great Northern Railway (Ireland)",
+  "opened": 1880,
+  "closed": 1955,
+  "length_miles": 22,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "This Great Northern line ran east from Banbridge through Katesbridge to Ballyroney, and from 1906 on through Ballyward and Leitrim to Castlewellan. There it joined the Belfast and County Down Railway's line from Newcastle, and GNR trains ran through to Newcastle at the foot of the Mournes, giving the resort a route to Banbridge, Scarva and Lisburn.",
+  "history": "The Great Northern Railway (Ireland) opened the line from Banbridge to Corbet on 1 March 1880 and on to Katesbridge and Ballyroney on 14 December 1880. For 26 years Ballyroney was the end of the line. On 24 March 1906 the GNR opened its extension from Ballyroney to Castlewellan on the same day that the BCDR opened its line from Newcastle to Castlewellan, and the GNR had running powers over it into Newcastle. Halts were added at Poland's Bridge and Drumadonald in 1932.",
+  "closure": "The BCDR's own line from Belfast to Newcastle closed on 16 January 1950, but GNR trains from Banbridge kept Newcastle station open. The GNR Board closed the line on 2 May 1955. The Castlewellan station site is now an industrial estate.",
+  "stations": [
+    {
+      "name": "Banbridge",
+      "status": "closed",
+      "notes": "Junction for Lisburn and Scarva. Closed 30 April 1956."
+    },
+    {
+      "name": "Corbet",
+      "status": "closed",
+      "notes": "Opened 1 March 1880; closed 2 May 1955."
+    },
+    {
+      "name": "Poland's Bridge Halt",
+      "status": "closed",
+      "notes": "Halt with no platform. Opened 2 October 1932; closed 2 May 1955."
+    },
+    {
+      "name": "Katesbridge",
+      "status": "closed",
+      "notes": "Opened 14 December 1880; closed 2 May 1955."
+    },
+    {
+      "name": "Ballyroney",
+      "status": "closed",
+      "notes": "Terminus 1880–1906. Closed 2 May 1955."
+    },
+    {
+      "name": "Drumadonald",
+      "status": "closed",
+      "notes": "Opened 2 October 1932; closed 2 May 1955."
+    },
+    {
+      "name": "Ballyward",
+      "status": "closed",
+      "notes": "Opened 24 March 1906; closed 2 May 1955."
+    },
+    {
+      "name": "Leitrim",
+      "status": "closed",
+      "notes": "Opened 1906; closed 2 May 1955."
+    },
+    {
+      "name": "Castlewellan",
+      "status": "closed",
+      "notes": "Junction of the GNR and BCDR lines. Opened 24 March 1906; closed 2 May 1955."
+    },
+    {
+      "name": "Newcastle",
+      "status": "closed",
+      "notes": "Reached over the BCDR line from Castlewellan. GNR trains ran until 2 May 1955."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1880,
+      "event": "Line opens to Corbet on 1 March and to Ballyroney on 14 December"
+    },
+    {
+      "year": 1906,
+      "event": "Extended to Castlewellan on 24 March; GNR trains run through to Newcastle"
+    },
+    {
+      "year": 1932,
+      "event": "Poland's Bridge and Drumadonald halts open"
+    },
+    {
+      "year": 1950,
+      "event": "BCDR line from Belfast to Newcastle closes; GNR trains continue"
+    },
+    {
+      "year": 1955,
+      "event": "Line closes on 2 May"
+    }
+  ],
+  "colour": "#23eaae",
+  "company_id": "gnri"
+}

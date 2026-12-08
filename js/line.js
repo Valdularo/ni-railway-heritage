@@ -29,8 +29,10 @@
 //   closure      string?  — closure circumstances (historical only)
 //   stations     array    — [{ name, status, notes? }]
 //   timeline     array    — [{ year, event }]
-//   trains       array?   — [{ id, years }]
+//   trains       array?   — [{ id, years?, past? }] past: true lists it under
+//                           "Earlier rolling stock" on a line still open
 //   images       array?   — [{ file, caption }]
+//   sources      array?   — [{ name, url?, by? }] credited under the history
 // -------------------------------------------------------
 
 // Read the line ID from the URL query string
@@ -189,34 +191,52 @@ function buildPage(d, stationCoords = {}) {
     ? '<span>Status: <strong style="color:#1D9E75">Operational</strong></span>'
     : '<span>Closed: <strong>' + d.closed + '</strong></span>';
 
+  // Sources credit line — same format as on station pages
+  const sourcesHtml = d.sources && d.sources.length > 0
+    ? '<p class="stn-sources"><span>Sources</span>' + d.sources.map(function(src) {
+        const label = escapeHtml(src.name) + (src.by ? ' (' + escapeHtml(src.by) + ')' : '');
+        return src.url ? '<a href="' + escapeHtml(src.url) + '" target="_blank" rel="noopener">' + label + '</a>' : label;
+      }).join(' · ') + '</p>'
+    : '';
+
   // The second narrative section varies by status:
   // current lines show a "Service" section; historical lines show "Closure"
   const historyOrService = d.status === 'operational'
     ? `<section class="line-section">
         <h2>Service</h2>
         <p>${d.service}</p>
+        ${sourcesHtml}
       </section>`
     : `<section class="line-section">
         <h2>Closure</h2>
         <p>${d.closure}</p>
+        ${sourcesHtml}
       </section>`;
 
-  // Rolling stock section — only rendered if the JSON includes a trains array
+  // Rolling stock section — only rendered if the JSON includes a trains array.
+  // On a line that is still open, stock marked "past" is listed separately
+  // under "Earlier rolling stock", so today's trains come first.
+  const trainItem = function(t) {
+    // Name and years are filled in from the train's own JSON by
+    // fillTrainLinks() once the page is on screen; the id and the
+    // optional "years" in the line JSON are only a fallback.
+    return '<a class="line-train-item" data-train-id="' + escapeHtml(t.id) + '" href="train.html?id=' + encodeURIComponent(t.id) + '">' +
+      '<span class="line-train-name">' + escapeHtml(t.id) + '</span>' +
+      '<span class="line-train-years">' + escapeHtml(t.years || '') + '</span>' +
+      '<span class="line-train-arrow">→</span>' +
+      '</a>';
+  };
+  const nowTrains  = (d.trains || []).filter(function(t) { return !t.past; });
+  const pastTrains = (d.trains || []).filter(function(t) { return t.past; });
   const trainsHtml = d.trains && d.trains.length > 0
     ? '<section class="line-section">' +
       '<h2>Rolling Stock</h2>' +
-      '<div class="line-trains-list">' +
-      d.trains.map(function(t) {
-        // Name and years are filled in from the train's own JSON by
-        // fillTrainLinks() once the page is on screen; the id and the
-        // optional "years" in the line JSON are only a fallback.
-        return '<a class="line-train-item" data-train-id="' + escapeHtml(t.id) + '" href="train.html?id=' + encodeURIComponent(t.id) + '">' +
-          '<span class="line-train-name">' + escapeHtml(t.id) + '</span>' +
-          '<span class="line-train-years">' + escapeHtml(t.years || '') + '</span>' +
-          '<span class="line-train-arrow">→</span>' +
-          '</a>';
-      }).join('') +
-      '</div>' +
+      (nowTrains.length && pastTrains.length ? '<h3 class="line-trains-sub">In service today</h3>' : '') +
+      (nowTrains.length ? '<div class="line-trains-list">' + nowTrains.map(trainItem).join('') + '</div>' : '') +
+      (pastTrains.length
+        ? '<h3 class="line-trains-sub">Earlier rolling stock</h3>' +
+          '<div class="line-trains-list">' + pastTrains.map(trainItem).join('') + '</div>'
+        : '') +
       '</section>'
     : '';
 
@@ -243,6 +263,9 @@ function buildPage(d, stationCoords = {}) {
         <a href="index.html?highlight=${d.id}" class="btn-view-map">View on map</a>
         ${isClosedLine(d.id)
           ? `<a href="index.html?highlight=${d.id}&amp;oldmap=1" class="btn-view-map btn-old-map" title="Show the line over the Ordnance Survey map of 1898–1902">See it on the 1900 map</a>`
+          : ''}
+        ${!isClosedLine(d.id)
+          ? `<a href="https://www.translink.co.uk/timetables" class="btn-view-map btn-timetable" target="_blank" rel="noopener" title="Search NI Railways timetables on the Translink website">Timetables on Translink ↗</a>`
           : ''}
       </div>
       <div id="line-mini-map"></div>

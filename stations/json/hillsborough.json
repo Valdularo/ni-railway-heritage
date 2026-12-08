@@ -1,0 +1,15 @@
+{
+  "id": "hillsborough",
+  "name": "Hillsborough",
+  "opened": "13 July 1863",
+  "closed": "30 April 1956",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Knockmore–Banbridge"],
+  "overview": "Hillsborough station served the village of Hillsborough, the first station on the line south from Knockmore Junction.",
+  "history": "The Banbridge, Lisburn and Belfast Railway opened the station on 13 July 1863, with the first section of its line from Knockmore Junction to Dromore. The company was taken over by the Great Northern Railway (Ireland) in 1877. The station closed on 30 April 1956. A new station at Hillsborough was suggested in the All-Island Strategic Rail Review of July 2024.",
+  "address": "County Down",
+  "lat": 54.470044,
+  "lng": -6.086925,
+  "wikidata": "Q5763734"
+}

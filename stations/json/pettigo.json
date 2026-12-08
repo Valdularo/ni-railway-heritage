@@ -1,0 +1,19 @@
+{
+  "id": "pettigo",
+  "name": "Pettigo",
+  "opened": "13 June 1866",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Bundoran Branch"],
+  "overview": "Pettigo station served the border village of Pettigo in County Donegal, and was the nearest station for pilgrims to St Patrick's Purgatory on Lough Derg.",
+  "history": "The Enniskillen and Bundoran Railway opened the station on 13 June 1866. Pilgrims to Lough Derg were its main traffic. After partition it lay in the Irish Free State between two stations in County Fermanagh, and the line crossed the border on both sides of it, so it became a customs post. From 1941 the Bundoran Express from Dublin ran non-stop through Northern Ireland and called only at Pettigo on the branch. The station closed on 1 October 1957.",
+  "address": "County Donegal",
+  "lat": 54.547514,
+  "lng": -7.83122,
+  "wikidata": "Q7179337",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pettigoe_Railway_Station_-_geograph.org.uk_-_449826.jpg", "caption": "Pettigoe Railway Station (2007)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Pettigoe_Railway_Station_-_geograph.org.uk_-_449826.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Pettigo_and_the_railway_station_and_a_goat_%28Spot_the_goat_before_the_train_comes%21%29.jpg/960px-Pettigo_and_the_railway_station_and_a_goat_%28Spot_the_goat_before_the_train_comes%21%29.jpg", "caption": "Pettigo and the railway station and a goat (Spot the goat before the train comes!) (2021)", "credit": {"author": "Robert French", "license": "No restrictions", "source": "https://commons.wikimedia.org/wiki/File:Pettigo_and_the_railway_station_and_a_goat_(Spot_the_goat_before_the_train_comes!).jpg", "source_name": "Wikimedia Commons", "license_url": "https://www.flickr.com/commons/usage/"} }
+  ]
+}

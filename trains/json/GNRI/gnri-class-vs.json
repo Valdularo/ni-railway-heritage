@@ -1,0 +1,32 @@
+{
+  "id": "gnri-class-vs",
+  "name": "GNR(I) Class VS",
+  "type": "Steam Tender Locomotive",
+  "manufacturer": "Beyer, Peacock & Co, Manchester",
+  "operator": "Great Northern Railway (Ireland) → UTA / CIÉ",
+  "era": "steam",
+  "introduced": 1948,
+  "retired": 1965,
+  "status": "scrapped",
+  "number_built": "5",
+  "fleet_numbers": "206–210",
+  "summary": "The GNR's last new steam engines, five streamlined-looking 4-4-0s named after rivers, built for the Enterprise.",
+  "lines": ["enterprise", "belfast-newry"],
+  "overview": "The VS class of 1948 was a simple-expansion version of the V class compounds, with three cylinders, smoke deflectors and large Stanier-type tenders. The 4-4-0 layout was chosen because the turntables and shops at Dundalk could not take anything bigger. They were named Liffey, Boyne, Lagan, Foyle and Erne.",
+  "history": "They shared the heaviest Dublin–Belfast expresses and the non-stop Enterprise with the V class. At the 1958 split three went to CIÉ and two to the Ulster Transport Authority, which renumbered them 58 and 59. CIÉ sold No. 207 to the UTA in 1963, and it worked main-line and suburban trains from Belfast. All five had been scrapped by 1965.",
+  "specifications": {
+    "wheel_arrangement": "4-4-0",
+    "cylinders": "three, 15¼ × 26 in",
+    "driving_wheels": "6 ft 7 in",
+    "boiler_pressure": "220 psi",
+    "tractive_effort": "21,469 lbf"
+  },
+  "sources": [
+    { "title": "GNRI Class VS — Wikipedia", "url": "https://en.wikipedia.org/wiki/GNRI_Class_VS" }
+  ],
+  "commons_category": "GNRI Class VS",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/GN%28I%29_4-4-0_at_Dublin_Amiens_St.%2C_1955_-_geograph.org.uk_-_5308670.jpg/960px-GN%28I%29_4-4-0_at_Dublin_Amiens_St.%2C_1955_-_geograph.org.uk_-_5308670.jpg", "caption": "GN(I) 4-4-0 at Dublin Amiens St., 1955", "credit": {"author": "Ben Brooksbank", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:GN(I)_4-4-0_at_Dublin_Amiens_St.,_1955_-_geograph.org.uk_-_5308670.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

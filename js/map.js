@@ -10,6 +10,7 @@
 //   data/stations.geojson          — current station points
 //   lines/geo-json/<id>.geojson    — individual historical/tramway line files
 //   data/<id>-stations.geojson     — historical station point files
+//   data/former-stations.geojson   — closed stations on lines still in use
 //
 // Line metadata (colours, IDs, station file paths) comes
 // from LINES_CONFIG (lines-config.js), which must be
@@ -281,28 +282,87 @@ function addSidebarButton(name, type, color, onClick, infoId) {
 // Builds the "To Rep. of Ireland" markers for a line whose
 // LINES_CONFIG entry has a border list. Each is a circle in
 // the line's colour holding an arrow turned to point along
-// the track into the Republic, with a label beside it saying
-// where the line went next. The label sits on the side the
-// arrow points to. Returned markers are added to the line's
-// layer group so they show and hide with the line.
+// the track into the Republic. Hovering (or tapping) it
+// shows a label saying where the line went next, on the side
+// the arrow points to. The circle shrinks as the map zooms
+// out (see sizeBorderArrows). Returned markers are added to
+// the line's layer group so they show and hide with the line.
 function borderArrows(conf) {
   if (!conf || !conf.border) return [];
   return conf.border.map(function(b) {
     const labelLeft = Math.sin(b.bearing * Math.PI / 180) < 0;
     const html =
-      '<div class="border-arrow' + (labelLeft ? ' label-left' : '') + '" style="--line-color:' + conf.colour + '">' +
+      '<div class="border-arrow" style="--line-color:' + conf.colour + '">' +
         '<span class="border-arrow-icon" style="transform:rotate(' + b.bearing + 'deg)">' +
           '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L20 13 H15 V21 H9 V13 H4 Z"/></svg>' +
         '</span>' +
-        '<span class="border-arrow-label"><strong>To Rep. of Ireland</strong>' +
-          (b.to ? '<span>' + b.to + '</span>' : '') +
-        '</span>' +
       '</div>';
-    return L.marker([b.lat, b.lng], {
+    const label =
+      '<strong>To Rep. of Ireland</strong>' +
+      (b.to ? '<span>' + b.to + '</span>' : '');
+    const marker = L.marker([b.lat, b.lng], {
       icon: L.divIcon({ className: 'border-arrow-marker', html: html, iconSize: [26, 26], iconAnchor: [13, 13] }),
-      interactive: false,
       keyboard: false
     });
+    marker.bindTooltip(label, {
+      direction: labelLeft ? 'left' : 'right',
+      offset: [labelLeft ? -10 : 10, 0],
+      className: 'border-arrow-label' + (labelLeft ? ' label-left' : ''),
+      opacity: 1
+    });
+    // The tooltip takes its accent colour from the line
+    marker.on('tooltipopen', function(e) {
+      e.tooltip.getElement().style.setProperty('--line-color', conf.colour);
+    });
+    return marker;
+  });
+}
+
+// -------------------------------------------------------
+// sizeBorderArrows()
+// -------------------------------------------------------
+// Sets the border arrows' size for the current zoom level
+// (a CSS variable on the map container): small when zoomed
+// out over the whole island, full size from zoom 10 in.
+function sizeBorderArrows() {
+  const z = map.getZoom();
+  const size = z <= 7 ? 14 : z === 8 ? 18 : z === 9 ? 22 : 26;
+  map.getContainer().style.setProperty('--border-arrow-size', size + 'px');
+}
+map.on('zoomend', sizeBorderArrows);
+sizeBorderArrows();
+
+// -------------------------------------------------------
+// addFormerRoutes(conf, group)
+// -------------------------------------------------------
+// Draws the old routes listed in a current line's
+// formerRoutes (LINES_CONFIG) as dotted lines in the line's
+// colour, e.g. the approach to Great Victoria Street that
+// closed when Grand Central opened. They go in the line's own
+// layer group, so they show and hide with the line.
+function addFormerRoutes(conf, group) {
+  if (!conf || !conf.formerRoutes) return;
+  conf.formerRoutes.forEach(function(file) {
+    fetch(file)
+      .then(r => r.json())
+      .then(data => {
+        const credit = (data.features[0] && data.features[0].properties.attribution) || null;
+        group.addLayer(L.geoJSON(data, {
+          style: { color: '#1a1a2e', weight: 7, opacity: 0.35, dashArray: '2 7', lineCap: 'round', lineJoin: 'round' }
+        }));
+        group.addLayer(L.geoJSON(data, {
+          attribution: credit,
+          style: { color: conf.colour, weight: 3.5, opacity: 1, dashArray: '2 7', lineCap: 'round', lineJoin: 'round' },
+          onEachFeature: function(feature, lyr) {
+            const p = feature.properties;
+            lyr.bindPopup(
+              '<strong>' + p.name + '</strong><br>' +
+              conf.name + ' · ' + p.year_opened + '–' + p.year_closed + '<br><br>' +
+              '<em>' + p.description + '</em>'
+            );
+          }
+        }));
+      });
   });
 }
 
@@ -354,6 +414,7 @@ const currentPromise = fetch('data/current-network.geojson')
       const conf = LINES_CONFIG.current.find(function(l) { return l.mapName === name; });
       const trackGroup = L.featureGroup([outerLayer, innerLayer].concat(borderArrows(conf))); // featureGroup so getBounds() works
       currentLayers[name] = trackGroup;
+      addFormerRoutes(conf, trackGroup);
 
       addLegendEntry(name, colour);
       const infoId = currentLineInfoIds[name] || null;
@@ -483,6 +544,7 @@ function loadHistoricalStations(lineId, file, colour) {
         onEachFeature: function(feature, layer) {
           const p  = feature.properties;
           const id = stationToId(p.name); // convert display name to URL slug
+          layer.stationId = id;
 
           layer.bindTooltip(p.name, {
             permanent: false,
@@ -500,6 +562,7 @@ function loadHistoricalStations(lineId, file, colour) {
 
       });
 
+      layer.allMarkers = layer.getLayers(); // kept so de-duplicated ones can return
       historicalStationLayers[lineId] = layer;
       syncStationsToLines(); // shown only while its line is shown
     });
@@ -600,6 +663,7 @@ const stationLayer = L.geoJSON(null, {
     const displayName = stationDisplayNames[rawName] || rawName;
     const id = stationToId(rawName);
     layer.stationLines = currentStationLines[id] || [];
+    layer.stationId = id;
     currentStationMarkers.push(layer);
 
     layer.bindTooltip(displayName, {
@@ -629,6 +693,52 @@ fetch('data/stations.geojson')
   });
 
 // -------------------------------------------------------
+// FORMER STATIONS ON TODAY'S LINES
+// -------------------------------------------------------
+// Closed stations on lines that are still open (York Road,
+// Templepatrick, Goraghwood …), drawn as small grey markers.
+// Each follows the current lines it was on (properties.lines,
+// LINES_CONFIG ids) and is shown while any of them is shown.
+const formerStationMarkers = [];
+const formerStationLayer = L.layerGroup().addTo(map);
+
+fetch('data/former-stations.geojson')
+  .then(r => r.json())
+  .then(data => {
+    L.geoJSON(data, {
+      pointToLayer: function(feature, latlng) {
+        return L.circleMarker(latlng, {
+          radius: 4,
+          fillColor: '#9aa3ad',
+          color: 'white',
+          weight: 1.5,
+          opacity: 1,
+          fillOpacity: 0.95,
+          pane: 'stationsPane'
+        });
+      },
+      onEachFeature: function(feature, layer) {
+        const p = feature.properties;
+        const id = p.id || stationToId(p.name);
+        layer.stationId = id;
+        layer.stationLines = (p.lines || [p.line]).map(function(lineId) {
+          const conf = LINES_CONFIG.current.find(function(l) { return l.id === lineId; });
+          return conf ? conf.mapName : null;
+        }).filter(Boolean);
+        formerStationMarkers.push(layer);
+        layer.bindTooltip(p.name + ' (closed)', { permanent: false, direction: 'top', offset: [0, -6] });
+        layer.bindPopup(
+          '<strong>' + p.name + '</strong><br>' +
+          '<span style="font-size:11px;color:#888;">Closed station on a line still in use</span><br>' +
+          '<span style="font-size:11px;color:#666;">' + (p.notes || '') + '</span><br>' +
+          '<a href="station.html?id=' + id + '" style="font-size:12px;color:#1D9E75;">View station info →</a>'
+        );
+      }
+    });
+    syncStationsToLines();
+  });
+
+// -------------------------------------------------------
 // syncStationsToLines()
 // -------------------------------------------------------
 // Shows each station only while at least one line it is on
@@ -637,14 +747,14 @@ fetch('data/stations.geojson')
 // lines that call there (from LINES_CONFIG station lists).
 // A current station on no listed line follows the network
 // as a whole. Called after any line is shown or hidden.
+//
+// A station shared by several shown lines (a junction such
+// as Goraghwood or Enniskillen) is drawn once: a current
+// station marker wins, then the first shown historical or
+// tramway line in LINES_CONFIG order, then the grey marker
+// for a closed station on a line still in use.
 function syncStationsToLines() {
-  Object.keys(historicalStationLayers).forEach(function(id) {
-    const line = historicalLayers[id] || tramwayLayers[id];
-    const on = !!line && map.hasLayer(line);
-    const stations = historicalStationLayers[id];
-    if (on && !map.hasLayer(stations)) stations.addTo(map);
-    if (!on && map.hasLayer(stations)) map.removeLayer(stations);
-  });
+  const drawn = {}; // station id -> already has a marker
 
   const anyCurrentOn = Object.keys(currentLayers).some(function(name) {
     return map.hasLayer(currentLayers[name]);
@@ -655,8 +765,35 @@ function syncStationsToLines() {
           return currentLayers[name] && map.hasLayer(currentLayers[name]);
         })
       : anyCurrentOn;
+    if (on) drawn[marker.stationId] = true;
     if (on && !stationLayer.hasLayer(marker)) stationLayer.addLayer(marker);
     if (!on && stationLayer.hasLayer(marker)) stationLayer.removeLayer(marker);
+  });
+
+  [...LINES_CONFIG.historical, ...LINES_CONFIG.tramway].forEach(function(conf) {
+    const stations = historicalStationLayers[conf.id];
+    if (!stations) return;
+    const line = historicalLayers[conf.id] || tramwayLayers[conf.id];
+    const on = !!line && map.hasLayer(line);
+    if (!on) {
+      if (map.hasLayer(stations)) map.removeLayer(stations);
+      return;
+    }
+    stations.allMarkers.forEach(function(marker) {
+      const dup = drawn[marker.stationId];
+      drawn[marker.stationId] = true;
+      if (dup && stations.hasLayer(marker)) stations.removeLayer(marker);
+      if (!dup && !stations.hasLayer(marker)) stations.addLayer(marker);
+    });
+    if (!map.hasLayer(stations)) stations.addTo(map);
+  });
+
+  formerStationMarkers.forEach(function(marker) {
+    const on = !drawn[marker.stationId] && marker.stationLines.some(function(name) {
+      return currentLayers[name] && map.hasLayer(currentLayers[name]);
+    });
+    if (on && !formerStationLayer.hasLayer(marker)) formerStationLayer.addLayer(marker);
+    if (!on && formerStationLayer.hasLayer(marker)) formerStationLayer.removeLayer(marker);
   });
 }
 

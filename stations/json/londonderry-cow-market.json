@@ -1,0 +1,18 @@
+{
+  "id": "londonderry-cow-market",
+  "name": "Londonderry Cow Market",
+  "opened": "19 April 1847",
+  "closed": "18 April 1850",
+  "status": "closed",
+  "operator": "Londonderry and Enniskillen Railway",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Cow Market was the first Londonderry terminus of the Londonderry and Enniskillen Railway, on the west bank of the Foyle just short of the later Foyle Road station.",
+  "history": "The Londonderry & Enniskillen Railway opened this as its first Derry terminus on 19 April 1847, when the line to Strabane opened. It stood about a mile south of the walled city. It was officially just 'Londonderry', but it is often called Gallows Strand after the district, or Cow Market after the fields beside it that held an annual cattle fair. The station was very basic, with offices and an engine shed, and the company ran road coaches to carry passengers into the city. A report at the time called it awkward for both passengers and goods. Four trains a day ran each way, two of them carrying mail for onward road connections to Dublin and Sligo. An extension to Foyle Road, closer to the centre, opened on 18 April 1850, and this station closed to passengers that day. The site stayed in railway use: the engine shed became the company's locomotive and wagon works, which carried on under the Irish North Western and then the GNR(I) until 1899, when repairs moved to Dundalk. It then became part of an enlarged engine shed for Derry.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/l/londonderry_cow_market/index.shtml", "by": "Jim McBride & Paul Wright" }
+  ],
+  "address": "Londonderry",
+  "lat": 54.987329,
+  "lng": -7.333008,
+  "wikidata": "Q6671197"
+}

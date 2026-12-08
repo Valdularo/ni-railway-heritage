@@ -1,13 +1,16 @@
 {
   "id": "brookhill",
   "name": "Brookhill",
-  "opened": 1871,
-  "closed": 2003,
+  "opened": "1933",
+  "closed": "12 September 1960",
   "status": "closed",
   "operator": "Translink NI Railways",
   "lines": ["Antrim–Lisburn Line"],
-  "overview": "Brookhill was a halt on the southern section of the Antrim–Lisburn line, situated between Ballinderry and Brookmount as the branch descended towards Knockmore Junction near Lisburn. It served the rural area on the outskirts of Lisburn and provided a stopping point for passengers in the final stretch of the branch.",
-  "history": "Brookhill Halt occupied a quiet spot on the approach to Lisburn, serving the scattered farms and small settlements in this part of County Antrim and County Down borderland. As the line neared its southern terminus at Knockmore Junction, the landscape became more suburban in character with the expansion of Lisburn during the twentieth century. The halt closed in 2003 when Translink ended passenger services on the Antrim–Lisburn branch.",
+  "overview": "Brookhill was a halt on the southern section of the Antrim–Lisburn line, beside the Ballinderry Road bridge three miles north of Knockmore Junction.",
+  "history": "Brookhill Halt was opened by the Great Northern Railway (Ireland) in 1933, three miles north of Knockmore Junction beside the Ballinderry Road bridge. At first there was no platform at all, but one was built on the west side of the line within a few years. Local trains between Belfast Great Victoria Street and Antrim called here; by 1956 there were four trains to Antrim, one to Crumlin and eight towards Belfast on weekdays. The halt passed to the Ulster Transport Authority in 1958 and closed on 12 September 1960, when passenger services on the branch were withdrawn. The branch itself reopened to passengers in 1974, but Brookhill was not revived, and nothing of it survives.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/b/brookhill_halt/index.shtml", "by": "Les Fifoot & Paul Wright" }
+  ],
   "lat": 54.5337,
   "lng": -6.1612,
   "commons_files": ["Railway, Brookhill near Lisburn - geograph.org.uk - 1198355.jpg", "Railway bridge, Brookhill near Lisburn - geograph.org.uk - 2583782.jpg", "Railway milepost, Brookhill near Lisburn - geograph.org.uk - 4098346.jpg"],

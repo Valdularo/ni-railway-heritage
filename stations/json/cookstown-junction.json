@@ -1,0 +1,23 @@
+{
+  "id": "cookstown-junction",
+  "name": "Cookstown Junction",
+  "opened": "11 April 1848",
+  "closed": "17 October 1976",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Cookstown Branch"],
+  "former_names": [
+    { "name": "Drumsough Junction" }
+  ],
+  "overview": "Cookstown Junction was where the branch to Randalstown, Magherafelt and Cookstown left the main line between Antrim and Ballymena, in the townland of Drumsough outside Randalstown.",
+  "history": "The Belfast and Ballymena Railway opened the station on 11 April 1848 as Drumsough Junction, where its short branch to Randalstown left the main line. After the branch was extended to Cookstown in 1856 the station became Cookstown Junction. It was a single island platform, where passengers changed for Magherafelt, Cookstown and Draperstown and for the Derry Central line to Macfin. Passenger trains on the branch ended on 28 August 1950. Main-line trains kept calling: the station was renamed Drumsough Junction in April 1976 and closed on 17 October 1976.",
+  "address": "County Antrim",
+  "lat": 54.749542,
+  "lng": -6.26404,
+  "wikidata": "Q5167210",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Drumsough_Station_-_geograph.org.uk_-_397609.jpg", "caption": "Drumsough Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Drumsough_Station_-_geograph.org.uk_-_397609.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Steam_hauled_special_at_Drumsough_-_1979_%28geograph_3600776%29.jpg", "caption": "Steam hauled special at Drumsough - 1979", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_hauled_special_at_Drumsough_-_1979_(geograph_3600776).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Drumsough_-_geograph-3749142-by-Albert-Bridge.jpg", "caption": "Drumsough (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Drumsough_-_geograph-3749142-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

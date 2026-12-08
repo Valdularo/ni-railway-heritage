@@ -18,10 +18,21 @@
 //
 // Current lines only:
 //   mapName     — matches feature.properties.name in current-network.geojson
+//   historic    — optional; the line as it was when its closed stations were
+//                 still open, for the "Historical railways" box on station
+//                 pages: { name (company or route of the time), stations
+//                 (every station ever on the route, in order, including ones
+//                 still open), short (company abbreviation for the tab,
+//                 e.g. 'NCC'), before / after (optional text for what lay
+//                 beyond the first / last station) }. Closed stations' map
+//                 markers are in data/former-stations.geojson.
 //
 // Historical / tramway lines only:
 //   file        — path to .geojson file
 //   stationFile — path to station .geojson (if stations exist for this line)
+//   formerRoutes — (current lines) .geojson files of old routes the line's
+//                 trains once took, e.g. the approach to Great Victoria
+//                 Street; drawn dotted in the line's colour
 
 const LINES_CONFIG = {
 
@@ -35,6 +46,15 @@ const LINES_CONFIG = {
       desc: 'Running south from Belfast through Lisburn, Lurgan and Portadown to Newry. Also forms the northern section of the Enterprise cross-border service.',
       service: 'Approximately 2 trains per hour between Belfast Grand Central and Lisburn, reducing to hourly south of Lisburn. Additional peak services operate on weekdays.',
       stations: ['belfast-grand-central', 'adelaide', 'balmoral', 'finaghy', 'dunmurry', 'derriaghy', 'lambeg', 'hilden', 'lisburn', 'moira', 'lurgan', 'portadown', 'scarva', 'poyntzpass', 'newry'],
+      historic: {
+        name: 'Great Northern Railway (Ireland)',
+        short: 'GNR',
+        stations: [
+          'great-victoria-street', 'adelaide', 'balmoral', 'finaghy', 'dunmurry', 'derriaghy', 'lambeg', 'hilden',
+          'lisburn', 'knockmore', 'maze', 'broomhedge-halt', 'damhead', 'moira', 'pritchards-bridge', 'lurgan', 'goodyear-halt', 'seagoe',
+          'portadown', 'tanderagee', 'scarva', 'poyntzpass', 'goraghwood', 'newry'
+        ]
+      },
       trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
@@ -46,6 +66,14 @@ const LINES_CONFIG = {
       desc: 'One of the busiest commuter routes in Northern Ireland, running east along the southern shore of Belfast Lough to the seaside town of Bangor.',
       service: 'Approximately 2–3 trains per hour throughout the day, with additional peak services on weekdays.',
       stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'titanic-quarter', 'sydenham', 'holywood', 'marino', 'cultra', 'seahill', 'helens-bay', 'carnalea', 'bangor-west', 'bangor'],
+      historic: {
+        name: 'Belfast and County Down Railway',
+        short: 'BCDR',
+        stations: [
+          'queens-quay', 'ballymacarrett', 'victoria-park', 'sydenham', 'tillysburn', 'kinnegar', 'holywood', 'marino', 'cultra',
+          'craigavad', 'seahill', 'helens-bay', 'crawfordsburn', 'carnalea', 'bangor-west', 'bangor'
+        ]
+      },
       trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
@@ -57,6 +85,15 @@ const LINES_CONFIG = {
       desc: 'Running north along the Antrim coast to Larne Harbour, connecting Belfast with the busiest port in Northern Ireland and ferry services to Scotland.',
       service: 'Approximately 2 trains per hour between Belfast Grand Central and Carrickfergus, with hourly service continuing to Larne. Additional peak services operate on weekdays.',
       stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'york-street', 'whiteabbey', 'jordanstown', 'greenisland', 'trooperslane', 'clipperstown', 'carrickfergus', 'downshire', 'whitehead', 'ballycarry', 'magheramorne', 'glynn', 'larne-town', 'larne-harbour'],
+      historic: {
+        name: 'Northern Counties Committee',
+        short: 'NCC',
+        stations: [
+          'york-road', 'greencastle', 'whitehouse', 'whiteabbey', 'bleach-green', 'jordanstown', 'greenisland', 'trooperslane',
+          'mount', 'clipperstown', 'carrickfergus', 'barn', 'downshire', 'eden', 'kilroot', 'whitehead',
+          'ballycarry', 'magheramorne', 'glynn', 'larne-town', 'larne-harbour'
+        ]
+      },
       trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
@@ -64,10 +101,23 @@ const LINES_CONFIG = {
       name: 'Belfast–L/Derry',
       mapName: 'Belfast-L/Derry',
       colour: '#2980b9',
+      // Old routes drawn dotted in the line's colour, shown with the line
+      formerRoutes: ['data/gvs-approach.geojson'],
       sub: 'NI Railways · Operational',
       desc: 'The longest route on the NI Railways network at 95 miles, connecting Belfast with L/Derry via Antrim, Ballymena, Ballymoney and Coleraine.',
       service: 'Hourly service throughout the day between Belfast Grand Central and Derry~Londonderry, with additional peak services on weekdays. Some services extend to Portrush via the Coleraine–Portrush branch.',
-      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'york-street', 'mossley-west', 'antrim', 'ballymena', 'cullybackey', 'ballymoney', 'coleraine', 'castlerock', 'downhill', 'bellarena', 'derry-londonderry'],
+      stations: ['belfast-grand-central', 'botanic', 'city-hospital', 'lanyon-place', 'york-street', 'mossley-west', 'antrim', 'ballymena', 'cullybackey', 'ballymoney', 'coleraine', 'castlerock', 'bellarena', 'derry-londonderry'],
+      historic: {
+        name: 'Northern Counties Committee',
+        short: 'NCC',
+        stations: [
+          'york-road', 'greencastle', 'whitehouse', 'whiteabbey', 'monkstown', 'mossley', 'ballyclare-junction', 'ballyrobert',
+          'doagh-bbr', 'templepatrick', 'dunadry', 'muckamore', 'antrim', 'cookstown-junction', 'kellswater', 'andraid',
+          'ballymena', 'cullybackey', 'glarryford', 'killagan', 'dunloy', 'ballymoney', 'macfin', 'coleraine',
+          'barmouth', 'castlerock', 'downhill', 'umbra', 'magilligan', 'bellarena', 'limavady-junction', 'ballykelly',
+          'carrichue', 'faughanvale', 'eglinton', 'culmore', 'derry-londonderry'
+        ]
+      },
       trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
@@ -79,6 +129,13 @@ const LINES_CONFIG = {
       desc: 'A short but historically significant branch to the north Antrim coast. Site of the world\'s first electric railway in 1883.',
       service: 'Regular services connecting with Belfast–L/Derry trains at Coleraine. Some through services operate between Portrush and Belfast Grand Central.',
       stations: ['coleraine', 'university', 'duvarren', 'portrush'],
+      historic: {
+        name: 'Northern Counties Committee',
+        short: 'NCC',
+        stations: [
+          'coleraine', 'university', 'portstewart', 'duvarren', 'portrush'
+        ]
+      },
       trains: [{ id: 'caf-3000', name: 'CAF Class 3000' }, { id: 'caf-4000', name: 'CAF Class 4000' }]
     },
     {
@@ -91,7 +148,17 @@ const LINES_CONFIG = {
       desc: 'The flagship cross-border service connecting Belfast Grand Central with Dublin Connolly, operated jointly across both jurisdictions.',
       service: 'Approximately 8 services per day in each direction between Belfast Grand Central and Dublin Connolly, operated jointly by NI Railways and Iarnród Éireann. Advance booking recommended.',
       stations: ['belfast-grand-central', 'portadown', 'newry'],
-      trains: [{ id: 'de-dietrich', name: 'Enterprise De Dietrich coaches' }]
+      historic: {
+        name: 'Great Northern Railway (Ireland)',
+        short: 'GNR',
+        after: 'Dundalk (Republic of Ireland)',
+        stations: [
+          'great-victoria-street', 'adelaide', 'balmoral', 'finaghy', 'dunmurry', 'derriaghy', 'lambeg', 'hilden',
+          'lisburn', 'knockmore', 'maze', 'broomhedge-halt', 'damhead', 'moira', 'pritchards-bridge', 'lurgan', 'goodyear-halt', 'seagoe',
+          'portadown', 'tanderagee', 'scarva', 'poyntzpass', 'goraghwood', 'newry', 'adavoyle'
+        ]
+      },
+      trains: [{ id: 'ie-201', name: '201 Class locomotives' }, { id: 'de-dietrich', name: 'Enterprise De Dietrich coaches' }]
     }
   ],
 
@@ -104,7 +171,7 @@ const LINES_CONFIG = {
       stationFile: 'data/antrim-lisburn-stations.geojson',
       sub: 'Translink NI Railways · Closed 2003',
       desc: 'A cross-country branch connecting the Belfast–Dublin and Belfast–Londonderry main lines, threading through the Antrim countryside via Crumlin. Used as a passenger and diversionary route for over 130 years before closure in 2003.',
-      stations: ['antrim', 'aldergrove', 'crumlin', 'glenavy', 'legatiriff-halt', 'ballinderry', 'brookhill', 'brookmount', 'knockmore', 'lisburn']
+      stations: ['antrim', 'millars-bridge-halt', 'aldergrove', 'crumlin', 'glenavy', 'legatiriff-halt', 'ballinderry', 'brookhill', 'brookmount', 'knockmore', 'lisburn']
     },
     {
       id: 'gnri-portadown-derry',
@@ -115,7 +182,7 @@ const LINES_CONFIG = {
       stationFile: 'data/gnri-portadown-derry-stations.geojson',
       sub: 'Great Northern Railway (Ireland) · Closed 1965',
       desc: 'The "Derry Road" from Portadown via Dungannon, Omagh and Strabane to Derry Foyle Road. Its closure in 1965 left a swathe of mid-Ulster without a railway to this day.',
-      stations: ['portadown', 'annakeera-crossing', 'annaghmore', 'vernersbridge', 'trew-and-moy', 'dungannon', 'donaghmore', 'pomeroy', 'carrickmore', 'sixmilecross', 'beragh', 'omagh', 'mountjoy', 'newtownstewart', 'victoria-bridge', 'sion-mills', 'strabane', 'porthall', 'st-johnston', 'carrigans', 'derry-foyle-road']
+      stations: ['portadown', 'annakeera-crossing', 'annaghmore', 'vernersbridge', 'trew-and-moy', 'dungannon', 'donaghmore', 'pomeroy', 'carrickmore', 'sixmilecross', 'beragh', 'omagh', 'mountjoy', 'newtownstewart', 'victoria-bridge', 'sion-mills', 'strabane', 'porthall', 'carrickmore-donegal', 'st-johnston', 'carrigans', 'londonderry-cow-market', 'derry-foyle-road']
     },
     {
       id: 'gnri-cookstown-branch',
@@ -197,7 +264,7 @@ const LINES_CONFIG = {
       stationFile: 'data/bcdr-ardglass-stations.geojson',
       sub: 'Downpatrick, Killough & Ardglass Railway / BCDR · Closed 1950',
       desc: 'A state-aided light railway from Downpatrick to the herring port of Ardglass, worked by the BCDR.',
-      stations: ['downpatrick-loop-platform', 'ballynoe', 'bright-halt', 'killough', 'coney-island', 'ardglass']
+      stations: ['downpatrick-loop-platform', 'downpatrick-racecourse-platform', 'ballynoe', 'bright-halt', 'killough', 'coney-island', 'ardglass']
     },
     {
       id: 'ballycastle-railway',
@@ -248,6 +315,181 @@ const LINES_CONFIG = {
       sub: 'Ballymena & Larne Railway / NCC · Closed 1950',
       desc: 'The branch from Ballyboley Junction through Ballynure and Ballyclare to Doagh. Goods trains served Ballyclare paper mill until 1950.',
       stations: ['ballyboley-junction', 'ballynure', 'ballyclare-blr', 'doagh-blr']
+    },
+    {
+      id: 'ncc-cookstown-branch',
+      name: 'NCC Cookstown Branch',
+      colour: '#4a148c',
+      file: 'lines/geo-json/ncc-cookstown-branch.geojson',
+      stationFile: 'data/ncc-cookstown-stations.geojson',
+      sub: 'Belfast and Ballymena Railway / NCC · Closed 1950',
+      desc: 'From Cookstown Junction near Randalstown, across the Bann at Toome, to Castledawson, Magherafelt, Moneymore and Cookstown. Magherafelt was the junction for the Derry Central and Draperstown lines.',
+      stations: ['cookstown-junction', 'randalstown', 'staffordstown', 'toome-bridge', 'castledawson', 'magherafelt', 'moneymore', 'cookstown-ncc']
+    },
+    {
+      id: 'derry-central-railway',
+      name: 'Derry Central Railway',
+      colour: '#004d40',
+      file: 'lines/geo-json/derry-central-railway.geojson',
+      stationFile: 'data/derry-central-stations.geojson',
+      sub: 'Derry Central Railway / NCC · Closed 1950',
+      desc: 'From Magherafelt north through Maghera, Kilrea and Garvagh to Macfin Junction on the Ballymoney–Coleraine line. Opened 1880; passenger trains ended in 1950.',
+      stations: ['magherafelt', 'knockloughrim', 'maghera', 'upperlands', 'tamlaght', 'kilrea', 'garvagh', 'moneycarrie', 'aghadowey', 'curragh-bridge-halt', 'macfin']
+    },
+    {
+      id: 'draperstown-railway',
+      name: 'Draperstown Railway',
+      colour: '#b388ff',
+      file: 'lines/geo-json/draperstown-railway.geojson',
+      stationFile: 'data/draperstown-stations.geojson',
+      sub: 'Draperstown Railway / NCC · Closed 1930',
+      desc: 'The eight-mile branch from just south of Magherafelt through Desertmartin to Draperstown. Passenger trains ended in 1930; goods in 1950.',
+      stations: ['magherafelt', 'desertmartin', 'draperstown']
+    },
+    {
+      id: 'gnri-knockmore-banbridge',
+      name: 'GNR(I) Knockmore–Banbridge',
+      colour: '#880e4f',
+      file: 'lines/geo-json/gnri-knockmore-banbridge.geojson',
+      stationFile: 'data/gnri-knockmore-banbridge-stations.geojson',
+      sub: 'Banbridge, Lisburn and Belfast Railway / GNR(I) · Closed 1956',
+      desc: 'From Knockmore Junction, west of Lisburn, through Hillsborough and Dromore, over Dromore Viaduct, to Banbridge.',
+      stations: ['hillsborough', 'ballygowan-halt', 'magherabeg', 'dromore', 'ashfield-halt', 'mullafernaghan', 'banbridge']
+    },
+    {
+      id: 'gnri-scarva-banbridge',
+      name: 'GNR(I) Scarva–Banbridge',
+      colour: '#595131',
+      file: 'lines/geo-json/gnri-scarva-banbridge.geojson',
+      stationFile: 'data/gnri-scarva-banbridge-stations.geojson',
+      sub: 'Banbridge Junction Railway / GNR(I) · Closed 1955',
+      desc: 'The branch from the main line at Scarva along the Bann valley past Laurencetown and Lenaderg to Banbridge. Opened 1859; closed 1955.',
+      stations: ['scarva', 'laurencetown', 'lenaderg', 'smyths-siding', 'banbridge']
+    },
+    {
+      id: 'gnri-banbridge-newcastle',
+      name: 'GNR(I) Banbridge–Newcastle',
+      colour: '#23eaae',
+      file: 'lines/geo-json/gnri-banbridge-newcastle.geojson',
+      stationFile: 'data/gnri-banbridge-newcastle-stations.geojson',
+      sub: 'GNR(I) · Closed 1955',
+      desc: 'From Banbridge through Katesbridge and Ballyroney to Castlewellan, then over the BCDR to Newcastle. Opened 1880, extended 1906; closed 1955.',
+      stations: ['banbridge', 'corbet', 'polands-bridge-halt', 'katesbridge', 'ballyroney', 'drumadonald', 'ballyward', 'leitrim', 'castlewellan', 'newcastle']
+    },
+    {
+      id: 'gnri-goraghwood-warrenpoint',
+      name: 'GNR(I) Goraghwood–Warrenpoint',
+      colour: '#0288d1',
+      file: 'lines/geo-json/gnri-goraghwood-warrenpoint.geojson',
+      stationFile: 'data/gnri-goraghwood-warrenpoint-stations.geojson',
+      sub: 'NW&RR / GNR(I) / UTA · Closed 1965',
+      desc: 'The branch from Goraghwood on the Belfast–Dublin main line down into Newry and along the shore of the Newry River to the port of Warrenpoint on Carlingford Lough. Closed in January 1965.',
+      stations: ['goraghwood', 'newry-edward-street', 'newry-kilmorey-street', 'newry-dublin-bridge', 'narrow-water', 'warrenpoint']
+    },
+    {
+      id: 'gnri-goraghwood-armagh',
+      name: 'GNR(I) Goraghwood–Markethill–Armagh',
+      colour: '#afb42b',
+      file: 'lines/geo-json/gnri-goraghwood-armagh.geojson',
+      stationFile: 'data/gnri-goraghwood-armagh-stations.geojson',
+      sub: 'Newry & Armagh Railway / GNR(I) · Closed to passengers 1933',
+      desc: 'The hilly cross-country line from Goraghwood through the Lissummon tunnel, Glen Anne and Markethill to Armagh. Scene of the Armagh rail disaster of 1889. Passenger trains ended in 1933.',
+      stations: ['goraghwood', 'glen-anne', 'markethill', 'hamiltons-bawn', 'armagh']
+    },
+    {
+      id: 'gnri-armagh-keady',
+      name: 'GNR(I) Armagh–Keady–Castleblayney',
+      colour: '#e65100',
+      border: [{ lat: 54.18370, lng: -6.73536, bearing: 192, to: 'Creaghanroe & Castleblayney' }],
+      file: 'lines/geo-json/gnri-armagh-keady.geojson',
+      stationFile: 'data/gnri-armagh-keady-stations.geojson',
+      sub: 'CK&A / GNR(I) · Closed 1957',
+      desc: 'One of the last lines built in Ireland: south from Armagh over the Tassagh Viaduct to Keady and across the border to Castleblayney. Cut at the border in 1923; passengers ended 1932, goods 1957.',
+      stations: ['armagh', 'irish-street-halt', 'milford-armagh', 'ballyards', 'tassagh', 'keady', 'carnagh']
+    },
+    {
+      id: 'gnri-bundoran-branch',
+      name: 'GNR(I) Bundoran Branch',
+      colour: '#3949ab',
+      border: [{ lat: 54.48046, lng: -8.09162, bearing: 314, to: 'Ballyshannon & Bundoran' }],
+      file: 'lines/geo-json/gnri-bundoran-branch.geojson',
+      stationFile: 'data/gnri-bundoran-branch-stations.geojson',
+      sub: 'Enniskillen & Bundoran Railway / GNR(I) · Closed 1957',
+      desc: 'From Bundoran Junction through Irvinestown and Kesh, in and out of Donegal at Pettigo, past Lough Erne to Belleek and on to the seaside at Bundoran. Closed in 1957.',
+      stations: ['bundoran-junction', 'irvinestown', 'kesh', 'pettigo', 'castlecaldwell', 'belleek']
+    },
+    {
+      id: 'slncr-enniskillen-sligo',
+      name: 'Sligo, Leitrim & Northern Counties Railway',
+      colour: '#43a047',
+      border: [{ lat: 54.29145, lng: -7.89017, bearing: 245, to: 'Blacklion, Manorhamilton & Sligo' }],
+      file: 'lines/geo-json/slncr-enniskillen-sligo.geojson',
+      stationFile: 'data/slncr-enniskillen-sligo-stations.geojson',
+      sub: 'SL&NCR · Closed 1957',
+      desc: 'The independent cross-border line from Enniskillen past Florencecourt to Belcoo and on through Manorhamilton to Sligo. The last private railway in Ireland, closed in 1957.',
+      stations: ['enniskillen', 'florencecourt', 'abohill', 'belcoo']
+    },
+    {
+      id: 'ncc-limavady-dungiven',
+      name: 'NCC Limavady–Dungiven Branch',
+      colour: '#5e35b1',
+      file: 'lines/geo-json/ncc-limavady-dungiven.geojson',
+      stationFile: 'data/ncc-limavady-dungiven-stations.geojson',
+      sub: 'L&CR / NCC · Closed 1955',
+      desc: 'From Limavady Junction on the Derry line into Limavady, extended in 1883 up the Roe valley past Ardmore, Drumsurn and Derryork to Dungiven. Closed in stages from 1933 to 1955.',
+      stations: ['limavady-junction', 'broighter', 'limavady', 'ardmore', 'drumsurn', 'derryork', 'dungiven']
+    },
+    {
+      id: 'ncc-ballyclare-branch',
+      name: 'NCC Ballyclare Branch',
+      colour: '#90a4ae',
+      file: 'lines/geo-json/ncc-ballyclare-branch.geojson',
+      stationFile: 'data/ncc-ballyclare-branch-stations.geojson',
+      sub: 'B&NCR / NCC · Closed 1950',
+      desc: 'A short standard-gauge branch from Kingsbog Junction on the Belfast–Antrim line north to Ballyclare. Passengers until 1938, wartime goods until 1950.',
+      stations: ['ballyclare-ncc']
+    },
+    {
+      id: 'dngr-newry-greenore',
+      name: 'Dundalk, Newry & Greenore Railway',
+      colour: '#26a69a',
+      border: [{ lat: 54.11216, lng: -6.29184, bearing: 135, to: 'Omeath & Greenore' }],
+      file: 'lines/geo-json/dngr-newry-greenore.geojson',
+      stationFile: 'data/dngr-newry-greenore-stations.geojson',
+      sub: 'DN&GR (LNWR) · Closed 1951',
+      desc: 'The English-owned line from Newry Bridge Street down the western shore of Carlingford Lough to the ferry port of Greenore. Only its first few miles were in Northern Ireland. Closed at the end of 1951.',
+      stations: ['newry-bridge-street']
+    },
+    {
+      id: 'cdr-strabane-derry',
+      name: 'County Donegal Railways Strabane–Derry',
+      colour: '#c62828',
+      file: 'lines/geo-json/cdr-strabane-derry.geojson',
+      stationFile: 'data/cdr-strabane-derry-stations.geojson',
+      sub: 'Donegal Railway / CDRJC · Closed 1954',
+      desc: 'The narrow-gauge line from Strabane along the east bank of the Foyle through Donemana and New Buildings to Derry Victoria Road, so Donegal trains could reach Derry. Closed at the end of 1954.',
+      stations: ['strabane', 'ballymagorry', 'ballyheather-halt', 'donemana', 'cullion', 'desertone-halt', 'new-buildings', 'londonderry-victoria-road']
+    },
+    {
+      id: 'llsr-derry-buncrana',
+      name: 'Londonderry & Lough Swilly Railway',
+      colour: '#1e88e5',
+      border: [{ lat: 55.03761, lng: -7.36239, bearing: 310, to: 'Bridge End, Buncrana & Letterkenny' }],
+      file: 'lines/geo-json/llsr-derry-buncrana.geojson',
+      stationFile: 'data/llsr-derry-buncrana-stations.geojson',
+      sub: 'L&LSR · Closed 1953',
+      desc: 'The Derry end of the Lough Swilly system: from Graving Dock station past Gallagh Road to the border at Bridge End, and on to Buncrana, Letterkenny and Burtonport. Closed in 1953.',
+      stations: ['londonderry-graving-dock', 'gallagh-road']
+    },
+    {
+      id: 'belfast-central-railway',
+      name: 'Belfast Central Railway',
+      colour: '#616161',
+      file: 'lines/geo-json/belfast-central-railway.geojson',
+      stationFile: 'data/belfast-central-railway-stations.geojson',
+      sub: 'Belfast Central Railway / GNR(I) · Closed to passengers 1885',
+      desc: 'The link line through central Belfast from Ulster Junction to Queen\'s Bridge and across the Lagan to the County Down line. Passenger trains lasted only from 1878 to 1885; the route was relaid for today\'s trains in 1976.',
+      stations: ['ormeau', 'queens-bridge']
     }
   ],
 
@@ -259,7 +501,7 @@ const LINES_CONFIG = {
       file: 'lines/geo-json/portstewart-tramway.geojson',
       stationFile: 'data/portstewart-stations.geojson',
       sub: 'Portstewart Tramway Company · Closed 1926',
-      desc: 'A short steam tramway linking the NCC main line station with the seaside town of Portstewart, one of Ireland\'s earliest tramways and a vital connection for Victorian holidaymakers.',
+      desc: 'A short steam tramway linking the NCC station on the Portrush branch with the seaside town of Portstewart, one of Ireland\'s earliest tramways and a vital connection for Victorian holidaymakers.',
       stations: ['portstewart', 'portstewart-tramway-terminus']
     },
     {
@@ -281,6 +523,26 @@ const LINES_CONFIG = {
       sub: 'Great Northern Railway (Ireland) · Closed 1957',
       desc: 'A horse-drawn tram that carried passengers the last mile from Fintona Junction into Fintona from 1883 until 1957. The horse was always called "Dick".',
       stations: ['fintona-junction', 'fintona']
+    },
+    {
+      id: 'bessbrook-newry-tramway',
+      name: 'Bessbrook & Newry Tramway',
+      colour: '#ffb300',
+      file: 'lines/geo-json/bessbrook-newry-tramway.geojson',
+      stationFile: 'data/bessbrook-newry-tramway-stations.geojson',
+      sub: 'Bessbrook & Newry Tramway · Closed 1948',
+      desc: 'A pioneering hydro-electric tramway that carried mill workers and goods three miles from Newry Edward Street, under the Craigmore Viaduct, to the model village of Bessbrook. Ran 1885–1948.',
+      stations: ['newry-edward-street', 'craigmore', 'millvale', 'bessbrook-tramway']
+    },
+    {
+      id: 'castlederg-victoria-bridge-tramway',
+      name: 'Castlederg & Victoria Bridge Tramway',
+      colour: '#9ccc65',
+      file: 'lines/geo-json/castlederg-victoria-bridge-tramway.geojson',
+      stationFile: 'data/castlederg-victoria-bridge-tramway-stations.geojson',
+      sub: 'Castlederg & Victoria Bridge Tramway · Closed 1933',
+      desc: 'A 3ft-gauge roadside steam tramway from the Great Northern\'s Victoria Bridge station along the Derg valley through Fyfin, Crew and Spamount to Castlederg. Ran 1884–1933.',
+      stations: ['victoria-bridge', 'fyfin', 'crew', 'spamount', 'castlederg']
     }
   ]
 

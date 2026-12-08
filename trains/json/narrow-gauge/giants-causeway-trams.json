@@ -1,0 +1,36 @@
+{
+  "id": "giants-causeway-trams",
+  "name": "Giant's Causeway Tramway cars and steam tram engines",
+  "type": "Electric Tram",
+  "manufacturer": "Midland Railway Carriage & Wagon Co; GEC; Peckham (electric cars); Wilkinson of Wigan (steam tram engines)",
+  "operator": "Giant's Causeway, Portrush & Bush Valley Railway & Tramway Co",
+  "era": "steam",
+  "introduced": 1883,
+  "retired": 1949,
+  "status": "preserved",
+  "number_built": "Up to 6 electric cars, 15 trailers, 4 steam tram engines",
+  "summary": "Single-deck electric trams and \"toast rack\" trailers on the world's first hydro-electric tramway, with steam tram engines for the Portrush streets.",
+  "lines": ["giantscauseway-bushmills"],
+  "overview": "The tramway ran on hydro-electric power generated at Walkmill Falls near Bushmills, at first from a third rail beside the track and from 1899 from overhead wires. Its single-deck power cars, some enclosed and some open \"toast racks\", usually pulled several open trailers. In Portrush town, where there could be no live rail, and on early timetabled trips, four coke-burning steam tram engines from Wilkinson of Wigan did the work.",
+  "history": "The original cars came from the Midland Railway Carriage & Wagon Company, followed by five GEC cars and a Peckham car. In 1938 a former Dunfermline double-decker was regauged and rebuilt as single-deck car 24. Steam was little used after 1916. Two steam engines were sold in 1930 for work on the River Bann navigation. The tramway closed after the 1949 season. A power car and a trailer are preserved at the Ulster Transport Museum, and another power car at the National Transport Museum in Howth.",
+  "specifications": {
+    "gauge": "3 ft (914 mm)",
+    "power": "hydro-electric; third rail, then overhead wire from 1899 (up to 550 V)",
+    "steam_tram_engines": "4, vertical boilers, 7 tons"
+  },
+  "preserved": [
+    { "number": "Power car and trailer", "location": "Ulster Transport Museum, Cultra, County Down", "notes": "" },
+    { "number": "Power car", "location": "National Transport Museum of Ireland, Howth", "notes": "" }
+  ],
+  "sources": [
+    { "title": "Giant's Causeway Tramway — Wikipedia", "url": "https://en.wikipedia.org/wiki/Giant's_Causeway_Tramway" }
+  ],
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/The_Graphic_1883%2C_p._56.jpg/960px-The_Graphic_1883%2C_p._56.jpg", "caption": "The Graphic 1883, p. 56", "credit": {"author": "Signed, and J. R. Brown (illustrator)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:The_Graphic_1883,_p._56.jpg", "source_name": "Wikimedia Commons"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Wilkinson_steam_Trams_at_breakwater_construction_on_the_river_Bann_outside_Portstewart%2C_Northern_Ireland%2C_previously_aka_N%C2%B0_4_%27Brian_Boru%27_from_the_nearby_Giant%27s_Causeway_tramway_and_sold_to_R._Faris_in_1931.jpg/960px-thumbnail.jpg", "caption": "Wilkinson steam Trams at breakwater construction on the river Bann outside Portstewart, Northern Ireland, previously aka N° 4 'Brian Boru… (1931)", "credit": {"author": "Unknown", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Wilkinson_steam_Trams_at_breakwater_construction_on_the_river_Bann_outside_Portstewart,_Northern_Ireland,_previously_aka_N%C2%B0_4_%27Brian_Boru%27_from_the_nearby_Giant%27s_Causeway_tramway_and_sold_to_R._Faris_in_1931.jpg", "source_name": "Wikimedia Commons"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/The_Giant%27s_Causeway_Tram_after_the_changeover_from_the_use_of_the_third_rail_to_the_overhead_cable_system.jpg/960px-The_Giant%27s_Causeway_Tram_after_the_changeover_from_the_use_of_the_third_rail_to_the_overhead_cable_system.jpg", "caption": "The Giant's Causeway Tram after the changeover from the use of the third rail to the overhead cable system (2016)", "credit": {"author": "Unknown photographer", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:The_Giant%27s_Causeway_Tram_after_the_changeover_from_the_use_of_the_third_rail_to_the_overhead_cable_system.jpg", "source_name": "Wikimedia Commons"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tramcars_at_Portrush_Station.png/960px-Tramcars_at_Portrush_Station.png", "caption": "Tramcars at Portrush Station", "credit": {"author": "Robert French", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Tramcars_at_Portrush_Station.png", "source_name": "Wikimedia Commons"} }
+  ],
+  "commons_category": "Giant's Causeway Tramway"
+}

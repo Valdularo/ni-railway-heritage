@@ -1,0 +1,67 @@
+{
+  "id": "gnri-scarva-banbridge",
+  "name": "GNR(I) Scarva–Banbridge",
+  "subtitle": "Banbridge Junction Railway / Great Northern Railway (Ireland)",
+  "opened": 1859,
+  "closed": 1955,
+  "length_miles": 6,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Banbridge Junction Railway was Banbridge's first railway: a short branch from the Belfast–Dublin main line just north of Scarva, along the valley of the River Bann past Laurencetown and Lenaderg to Banbridge. It served the linen mills along the river, and later formed part of the route from Scarva on to Newcastle.",
+  "history": "The company was set up in 1853 as the Banbridge, Newry, Dublin and Belfast Junction Railway and renamed the Banbridge Junction Railway in 1856. Its first shareholders included local mill owners and linen producers, among them Thomas Ferguson, John Smyth, Robert McClelland and William Waugh, and the engineers involved included James Price and William Dargan. The line opened on 23 March 1859. In 1863 the Banbridge, Lisburn and Belfast Railway reached the town with its own station, and the branch's first Banbridge station closed that October. The line became part of the Great Northern Railway (Ireland). Lenaderg station was added in 1904, and a halt at Smyth's Siding was used by passengers from about 1903 into the 1930s.",
+  "closure": "The GNR Board closed the line on 2 May 1955, along with the line from Banbridge to Newcastle. A greenway along the old line from Scarva to Banbridge has been proposed.",
+  "stations": [
+    {
+      "name": "Scarva",
+      "status": "open",
+      "notes": "Still open on the Belfast–Newry line. Junction for Banbridge."
+    },
+    {
+      "name": "Laurencetown",
+      "status": "closed",
+      "notes": "Opened 23 March 1859; closed 2 May 1955."
+    },
+    {
+      "name": "Lenaderg",
+      "status": "closed",
+      "notes": "Opened 1 January 1904; closed 1904–1907; closed 2 May 1955."
+    },
+    {
+      "name": "Smyth's Siding",
+      "status": "closed",
+      "notes": "Passenger halt c. 1903 to the 1930s. Map position approximate."
+    },
+    {
+      "name": "Banbridge",
+      "status": "closed",
+      "notes": "Terminus; junction for Lisburn and Newcastle. Closed 30 April 1956."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1853,
+      "event": "Company authorised as the Banbridge, Newry, Dublin and Belfast Junction Railway"
+    },
+    {
+      "year": 1856,
+      "event": "Renamed the Banbridge Junction Railway"
+    },
+    {
+      "year": 1859,
+      "event": "Line opens from Scarva to Banbridge on 23 March"
+    },
+    {
+      "year": 1863,
+      "event": "Trains moved to the new Banbridge station of the Lisburn line"
+    },
+    {
+      "year": 1904,
+      "event": "Lenaderg station opens"
+    },
+    {
+      "year": 1955,
+      "event": "Line closes on 2 May"
+    }
+  ],
+  "colour": "#595131",
+  "company_id": "gnri"
+}

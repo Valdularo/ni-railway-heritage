@@ -1,0 +1,19 @@
+{
+  "id": "maze",
+  "name": "Maze",
+  "opened": "1 June 1895",
+  "closed": "1 July 1974",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Maze station was on the Belfast–Portadown section of the main line between Knockmore and Broomhedge Halt, serving the Maze area west of Lisburn.",
+  "history": "The Great Northern Railway (Ireland) opened the station on 1 June 1895. It passed to the Ulster Transport Authority in 1958 and to NI Railways in 1967, and closed on 1 July 1974. Railscot records that the station was mothballed rather than demolished when it closed.",
+  "address": "near Maze, County Antrim",
+  "lat": 54.505012,
+  "lng": -6.106409,
+  "commons_files": ["Former Maze station near Lisburn - geograph.org.uk - 2890280.jpg", "The Maze level crossing near Lisburn - geograph.org.uk - 2889842.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Former_Maze_station_near_Lisburn_-_geograph.org.uk_-_2890280.jpg", "caption": "Former Maze station near Lisburn (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Maze_station_near_Lisburn_-_geograph.org.uk_-_2890280.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/The_Maze_level_crossing_near_Lisburn_-_geograph.org.uk_-_2889842.jpg", "caption": "The Maze level crossing near Lisburn (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_Maze_level_crossing_near_Lisburn_-_geograph.org.uk_-_2889842.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

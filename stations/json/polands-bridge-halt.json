@@ -1,0 +1,16 @@
+{
+  "id": "polands-bridge-halt",
+  "name": "Poland's Bridge Halt",
+  "opened": "2 October 1932",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Banbridge–Newcastle"],
+  "overview": "Poland's Bridge Halt was a small halt between Corbet and Katesbridge.",
+  "history": "The Great Northern Railway (Ireland) opened the halt on 2 October 1932. No platform was provided. It closed on 2 May 1955.",
+  "address": "County Down",
+  "lat": 54.320753,
+  "lng": -6.175777,
+  "wikidata": "Q7208877",
+  "commons_files": ["Old railway bridge at Poland's Bridge - geograph.org.uk - 1271805.jpg"]
+}

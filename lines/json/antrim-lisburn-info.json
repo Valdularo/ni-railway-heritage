@@ -9,53 +9,58 @@
   "length_miles": 18,
   "gauge": "5ft 3in (Irish standard gauge)",
   "overview": "The Antrim–Lisburn line was an 18-mile cross-country branch connecting Knockmore Junction, near Lisburn on the Belfast–Dublin main line, with Antrim on the Belfast–Londonderry main line. Running through the quiet countryside of County Antrim via Glenavy and Crumlin, the line provided a valuable link between Northern Ireland's two principal railway arteries for over 130 years.",
-  "history": "The line was opened in 1871 by the Belfast & Northern Counties Railway (B&NCR) as part of an effort to create better cross-country connectivity between the growing network of lines serving Belfast's hinterland. The route branched from Knockmore Junction — where it met the Great Northern Railway's Belfast to Dublin line — and curved north-west through the gently rolling Antrim countryside, passing through the villages of Glenavy and Crumlin before reaching Antrim, where it connected with the B&NCR's own main line to Londonderry. The line passed through the control of the Midland Railway (Northern Counties Committee) in 1903, then to the LMS (NCC) in 1923. After partition it became part of the Ulster Transport Authority in 1948 and later Northern Ireland Railways in 1967, eventually passing to Translink. For much of its life the line saw regular passenger services, and it was also used as a diversionary route when engineering works or incidents affected either of the main lines it connected.",
-  "closure": "Passenger services on the Antrim–Lisburn line were withdrawn in 2003 as part of service rationalisation. The line's low passenger numbers and the availability of alternative routes via Belfast made it difficult to justify ongoing operation. Although the track was not immediately lifted and the infrastructure remained largely intact, no regular services have operated since closure. There have been occasional proposals to reinstate the line to provide a cross-country rail link, particularly as a way of serving Belfast International Airport at Aldergrove, which sits close to the route.",
+  "history": "The line was authorised by the Dublin and Antrim Junction Railway Act of 1861 and opened on 13 November 1871. It branched from the Ulster Railway's Belfast–Portadown line at Knockmore Junction, west of Lisburn, and ran north-west through Ballinderry, Glenavy and Crumlin to Antrim, where it met the Belfast and Northern Counties Railway's main line to Londonderry. It was single track, with passing loops at the larger stations. Trains were run by the Ulster Railway until 1876 and then by its successor, the Great Northern Railway (Ireland), which absorbed the Dublin and Antrim Junction company in 1879. In 1882 the GNR rebuilt the stations with small brick buildings designed by William Mills. For most of its life the branch saw only four or five trains each way a day. In the 1930s the GNR added cheap halts at Brookhill, Legatiriff and Millar's Bridge to win back local passengers from the buses. Both world wars brought heavy traffic to the airfield at Aldergrove. In 1942 a short branch from just north of Crumlin served the US Army Air Force depot at Langford Lodge. The GNR had its own station at Antrim, beside the Northern Counties one. After the GNR Board was dissolved, the Ulster Transport Authority withdrew passenger trains on 12 September 1960 and closed every station on the line, although goods trains to and from the Republic kept it open. From 1965 it was the only rail link between Derry and the south. Northern Ireland Railways rebuilt the branch so that Derry trains could reach the new Belfast Central. Local passenger trains returned on 26 January 1974, calling at Knockmore, Ballinderry, Glenavy and Crumlin, and Derry expresses used the route from 1978 until 2001.",
+  "closure": "Once the Bleach Green–Antrim line reopened in 2001, giving a faster route from Belfast to Antrim and Derry, Translink judged it could not afford to keep two routes to Antrim. After a skeleton service, passenger trains were withdrawn on 30 June 2003. The track is still maintained and is used for crew training, specials and diversions when the main line is closed. The passing loops at Crumlin and Ballinderry were lifted in 2017. Reopening the line, possibly with a station for Belfast International Airport at Aldergrove, has been proposed several times.",
   "stations": [
     {
       "name": "Antrim",
       "status": "open",
-      "notes": "Northern terminus of the branch. Connects with the Belfast–Londonderry main line; still served by NI Railways."
+      "notes": "Northern terminus of the branch. Connects with the Belfast–Londonderry main line; still served by NI Railways. The Great Northern Railway had its own Antrim station here, opened 13 November 1871 and closed 12 September 1960."
+    },
+    {
+      "name": "Millar's Bridge Halt",
+      "status": "closed",
+      "notes": "Opened 2 May 1938; closed 12 September 1960. No platform."
     },
     {
       "name": "Aldergrove",
       "status": "closed",
-      "notes": "Halt near the Aldergrove area, close to what later became Belfast International Airport. Closed 2003."
+      "notes": "Original 1871 station near the aerodrome, later Belfast International Airport. Closed 12 September 1960 and not reopened in 1974."
     },
     {
       "name": "Crumlin",
       "status": "closed",
-      "notes": "Principal intermediate station serving the village of Crumlin. Closed 2003."
+      "notes": "Busiest station on the branch, with a loop and goods yard. Closed 1960, reopened 1974, closed again in 2003."
     },
     {
       "name": "Glenavy",
       "status": "closed",
-      "notes": "Station serving the village of Glenavy on the west Antrim plain. Closed 2003."
+      "notes": "Two platforms on a famously tight curve, eased in the 1970s. Closed 1960, reopened 1974, closed again in 2003."
     },
     {
       "name": "Legatiriff Halt",
       "status": "closed",
-      "notes": "Small rural halt between Glenavy and Ballinderry. Closed 2003."
+      "notes": "Timber-platform halt opened by the GNR in 1936. Closed 1960."
     },
     {
       "name": "Ballinderry",
       "status": "closed",
-      "notes": "Station serving the Ballinderry area near Lough Neagh. Closed 2003."
+      "notes": "Passing-loop station; the building survives. Closed 1960, reopened 1974, closed again in 2003."
     },
     {
       "name": "Brookhill",
       "status": "closed",
-      "notes": "Halt on the southern section approaching Lisburn. Closed 2003."
+      "notes": "Halt opened by the GNR in 1933. Closed 1960."
     },
     {
       "name": "Brookmount",
       "status": "closed",
-      "notes": "Halt close to Knockmore Junction on the outskirts of Lisburn. Closed 2003."
+      "notes": "Original 1871 station 1¾ miles from Knockmore Junction. Closed 1960; part of the platform remains."
     },
     {
       "name": "Knockmore",
       "status": "closed",
-      "notes": "Junction with the Belfast–Dublin main line where the branch diverged. Closed 2003."
+      "notes": "NIR station by the junction, opened 1 July 1974. Closed 25 March 2005."
     },
     {
       "name": "Lisburn",
@@ -65,32 +70,76 @@
   ],
   "timeline": [
     {
+      "year": 1861,
+      "event": "Dublin and Antrim Junction Railway authorised"
+    },
+    {
       "year": 1871,
-      "event": "Line opened by the Belfast & Northern Counties Railway"
+      "event": "Line opens from Knockmore Junction to Antrim on 13 November, worked by the Ulster Railway"
     },
     {
-      "year": 1903,
-      "event": "B&NCR absorbed by the Midland Railway (Northern Counties Committee)"
+      "year": 1876,
+      "event": "Ulster Railway becomes part of the Great Northern Railway (Ireland), which takes over working"
     },
     {
-      "year": 1923,
-      "event": "Passes to LMS (Northern Counties Committee) under grouping"
+      "year": 1879,
+      "event": "Dublin and Antrim Junction Railway absorbed by the GNR"
     },
     {
-      "year": 1948,
-      "event": "Transferred to the Ulster Transport Authority"
+      "year": 1882,
+      "event": "GNR rebuilds the stations to William Mills designs"
     },
     {
-      "year": 1967,
-      "event": "Becomes part of Northern Ireland Railways"
+      "year": 1916,
+      "event": "Military branch built from Aldergrove to the new aerodrome"
     },
     {
-      "year": 1995,
-      "event": "NIR rebranded under Translink umbrella"
+      "year": 1933,
+      "event": "Brookhill Halt opens, followed by Legatiriff (1936) and Millar's Bridge (1938)"
+    },
+    {
+      "year": 1942,
+      "event": "Branch opens from near Crumlin to the US air depot at Langford Lodge"
+    },
+    {
+      "year": 1960,
+      "event": "Passenger trains withdrawn on 12 September; every station closes, including the GNR's own Antrim station"
+    },
+    {
+      "year": 1974,
+      "event": "NIR restores passenger trains on 26 January; Knockmore station opens on 1 July"
+    },
+    {
+      "year": 1978,
+      "event": "Bleach Green–Antrim line closes; Derry trains run via Lisburn"
+    },
+    {
+      "year": 1979,
+      "event": "Bombs destroy a Derry-bound train just after it leaves Crumlin; all passengers escape"
+    },
+    {
+      "year": 2001,
+      "event": "Bleach Green–Antrim line reopens"
     },
     {
       "year": 2003,
-      "event": "Regular passenger services withdrawn; line closed"
+      "event": "Passenger trains withdrawn on 30 June"
+    },
+    {
+      "year": 2017,
+      "event": "Passing loops at Crumlin and Ballinderry lifted"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Disused Stations",
+      "url": "http://www.disused-stations.org.uk/c/crumlin/index.shtml",
+      "by": "Les Fifoot & Paul Wright"
+    }
+  ],
+  "trains": [
+    {
+      "id": "nir-80-class"
     }
   ]
 }

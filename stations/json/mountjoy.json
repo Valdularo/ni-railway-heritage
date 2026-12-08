@@ -10,6 +10,9 @@
   "history": "Little is recorded about Mountjoy. The Londonderry and Enniskillen Railway's history notes two accidents at \"Mountjoy Halt\" within seven months in 1871, both blamed on the poor condition of the track. We have not found reliable opening and closing dates for it. If you know more, please get in touch through the Contribute page.",
   "address": "County Tyrone",
   "lat": 54.64254,
-  "lng": -7.3451
+  "lng": -7.3451,
+  "commons_files": ["Old railway bridge at Mountjoy - geograph.org.uk - 71478.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Old_railway_bridge_at_Mountjoy_-_geograph.org.uk_-_71478.jpg", "caption": "Old railway bridge at Mountjoy (2005)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway_bridge_at_Mountjoy_-_geograph.org.uk_-_71478.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }
-

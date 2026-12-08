@@ -1,0 +1,119 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Londonderry & Lough Swilly Railway",
+        "color": "#1e88e5",
+        "year_opened": 1863,
+        "year_closed": 1953,
+        "operator": "Londonderry and Lough Swilly Railway",
+        "description": "The Derry end of the Lough Swilly system: from Graving Dock station past Gallagh Road to the border at Bridge End, and on to Buncrana, Letterkenny and Burtonport. Closed in 1953.",
+        "source": "Route traced by Madfly2 on Wikimedia Commons (Data:Londonderry and Lough Swilly Railway.map, CC BY 4.0).",
+        "attribution": "Route: <a href=\"https://commons.wikimedia.org/wiki/Data:Londonderry_and_Lough_Swilly_Railway.map\" target=\"_blank\" rel=\"noopener\">Madfly2, Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7.318486,
+            55.009062
+          ],
+          [
+            -7.316827,
+            55.010579
+          ],
+          [
+            -7.316169,
+            55.011383
+          ],
+          [
+            -7.315954,
+            55.012072
+          ],
+          [
+            -7.316455,
+            55.013319
+          ],
+          [
+            -7.317456,
+            55.014353
+          ],
+          [
+            -7.318601,
+            55.014992
+          ],
+          [
+            -7.320332,
+            55.015509
+          ],
+          [
+            -7.327112,
+            55.01692
+          ],
+          [
+            -7.328757,
+            55.017436
+          ],
+          [
+            -7.330317,
+            55.018109
+          ],
+          [
+            -7.331905,
+            55.019036
+          ],
+          [
+            -7.332763,
+            55.019692
+          ],
+          [
+            -7.334694,
+            55.021611
+          ],
+          [
+            -7.336768,
+            55.023956
+          ],
+          [
+            -7.338056,
+            55.024874
+          ],
+          [
+            -7.339629,
+            55.02576
+          ],
+          [
+            -7.342004,
+            55.026752
+          ],
+          [
+            -7.345995,
+            55.028843
+          ],
+          [
+            -7.349357,
+            55.030868
+          ],
+          [
+            -7.358798,
+            55.035763
+          ],
+          [
+            -7.360372,
+            55.036451
+          ],
+          [
+            -7.361273,
+            55.037074
+          ],
+          [
+            -7.362394,
+            55.037613
+          ]
+        ]
+      }
+    }
+  ]
+}

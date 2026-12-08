@@ -11,7 +11,7 @@
   "number_built": "3",
   "fleet_numbers": "8, 9, 16",
   "summary": "Three enlarged 4-4-2T tank engines built between 1924 and 1945, the last new locomotives the BCDR bought.",
-  "lines": ["bcdr-belfast-newcastle"],
+  "lines": ["bcdr-belfast-newcastle", "bcdr-donaghadee-branch", "bcdr-ballynahinch-branch", "bcdr-ardglass-branch", "belfast-bangor"],
   "overview": "The BCDR Heavy 4-4-2T class were essentially enlarged versions of the standard Miller 4-4-2T, featuring the same wheel sizes but a longer wheelbase and Baltic-style boilers. Three were built between 1924 and 1945, the last of which arrived just days before the Ballymacarrett rail crash that helped seal the fate of the Belfast and County Down Railway. All three were scrapped in 1956.",
   "history": "The heavy 4-4-2Ts were developed by locomotive superintendent John L. Crosthwait as a more powerful version of Miller's successful standard 4-4-2T design. The first two, Nos. 8 and 16, arrived in 1924 but their 66-ton weight restricted them to the main line only beyond Comber until 1939 when track improvements allowed wider deployment. The third and final example, No. 9, arrived in January 1945 — just days before the Ballymacarrett rail crash of 10 January 1945, in which a railmotor train running too fast in thick fog ran into the back of a stationary Bangor to Belfast train, killing 22 people and injuring 27. The disaster, combined with wartime damage to the system, accelerated the Ulster Transport Authority takeover and effectively sealed the fate of the BCDR as an independent railway. All three heavy 4-4-2Ts were withdrawn in 1956.",
   "specifications": {

@@ -1,13 +1,16 @@
 {
   "id": "glenavy",
   "name": "Glenavy",
-  "opened": 1871,
-  "closed": 2003,
+  "opened": "13 November 1871",
+  "closed": "30 June 2003",
   "status": "closed",
   "operator": "Translink NI Railways",
   "lines": ["Antrim–Lisburn Line"],
   "overview": "Glenavy was a station on the Antrim–Lisburn line, serving the village of Glenavy on the west Antrim plain. Situated close to the northern shore of Lough Neagh, the station provided the village's only rail connection throughout the branch's operational life.",
-  "history": "Glenavy station opened in 1871 with the Belfast & Northern Counties Railway's cross-country branch. The village of Glenavy lies in a quiet rural area between Crumlin and the Lough Neagh shoreline, and the railway brought improved connectivity to a community that had previously depended entirely on road transport. The station served the local farming community and provided access to markets in both Lisburn and Antrim. It closed in 2003 when Translink withdrew passenger services from the entire Antrim–Lisburn branch.",
+  "history": "Glenavy opened with the line on 13 November 1871, on the southern edge of the village 8½ miles from Knockmore Junction. Its two platforms sat on what was said to be the tightest curve anywhere on Irish standard gauge, with a goods yard on the east side and a station master's house by the approach drive. The GNR(I) added a William Mills building, a timber shelter and a signal box in 1882. On 17 January 1903 a signalman, William Chambers, slipped under a departing goods train while trying to tie down a loose wagon sheet, and he died of his injuries; the inquest noted that he often helped colleagues at busy times. In 1906 the station master, William Sherlock, retired after 50 years on the railway, and passengers gave him a gold watch. Excursions ran from Glenavy until the late 1930s, including a 1939 special to the Portrush pageant. One line was lifted before 1959, and the station closed on 12 September 1960, though occasional specials still called in the 1960s. When Northern Ireland Railways rebuilt the branch in the 1970s, it eased the curve and rebuilt the platform, leaving no room for a loop. The station reopened on 26 January 1974. The vandalised old building was replaced by a steel and glass shelter around 2001, and the station closed again on 30 June 2003. The platform remains.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/g/glenavy/index.shtml", "by": "Les Fifoot & Paul Wright" }
+  ],
   "lat": 54.588845,
   "lng": -6.214802,
   "wikidata": "Q5568153",

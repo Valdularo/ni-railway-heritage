@@ -1,0 +1,15 @@
+{
+  "id": "newry-edward-street",
+  "name": "Newry Edward Street",
+  "opened": "1 March 1854",
+  "closed": "4 January 1965",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["GNR(I) Goraghwood–Warrenpoint", "Bessbrook & Newry Tramway"],
+  "overview": "Edward Street was the main railway station in the centre of Newry, on the branch from Goraghwood to Warrenpoint, and the terminus of the electric tramway to Bessbrook.",
+  "history": "The Newry and Enniskillen Railway opened Edward Street on 1 March 1854 as the end of its line from Goraghwood on the Belfast–Dublin main line. The company became the Newry and Armagh Railway and passed to the Great Northern Railway (Ireland) in 1879. From 1861 trains ran on through Newry to Dublin Bridge and Warrenpoint, and from 1885 the Bessbrook and Newry Tramway started from beside the station. The tramway closed in 1948. The line passed to the Ulster Transport Authority in 1958, and the station closed with the branch on 4 January 1965.",
+  "address": "County Down",
+  "lat": 54.178702,
+  "lng": -6.344649,
+  "wikidata": "Q111016164"
+}

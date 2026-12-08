@@ -1,0 +1,15 @@
+{
+  "id": "narrow-water",
+  "name": "Narrow Water",
+  "opened": "1 September 1849",
+  "closed": "4 January 1965",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["GNR(I) Goraghwood–Warrenpoint"],
+  "overview": "Narrow Water was a small station by Narrow Water Castle, where the Newry River opens into Carlingford Lough.",
+  "history": "The station opened on 1 September 1849, a few months after the line. It was sometimes called The Ferry and did not appear regularly in early timetables, and it was closed to passengers for a time soon after opening. It passed to the Great Northern Railway (Ireland) in 1886 and to the Ulster Transport Authority in 1958, and closed with the line on 4 January 1965.",
+  "address": "County Down",
+  "lat": 54.11203,
+  "lng": -6.281561,
+  "wikidata": "Q111015641"
+}

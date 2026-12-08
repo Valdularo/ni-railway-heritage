@@ -81,5 +81,10 @@
       "event": "Line closes on 1 October; the Fintona horse tram makes its last trip the day before"
     }
   ],
-  "company_id": "gnri"
+  "company_id": "gnri",
+  "trains": [
+    {
+      "id": "gnri-but-railcars"
+    }
+  ]
 }

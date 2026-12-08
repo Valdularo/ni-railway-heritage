@@ -9,11 +9,14 @@
   "history": "Larne Harbour station was built to serve the port of Larne, which has been a major gateway between Ireland and Scotland for centuries. The rail connection to the harbour makes it one of the most convenient cross-channel ferry connections in Ireland, allowing passengers to travel by train directly to the ferry terminal.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": true,
-    "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
+    "car_park": false,
+    "bicycle_storage": false
   },
   "connections": "Direct connection to Stena Line ferry services to Cairnryan, Scotland. Services to Belfast take approximately 1 hour 10 minutes by train.",
   "address": "Olderfleet Road, Larne",
@@ -25,6 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Larne_Harbour_railway_station_-_1973_%28geograph_3386346%29.jpg", "caption": "Larne Harbour railway station - 1973", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Larne_Harbour_railway_station_-_1973_(geograph_3386346).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Larne_-_geograph-2322941-by-Albert-Bridge.jpg", "caption": "Larne (1985)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Larne_-_geograph-2322941-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Railway_near_Larne_Harbour.jpg", "caption": "Railway near Larne Harbour (2010)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway_near_Larne_Harbour.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/larne-harbour-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000035&Name=Larne,%20Larne%20Harbour%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }
-

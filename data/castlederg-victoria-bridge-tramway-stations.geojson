@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Victoria Bridge",
+        "status": "closed",
+        "type": "station",
+        "line": "castlederg-victoria-bridge-tramway",
+        "notes": "Start of the Castlederg & Victoria Bridge Tramway."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.45567,
+          54.7629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fyfin",
+        "status": "closed",
+        "type": "halt",
+        "line": "castlederg-victoria-bridge-tramway",
+        "notes": "Roadside halt. Position approximate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.490424,
+          54.748168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Crew",
+        "status": "closed",
+        "type": "station",
+        "line": "castlederg-victoria-bridge-tramway",
+        "notes": "Passing loop and goods shed. Closed 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.521623,
+          54.725626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Spamount",
+        "status": "closed",
+        "type": "station",
+        "line": "castlederg-victoria-bridge-tramway",
+        "notes": "Passing loop. Closed 1933. Position approximate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.551978,
+          54.715668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Castlederg",
+        "status": "closed",
+        "type": "station",
+        "line": "castlederg-victoria-bridge-tramway",
+        "notes": "Terminus and headquarters. Closed 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.590631,
+          54.708821
+        ]
+      }
+    }
+  ]
+}

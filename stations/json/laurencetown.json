@@ -1,0 +1,21 @@
+{
+  "id": "laurencetown",
+  "name": "Laurencetown",
+  "opened": "23 March 1859",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Scarva–Banbridge"],
+  "overview": "Laurencetown station served the village of Laurencetown, on the River Bann between Scarva and Banbridge.",
+  "history": "The Banbridge Junction Railway opened the station on 23 March 1859, with its line from Scarva to Banbridge. The line was built with the backing of local linen mill owners and served several mills along the Bann. It later became part of the Great Northern Railway (Ireland). The station closed on 2 May 1955, when the GNR Board closed the line.",
+  "address": "County Down",
+  "lat": 54.377523,
+  "lng": -6.311232,
+  "wikidata": "Q15241933",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Old_railway_station_at_Laurencetown_-_geograph.org.uk_-_220519.jpg", "caption": "Old railway station at Laurencetown (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway_station_at_Laurencetown_-_geograph.org.uk_-_220519.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Laurencetown_station_-_Geograph-3700898-by-Albert-Bridge.jpg", "caption": "Laurencetown station - Geograph-3700898-by-Albert-Bridge (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Laurencetown_station_-_Geograph-3700898-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Laurencetown_-_geograph-3700841-by-Albert-Bridge.jpg", "caption": "Laurencetown (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Laurencetown_-_geograph-3700841-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Laurencetown_%28geograph_4238130%29.jpg/960px-Laurencetown_%28geograph_4238130%29.jpg", "caption": "Laurencetown (2014)", "credit": {"author": "Milepost98", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Laurencetown_(geograph_4238130).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

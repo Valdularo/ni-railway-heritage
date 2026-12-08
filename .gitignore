@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 tools/.cache/
 tools/.contact
+
+# Local test pages and headless browser profile
+oldmap/

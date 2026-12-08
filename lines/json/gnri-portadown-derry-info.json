@@ -7,7 +7,7 @@
   "length_miles": 75,
   "gauge": "5ft 3in (Irish standard gauge)",
   "overview": "The \"Derry Road\" was the Great Northern Railway (Ireland) route from Portadown through Dungannon, Pomeroy and Omagh to Strabane and Derry. It crossed the hills of mid-Tyrone, where it reached the highest point on any Irish-gauge railway in Ireland, then followed the Strule and Mourne valleys and ran down the west bank of the Foyle through County Donegal to its terminus at Derry Foyle Road. It was a rival to the Northern Counties line via Coleraine: slower for passengers, but carrying more of the goods traffic between the two cities. Its closure in 1965 left Tyrone without a railway.",
-  "history": "The line was built by two companies from opposite ends. The Londonderry and Enniskillen Railway opened from a temporary terminus at Cow Market in Derry to Strabane on 19 April 1847, moved to its permanent Foyle Road terminus in 1850, and reached Newtownstewart and Omagh in 1852. Working from the east, the Portadown, Dungannon and Omagh Junction Railway opened from Portadown to Dungannon on 5 April 1858. Viscount Northland objected to smoky locomotives crossing his land, so the line beyond Dungannon had to go through a half-mile tunnel. The tunnel and the rest of the route to Omagh, including an iron lattice viaduct over the River Blackwater, opened on 2 September 1861 and completed the through route. The PD&O was leased to the Ulster Railway, which became part of the Great Northern Railway in 1876; the GNR absorbed the L&ER in 1883. As traffic grew, the GNR doubled the track between Portadown and Annaghmore, between Dungannon and Donaghmore, and between Derry and St Johnston. Road competition after the First World War meant most of that was singled again from 1932. To cut costs the GNR opened wayside halts for its railbuses, and in the 1950s introduced BUT diesel railcars on Derry Road services. In 1879 a branch was opened from Dungannon to Cookstown. On 24 November 1950 five railwaymen were killed in fog at Omagh.",
+  "history": "The line was built by two companies from opposite ends. The Londonderry and Enniskillen Railway opened from a temporary terminus at Cow Market in Derry to Strabane on 19 April 1847, moved to its permanent Foyle Road terminus in 1850, and reached Newtownstewart and Omagh in 1852. Working from the east, the Portadown, Dungannon and Omagh Junction Railway opened from Portadown to Dungannon on 5 April 1858. Viscount Northland objected to smoky locomotives crossing his land, so the line beyond Dungannon had to go through a half-mile tunnel. The tunnel and the rest of the route to Omagh, including an iron lattice viaduct over the River Blackwater, opened on 2 September 1861 and completed the through route. The PD&O was leased to the Ulster Railway, which became part of the Great Northern Railway in 1876; the GNR absorbed the L&ER in 1883. As traffic grew, the GNR doubled the track between Portadown and Annaghmore, between Dungannon and Donaghmore, and between Derry and St Johnston. Road competition after the First World War meant most of that was singled again from 1932. To cut costs the GNR opened wayside halts for its railbuses, and in the 1950s introduced BUT diesel railcars on Derry Road services. In 1879 a branch was opened from Dungannon to Cookstown. On 24 November 1950 five railwaymen were killed in fog at Omagh. Partition in 1922 hit the Derry end hard: about nine of the fifteen miles between Strabane and Derry ran through County Donegal, in the Free State, so trains crossed the border twice, and customs posts had to be set up at stations such as Carrigans and St Johnston. Derry's first terminus at Cow Market did not disappear when Foyle Road opened. It became the L&ER's locomotive and wagon works, which carried on under the GNR until repairs moved to Dundalk in 1899.",
   "closure": "When most of the GNR's cross-border lines closed in 1957, the Derry Road was kept open and even gained some traffic from them. The Ulster Transport Authority took over the GNR's lines in Northern Ireland in 1958 and closed the whole route on 15 February 1965, as part of a programme of closures that mirrored the Beeching cuts in Britain. The closure was controversial. It left Dungannon, Omagh and Strabane, and much of mid-Ulster, without a railway, as they still are today. Reopening parts of the route has been proposed in recent all-island rail reviews.",
   "stations": [
     {
@@ -101,6 +101,11 @@
       "notes": "In County Donegal. Opened 1 May 1848; closed 15 February 1965."
     },
     {
+      "name": "Carrickmore (Donegal)",
+      "status": "closed",
+      "notes": "Early stop on the Derry–Strabane line. Opened 19 April 1847; closed 1 February 1858."
+    },
+    {
       "name": "St Johnston",
       "status": "closed",
       "notes": "In County Donegal; double track to Derry 1907–1932. Opened 19 April 1847; closed 15 February 1965."
@@ -109,6 +114,11 @@
       "name": "Carrigans",
       "status": "closed",
       "notes": "In County Donegal. Opened 19 April 1847; closed 15 February 1965."
+    },
+    {
+      "name": "Londonderry Cow Market",
+      "status": "closed",
+      "notes": "Temporary terminus, 19 April 1847 to 18 April 1850."
     },
     {
       "name": "Derry Foyle Road",
@@ -150,6 +160,18 @@
       "event": "GNR absorbs the Londonderry and Enniskillen Railway"
     },
     {
+      "year": 1899,
+      "event": "Locomotive works at the old Cow Market site in Derry closes; repairs move to Dundalk"
+    },
+    {
+      "year": 1907,
+      "event": "Track doubled between Derry Foyle Road and St Johnston"
+    },
+    {
+      "year": 1922,
+      "event": "Partition leaves most of the Strabane–Derry section in the Free State; customs posts set up at its stations"
+    },
+    {
       "year": 1950,
       "event": "Omagh rail tragedy: five permanent-way workers killed in fog on 24 November"
     },
@@ -162,5 +184,23 @@
       "event": "Whole line closes on 15 February"
     }
   ],
-  "company_id": "gnri"
+  "company_id": "gnri",
+  "sources": [
+    {
+      "name": "Disused Stations",
+      "url": "http://www.disused-stations.org.uk/s/st_johnston/index.shtml",
+      "by": "Jim McBride & Paul Wright"
+    }
+  ],
+  "trains": [
+    {
+      "id": "gnri-class-q"
+    },
+    {
+      "id": "gnri-class-s"
+    },
+    {
+      "id": "gnri-but-railcars"
+    }
+  ]
 }

@@ -11,11 +11,10 @@
     "ticket_office": true,
     "ticket_machine": true,
     "waiting_room": true,
-    "car_park": true,
-    "bicycle_storage": true,
-    "park_ride": false,
-    "accessibility": true,
-    "toilets": true
+    "shelter": false,
+    "toilets": true,
+    "accessible_toilets": true,
+    "car_park": false
   },
   "connections": "Belfast Grand Central is directly integrated with the Europa Bus Centre, providing connections to Translink Metro bus services, Goldline coaches, and cross-border services. The station is within walking distance of Belfast city centre, Great Victoria Street and the Botanic area.",
   "address": "90-92 Grosvenor Road, Belfast ,BT12 5AX, County Antrim, Northern Ireland",
@@ -30,5 +29,11 @@
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Belfast-Grand-Central-Station-Grosvenor-RD.jpg/960px-Belfast-Grand-Central-Station-Grosvenor-RD.jpg", "caption": "Belfast-Grand-Central-Station-Grosvenor-RD (2024)", "credit": {"author": "RooneyDonal21", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Belfast-Grand-Central-Station-Grosvenor-RD.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Belfast_Grand_Central_Station_-_geograph.org.uk_-_8377918.jpg/960px-Belfast_Grand_Central_Station_-_geograph.org.uk_-_8377918.jpg", "caption": "Belfast Grand Central Station (2026)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Belfast_Grand_Central_Station_-_geograph.org.uk_-_8377918.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
   ],
-  "wikidata": "Q48817446"
+  "wikidata": "Q48817446",
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/belfast-grand-central-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/using-translink/station-finder/belfast-grand-central-station"
 }

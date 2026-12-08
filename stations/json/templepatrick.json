@@ -1,0 +1,20 @@
+{
+  "id": "templepatrick",
+  "name": "Templepatrick",
+  "opened": "11 April 1848",
+  "closed": "21 February 1981",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Templepatrick station served the village of Templepatrick on the old main line between Belfast and Antrim. A new station here has been proposed more than once.",
+  "history": "The Belfast and Ballymena Railway opened the station on 11 April 1848 as a flag halt. The Ulster Transport Authority closed it on 9 September 1961. It reopened on 17 June 1980 for stopping trains between York Road and Antrim, and closed again on 21 February 1981 when the line was mothballed. When the Bleach Green line was restored in 2001, Mossley West opened but Templepatrick did not, although a new station here has been proposed since.",
+  "address": "Templepatrick, County Antrim",
+  "lat": 54.701769,
+  "lng": -6.091859,
+  "wikidata": "Q7698789",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Weed-spraying_train%2CTemplepatrick.jpg", "caption": "Weed-spraying train,Templepatrick (1985)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Weed-spraying_train,Templepatrick.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Templepatrick_-_geograph-2357169-by-The-Carlisle-Kid.jpg", "caption": "Templepatrick (1975)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Templepatrick_-_geograph-2357169-by-The-Carlisle-Kid.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Antrim_bound_train_at_Templepatrick_-_1980_%28geograph_3603125%29.jpg", "caption": "Antrim bound train at Templepatrick - 1980", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Antrim_bound_train_at_Templepatrick_-_1980_(geograph_3603125).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

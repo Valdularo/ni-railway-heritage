@@ -1,0 +1,18 @@
+{
+  "id": "katesbridge",
+  "name": "Katesbridge",
+  "opened": "14 December 1880",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Banbridge–Newcastle"],
+  "overview": "Katesbridge station served the small village of Katesbridge, where the line crossed the upper River Bann.",
+  "history": "The Great Northern Railway (Ireland) opened the station on 14 December 1880, when the line from Banbridge was completed to Ballyroney. It closed on 2 May 1955.",
+  "address": "County Down",
+  "lat": 54.298739,
+  "lng": -6.147275,
+  "wikidata": "Q16995583",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Site_of_Katesbridge_Station_-_geograph.org.uk_-_1559695.jpg", "caption": "Site of Katesbridge Station (2009)", "credit": {"author": "Dean Molyneaux", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Site_of_Katesbridge_Station_-_geograph.org.uk_-_1559695.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fintona-tram",
+  "name": "Fintona Horse Tram (car 381)",
+  "type": "Horse Tram",
+  "manufacturer": "Great Northern Railway (Ireland)",
+  "operator": "Great Northern Railway (Ireland) → UTA",
+  "era": "steam",
+  "introduced": 1883,
+  "retired": 1957,
+  "status": "preserved",
+  "number_built": "1",
+  "fleet_numbers": "381",
+  "summary": "The double-deck horse tram that carried passengers the mile between Fintona and Fintona Junction until 1957. The horse was always called Dick.",
+  "lines": ["fintona-horse-tram"],
+  "overview": "For over seventy years passenger trains on the short Fintona branch were a double-deck tramcar pulled by a horse, while goods trains used a locomotive. First and second class passengers sat inside, and third class sat on the open top deck. Whatever the horse, mare or gelding, it was always called \"Dick\".",
+  "history": "Horse working began in 1883 and lasted until the branch closed with the Omagh–Enniskillen line on 30 September 1957, by then the last horse-worked passenger railway in Ireland. The tram, car 381, went to the Belfast Transport Museum and is now in the Ulster Transport Museum at Cultra. The horse and tram still appear on the signs welcoming visitors to Fintona.",
+  "specifications": {
+    "motive_power": "one horse",
+    "decks": "two (third class on top)",
+    "gauge": "5 ft 3 in (Irish gauge)"
+  },
+  "preserved": [
+    { "number": "381", "location": "Ulster Transport Museum, Cultra, County Down", "notes": "" }
+  ],
+  "sources": [
+    { "title": "Fintona railway station — Wikipedia", "url": "https://en.wikipedia.org/wiki/Fintona_railway_station" },
+    { "title": "Fintona — Wikipedia", "url": "https://en.wikipedia.org/wiki/Fintona" },
+    { "title": "Ulster Folk and Transport Museums — Wikipedia", "url": "https://en.wikipedia.org/wiki/Ulster_Folk_and_Transport_Museums" }
+  ],
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Fintona_Station_-_geograph.org.uk_-_333213.jpg", "caption": "Fintona Station (1957)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Fintona_Station_-_geograph.org.uk_-_333213.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Fintona_Horse_Tram.jpg", "caption": "Fintona Horse Tram (2012)", "credit": {"author": "Unknown", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Fintona_Horse_Tram.jpg", "source_name": "Wikimedia Commons"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Fintona_Horse_Tram_Mural_-_geograph.org.uk_-_5060567.jpg/960px-Fintona_Horse_Tram_Mural_-_geograph.org.uk_-_5060567.jpg", "caption": "Fintona Horse Tram Mural (2016)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Fintona_Horse_Tram_Mural_-_geograph.org.uk_-_5060567.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ],
+  "commons_category": "Fintona Horse Tram"
+}

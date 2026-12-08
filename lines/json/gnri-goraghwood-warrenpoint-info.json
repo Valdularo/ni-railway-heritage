@@ -1,0 +1,94 @@
+{
+  "id": "gnri-goraghwood-warrenpoint",
+  "name": "GNR(I) Goraghwood–Warrenpoint",
+  "subtitle": "Newry, Warrenpoint and Rostrevor Railway / Great Northern Railway (Ireland)",
+  "opened": 1849,
+  "closed": 1965,
+  "length_miles": 10,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "This branch left the Belfast–Dublin main line at Goraghwood and dropped into Newry, where trains called at Edward Street and Dublin Bridge, before running south along the eastern shore of the Newry River and Carlingford Lough to Warrenpoint. It was built in two halves by two companies and joined up in the middle of Newry.",
+  "history": "The Newry, Warrenpoint and Rostrevor Railway opened first, in May 1849, from a terminus at Kilmorey Street in Newry to Warrenpoint; the planned last mile and a half to Rostrevor was never built. William Dargan was the contractor. In 1854 the Newry and Enniskillen Railway, later the Newry and Armagh, opened its line from Newry Edward Street up to Goraghwood on the main line. The two were joined on 2 September 1861 by the short Town of Newry Connecting Railway across the Newry Canal, with five level crossings, and the Warrenpoint company moved its Newry station from Kilmorey Street to Dublin Bridge. The Newry and Armagh passed to the Great Northern Railway (Ireland) in 1879 and the Warrenpoint company in 1886; the GNR rebuilt Warrenpoint station in 1891. In the Second World War ammunition for Northern Ireland was landed at Warrenpoint harbour and carried away by rail.",
+  "closure": "The line passed to the Ulster Transport Authority on 1 October 1958. The last train left Warrenpoint on 2 January 1965, and the branch closed to passengers and goods on 4 January, a few weeks before the main-line station at Goraghwood also closed.",
+  "stations": [
+    {
+      "name": "Goraghwood",
+      "status": "closed",
+      "notes": "Start of the GNR(I) Goraghwood–Warrenpoint."
+    },
+    {
+      "name": "Newry Edward Street",
+      "status": "closed",
+      "notes": "Opened 1 March 1854; closed 4 January 1965. Terminus of the Bessbrook tramway."
+    },
+    {
+      "name": "Newry Kilmorey Street",
+      "status": "closed",
+      "notes": "First Newry terminus. Opened May 1849; closed 2 September 1861. Position approximate."
+    },
+    {
+      "name": "Newry Dublin Bridge",
+      "status": "closed",
+      "notes": "Opened 2 September 1861; closed 4 January 1965."
+    },
+    {
+      "name": "Narrow Water",
+      "status": "closed",
+      "notes": "Opened 1 September 1849; closed 4 January 1965."
+    },
+    {
+      "name": "Warrenpoint",
+      "status": "closed",
+      "notes": "Terminus. Opened May 1849; closed 4 January 1965."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1849,
+      "event": "Newry, Warrenpoint and Rostrevor Railway opens from Newry Kilmorey Street to Warrenpoint"
+    },
+    {
+      "year": 1854,
+      "event": "Newry and Enniskillen Railway opens from Goraghwood to Newry Edward Street"
+    },
+    {
+      "year": 1861,
+      "event": "Connecting line across the Newry Canal opens on 2 September; Dublin Bridge replaces Kilmorey Street"
+    },
+    {
+      "year": 1879,
+      "event": "Goraghwood–Newry section passes to the GNR(I)"
+    },
+    {
+      "year": 1886,
+      "event": "Warrenpoint company absorbed by the GNR(I)"
+    },
+    {
+      "year": 1891,
+      "event": "New station building at Warrenpoint"
+    },
+    {
+      "year": 1958,
+      "event": "Line transferred to the Ulster Transport Authority on 1 October"
+    },
+    {
+      "year": 1965,
+      "event": "Line closes on 4 January"
+    }
+  ],
+  "colour": "#0288d1",
+  "sources": [
+    {
+      "name": "Wikipedia: Newry, Warrenpoint and Rostrevor Railway",
+      "url": "https://en.wikipedia.org/wiki/Newry,_Warrenpoint_and_Rostrevor_Railway"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Great_Northern_Railway_(Ireland)_network.map"
+    }
+  ],
+  "company_id": "gnri"
+}

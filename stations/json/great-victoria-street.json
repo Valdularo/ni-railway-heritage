@@ -1,0 +1,23 @@
+{
+  "id": "great-victoria-street",
+  "name": "Great Victoria Street",
+  "opened": "12 August 1839",
+  "closed": "10 May 2024",
+  "status": "closed",
+  "operator": "Translink NI Railways",
+  "lines": ["Belfast-Newry", "Enterprise Belfast - Dublin"],
+  "former_names": [
+    { "name": "Belfast", "until": "1852" },
+    { "name": "Belfast Victoria Street", "until": "1856" }
+  ],
+  "overview": "Great Victoria Street was Belfast's first railway terminus and for most of its life the city's main station for trains to Dublin. It was replaced by Belfast Grand Central, next door, in 2024.",
+  "history": "The Ulster Railway opened the first station on 12 August 1839. It was called simply Belfast until 1852, then Belfast Victoria Street, and Great Victoria Street from 1856 after the street was renamed. A new terminal building, probably designed by John Godwin, was finished in 1848. The station became the terminus of the Dublin main line in 1855, and of the Great Northern Railway (Ireland) in 1876. The GNR introduced the non-stop Enterprise to Dublin in 1947. Part of the 1848 building was demolished in 1968 for the Europa Hotel. The station was attacked several times during the Troubles, including a car bomb on 22 March 1972 that injured 70 people. Northern Ireland Railways closed it in April 1976, when trains were moved to the new Belfast Central, and the rest of the old station was demolished. A second Great Victoria Street station, behind the Great Northern Tower, opened on 30 September 1995. It was the busiest station in Northern Ireland when it closed on 10 May 2024, to make way for Belfast Grand Central, which opened on 13 October 2024.",
+  "address": "Great Victoria Street, Belfast",
+  "lat": 54.5942,
+  "lng": -5.9362,
+  "wikidata": "Q2058456",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Great-Victoria-Street.jpg", "caption": "Great-Victoria-Street (2004)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Great-Victoria-Street.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Gt_Victoria_Street_station%2C_Belfast_%285%29_-_geograph.org.uk_-_1261548.jpg", "caption": "Gt Victoria Street station, Belfast (5) (2009)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Gt_Victoria_Street_station,_Belfast_(5)_-_geograph.org.uk_-_1261548.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

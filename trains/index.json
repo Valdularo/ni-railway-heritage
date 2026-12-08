@@ -1,15 +1,11 @@
 {
   "groups": [
-    {
-      "id": "current",
-      "title": "Current fleet",
-      "intro": "The trains you can ride today on NI Railways and the cross-border Enterprise."
-    },
-    {
-      "id": "bcdr",
-      "title": "Belfast & County Down Railway steam locomotives",
-      "intro": "The engines that worked the BCDR's lines across County Down from 1848 until the network was largely closed in 1950."
-    }
+    {"id": "current", "title": "Current fleet", "intro": "The trains you can ride today on NI Railways and the cross-border Enterprise."},
+    {"id": "uta-nir", "title": "UTA and NI Railways diesels", "intro": "The railcars and diesel locomotives that replaced steam from the 1950s and ran Northern Ireland's trains until the present fleet arrived."},
+    {"id": "gnri", "title": "Great Northern Railway (Ireland)", "intro": "Engines and railcars of the GNR(I), whose main line ran from Belfast to Dublin and whose branches covered south and west Ulster until 1957–65."},
+    {"id": "ncc", "title": "Belfast & Northern Counties Railway and NCC", "intro": "The broad-gauge engines of the Northern Counties lines to Larne, Portrush, Derry and the County Londonderry branches."},
+    {"id": "bcdr", "title": "Belfast & County Down Railway steam locomotives", "intro": "The engines that worked the BCDR's lines across County Down from 1848 until the network was largely closed in 1950."},
+    {"id": "narrow", "title": "Narrow-gauge railways and tramways", "intro": "The 3 ft gauge lines of County Antrim and the Clogher Valley, the Causeway and Portstewart tramways, and the Fintona horse tram."}
   ],
   "trains": [
     { "id": "caf-3000", "group": "current", "folder": "current-stock" },
@@ -20,6 +16,32 @@
     { "id": "bcdr-0-6-0", "group": "bcdr", "folder": "BCDR" },
     { "id": "bcdr-4-4-2t", "group": "bcdr", "folder": "BCDR" },
     { "id": "bcdr-4-6-4t", "group": "bcdr", "folder": "BCDR" },
-    { "id": "bcdr-heavy-4-4-2t", "group": "bcdr", "folder": "BCDR" }
+    { "id": "bcdr-heavy-4-4-2t", "group": "bcdr", "folder": "BCDR" },
+    { "id": "ie-201", "group": "current", "folder": "current-stock" },
+    { "id": "ncc-compounds", "group": "ncc", "folder": "NCC" },
+    { "id": "ncc-u2", "group": "ncc", "folder": "NCC" },
+    { "id": "ncc-w", "group": "ncc", "folder": "NCC" },
+    { "id": "ncc-wt", "group": "ncc", "folder": "NCC" },
+    { "id": "bncr-class-s", "group": "narrow", "folder": "narrow-gauge" },
+    { "id": "gnri-class-q", "group": "gnri", "folder": "GNRI" },
+    { "id": "gnri-class-s", "group": "gnri", "folder": "GNRI" },
+    { "id": "gnri-class-v", "group": "gnri", "folder": "GNRI" },
+    { "id": "gnri-class-vs", "group": "gnri", "folder": "GNRI" },
+    { "id": "gnri-aec-railcars", "group": "gnri", "folder": "GNRI" },
+    { "id": "gnri-but-railcars", "group": "gnri", "folder": "GNRI" },
+    { "id": "fintona-tram", "group": "gnri", "folder": "GNRI" },
+    { "id": "uta-med", "group": "uta-nir", "folder": "UTA-NIR" },
+    { "id": "uta-mpd", "group": "uta-nir", "folder": "UTA-NIR" },
+    { "id": "nir-70-class", "group": "uta-nir", "folder": "UTA-NIR" },
+    { "id": "nir-101-class", "group": "uta-nir", "folder": "UTA-NIR" },
+    { "id": "nir-111-class", "group": "uta-nir", "folder": "UTA-NIR" },
+    { "id": "nir-80-class", "group": "uta-nir", "folder": "UTA-NIR" },
+    { "id": "nir-450-class", "group": "uta-nir", "folder": "UTA-NIR" },
+    { "id": "ballycastle-locos", "group": "narrow", "folder": "narrow-gauge" },
+    { "id": "bl-locos", "group": "narrow", "folder": "narrow-gauge" },
+    { "id": "bcrb-locos", "group": "narrow", "folder": "narrow-gauge" },
+    { "id": "clogher-valley-stock", "group": "narrow", "folder": "narrow-gauge" },
+    { "id": "giants-causeway-trams", "group": "narrow", "folder": "narrow-gauge" },
+    { "id": "portstewart-tram-engines", "group": "narrow", "folder": "narrow-gauge" }
   ]
 }

@@ -9,11 +9,14 @@
   "history": "Clipperstown is a small halt on the Larne line serving the local community on the approach to Carrickfergus.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Limited local connections. Carrickfergus town centre is nearby.",
   "address": "Ellis Street, Clipperstown",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Clipperstown_station%2C_Carrickfergus_%284%29_-_geograph.org.uk_-_2713659.jpg", "caption": "Clipperstown station, Carrickfergus (4) (1984)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Clipperstown_station,_Carrickfergus_(4)_-_geograph.org.uk_-_2713659.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Clipperstown_station%2C_Carrickfergus_-_geograph.org.uk_-_250522.jpg", "caption": "Clipperstown station, Carrickfergus (2006)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Clipperstown_station,_Carrickfergus_-_geograph.org.uk_-_250522.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Departing_Clipperstown_station_-_geograph.org.uk_-_1735028.jpg", "caption": "Departing Clipperstown station (2010)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Departing_Clipperstown_station_-_geograph.org.uk_-_1735028.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/clipperstown-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000020&Name=Carrickfergus,%20Clipperstown%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

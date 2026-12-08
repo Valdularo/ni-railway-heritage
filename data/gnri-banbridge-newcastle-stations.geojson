@@ -1,0 +1,175 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Banbridge",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Junction for Lisburn and Scarva. Closed 30 April 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.272447,
+          54.352727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Corbet",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Opened 1 March 1880; closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.209172,
+          54.336317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Poland's Bridge Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Halt with no platform. Opened 2 October 1932; closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.175777,
+          54.320753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Katesbridge",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Opened 14 December 1880; closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.147275,
+          54.298739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballyroney",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Terminus 1880–1906. Closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.124221,
+          54.273303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Drumadonald",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Opened 2 October 1932; closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.077403,
+          54.278805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballyward",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Opened 24 March 1906; closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.038462,
+          54.279088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Leitrim",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Opened 1906; closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.997638,
+          54.283104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Castlewellan",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Junction of the GNR and BCDR lines. Opened 24 March 1906; closed 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.924294,
+          54.261202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newcastle",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-banbridge-newcastle",
+        "notes": "Reached over the BCDR line from Castlewellan. GNR trains ran until 2 May 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.887098,
+          54.215284
+        ]
+      }
+    }
+  ]
+}

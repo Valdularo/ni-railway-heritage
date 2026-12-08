@@ -1,0 +1,14 @@
+{
+  "id": "broomhedge-halt",
+  "name": "Broomhedge Halt",
+  "opened": "29 April 1935",
+  "closed": "3 July 1973",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Broomhedge Halt served the village of Broomhedge, between Maze and Damhead on the Belfast–Portadown section of the main line.",
+  "history": "The Great Northern Railway (Ireland) opened the halt on 29 April 1935, 101 miles 13 chains from Dublin Amiens Street. Goods traffic ended in 1937. The halt passed to the Ulster Transport Authority in 1958 and to NI Railways in 1967, and closed on 3 July 1973.",
+  "address": "Broomhedge, County Antrim",
+  "lat": 54.500951,
+  "lng": -6.140474
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dungiven",
+  "name": "Dungiven",
+  "opened": "4 July 1883",
+  "closed": "1 January 1933",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Limavady–Dungiven Branch"],
+  "overview": "Dungiven was the end of the branch from Limavady, serving the town of Dungiven at the foot of the Sperrins.",
+  "history": "The Limavady and Dungiven Railway opened the line and station on 4 July 1883. Passenger trains ended on 1 January 1933, and the Ulster Transport Authority closed the line to goods on 3 July 1950.",
+  "address": "County Londonderry",
+  "lat": 54.929832,
+  "lng": -6.924338,
+  "wikidata": "Q5315203"
+}

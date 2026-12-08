@@ -8,12 +8,15 @@
   "overview": "Botanic is a station in the Queen's Quarter of Belfast, serving the Botanic Gardens, Queen's University Belfast and the surrounding area. It is one of the most used stations on the cross-city line due to the density of student and visitor traffic in the area.",
   "history": "Botanic station serves one of Belfast's most vibrant quarters, home to Queen's University, the Ulster Museum, the Botanic Gardens and a lively cafe and restaurant scene. The station was part of the cross-city link opened in 1976.",
   "facilities": {
-    "ticket_office": false,
+    "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": true
   },
   "connections": "Close to Queen's University Belfast, Botanic Gardens and the Ulster Museum. Metro bus services serve the Lisburn Road and University Road corridors.",
   "address": "Botanic Avenue, Belfast",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Botanic_station%2C_Belfast_%284%29_-_geograph.org.uk_-_2465342.jpg", "caption": "Botanic station, Belfast (4) (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Botanic_station,_Belfast_(4)_-_geograph.org.uk_-_2465342.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Botanic_railway_station_1%2C_Belfast.JPG/960px-Botanic_railway_station_1%2C_Belfast.JPG", "caption": "Botanic railway station 1, Belfast (2013)", "credit": {"author": "Bazonka", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Botanic_railway_station_1,_Belfast.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Translink_NI_Railways_Class_4000_%284019%29_at_Botanic_station.jpg/960px-Translink_NI_Railways_Class_4000_%284019%29_at_Botanic_station.jpg", "caption": "Translink NI Railways Class 4000 (4019) at Botanic station (2023)", "credit": {"author": "davwheat", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Translink_NI_Railways_Class_4000_(4019)_at_Botanic_station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/botanic-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000009&Name=Botanic,%20Botanic%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

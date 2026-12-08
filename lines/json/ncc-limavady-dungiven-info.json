@@ -1,0 +1,95 @@
+{
+  "id": "ncc-limavady-dungiven",
+  "name": "NCC Limavady–Dungiven Branch",
+  "subtitle": "Londonderry and Coleraine Railway / Northern Counties Committee",
+  "opened": 1852,
+  "closed": 1955,
+  "length_miles": 14,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The branch left the Belfast–Derry line at Limavady Junction, near Ballykelly, and ran into the town of Limavady. From 1883 it continued south up the valley of the River Roe through Ardmore, Drumsurn and Derryork to Dungiven, at the foot of the Sperrins.",
+  "history": "The Londonderry and Coleraine Railway opened the line to Limavady on 29 December 1852. The junction station on the main line opened in 1855 under another name and was renamed Limavady Junction in 1875. The extension to Dungiven, about seven miles, was built by the separate Limavady and Dungiven Railway and opened on 4 July 1883. The Belfast and Northern Counties Railway took over the Londonderry and Coleraine in 1861, and the line passed to the Northern Counties Committee in 1903. During the Second World War there was a petrol depot at Limavady that brought the branch much extra traffic.",
+  "closure": "Passenger trains beyond Limavady ended on 1 January 1933. On 3 July 1950 the Ulster Transport Authority withdrew passenger trains from Limavady and closed the line to Dungiven completely. Limavady kept a goods service until 2 May 1955. The All-Island Strategic Rail Review has since recommended reopening the line to Limavady.",
+  "stations": [
+    {
+      "name": "Limavady Junction",
+      "status": "closed",
+      "notes": "Start of the NCC Limavady–Dungiven Branch."
+    },
+    {
+      "name": "Broighter",
+      "status": "closed",
+      "notes": "Closed 3 July 1950."
+    },
+    {
+      "name": "Limavady",
+      "status": "closed",
+      "notes": "Closed to passengers 3 July 1950, goods 2 May 1955."
+    },
+    {
+      "name": "Ardmore",
+      "status": "closed",
+      "notes": "Opened 4 July 1883; closed 1 January 1933."
+    },
+    {
+      "name": "Drumsurn",
+      "status": "closed",
+      "notes": "Opened 4 July 1883; closed to passengers 1 January 1933."
+    },
+    {
+      "name": "Derryork",
+      "status": "closed",
+      "notes": "Opened 4 July 1883; closed to passengers 1 January 1933."
+    },
+    {
+      "name": "Dungiven",
+      "status": "closed",
+      "notes": "Terminus. Closed to passengers 1 January 1933, goods 1950."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1852,
+      "event": "Londonderry and Coleraine Railway opens to Limavady on 29 December"
+    },
+    {
+      "year": 1861,
+      "event": "Line passes to the Belfast and Northern Counties Railway"
+    },
+    {
+      "year": 1883,
+      "event": "Extension to Dungiven opens on 4 July"
+    },
+    {
+      "year": 1903,
+      "event": "Line passes to the Northern Counties Committee"
+    },
+    {
+      "year": 1933,
+      "event": "Passenger trains to Dungiven withdrawn on 1 January"
+    },
+    {
+      "year": 1950,
+      "event": "Limavady loses its passenger trains and the Dungiven line closes on 3 July"
+    },
+    {
+      "year": 1955,
+      "event": "Limavady closes to goods on 2 May"
+    }
+  ],
+  "colour": "#5e35b1",
+  "sources": [
+    {
+      "name": "Wikipedia: Limavady Railway",
+      "url": "https://en.wikipedia.org/wiki/Limavady_Railway"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Northern_Counties_Committee_network.map"
+    }
+  ],
+  "company_id": "ncc"
+}

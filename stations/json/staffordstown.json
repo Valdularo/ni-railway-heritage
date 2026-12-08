@@ -1,0 +1,15 @@
+{
+  "id": "staffordstown",
+  "name": "Staffordstown",
+  "opened": "10 November 1856",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Cookstown Branch"],
+  "overview": "Staffordstown was a small station on the Ballynamullan Road, in the townland of Ballynamullan near Toome.",
+  "history": "The Belfast and Ballymena Railway opened the station on 10 November 1856, with the extension from Randalstown to Cookstown. It closed to passengers on 1 March 1864 but reopened on 1 June 1902. It became an unstaffed halt in 1933 and closed on 28 August 1950.",
+  "address": "County Antrim",
+  "lat": 54.712076,
+  "lng": -6.403393,
+  "wikidata": "Q7596721"
+}

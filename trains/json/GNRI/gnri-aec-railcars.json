@@ -1,0 +1,32 @@
+{
+  "id": "gnri-aec-railcars",
+  "name": "GNR(I) AEC Railcars",
+  "type": "Diesel Multiple Unit",
+  "manufacturer": "Associated Equipment Company (engines); Park Royal Vehicles (bodies)",
+  "operator": "Great Northern Railway (Ireland) → UTA / CIÉ → NIR",
+  "era": "modern",
+  "introduced": 1950,
+  "retired": 1975,
+  "status": "scrapped",
+  "number_built": "20 power cars",
+  "fleet_numbers": "600 series (GNR); 111–120 (UTA)",
+  "summary": "Twenty diesel railcars of 1950–51, among the first successful main-line diesel trains in Ireland or Britain.",
+  "lines": ["enterprise", "belfast-newry"],
+  "overview": "Faced with rising costs, the GNR(I) ordered twenty diesel railcars from AEC in 1948. Each car had two AEC engines under the floor and a Park Royal body, with a driving cab at one end. They ran in pairs, sometimes with a trailer between them. They even worked the Enterprise, making them among the first successful main-line diesel railcars in Ireland or Britain.",
+  "history": "The cars entered service in 1950–51, and their success persuaded CIÉ to order sixty similar cars for its own lines. The Ulster Transport Authority tried two AEC cars of its own in 1951. At the 1958 split ten went to CIÉ and ten to the UTA, which renumbered them 111–120. The Northern Ireland cars passed to NIR in 1968 and were withdrawn in 1972. CIÉ cut up its ten in 1975.",
+  "specifications": {
+    "engines": "two AEC diesels per car, 125 bhp each",
+    "body": "Park Royal",
+    "formation": "two power cars, sometimes with a trailer"
+  },
+  "sources": [
+    { "title": "Irish AEC railcars — Wikipedia", "url": "https://en.wikipedia.org/wiki/Irish_AEC_railcars" }
+  ],
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Lambeg_station_%281971%29_-_geograph.org.uk_-_991887.jpg", "caption": "Lambeg station (1971)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Lambeg_station_(1971)_-_geograph.org.uk_-_991887.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/BUT_%26_AEC_sets_-_Nos_3_%26_4_Platforms_%28geograph_3387970%29.jpg/960px-BUT_%26_AEC_sets_-_Nos_3_%26_4_Platforms_%28geograph_3387970%29.jpg", "caption": "BUT & AEC sets - Nos 3 & 4 Platforms (1971)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:BUT_%26_AEC_sets_-_Nos_3_%26_4_Platforms_(geograph_3387970).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NIR_scrap_railcar%2C_Mullingar_-_geograph.org.uk_-_2858012.jpg", "caption": "NIR scrap railcar, Mullingar (1975)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_scrap_railcar,_Mullingar_-_geograph.org.uk_-_2858012.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ],
+  "commons_category": "UTA AEC"
+}

@@ -12,5 +12,9 @@
   "address": "Gracehill, Co. Antrim",
   "lat": 55.132508,
   "lng": -6.377927,
-  "wikidata": "Q5591455"
+  "wikidata": "Q5591455",
+  "commons_files": ["Trackbed of the Ballycastle Railway near Gracehill - geograph.org.uk - 3677907.jpg"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Trackbed_of_the_Ballycastle_Railway_near_Gracehill_-_geograph.org.uk_-_3677907.jpg/960px-Trackbed_of_the_Ballycastle_Railway_near_Gracehill_-_geograph.org.uk_-_3677907.jpg", "caption": "Trackbed of the Ballycastle Railway near Gracehill (2013)", "credit": {"author": "Gareth James", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Trackbed_of_the_Ballycastle_Railway_near_Gracehill_-_geograph.org.uk_-_3677907.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

@@ -9,11 +9,14 @@
   "history": "Castlerock station serves one of the most scenic stretches of railway line in Ireland, with the track running close to the sea between Castlerock and Downhill with views across to Scotland on a clear day. The nearby Mussenden Temple perched on the clifftop at Downhill is one of Northern Ireland's most photographed landmarks.",
   "facilities": {
     "ticket_office": false,
-    "waiting_room": true,
-    "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "ticket_machine": true,
+    "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
+    "car_park": false,
+    "bicycle_storage": true
   },
   "connections": "Close to Castlerock beach and the Mussenden Temple at Downhill. Limited local bus connections.",
   "address": "Sea Road, Castlerock",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Train_entering_Castlerock_station_-_geograph.org.uk_-_2426883.jpg", "caption": "Train entering Castlerock station (1974)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_entering_Castlerock_station_-_geograph.org.uk_-_2426883.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Castlerock._Station_4.jpg/960px-Castlerock._Station_4.jpg", "caption": "Castlerock. Station 4 (2007)", "credit": {"author": "Enrique Íñiguez Rodríguez (Qoan)", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Castlerock._Station_4.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Castlerock_Railway_Station_-_geograph.org.uk_-_7861991.jpg/960px-Castlerock_Railway_Station_-_geograph.org.uk_-_7861991.jpg", "caption": "Castlerock Railway Station (2024)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Castlerock_Railway_Station_-_geograph.org.uk_-_7861991.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/castlerock-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000019&Name=Castlerock,%20Castlerock%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

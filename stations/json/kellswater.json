@@ -1,0 +1,18 @@
+{
+  "id": "kellswater",
+  "name": "Kellswater",
+  "opened": "1 June 1876",
+  "closed": "15 March 1971",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Kellswater station served the hamlet of Kellswater, between Cookstown Junction and Ballymena.",
+  "history": "The Belfast and Northern Counties Railway opened the station on 1 June 1876. Trains rarely called, and it closed to passengers on 15 March 1971.",
+  "address": "Kellswater, County Antrim",
+  "lat": 54.806799,
+  "lng": -6.299281,
+  "wikidata": "Q6385882",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Kellswater_station_-_geograph.org.uk_-_1085655.jpg", "caption": "Kellswater station (1985)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Kellswater_station_-_geograph.org.uk_-_1085655.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

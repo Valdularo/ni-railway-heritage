@@ -4,17 +4,9 @@
   "opened": 1859,
   "status": "open",
   "operator": "Translink NI Railways",
-  "lines": ["Belfast-Newry"],
+  "lines": ["Belfast-Newry", "GNR(I) Scarva–Banbridge"],
   "overview": "Scarva is a small station on the Belfast to Newry line, serving the village of Scarva in County Down between Portadown and Poyntzpass. The village is best known for the annual Sham Fight held on 13 July each year.",
-  "history": "Scarva station has served the village since 1859. The village is famous for the annual Sham Fight on 13 July, a colourful pageant re-enacting the Battle of the Boyne which attracts large crowds and has been held continuously since the eighteenth century.",
-  "facilities": {
-    "ticket_office": false,
-    "waiting_room": false,
-    "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
-  },
+  "history": "Scarva station has served the village since 1859, when it opened as the junction for the Banbridge Junction Railway's branch to Banbridge. The branch closed on 2 May 1955. The village is famous for the annual Sham Fight on 13 July, a colourful pageant re-enacting the Battle of the Boyne which attracts large crowds and has been held continuously since the eighteenth century.",
   "connections": "Limited local connections in the Scarva area.",
   "address": "Station Road, Scarva",
   "lat": 54.3316331,
@@ -25,5 +17,6 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Works_train_at_Scarva_-_geograph.org.uk_-_1633991.jpg", "caption": "Works train at Scarva (1976)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Works_train_at_Scarva_-_geograph.org.uk_-_1633991.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Scarva_station_%282%29_-_geograph.org.uk_-_417217.jpg", "caption": "Scarva station (2) (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Scarva_station_(2)_-_geograph.org.uk_-_417217.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Scarva_Station_Bridge_-_geograph.org.uk_-_1391184.jpg", "caption": "Scarva Station Bridge (2009)", "credit": {"author": "HENRY CLARK", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Scarva_Station_Bridge_-_geograph.org.uk_-_1391184.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "timetable_url": "https://www.translink.co.uk/timetables"
 }

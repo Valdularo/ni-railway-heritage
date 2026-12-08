@@ -6,6 +6,9 @@
   "status": "closed",
   "operator": "Belfast and County Down Railway",
   "lines": ["BCDR Belfast–Newcastle"],
+  "former_names": [
+    { "name": "Ballycloghan Halt" }
+  ],
   "overview": "Knock station served Knock and Ballyhackamore in east Belfast.",
   "history": "The BCDR opened the station on 6 May 1850 as Ballycloghan, after the neighbouring townland. In 1869 its temporary booking office was replaced by a brick station building and it was renamed Knock. It closed on 24 April 1950. The trackbed is now the Comber Greenway.",
   "address": "Belfast",

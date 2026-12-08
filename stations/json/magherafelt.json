@@ -1,0 +1,15 @@
+{
+  "id": "magherafelt",
+  "name": "Magherafelt",
+  "opened": "10 November 1856",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Cookstown Branch", "Derry Central Railway", "Draperstown Railway"],
+  "overview": "Magherafelt was the railway centre of south County Londonderry: a station on the Cookstown branch, the start of the Derry Central line to Maghera, Kilrea and Macfin, and the starting point for trains to Draperstown.",
+  "history": "The Belfast and Ballymena Railway opened the station on 10 November 1856, when it extended its Randalstown branch to Cookstown. The buildings were designed by Charles Lanyon. In 1860 the company became the Belfast and Northern Counties Railway. The Derry Central Railway opened from Magherafelt to Macfin in February 1880, and in 1883 the Draperstown Railway opened from a junction on the Cookstown line just south of the town. Passenger trains to Draperstown ended in 1930. The Ulster Transport Authority withdrew the rest of the passenger trains on 28 August 1950, and the station closed to goods on 1 October 1959.",
+  "address": "County Londonderry",
+  "lat": 54.76048,
+  "lng": -6.605024,
+  "wikidata": "Q6730413"
+}

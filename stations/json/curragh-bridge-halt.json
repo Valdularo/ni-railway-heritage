@@ -1,0 +1,15 @@
+{
+  "id": "curragh-bridge-halt",
+  "name": "Curragh Bridge Halt",
+  "opened": "1 December 1908",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Curragh Bridge Halt was a small halt between Aghadowey and Macfin.",
+  "history": "The halt opened on 1 December 1908, after the Derry Central line had passed to the Belfast and Northern Counties Railway. It closed on 28 August 1950, when the line north of Kilrea closed completely.",
+  "address": "County Londonderry",
+  "lat": 55.057367,
+  "lng": -6.6088,
+  "wikidata": "Q5194925"
+}

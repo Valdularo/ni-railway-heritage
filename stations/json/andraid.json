@@ -1,0 +1,15 @@
+{
+  "id": "andraid",
+  "name": "Andraid",
+  "opened": "11 April 1848",
+  "closed": "1 April 1850",
+  "status": "closed",
+  "operator": "Belfast and Ballymena Railway",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Andraid was one of the first stations on the Belfast and Ballymena Railway, just south of Ballymena. It lasted only two years.",
+  "history": "The Belfast and Ballymena Railway opened the station on 11 April 1848, the day the line opened. It closed to passengers on 1 April 1850.",
+  "address": "County Antrim",
+  "lat": 54.8111,
+  "lng": -6.298598,
+  "wikidata": "Q4754703"
+}

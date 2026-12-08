@@ -1,0 +1,72 @@
+{
+  "id": "castlederg-victoria-bridge-tramway",
+  "name": "Castlederg & Victoria Bridge Tramway",
+  "subtitle": "Castlederg and Victoria Bridge Tramway Company",
+  "opened": 1884,
+  "closed": 1933,
+  "length_miles": 7,
+  "gauge": "3ft (narrow gauge)",
+  "overview": "The Castlederg and Victoria Bridge Tramway ran seven and a quarter miles through County Tyrone, from the Great Northern main line at Victoria Bridge west along the valley of the River Derg to the market town of Castlederg. For almost its whole length it ran beside the road, with passing loops at Spamount and Crew.",
+  "history": "A public meeting in Castlederg in August 1881 agreed to build the line. It was finished just before the Tramways and Public Companies (Ireland) Act of 1883 came into force, so the company missed out on the government support that later lines received, and it opened on 4 July 1884. Because of a sharp gradient approaching Victoria Bridge, its trains were the first in Ireland fitted with Westinghouse continuous brakes, and its first two engines had enclosed bodies as tram engines. In 1925 the company built its own 24-seat railcar at Castlederg, with a Fordson paraffin engine; the driver also sold the tickets. Every load of goods had to be moved by hand between the narrow-gauge wagons and the Great Northern's wagons at Victoria Bridge.",
+  "closure": "The tramway was losing money from 1925. Its last trains ran on 30 January 1933, the day before a strike stopped railways across Northern Ireland, and it never reopened; it closed formally on 17 April 1933. The station house and manager's house at Castlederg still stand.",
+  "stations": [
+    {
+      "name": "Victoria Bridge",
+      "status": "closed",
+      "notes": "Start of the Castlederg & Victoria Bridge Tramway."
+    },
+    {
+      "name": "Fyfin",
+      "status": "closed",
+      "notes": "Roadside halt. Position approximate."
+    },
+    {
+      "name": "Crew",
+      "status": "closed",
+      "notes": "Passing loop and goods shed. Closed 1933."
+    },
+    {
+      "name": "Spamount",
+      "status": "closed",
+      "notes": "Passing loop. Closed 1933. Position approximate."
+    },
+    {
+      "name": "Castlederg",
+      "status": "closed",
+      "notes": "Terminus and headquarters. Closed 1933."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1881,
+      "event": "Public meeting in Castlederg agrees to build the line"
+    },
+    {
+      "year": 1884,
+      "event": "Tramway opens on 4 July"
+    },
+    {
+      "year": 1925,
+      "event": "Company builds a paraffin railcar"
+    },
+    {
+      "year": 1933,
+      "event": "Last trains on 30 January; formal closure on 17 April"
+    }
+  ],
+  "colour": "#9ccc65",
+  "sources": [
+    {
+      "name": "Wikipedia: Castlederg and Victoria Bridge Tramway",
+      "url": "https://en.wikipedia.org/wiki/Castlederg_and_Victoria_Bridge_Tramway"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Castlederg_and_Victoria_Bridge_Tramway.map"
+    }
+  ]
+}

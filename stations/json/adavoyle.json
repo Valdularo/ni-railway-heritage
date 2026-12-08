@@ -1,0 +1,20 @@
+{
+  "id": "adavoyle",
+  "name": "Adavoyle",
+  "opened": "1892",
+  "closed": "1933",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["Enterprise Belfast - Dublin"],
+  "overview": "Adavoyle station was near Dromintee in south Armagh, the last stop before the border on the Belfast–Dublin line. Its building still stands on Station Road.",
+  "history": "The Great Northern Railway (Ireland) opened the station in 1892 on the main line built by the Dublin and Belfast Junction Railway. On 24 June 1921, during the Irish War of Independence, the IRA derailed a British military train near Adavoyle. The station closed to passengers in 1933.",
+  "address": "Station Road, near Dromintee, County Armagh",
+  "lat": 54.10819,
+  "lng": -6.386478,
+  "wikidata": "Q4680923",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_Belfast-Dublin_line_at_Adavoyle_-_geograph.org.uk_-_538041.jpg", "caption": "The Belfast-Dublin line at Adavoyle (2007)", "credit": {"author": "Kay Atherton", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_Belfast-Dublin_line_at_Adavoyle_-_geograph.org.uk_-_538041.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Adavoyle_train_derailing.png/960px-Adavoyle_train_derailing.png", "caption": "Adavoyle train derailing (1921)", "credit": {"author": "Daily Mirror", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Adavoyle_train_derailing.png", "source_name": "Wikimedia Commons"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/View_downline_from_Station_Road_Bridge%2C_Adavoyle_%28geograph_6060298%29.jpg/960px-View_downline_from_Station_Road_Bridge%2C_Adavoyle_%28geograph_6060298%29.jpg", "caption": "View downline from Station Road Bridge, Adavoyle (2019)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:View_downline_from_Station_Road_Bridge,_Adavoyle_(geograph_6060298).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

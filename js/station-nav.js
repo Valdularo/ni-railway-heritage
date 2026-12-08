@@ -8,8 +8,11 @@
 // for whichever neighbour the visitor points at. Defaults to
 // the next station. One tab per line at junctions.
 //
-// Called by station.js: initStationLineNav(station, contexts)
-// where each context is { label, name, id, colour, stations, idx }.
+// Called by station.js: initStationLineNav(station, contexts, opts)
+// where each context is { label, name, id, colour, stations, idx,
+// before?, after? } (before / after: text for what lay beyond the
+// first / last station). Also draws the "Historical railways" card
+// with opts = { host, keys: false, tabLabel(x), panelTop(x), chooseLabel }.
 // Depends on gallery.js (escapeHtml, galleryImageSrc) and
 // LINES_CONFIG (lines-config.js) for line names.
 //
@@ -78,8 +81,9 @@ function _navLineName(x) {
 // -------------------------------------------------------
 // initStationLineNav(station, contexts)
 // -------------------------------------------------------
-function initStationLineNav(station, contexts) {
-  const host = document.getElementById('stn-line-nav');
+function initStationLineNav(station, contexts, opts) {
+  opts = opts || {};
+  const host = document.getElementById(opts.host || 'stn-line-nav');
   if (!host || !contexts || contexts.length === 0) return;
 
   // Stations needed: two either side on each line, plus both ends
@@ -97,28 +101,29 @@ function initStationLineNav(station, contexts) {
     ids.forEach(function(id, i) { byId[id] = list[i]; });
     byId[station.id] = station;
 
-    host.innerHTML = _navTabs(contexts) + contexts.map(function(x, i) {
+    host.innerHTML = (opts.chooseLabel && contexts.length > 1 ? '<p class="stn-nav-choose">' + escapeHtml(opts.chooseLabel) + '</p>' : '') +
+      _navTabs(contexts, opts.tabLabel || _navLineName) + contexts.map(function(x, i) {
       return '<div class="stn-nav-panel" data-i="' + i + '"' + (i === 0 ? '' : ' hidden') + '>' +
-        _navStrip(station, x, byId) + '</div>';
+        (opts.panelTop ? opts.panelTop(x) : '') + _navStrip(station, x, byId) + '</div>';
     }).join('');
 
     _wireNavTabs(host);
     host.querySelectorAll('.stn-nav-panel').forEach(function(panel) { _wireNavPreview(panel, station, byId); });
-    _wireNavKeys(contexts[0]);
+    if (opts.keys !== false) _wireNavKeys(contexts[0]);
   });
 }
 
-function _navTabs(contexts) {
+function _navTabs(contexts, labelFn) {
   if (contexts.length === 1) {
     const x = contexts[0];
     return '<div class="stn-nav-tabs single">' +
-      (x.id ? '<a class="stn-nav-tab active" style="--c:' + x.colour + '" href="line.html?id=' + encodeURIComponent(x.id) + '">' + escapeHtml(_navLineName(x)) + '</a>'
-            : '<span class="stn-nav-tab active" style="--c:' + x.colour + '">' + escapeHtml(_navLineName(x)) + '</span>') +
+      (x.id ? '<a class="stn-nav-tab active" style="--c:' + x.colour + '" href="line.html?id=' + encodeURIComponent(x.id) + '">' + escapeHtml(labelFn(x)) + '</a>'
+            : '<span class="stn-nav-tab active" style="--c:' + x.colour + '">' + escapeHtml(labelFn(x)) + '</span>') +
       '</div>';
   }
   return '<div class="stn-nav-tabs" role="tablist">' + contexts.map(function(x, i) {
     return '<button type="button" role="tab" class="stn-nav-tab' + (i === 0 ? ' active' : '') + '" aria-selected="' + (i === 0) + '"' +
-      ' style="--c:' + x.colour + '" data-i="' + i + '">' + escapeHtml(_navLineName(x)) + '</button>';
+      ' style="--c:' + x.colour + '" data-i="' + i + '">' + escapeHtml(labelFn(x)) + '</button>';
   }).join('') + '</div>';
 }
 
@@ -154,10 +159,10 @@ function _navStrip(station, x, byId) {
   const ends = '<div class="stn-nav-ends">' +
     '<span>' + (before > 0
       ? '‹ <b>' + escapeHtml(_navName(byId, first)) + '</b><br>' + before + ' stop' + (before === 1 ? '' : 's') + ' this way'
-      : 'End of the line') + '</span>' +
+      : (x.before ? '‹ <b>' + escapeHtml(x.before) + '</b><br>beyond this site' : 'End of the line')) + '</span>' +
     '<span>' + (after > 0
       ? '<b>' + escapeHtml(_navName(byId, last)) + '</b> ›<br>' + after + ' stop' + (after === 1 ? '' : 's') + ' this way'
-      : 'End of the line') + '</span>' +
+      : (x.after ? '<b>' + escapeHtml(x.after) + '</b> ›<br>beyond this site' : 'End of the line')) + '</span>' +
   '</div>';
 
   const defaultId = st[i + 1] || st[i - 1];

@@ -1,0 +1,89 @@
+{
+  "id": "gnri-goraghwood-armagh",
+  "name": "GNR(I) Goraghwood–Markethill–Armagh",
+  "subtitle": "Newry and Armagh Railway / Great Northern Railway (Ireland)",
+  "opened": 1864,
+  "closed": 1933,
+  "length_miles": 18,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Newry and Armagh Railway climbed from Goraghwood on the Belfast–Dublin main line through south Armagh to Glen Anne and Markethill, then down past Hamilton's Bawn to the city of Armagh. It was a steeply graded line, with the 1,759-yard Lissummon tunnel near Goraghwood.",
+  "history": "The company began as the Newry and Enniskillen Railway, which hoped to reach Enniskillen but only ever built from Newry to Goraghwood and on to Armagh. The line from Goraghwood opened on 25 August 1864 to a temporary terminus at Drummondmore Bridge, about a mile short of Armagh, and trains used the Ulster Railway's Armagh station from 1865. The Great Northern Railway (Ireland) took the company over in 1879. On 12 June 1889 a crowded Sunday school excursion stalled on the steep bank out of Armagh towards Hamilton's Bawn; carriages that were uncoupled ran back down the hill into a following train, killing 80 people. The disaster led to continuous automatic brakes and block signalling being made compulsory on passenger railways in the United Kingdom.",
+  "closure": "Passenger trains ended on 1 February 1933, and the stations at Glen Anne and Hamilton's Bawn closed completely. Markethill kept a goods service until 2 May 1955.",
+  "stations": [
+    {
+      "name": "Goraghwood",
+      "status": "closed",
+      "notes": "Start of the GNR(I) Goraghwood–Markethill–Armagh."
+    },
+    {
+      "name": "Glen Anne",
+      "status": "closed",
+      "notes": "Opened as Loughgilly 25 August 1864; renamed 1924; closed 1 February 1933."
+    },
+    {
+      "name": "Markethill",
+      "status": "closed",
+      "notes": "Opened 25 August 1864; closed to passengers 1 February 1933, goods 1955."
+    },
+    {
+      "name": "Hamilton's Bawn",
+      "status": "closed",
+      "notes": "Opened 25 August 1864; closed 1 February 1933. Near the site of the 1889 Armagh rail disaster."
+    },
+    {
+      "name": "Armagh",
+      "status": "closed",
+      "notes": "Junction with the GNR(I) Goraghwood–Markethill–Armagh."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1864,
+      "event": "Line opens from Goraghwood on 25 August"
+    },
+    {
+      "year": 1865,
+      "event": "Trains begin using Armagh station"
+    },
+    {
+      "year": 1879,
+      "event": "Taken over by the GNR(I)"
+    },
+    {
+      "year": 1889,
+      "event": "Armagh rail disaster near Hamilton's Bawn on 12 June"
+    },
+    {
+      "year": 1924,
+      "event": "Loughgilly station renamed Glen Anne"
+    },
+    {
+      "year": 1933,
+      "event": "Passenger trains withdrawn on 1 February"
+    },
+    {
+      "year": 1955,
+      "event": "Markethill closes to goods on 2 May"
+    }
+  ],
+  "colour": "#afb42b",
+  "sources": [
+    {
+      "name": "Wikipedia: Newry and Armagh Railway",
+      "url": "https://en.wikipedia.org/wiki/Newry_and_Armagh_Railway"
+    },
+    {
+      "name": "Wikipedia: Armagh rail disaster",
+      "url": "https://en.wikipedia.org/wiki/Armagh_rail_disaster"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Great_Northern_Railway_(Ireland)_network.map"
+    }
+  ],
+  "company_id": "gnri"
+}

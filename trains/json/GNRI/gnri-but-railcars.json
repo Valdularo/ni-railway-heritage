@@ -1,0 +1,36 @@
+{
+  "id": "gnri-but-railcars",
+  "name": "GNR(I) BUT Railcars (700 and 900 Classes)",
+  "type": "Diesel Multiple Unit",
+  "manufacturer": "British United Traction; Park Royal Vehicles (body design); assembled at Dundalk Works",
+  "operator": "Great Northern Railway Board → UTA / CIÉ → NIR",
+  "era": "modern",
+  "introduced": 1957,
+  "retired": 1980,
+  "status": "scrapped",
+  "number_built": "24 power cars",
+  "fleet_numbers": "701–716, 901–908 (UTA: 121–129, 131–135)",
+  "summary": "Blue-and-cream diesel railcars that took over the Enterprise and the Derry Road from steam in 1957 and ran Belfast–Portadown locals into the 1970s.",
+  "lines": [
+    "enterprise",
+    "belfast-newry",
+    "gnri-portadown-derry",
+    "gnri-omagh-enniskillen"
+  ],
+  "overview": "The Great Northern Railway Board set out to replace steam on all its passenger trains and ordered twenty-four railcars from British United Traction in 1954. Parts were shipped to Dundalk for assembly. Sixteen had a half-cab at each end (the 700 Class) and eight had a full-width cab at one end with first-class seats (the 900 Class). Each car had two 150 bhp engines under the floor.",
+  "history": "The first BUT entered service in June 1957 on the Belfast-based Enterprise, and by December there were enough to run the Dublin set and Derry Road trains too. For a few months a BUT also ran a morning express from Enniskillen to Belfast via Omagh, until the Fermanagh lines closed in September 1957. Fourteen passed to the Ulster Transport Authority in 1958, which painted them Brunswick green with yellow \"wasp stripes\". They stayed on the Enterprise and the Derry Road until that line closed in 1965. Displaced from the Enterprise by the 70 Class in the late 1960s, they finished on Belfast–Portadown locals. The last nine, converted to hauled coaches, went in 1980. They contained asbestos, so they were dumped in Crosshill quarry near Crumlin.",
+  "specifications": {
+    "engines": "two BUT A230 diesels per car, 150 bhp each",
+    "length": "65 ft",
+    "weight": "38¼ tons",
+    "formation": "up to four cars"
+  },
+  "sources": [
+    {
+      "title": "GNRI BUT Class — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GNRI_BUT_Class"
+    }
+  ],
+  "individual_locomotives": [],
+  "images": []
+}

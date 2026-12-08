@@ -1,0 +1,15 @@
+{
+  "id": "faughanvale",
+  "name": "Faughanvale",
+  "opened": "1 May 1855",
+  "closed": "1 April 1859",
+  "status": "closed",
+  "operator": "Londonderry and Coleraine Railway",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Faughanvale station served the village of Faughanvale, between Carrichue and Eglinton.",
+  "history": "The Londonderry and Coleraine Railway opened the station on 1 May 1855. It closed on 1 April 1859.",
+  "address": "Faughanvale, County Londonderry",
+  "lat": 55.044204,
+  "lng": -7.091501,
+  "wikidata": "Q16992087"
+}

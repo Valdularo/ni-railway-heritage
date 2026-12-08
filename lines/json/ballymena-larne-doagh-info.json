@@ -111,5 +111,13 @@
       "event": "Larne to Ballyclare closes on 3 July"
     }
   ],
-  "company_id": "ballymena-larne-railway"
+  "company_id": "ballymena-larne-railway",
+  "trains": [
+    {
+      "id": "bl-locos"
+    },
+    {
+      "id": "bncr-class-s"
+    }
+  ]
 }

@@ -1,0 +1,15 @@
+{
+  "id": "castlecaldwell",
+  "name": "Castlecaldwell",
+  "opened": "13 June 1866",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Bundoran Branch"],
+  "overview": "Castlecaldwell station served the Castle Caldwell estate on the shore of Lower Lough Erne, between Pettigo and Belleek.",
+  "history": "The Enniskillen and Bundoran Railway opened the station on 13 June 1866. In 1870 it was moved about half a mile nearer Bundoran, reopening on 1 August. The Great Northern Railway (Ireland) took over the working in 1876. The station closed with the line on 1 October 1957.",
+  "address": "County Fermanagh",
+  "lat": 54.492788,
+  "lng": -7.983062,
+  "wikidata": "Q5050471"
+}

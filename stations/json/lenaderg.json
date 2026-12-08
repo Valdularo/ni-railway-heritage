@@ -1,0 +1,19 @@
+{
+  "id": "lenaderg",
+  "name": "Lenaderg",
+  "opened": "1 January 1904",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Scarva–Banbridge"],
+  "overview": "Lenaderg station served the mill village of Lenaderg, just west of Banbridge.",
+  "history": "The station opened on 1 January 1904. It closed to passengers after only six months, on 1 July 1904, and reopened on 1 July 1907. It closed on 2 May 1955, when the GNR Board closed the line from Scarva to Banbridge.",
+  "address": "County Down",
+  "lat": 54.373346,
+  "lng": -6.288961,
+  "wikidata": "Q6522212",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Old_railway_station_Lenaderg_-_geograph.org.uk_-_341250.jpg", "caption": "Old railway station Lenaderg (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway_station_Lenaderg_-_geograph.org.uk_-_341250.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Old_railway%2C_Lenaderg_-_geograph.org.uk_-_341276.jpg", "caption": "Old railway, Lenaderg (1969)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway,_Lenaderg_-_geograph.org.uk_-_341276.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

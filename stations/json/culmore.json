@@ -1,0 +1,15 @@
+{
+  "id": "culmore",
+  "name": "Culmore",
+  "opened": "1 October 1853",
+  "closed": "2 July 1973",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Culmore station served Culmore and Coolkeeragh on the east bank of the River Foyle, just north of Londonderry.",
+  "history": "The Londonderry and Coleraine Railway opened the station on 1 October 1853. It closed on 2 July 1973.",
+  "address": "Culmore, County Londonderry",
+  "lat": 55.044024,
+  "lng": -7.25174,
+  "wikidata": "Q5193087"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "gnri-class-v",
+  "name": "GNR(I) Class V Compounds",
+  "type": "Steam Tender Locomotive",
+  "manufacturer": "Beyer, Peacock & Co, Manchester (tenders built at Dundalk)",
+  "operator": "Great Northern Railway (Ireland) → UTA / CIÉ",
+  "era": "steam",
+  "introduced": 1932,
+  "retired": 1963,
+  "status": "preserved",
+  "number_built": "5",
+  "fleet_numbers": "83–87",
+  "summary": "Ireland's first three-cylinder compounds, named after birds of prey, which hauled the first non-stop Enterprise in 1947. No. 85 Merlin survives.",
+  "lines": ["enterprise", "belfast-newry"],
+  "overview": "The V class, designed by George Glover, were built for the accelerated Dublin–Belfast expresses. They looked huge beside the older S class, which started a rumour that they had been meant for Russia. They were named Eagle, Falcon, Merlin, Peregrine and Kestrel, and railwaymen called them \"Compounds\" or \"Pounders\".",
+  "history": "They cut up to 22 minutes off the Dublin–Belfast run, but the hard schedule brought hot axleboxes and boiler trouble, and their pressure was later reduced from 250 to 215 psi. In August 1947 they hauled the new non-stop Enterprise, limited to seven coaches. BUT railcars took over the main expresses in 1957. In 1958 three went to the Ulster Transport Authority and two to CIÉ. No. 85 Merlin was rescued from the scrapyard by the Ulster Transport Museum in 1965 and overhauled at Harland & Wolff. It returned to the main line in 1986 and has since run Enterprise anniversary trains.",
+  "specifications": {
+    "wheel_arrangement": "4-4-0",
+    "cylinders": "three, compound",
+    "driving_wheels": "6 ft 7 in",
+    "boiler_pressure": "250 psi, later 215 psi",
+    "weight": "103 tons 11 cwt with tender"
+  },
+  "preserved": [
+    { "number": "85", "location": "Railway Preservation Society of Ireland, Whitehead (owned by the Ulster Folk and Transport Museum)", "notes": "Merlin; returned to service in 2014 after its latest overhaul." }
+  ],
+  "sources": [
+    { "title": "GNRI Class V — Wikipedia", "url": "https://en.wikipedia.org/wiki/GNRI_Class_V" }
+  ],
+  "commons_category": "GNRI V Class 85 Merlin",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Dundalk_Station_-_geograph.org.uk_-_334569.jpg", "caption": "Dundalk Station (1957)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dundalk_Station_-_geograph.org.uk_-_334569.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/GNRI_85_Merlin_%28Name%29.jpg/960px-GNRI_85_Merlin_%28Name%29.jpg", "caption": "GNRI 85 Merlin (Name) (2004)", "credit": {"author": "Manfred Kopka", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:GNRI_85_Merlin_(Name).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Steam_Locomotive_No.85_at_Central_Station_-_geograph.org.uk_-_4883661.jpg/960px-Steam_Locomotive_No.85_at_Central_Station_-_geograph.org.uk_-_4883661.jpg", "caption": "Steam Locomotive No.85 at Central Station (2016)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_Locomotive_No.85_at_Central_Station_-_geograph.org.uk_-_4883661.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/IRPS_Santa_Special.png/960px-IRPS_Santa_Special.png", "caption": "IRPS Santa Special (2023)", "credit": {"author": "Iainmccurdy", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:IRPS_Santa_Special.png", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} }
+  ]
+}

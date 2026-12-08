@@ -1,0 +1,17 @@
+{
+  "id": "millars-bridge-halt",
+  "name": "Millar's Bridge Halt",
+  "opened": "2 May 1938",
+  "closed": "12 September 1960",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Antrim–Lisburn Line"],
+  "overview": "Millar's Bridge Halt was a stopping place on the Antrim branch on the north side of the Dungonnell Road bridge, 15¾ miles from Knockmore Junction, between Aldergrove and Antrim. It had no platform, just an area of cleared ground and a sign.",
+  "history": "The Great Northern Railway (Ireland) opened the halt on 2 May 1938, on the north side of the Dungonnell Road bridge, 15¾ miles from Knockmore Junction. It never had a platform, only a patch of cleared ground and a nameboard. Local trains between Belfast Great Victoria Street and Antrim called; in 1956 there were just two to Antrim and three towards Belfast on weekdays. During the Second World War extra trains ran between Aldergrove, Antrim and Ballymena for the RAF base at Aldergrove, but the halt does not appear as a stopping place in the working timetable of 12 April 1942. It passed to the Ulster Transport Authority in 1958 and closed on 12 September 1960, when passenger trains between Belfast and Antrim were withdrawn. The line stayed open for goods, and passengers returned to it in 1974, but the halt was not reopened. Nothing remains of it.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/m/millars_bridge_halt/index.shtml", "by": "Les Fifoot & Paul Wright" }
+  ],
+  "address": "Dungonnell Road, County Antrim",
+  "lat": 54.679965,
+  "lng": -6.225604
+}

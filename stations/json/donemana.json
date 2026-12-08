@@ -1,0 +1,15 @@
+{
+  "id": "donemana",
+  "name": "Donemana",
+  "opened": "6 August 1900",
+  "closed": "1 January 1955",
+  "status": "closed",
+  "operator": "County Donegal Railways Joint Committee",
+  "lines": ["County Donegal Railways Strabane–Derry"],
+  "overview": "Donemana station served the village of Donemana, a couple of miles from the station, on the narrow-gauge line from Strabane to Derry.",
+  "history": "The Donegal Railway Company opened the station on 6 August 1900. After nine in the evening on Sunday 7 September 1913, a train from Derry ran into the station without slowing; one person was killed and several were injured, and the Board of Trade inquiry blamed excessive speed and a drunken driver and fireman. The station closed with the line on 1 January 1955.",
+  "address": "County Tyrone",
+  "lat": 54.88724,
+  "lng": -7.374816,
+  "wikidata": "Q5295666"
+}

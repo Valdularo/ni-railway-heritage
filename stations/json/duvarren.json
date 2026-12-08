@@ -9,11 +9,14 @@
   "history": "Duvarren station serves a small community on the outskirts of Portrush on the approach from Coleraine.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Limited local connections. Portrush town centre is nearby.",
   "address": "Portrush, County Antrim",
@@ -24,5 +27,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Dhu_Varren_railway_station_1.jpg", "caption": "Dhu Varren station (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dhu_Varren_railway_station_1.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Dhu_Varren_Halt_-_geograph.org.uk_-_222925.jpg", "caption": "Dhu Varren Halt (2006)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dhu_Varren_Halt_-_geograph.org.uk_-_222925.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Train_approaching_Dhu_Varren_station_-_geograph.org.uk_-_2425410.jpg", "caption": "Train approaching Dhu Varren station (1990)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_approaching_Dhu_Varren_station_-_geograph.org.uk_-_2425410.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/dhu-varren-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000046&Name=Portrush,%20Dhu%20Varren%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

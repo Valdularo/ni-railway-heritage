@@ -5,15 +5,21 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Larne"],
+  "former_names": [
+    { "name": "Carrickfergus Junction", "until": "1893" }
+  ],
   "overview": "Greenisland is a station on the Belfast to Larne line, serving the village of Greenisland in County Antrim on the northern shore of Belfast Lough.",
   "history": "Greenisland station serves the village that sits at the neck of the Islandmagee peninsula on the north shore of Belfast Lough. The area has been a commuter community for Belfast for many decades.",
   "facilities": {
-    "ticket_office": false,
-    "waiting_room": false,
-    "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "ticket_office": true,
+    "ticket_machine": true,
+    "waiting_room": true,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
+    "car_park": true,
+    "bicycle_storage": true
   },
   "connections": "Local bus services connect Greenisland to Carrickfergus and Newtownabbey.",
   "address": "Station Road, Greenisland",
@@ -25,5 +31,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Greenisland_Station_%281980%29_-_geograph.org.uk_-_350795.jpg", "caption": "Greenisland Station (1980)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Greenisland_Station_(1980)_-_geograph.org.uk_-_350795.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/%22Sealink%22_train_at_Greenisland_-_geograph.org.uk_-_881797.jpg", "caption": "\"Sealink\" train at Greenisland (1985)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:%22Sealink%22_train_at_Greenisland_-_geograph.org.uk_-_881797.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Greenisland_%28geograph_4249102%29.jpg/960px-Greenisland_%28geograph_4249102%29.jpg", "caption": "Greenisland (2014)", "credit": {"author": "Milepost98", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Greenisland_(geograph_4249102).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/greenisland-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000029&Name=Greenisland,%20Greenisland%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

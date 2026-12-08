@@ -1,0 +1,141 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cookstown Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-cookstown-branch",
+        "notes": "Junction with the Antrim–Ballymena main line. Branch trains ended 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.26404,
+          54.749542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Randalstown",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-cookstown-branch",
+        "notes": "End of the branch 1848–1856. Closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.312239,
+          54.749554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Staffordstown",
+        "status": "closed",
+        "type": "halt",
+        "line": "ncc-cookstown-branch",
+        "notes": "Closed 1864–1902; unstaffed halt from 1933. Closed 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.403393,
+          54.712076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Toome Bridge",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-cookstown-branch",
+        "notes": "Opened 10 November 1856; closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.461553,
+          54.753233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Castledawson",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-cookstown-branch",
+        "notes": "Opened 10 November 1856; closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5585,
+          54.775798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Magherafelt",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-cookstown-branch",
+        "notes": "Junction for the Derry Central line and Draperstown. Closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.605024,
+          54.76048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moneymore",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-cookstown-branch",
+        "notes": "Opened 10 November 1856; closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.672809,
+          54.697737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cookstown (NCC)",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-cookstown-branch",
+        "notes": "Terminus beside the GNR station. Closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.739622,
+          54.64654
+        ]
+      }
+    }
+  ]
+}

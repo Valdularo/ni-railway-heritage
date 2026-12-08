@@ -9,11 +9,14 @@
   "history": "Portadown has been a railway junction of significance since the 1840s. It was previously a major junction on the Great Northern Railway (Ireland) network, where lines diverged toward Armagh, Dungannon and Dublin. The line to Armagh closed in 1957, and the GNR(I) line westward through Dungannon to L/Derry in 1965, leaving Portadown as a through station rather than a junction on the closed routes.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
     "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": true
+    "bicycle_storage": true
   },
   "connections": "Translink bus services connect Portadown to Armagh, Lurgan, Craigavon and surrounding areas.",
   "address": "Northway, Portadown",
@@ -25,5 +28,11 @@
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sticking_up_posters_on_the_gate_piers_of_Portadown_Railway_Station.jpg/960px-Sticking_up_posters_on_the_gate_piers_of_Portadown_Railway_Station.jpg", "caption": "Sticking up posters on the gate piers of Portadown Railway Station (1879)", "credit": {"author": "National Library of Ireland on The Commons", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Sticking_up_posters_on_the_gate_piers_of_Portadown_Railway_Station.jpg", "source_name": "Wikimedia Commons"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Portadown_%28125%29%2C_September_2009.JPG/960px-Portadown_%28125%29%2C_September_2009.JPG", "caption": "Portadown (125), September 2009", "credit": {"author": "Ardfern", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Portadown_(125),_September_2009.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Portadown_Railway_Station_-_geograph.org.uk_-_7780042.jpg/960px-Portadown_Railway_Station_-_geograph.org.uk_-_7780042.jpg", "caption": "Portadown Railway Station (2024)", "credit": {"author": "Rossographer", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Portadown_Railway_Station_-_geograph.org.uk_-_7780042.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/portadown-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000045&Name=Portadown,%20Portadown%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

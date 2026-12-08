@@ -1,0 +1,15 @@
+{
+  "id": "broighter",
+  "name": "Broighter",
+  "opened": "29 December 1852",
+  "closed": "3 July 1950",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["NCC Limavady–Dungiven Branch"],
+  "overview": "Broighter was a small station on the Limavady branch, between Limavady Junction and Limavady.",
+  "history": "The Londonderry and Coleraine Railway opened the line through Broighter on 29 December 1852. The stop was used by the military by 1875 and appeared only irregularly in public timetables before 1905. It closed on 3 July 1950, when passenger trains to Limavady ended.",
+  "address": "County Londonderry",
+  "lat": 55.07303,
+  "lng": -6.986899,
+  "wikidata": "Q4973245"
+}

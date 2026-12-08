@@ -1,0 +1,14 @@
+{
+  "id": "carnagh",
+  "name": "Carnagh",
+  "opened": "1911",
+  "closed": "2 April 1923",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Armagh–Keady–Castleblayney"],
+  "overview": "Carnagh was the last stop in County Armagh on the line to Castleblayney, near the summit of the line, 613 feet above sea level and the highest point on the Great Northern system.",
+  "history": "The halt opened in late 1911. Partition put the border just to the south, between Carnagh and Creaghanroe in County Monaghan, and the Great Northern closed the line beyond Keady on 2 April 1923, the day after customs posts came into force.",
+  "address": "County Armagh",
+  "lat": 54.202833,
+  "lng": -6.728801
+}

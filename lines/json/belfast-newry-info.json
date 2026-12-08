@@ -11,6 +11,42 @@
     },
     {
       "id": "caf-4000"
+    },
+    {
+      "id": "gnri-class-q",
+      "past": true
+    },
+    {
+      "id": "gnri-class-s",
+      "past": true
+    },
+    {
+      "id": "gnri-class-v",
+      "past": true
+    },
+    {
+      "id": "ncc-wt",
+      "past": true
+    },
+    {
+      "id": "gnri-class-vs",
+      "past": true
+    },
+    {
+      "id": "gnri-aec-railcars",
+      "past": true
+    },
+    {
+      "id": "gnri-but-railcars",
+      "past": true
+    },
+    {
+      "id": "nir-80-class",
+      "past": true
+    },
+    {
+      "id": "nir-450-class",
+      "past": true
     }
   ],
   "gauge": "5ft 3in (Irish standard gauge)",

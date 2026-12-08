@@ -1,0 +1,99 @@
+{
+  "id": "ncc-cookstown-branch",
+  "name": "NCC Cookstown Branch",
+  "subtitle": "Belfast and Ballymena Railway / Northern Counties Committee",
+  "opened": 1848,
+  "closed": 1950,
+  "length_miles": 29,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Cookstown branch left the main line from Belfast to Ballymena at Cookstown Junction, near Randalstown, and ran west across the Bann at Toome to Castledawson, Magherafelt, Moneymore and Cookstown. Magherafelt became the junction for the Derry Central Railway to Macfin and for the Draperstown branch, so the branch carried trains to much of south County Londonderry.",
+  "history": "The Belfast and Ballymena Railway opened its main line on 11 April 1848, together with a short branch from Drumsough, later Cookstown Junction, to Randalstown. On 10 November 1856 it extended the branch to Cookstown, with stations designed by Charles Lanyon, and moved Randalstown station a little to the south. The company became the Belfast and Northern Counties Railway in 1860 and passed to the Midland Railway's Northern Counties Committee in 1903. The Derry Central Railway joined the branch at Magherafelt in 1880 and the Draperstown Railway in 1883. At Cookstown the line met the Great Northern Railway's branch from Dungannon, which opened its own station next door in 1879.",
+  "closure": "The Ulster Transport Authority withdrew passenger trains on 28 August 1950. Goods trains continued: the line from Magherafelt to Cookstown closed on 2 May 1955, and the rest, from Randalstown to Magherafelt, in 1959.",
+  "stations": [
+    {
+      "name": "Cookstown Junction",
+      "status": "closed",
+      "notes": "Junction with the Antrim–Ballymena main line. Branch trains ended 28 August 1950."
+    },
+    {
+      "name": "Randalstown",
+      "status": "closed",
+      "notes": "End of the branch 1848–1856. Closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Staffordstown",
+      "status": "closed",
+      "notes": "Closed 1864–1902; unstaffed halt from 1933. Closed 28 August 1950."
+    },
+    {
+      "name": "Toome Bridge",
+      "status": "closed",
+      "notes": "Opened 10 November 1856; closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Castledawson",
+      "status": "closed",
+      "notes": "Opened 10 November 1856; closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Magherafelt",
+      "status": "closed",
+      "notes": "Junction for the Derry Central line and Draperstown. Closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Moneymore",
+      "status": "closed",
+      "notes": "Opened 10 November 1856; closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Cookstown (NCC)",
+      "status": "closed",
+      "notes": "Terminus beside the GNR station. Closed to passengers 28 August 1950."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1848,
+      "event": "Branch from Drumsough Junction to Randalstown opens on 11 April"
+    },
+    {
+      "year": 1856,
+      "event": "Branch extended to Cookstown on 10 November"
+    },
+    {
+      "year": 1860,
+      "event": "Belfast and Ballymena Railway becomes the Belfast and Northern Counties Railway"
+    },
+    {
+      "year": 1880,
+      "event": "Derry Central Railway opens from Magherafelt"
+    },
+    {
+      "year": 1883,
+      "event": "Draperstown Railway opens"
+    },
+    {
+      "year": 1903,
+      "event": "Line passes to the Northern Counties Committee of the Midland Railway"
+    },
+    {
+      "year": 1950,
+      "event": "Passenger trains withdrawn on 28 August"
+    },
+    {
+      "year": 1955,
+      "event": "Magherafelt–Cookstown closes to goods on 2 May"
+    },
+    {
+      "year": 1959,
+      "event": "Randalstown–Magherafelt closes to goods"
+    }
+  ],
+  "colour": "#4a148c",
+  "company_id": "ncc",
+  "trains": [
+    {
+      "id": "ncc-compounds"
+    }
+  ]
+}

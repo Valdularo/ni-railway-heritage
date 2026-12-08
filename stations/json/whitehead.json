@@ -8,12 +8,15 @@
   "overview": "Whitehead is a station on the Belfast to Larne line, serving the seaside town of Whitehead at the entrance to Belfast Lough. The town is home to the Railway Preservation Society of Ireland which operates steam excursions from its base here.",
   "history": "Whitehead is notable as the home of the Railway Preservation Society of Ireland, which maintains a collection of historic locomotives and carriages at Whitehead Excursion Station. The RPSI operates steam-hauled special trains from Whitehead throughout the year, making it a place of pilgrimage for railway enthusiasts.",
   "facilities": {
-    "ticket_office": false,
+    "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": false,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
     "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": true
   },
   "connections": "Home of the Railway Preservation Society of Ireland. Local bus services connect Whitehead to Carrickfergus and Larne.",
   "address": "Whitehead, County Antrim",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/MPD_train_leaving_Whitehead_-_geograph.org.uk_-_2448152.jpg", "caption": "MPD train leaving Whitehead (1977)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MPD_train_leaving_Whitehead_-_geograph.org.uk_-_2448152.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ageing_trains%2C_Whitehead_%282%29_-_geograph.org.uk_-_1323485.jpg", "caption": "Ageing trains, Whitehead (2) (2009)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ageing_trains,_Whitehead_(2)_-_geograph.org.uk_-_1323485.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Whitehead_railway_station_-_geograph.org.uk_-_6289734.jpg/960px-Whitehead_railway_station_-_geograph.org.uk_-_6289734.jpg", "caption": "Whitehead railway station (2019)", "credit": {"author": "Gareth James", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Whitehead_railway_station_-_geograph.org.uk_-_6289734.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/whitehead-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000053&Name=Whitehead,%20Whitehead%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

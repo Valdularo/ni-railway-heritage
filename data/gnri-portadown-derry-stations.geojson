@@ -12,7 +12,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-6.445440, 54.425083]
+        "coordinates": [
+          -6.44544,
+          54.425083
+        ]
       }
     },
     {
@@ -26,7 +29,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-6.484651, 54.436428]
+        "coordinates": [
+          -6.484651,
+          54.436428
+        ]
       }
     },
     {
@@ -40,7 +46,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-6.584550, 54.460800]
+        "coordinates": [
+          -6.58455,
+          54.4608
+        ]
       }
     },
     {
@@ -54,7 +63,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-6.641870, 54.472700]
+        "coordinates": [
+          -6.64187,
+          54.4727
+        ]
       }
     },
     {
@@ -68,7 +80,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-6.677170, 54.480090]
+        "coordinates": [
+          -6.67717,
+          54.48009
+        ]
       }
     },
     {
@@ -82,7 +97,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-6.772510, 54.501400]
+        "coordinates": [
+          -6.77251,
+          54.5014
+        ]
       }
     },
     {
@@ -96,7 +114,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-6.819660, 54.526340]
+        "coordinates": [
+          -6.81966,
+          54.52634
+        ]
       }
     },
     {
@@ -110,7 +131,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-6.922250, 54.589440]
+        "coordinates": [
+          -6.92225,
+          54.58944
+        ]
       }
     },
     {
@@ -124,7 +148,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.035170, 54.581660]
+        "coordinates": [
+          -7.03517,
+          54.58166
+        ]
       }
     },
     {
@@ -138,7 +165,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.119060, 54.555210]
+        "coordinates": [
+          -7.11906,
+          54.55521
+        ]
       }
     },
     {
@@ -152,7 +182,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.153700, 54.551070]
+        "coordinates": [
+          -7.1537,
+          54.55107
+        ]
       }
     },
     {
@@ -166,7 +199,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.309550, 54.598470]
+        "coordinates": [
+          -7.30955,
+          54.59847
+        ]
       }
     },
     {
@@ -180,7 +216,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.345100, 54.642540]
+        "coordinates": [
+          -7.3451,
+          54.64254
+        ]
       }
     },
     {
@@ -194,7 +233,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.374880, 54.722530]
+        "coordinates": [
+          -7.37488,
+          54.72253
+        ]
       }
     },
     {
@@ -208,7 +250,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.455670, 54.762900]
+        "coordinates": [
+          -7.45567,
+          54.7629
+        ]
       }
     },
     {
@@ -222,7 +267,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.467130, 54.785560]
+        "coordinates": [
+          -7.46713,
+          54.78556
+        ]
       }
     },
     {
@@ -236,7 +284,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.470280, 54.830350]
+        "coordinates": [
+          -7.47028,
+          54.83035
+        ]
       }
     },
     {
@@ -250,7 +301,27 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.456800, 54.871630]
+        "coordinates": [
+          -7.4568,
+          54.87163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carrickmore (Donegal)",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Early stop on the Derry–Strabane line. Opened 19 April 1847; closed 1 February 1858."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.455506,
+          54.897006
+        ]
       }
     },
     {
@@ -264,7 +335,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.456350, 54.934080]
+        "coordinates": [
+          -7.45635,
+          54.93408
+        ]
       }
     },
     {
@@ -278,7 +352,27 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.420450, 54.947150]
+        "coordinates": [
+          -7.42045,
+          54.94715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Londonderry Cow Market",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-portadown-derry",
+        "notes": "Temporary terminus, 19 April 1847 to 18 April 1850."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.333008,
+          54.987329
+        ]
       }
     },
     {
@@ -292,7 +386,10 @@
       },
       "geometry": {
         "type": "Point",
-        "coordinates": [-7.320710, 54.990690]
+        "coordinates": [
+          -7.32071,
+          54.99069
+        ]
       }
     }
   ]

@@ -9,11 +9,14 @@
   "history": "Carnalea station serves the residential area on the western outskirts of Bangor, providing a convenient stop for commuters before the line reaches Bangor West and Bangor.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
-    "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": false,
+    "car_park": true,
+    "bicycle_storage": true
   },
   "connections": "Local bus services connect Carnalea to Bangor town centre.",
   "address": "Carnalea, Bangor",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Bangor_bound_train_at_Carnalea_-_1980_%28geograph_3757675%29.jpg", "caption": "Bangor bound train at Carnalea - 1980", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bangor_bound_train_at_Carnalea_-_1980_(geograph_3757675).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Steps%2C_Carnalea_railway_halt_-_geograph.org.uk_-_795778.jpg", "caption": "Steps, Carnalea railway halt (2008)", "credit": {"author": "Ross", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steps,_Carnalea_railway_halt_-_geograph.org.uk_-_795778.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Carnalea_%281%29.jpg/960px-Carnalea_%281%29.jpg", "caption": "Carnalea (1) (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Carnalea_(1).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/carnalea-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000017&Name=North%20Down,%20Carnalea%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

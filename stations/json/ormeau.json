@@ -1,0 +1,18 @@
+{
+  "id": "ormeau",
+  "name": "Ormeau",
+  "opened": "5 August 1878",
+  "closed": "30 November 1885",
+  "status": "closed",
+  "operator": "Belfast Central Railway",
+  "lines": ["Belfast Central Railway"],
+  "overview": "Ormeau was an intermediate station on the Belfast Central Railway, near the Ormeau Road beside the River Lagan.",
+  "history": "The station opened when passenger trains began on the Belfast Central Railway on 5 August 1878. The line lost most of its passengers to the city's trams, and the Great Northern Railway (Ireland), which bought the company in 1885, closed Ormeau on 30 November 1885. Trains pass the area again today on the line relaid in 1976. Its position on the map here is approximate.",
+  "address": "County Antrim",
+  "lat": 54.589652,
+  "lng": -5.922227,
+  "commons_files": ["Site of Ormeau station, Belfast (May 2018) - geograph.org.uk - 5764129.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Site_of_Ormeau_station%2C_Belfast_%28May_2018%29_-_geograph.org.uk_-_5764129.jpg", "caption": "Site of Ormeau station, Belfast (May 2018)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Site_of_Ormeau_station,_Belfast_(May_2018)_-_geograph.org.uk_-_5764129.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

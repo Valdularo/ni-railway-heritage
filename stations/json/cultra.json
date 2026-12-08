@@ -9,11 +9,14 @@
   "history": "Cultra station serves one of the most desirable residential areas in Northern Ireland. The Ulster Folk Museum and Ulster Transport Museum complex at Cultra is one of the most visited attractions in Northern Ireland and the station provides easy access for visitors.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": true
   },
   "connections": "Adjacent to the Ulster Folk Museum and Ulster Transport Museum. Local bus connections to Holywood and Bangor.",
   "address": "Cultra, County Down",
@@ -25,5 +28,11 @@
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/MED_approaching_Cultra_station_-_1975_%28geograph_3752757%29.jpg/960px-MED_approaching_Cultra_station_-_1975_%28geograph_3752757%29.jpg", "caption": "MED approaching Cultra station - 1975", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_approaching_Cultra_station_-_1975_(geograph_3752757).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Train%2C_Cultra_station_-_geograph.org.uk_-_3309994.jpg", "caption": "Train, Cultra station (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Cultra_station_-_geograph.org.uk_-_3309994.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Cultra_railway_station%2C_County_Down_-_geograph.org.uk_-_5699696.jpg/960px-Cultra_railway_station%2C_County_Down_-_geograph.org.uk_-_5699696.jpg", "caption": "Cultra railway station, County Down (2017)", "credit": {"author": "Nigel Thompson", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cultra_railway_station,_County_Down_-_geograph.org.uk_-_5699696.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/cultra-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/using-translink/station-finder/cultra-train-station"
 }

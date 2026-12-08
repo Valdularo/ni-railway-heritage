@@ -1,0 +1,1020 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "york-road",
+        "name": "York Road",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry",
+          "belfast-larne"
+        ],
+        "notes": "Opened 11 April 1848; closed 1992."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.921835,
+          54.611078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "greencastle",
+        "name": "Greencastle",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry",
+          "belfast-larne"
+        ],
+        "notes": "Opened 11 April 1848; closed 20 September 1954."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.917658,
+          54.645692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "whitehouse",
+        "name": "Whitehouse",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry",
+          "belfast-larne"
+        ],
+        "notes": "Opened 11 April 1848; closed 20 September 1954."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.908798,
+          54.656914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "monkstown",
+        "name": "Monkstown",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 July 1905; closed 21 February 1981."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.917992,
+          54.693353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mossley",
+        "name": "Mossley",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 May 1899; closed 21 February 1982."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.940127,
+          54.694811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ballyclare-junction",
+        "name": "Ballyclare Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 February 1849; closed 1961."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.968471,
+          54.699561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ballyrobert",
+        "name": "Ballyrobert",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 July 1905; closed 1 June 1920."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.999674,
+          54.708198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "doagh-bbr",
+        "name": "Doagh (B&BR)",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 11 April 1848; closed 29 June 1970."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.022253,
+          54.717682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "templepatrick",
+        "name": "Templepatrick",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 11 April 1848; closed 21 February 1981."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.091859,
+          54.701769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dunadry",
+        "name": "Dunadry",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 11 April 1848; closed 20 September 1954."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.136277,
+          54.696037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "muckamore",
+        "name": "Muckamore",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 July 1905; closed 9 September 1961."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.175852,
+          54.703236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kellswater",
+        "name": "Kellswater",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 June 1876; closed 15 March 1971."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.299281,
+          54.806799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "andraid",
+        "name": "Andraid",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 11 April 1848; closed 1 April 1850."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.298598,
+          54.8111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "glarryford",
+        "name": "Glarryford",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 July 1856; closed 2 July 1973."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.354444,
+          54.953371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "killagan",
+        "name": "Killagan",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 4 December 1855; closed 2 July 1973."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.368523,
+          54.984099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dunloy",
+        "name": "Dunloy",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 July 1856; closed 17 October 1976."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.402559,
+          55.015281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "barmouth",
+        "name": "Barmouth",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 May 1855; closed 1 February 1856."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.769636,
+          55.160205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "downhill",
+        "name": "Downhill",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 18 July 1853; closed 3 September 1973."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.820481,
+          55.16645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "umbra",
+        "name": "Umbra",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1855; closed 1861."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.862894,
+          55.161992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "magilligan",
+        "name": "Magilligan",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 November 1853; closed 17 October 1976."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.891213,
+          55.151823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "limavady-junction",
+        "name": "Limavady Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 March 1855; closed 17 October 1976."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.002379,
+          55.073433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ballykelly",
+        "name": "Ballykelly",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 29 December 1852; closed 20 September 1954."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.038405,
+          55.054103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "carrichue",
+        "name": "Carrichue",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 29 December 1852; closed 20 September 1954."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.059914,
+          55.047536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "faughanvale",
+        "name": "Faughanvale",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 May 1855; closed 1 April 1859."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.091501,
+          55.044204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "eglinton",
+        "name": "Eglinton",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 29 November 1852; closed 2 July 1973."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1847,
+          55.0505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "culmore",
+        "name": "Culmore",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-derry",
+        "lines": [
+          "belfast-derry"
+        ],
+        "notes": "Opened 1 October 1853; closed 2 July 1973."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.25174,
+          55.044024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bleach-green",
+        "name": "Bleach Green",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-larne",
+        "lines": [
+          "belfast-larne"
+        ],
+        "notes": "Opened 1 June 1925; closed 8 May 1977."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.903832,
+          54.676266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mount",
+        "name": "Mount",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-larne",
+        "lines": [
+          "belfast-larne"
+        ],
+        "notes": "Opened 1 April 1925; closed 8 May 1977."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.826011,
+          54.717627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "barn",
+        "name": "Barn",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-larne",
+        "lines": [
+          "belfast-larne"
+        ],
+        "notes": "Opened 1 April 1925; closed 9 May 1977."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.79968,
+          54.719095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "eden",
+        "name": "Eden",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-larne",
+        "lines": [
+          "belfast-larne"
+        ],
+        "notes": "Opened 1 April 1925; closed 9 May 1977."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.77351,
+          54.723657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kilroot",
+        "name": "Kilroot",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-larne",
+        "lines": [
+          "belfast-larne"
+        ],
+        "notes": "Opened 1 October 1862; closed 9 May 1977."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.763824,
+          54.724356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ballymacarrett",
+        "name": "Ballymacarrett",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-bangor",
+        "lines": [
+          "belfast-bangor"
+        ],
+        "notes": "Opened 1 May 1905; closed 9 May 1977."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.895604,
+          54.602869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "victoria-park",
+        "name": "Victoria Park",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-bangor",
+        "lines": [
+          "belfast-bangor"
+        ],
+        "notes": "Opened 1 May 1905; closed 1988."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.886331,
+          54.605187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tillysburn",
+        "name": "Tillysburn",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-bangor",
+        "lines": [
+          "belfast-bangor"
+        ],
+        "notes": "Opened 1 July 1849; closed 1 April 1931."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.863239,
+          54.61898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "craigavad",
+        "name": "Craigavad",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-bangor",
+        "lines": [
+          "belfast-bangor"
+        ],
+        "notes": "Opened 1 May 1865; closed 1961."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.792285,
+          54.655487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "crawfordsburn",
+        "name": "Crawfordsburn",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-bangor",
+        "lines": [
+          "belfast-bangor"
+        ],
+        "notes": "Opened 1965; closed 1997."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.72163,
+          54.66373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "great-victoria-street",
+        "name": "Great Victoria Street",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-newry",
+        "lines": [
+          "belfast-newry",
+          "enterprise",
+          "belfast-derry"
+        ],
+        "notes": "Opened 12 August 1839; closed 10 May 2024."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9362,
+          54.5942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "broomhedge-halt",
+        "name": "Broomhedge Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-newry",
+        "lines": [
+          "belfast-newry"
+        ],
+        "notes": "Opened 29 April 1935; closed 3 July 1973."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.140474,
+          54.500951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "damhead",
+        "name": "Damhead",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-newry",
+        "lines": [
+          "belfast-newry"
+        ],
+        "notes": "Opened 31 January 1935; closed 2 July 1973."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.168858,
+          54.497678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "pritchards-bridge",
+        "name": "Pritchard's Bridge",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-newry",
+        "lines": [
+          "belfast-newry"
+        ],
+        "notes": "Opened 1 October 1842; closed 1844."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.282371,
+          54.489553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "seagoe",
+        "name": "Seagoe",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-newry",
+        "lines": [
+          "belfast-newry"
+        ],
+        "notes": "Opened 31 January 1842; closed 12 September 1842."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.423659,
+          54.439277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tanderagee",
+        "name": "Tanderagee",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-newry",
+        "lines": [
+          "belfast-newry",
+          "enterprise"
+        ],
+        "notes": "Opened 6 January 1852; closed 4 January 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.384454,
+          54.363902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "goraghwood",
+        "name": "Goraghwood",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-newry",
+        "lines": [
+          "belfast-newry",
+          "enterprise"
+        ],
+        "notes": "Opened 6 March 1854; closed 15 February 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.365028,
+          54.224129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "adavoyle",
+        "name": "Adavoyle",
+        "status": "closed",
+        "type": "station",
+        "line": "enterprise",
+        "lines": [
+          "enterprise"
+        ],
+        "notes": "Opened 1892; closed 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.386478,
+          54.10819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kinnegar",
+        "name": "Kinnegar Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-bangor",
+        "lines": [
+          "belfast-bangor"
+        ],
+        "notes": "Opened 1 May 1905; closed 11 November 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.847563,
+          54.633737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "maze",
+        "name": "Maze",
+        "status": "closed",
+        "type": "station",
+        "line": "belfast-newry",
+        "lines": [
+          "belfast-newry"
+        ],
+        "notes": "Opened 1 June 1895; closed 1 July 1974."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.106409,
+          54.505012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "goodyear-halt",
+        "name": "Goodyear Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "belfast-newry",
+        "lines": [
+          "belfast-newry"
+        ],
+        "notes": "Opened 14 December 1970; closed 30 October 1983."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.358705,
+          54.46306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "portstewart",
+        "name": "Cromore",
+        "status": "closed",
+        "type": "halt",
+        "line": "coleraine-portrush",
+        "lines": [
+          "coleraine-portrush"
+        ],
+        "notes": "Opened 1 January 1856; closed 15 May 1988."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.687641,
+          55.178201
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "derryork",
+  "name": "Derryork",
+  "opened": "4 July 1883",
+  "closed": "1 January 1933",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Limavady–Dungiven Branch"],
+  "overview": "Derryork station served the townland of Derryork, the last stop before Dungiven.",
+  "history": "The station opened with the extension to Dungiven on 4 July 1883. Passenger trains ended on 1 January 1933, and goods trains continued until the line closed on 3 July 1950.",
+  "address": "County Londonderry",
+  "lat": 54.967501,
+  "lng": -6.904232,
+  "wikidata": "Q5263251"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ballyward",
+  "name": "Ballyward",
+  "opened": "24 March 1906",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Banbridge–Newcastle"],
+  "overview": "Ballyward station served the village of Ballyward, on the extension from Ballyroney to Castlewellan.",
+  "history": "The Great Northern Railway (Ireland) opened the station on 24 March 1906, with the extension from Ballyroney to Castlewellan. It closed on 2 May 1955.",
+  "address": "County Down",
+  "lat": 54.279088,
+  "lng": -6.038462,
+  "wikidata": "Q4852310",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Former_railway_station_at_Ballyward_%281%29_-_geograph.org.uk_-_280569.jpg", "caption": "Former railway station at Ballyward (1) (2006)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station_at_Ballyward_(1)_-_geograph.org.uk_-_280569.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Former_railway_station_at_Ballyward_%282%29_-_geograph.org.uk_-_280622.jpg", "caption": "Former railway station at Ballyward (2) (2006)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station_at_Ballyward_(2)_-_geograph.org.uk_-_280622.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ballyward_-_Geograph-3431477-by-Eric-Jones.jpg/960px-Ballyward_-_Geograph-3431477-by-Eric-Jones.jpg", "caption": "Ballyward - Geograph-3431477-by-Eric-Jones (2011)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballyward_-_Geograph-3431477-by-Eric-Jones.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/The_former_railway_station_building_at_Ballyward_-_geograph.org.uk_-_3431527.jpg/960px-The_former_railway_station_building_at_Ballyward_-_geograph.org.uk_-_3431527.jpg", "caption": "The former railway station building at Ballyward (2011)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_former_railway_station_building_at_Ballyward_-_geograph.org.uk_-_3431527.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

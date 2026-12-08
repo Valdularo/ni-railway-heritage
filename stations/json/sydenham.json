@@ -5,15 +5,21 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Bangor"],
+  "former_names": [
+    { "name": "Ballymisert", "until": "1856" }
+  ],
   "overview": "Sydenham is a station on the Belfast to Bangor line, serving the east Belfast suburb of Sydenham close to Belfast City Airport. It is one of the closest stations to George Best Belfast City Airport.",
   "history": "Sydenham station has served the eastern suburbs of Belfast since the opening of the line in 1848. The nearby airport has provided the station with additional traffic from air passengers in more recent decades.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": false,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Walking distance from George Best Belfast City Airport. Metro bus services serve the Sydenham area.",
   "address": "Sydenham, Belfast",
@@ -25,5 +31,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Bangor_bound_train_approaching_Sydenham_station_-_1990_%28geograph_3748583%29.jpg", "caption": "Bangor bound train approaching Sydenham station - 1990 (1980)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bangor_bound_train_approaching_Sydenham_station_-_1990_(geograph_3748583).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sydenham_station%2C_Belfast_%282012-2%29_-_geograph.org.uk_-_2937517.jpg", "caption": "Sydenham station, Belfast (2012-2)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Sydenham_station,_Belfast_(2012-2)_-_geograph.org.uk_-_2937517.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sydenham_Railway_Station_2024.jpg/960px-Sydenham_Railway_Station_2024.jpg", "caption": "Sydenham Railway Station 2024", "credit": {"author": "SamuelLennox", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Sydenham_Railway_Station_2024.jpg", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/sydenham-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/using-translink/station-finder/sydenham-train-station"
 }

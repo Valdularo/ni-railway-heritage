@@ -9,11 +9,14 @@
   "history": "Carrickfergus was one of the first destinations reached by the Belfast & Ballymena Railway when it opened in 1848. The town has one of the best preserved Norman castles in Ireland, dating from the twelfth century, and a rich history as a major port and garrison town.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
     "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": true
   },
   "connections": "Bus services connect Carrickfergus to Larne, Belfast and surrounding areas. Carrickfergus Castle and marina are a short walk from the station.",
   "address": "Carrickfergus, County Antrim",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Steam_train%2C_Carrickfergus_-_geograph.org.uk_-_2913159.jpg", "caption": "Steam train, Carrickfergus (1984)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train,_Carrickfergus_-_geograph.org.uk_-_2913159.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/The_14.57_ex-Larne_Harbour_train_entering_Carrickfergus_Station_-_geograph.org.uk_-_2635154.jpg/960px-The_14.57_ex-Larne_Harbour_train_entering_Carrickfergus_Station_-_geograph.org.uk_-_2635154.jpg", "caption": "The 14.57 ex-Larne Harbour train entering Carrickfergus Station (2011)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_14.57_ex-Larne_Harbour_train_entering_Carrickfergus_Station_-_geograph.org.uk_-_2635154.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Carrickfergus_station_20180915_131902_%2849824606508%29.jpg/960px-Carrickfergus_station_20180915_131902_%2849824606508%29.jpg", "caption": "Carrickfergus station 20180915 131902", "credit": {"author": "Irid Escent", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Carrickfergus_station_20180915_131902_(49824606508).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/carrickfergus-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000018&Name=Carrickfergus,%20Carrickfergus%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

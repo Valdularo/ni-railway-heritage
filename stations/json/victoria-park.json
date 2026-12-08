@@ -1,0 +1,18 @@
+{
+  "id": "victoria-park",
+  "name": "Victoria Park",
+  "opened": "1 May 1905",
+  "closed": "1988",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Victoria Park station served the area around Victoria Park in east Belfast. The park can still be reached from Sydenham station nearby.",
+  "history": "The Belfast and County Down Railway opened the station on 1 May 1905. It saw little use, and by the time Northern Ireland Railways closed it in 1988, few trains were stopping.",
+  "address": "Victoria Park, Belfast",
+  "lat": 54.605187,
+  "lng": -5.886331,
+  "wikidata": "Q7926949",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Train_passing_Victoria_Park_station%2C_Belfast_-_1985_%28geograph_3747889%29.jpg", "caption": "Train passing Victoria Park station, Belfast - 1985", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_passing_Victoria_Park_station,_Belfast_-_1985_(geograph_3747889).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

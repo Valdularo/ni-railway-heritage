@@ -1,0 +1,14 @@
+{
+  "id": "goodyear-halt",
+  "name": "Goodyear Halt",
+  "opened": "14 December 1970",
+  "closed": "30 October 1983",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Newry"],
+  "overview": "Goodyear Halt served the Goodyear factory at Silverwood, between Lurgan and Portadown, built as part of the new city of Craigavon.",
+  "history": "Northern Ireland Railways opened the halt on 14 December 1970 for workers at the Goodyear factory at Silverwood. The factory closed in 1983 with the loss of 750 jobs, and the halt closed on 30 October 1983. Its exact site is not given in the sources used here, so the map marker is placed where the line passes Silverwood.",
+  "address": "Silverwood, Craigavon, County Armagh",
+  "lat": 54.46306,
+  "lng": -6.358705
+}

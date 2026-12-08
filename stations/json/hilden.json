@@ -9,11 +9,14 @@
   "history": "Hilden is a small community just north of Lisburn that developed around the linen industry. The station serves as an additional stop between Lambeg and Lisburn.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Local bus connections to Lisburn town centre.",
   "address": "Grand Street, Hilden, Lisburn",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Train_at_Hilden_-_geograph.org.uk_-_2360078.jpg", "caption": "Train at Hilden (1977)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Hilden_-_geograph.org.uk_-_2360078.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Railway_at_Hilden_-_geograph.org.uk_-_1040208.jpg", "caption": "Railway at Hilden (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway_at_Hilden_-_geograph.org.uk_-_1040208.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Hilden_%281%29.jpg/960px-Hilden_%281%29.jpg", "caption": "Hilden (1) (2013)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Hilden_(1).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/hilden-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000031&Name=Hilden,%20Hilden%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

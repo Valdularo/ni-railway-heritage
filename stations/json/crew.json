@@ -1,0 +1,19 @@
+{
+  "id": "crew",
+  "name": "Crew",
+  "opened": "4 July 1884",
+  "closed": "17 April 1933",
+  "status": "closed",
+  "operator": "Castlederg and Victoria Bridge Tramway",
+  "lines": ["Castlederg & Victoria Bridge Tramway"],
+  "overview": "Crew station served the village of Crew on the tramway between Victoria Bridge and Castlederg, and had one of the line's two passing loops.",
+  "history": "The tramway opened the station on 4 July 1884, with a passing loop and a goods shed. The last trams ran on 30 January 1933 and the line closed formally on 17 April 1933. A derelict shed is the only trace left.",
+  "address": "County Tyrone",
+  "lat": 54.725626,
+  "lng": -7.521623,
+  "wikidata": "Q5184805",
+  "commons_files": ["Crew Train Station.jpg"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Crew_Train_Station.jpg/960px-Crew_Train_Station.jpg", "caption": "Crew Train Station (2022)", "credit": {"author": "OrevtheAncient", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Crew_Train_Station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
+}

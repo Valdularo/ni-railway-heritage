@@ -1,0 +1,23 @@
+{
+  "id": "ballymacarrett",
+  "name": "Ballymacarrett",
+  "opened": "1 May 1905",
+  "closed": "9 May 1977",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Bangor"],
+  "former_names": [
+    { "name": "Ballymacarrett Halt" }
+  ],
+  "overview": "Ballymacarrett (also called Ballymacarrett Halt) served east Belfast. It was the first stop out of Queen's Quay on the line to Bangor.",
+  "history": "The Belfast and County Down Railway opened the halt on 1 May 1905. After Queen's Quay closed in 1976 and the Bangor line was joined to the rest of the network through Belfast Central, Ballymacarrett closed on 9 May 1977. It was replaced by the nearby Bridge End station, renamed Titanic Quarter in 2012.",
+  "address": "Ballymacarrett, Belfast",
+  "lat": 54.602869,
+  "lng": -5.895604,
+  "wikidata": "Q4852194",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Train_at_Ballymacarrett_Halt_-_2000.jpg/960px-Train_at_Ballymacarrett_Halt_-_2000.jpg", "caption": "Train at Ballymacarrett Halt - 2000", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Ballymacarrett_Halt_-_2000.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ballymacarrett_-_geograph-3747934-by-The-Carlisle-Kid.jpg", "caption": "Ballymacarrett (1990)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymacarrett_-_geograph-3747934-by-The-Carlisle-Kid.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Train_approaching_site_of_Ballymacarrett_Halt_-_2003_%28geograph_3748534%29.jpg/960px-Train_approaching_site_of_Ballymacarrett_Halt_-_2003_%28geograph_3748534%29.jpg", "caption": "Train approaching site of Ballymacarrett Halt - 2003", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_approaching_site_of_Ballymacarrett_Halt_-_2003_(geograph_3748534).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

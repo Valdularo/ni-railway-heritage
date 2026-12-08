@@ -1,0 +1,15 @@
+{
+  "id": "greencastle",
+  "name": "Greencastle",
+  "opened": "11 April 1848",
+  "closed": "20 September 1954",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Belfast-L/Derry", "Belfast-Larne"],
+  "overview": "Greencastle station served the north Belfast suburb of Greencastle, the first stop out of York Road on the line shared by Larne and Londonderry trains.",
+  "history": "The Belfast and Ballymena Railway opened the station on 11 April 1848. It was moved to a new site in June 1906. The Ulster Transport Authority closed it to passengers on 20 September 1954.",
+  "address": "Greencastle, County Antrim",
+  "lat": 54.645692,
+  "lng": -5.917658,
+  "wikidata": "Q5603796"
+}

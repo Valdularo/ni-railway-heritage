@@ -1,0 +1,14 @@
+{
+  "id": "kinnegar",
+  "name": "Kinnegar Halt",
+  "opened": "1 May 1905",
+  "closed": "11 November 1957",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Kinnegar Halt was on the Bangor line just west of Holywood, between Tillysburn and Holywood, by the Kinnegar shore of Belfast Lough.",
+  "history": "Before 1902 there was a platform here for a golf club. The Belfast and County Down Railway opened it to the public as a railmotor halt on 1 May 1905. The Ulster Transport Authority closed it on 11 November 1957, when it also closed Marino and Craigavad to passengers.",
+  "address": "Kinnegar, Holywood, County Down",
+  "lat": 54.633737,
+  "lng": -5.847563
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ballyclare-junction",
+  "name": "Ballyclare Junction",
+  "opened": "1 February 1849",
+  "closed": "1961",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Belfast-L/Derry"],
+  "former_names": [
+    { "name": "Ballynure", "until": "1858" },
+    { "name": "Ballynure Road", "until": "1884" }
+  ],
+  "overview": "Ballyclare Junction station was named after the branch to Ballyclare, although the junction itself was a little further towards Antrim, at Kingsbog Junction.",
+  "history": "The Belfast and Ballymena Railway opened the station on 1 February 1849 as Ballynure. It was renamed Ballynure Road in 1858, closed in 1875, reopened on 1 June 1877, and was renamed Ballyclare Junction on 3 November 1884. The Ballyclare branch closed to passengers in 1950. The Ulster Transport Authority closed the station in 1961; Wikipedia gives both 9 September and 4 December 1961 as the closing date.",
+  "address": "County Antrim",
+  "lat": 54.699561,
+  "lng": -5.968471,
+  "wikidata": "Q4852030",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ballyclare_Junction_-_geograph.org.uk_-_345542.jpg", "caption": "Ballyclare Junction (2005)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballyclare_Junction_-_geograph.org.uk_-_345542.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Loading_stone_at_Ballyclare_Junction_-_geograph.org.uk_-_2350159.jpg", "caption": "Loading stone at Ballyclare Junction (2000)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Loading_stone_at_Ballyclare_Junction_-_geograph.org.uk_-_2350159.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ballyclare_Junction_-_geograph.org.uk_-_345540.jpg", "caption": "Ballyclare Junction (2004)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballyclare_Junction_-_geograph.org.uk_-_345540.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

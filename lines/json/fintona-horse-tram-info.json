@@ -39,5 +39,10 @@
       "event": "Last trip on 30 September; line closes 1 October"
     }
   ],
-  "company_id": "gnri"
+  "company_id": "gnri",
+  "trains": [
+    {
+      "id": "fintona-tram"
+    }
+  ]
 }

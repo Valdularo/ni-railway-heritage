@@ -1,0 +1,15 @@
+{
+  "id": "londonderry-graving-dock",
+  "name": "Londonderry Graving Dock",
+  "opened": "1863",
+  "closed": "6 September 1948",
+  "status": "closed",
+  "operator": "Londonderry and Lough Swilly Railway",
+  "lines": ["Londonderry & Lough Swilly Railway"],
+  "overview": "Graving Dock was the Derry terminus and depot of the Londonderry and Lough Swilly Railway, on the Strand Road near the dry dock that gave it its name.",
+  "history": "The Londonderry and Lough Swilly Railway opened the station in 1863 with its first line, to Farland Point. The company converted its lines to 3ft gauge in 1885. Passenger trains ended on 6 September 1948 and were replaced by the company's own buses. Goods trains continued until 10 August 1953.",
+  "address": "County Londonderry",
+  "lat": 55.009062,
+  "lng": -7.318486,
+  "wikidata": "Q6671203"
+}

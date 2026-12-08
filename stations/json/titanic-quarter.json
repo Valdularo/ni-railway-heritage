@@ -4,8 +4,9 @@
   "opened": "9 May 1977",
   "status": "open",
   "operator": "Translink NI Railways",
-  "lines": [
-    "Belfast-Bangor"
+  "lines": ["Belfast-Bangor"],
+  "former_names": [
+    { "name": "Bridge End", "until": "2012" }
   ],
   "overview": "Titanic Quarter station serves the regenerated Titanic Quarter of east Belfast, home to Titanic Belfast, the SS Nomadic and Titanic Studios. It opened in 1977 as Bridge End and was renamed in 2012.",
   "history": "Northern Ireland Railways opened the station as Bridge End on 9 May 1977. A year earlier Bangor trains had stopped using the old BCDR terminus at Queen's Quay and begun running over a new link to Belfast Central, and Bridge End replaced Ballymacarrett Halt, a short distance away, which the Belfast and County Down Railway had opened in 1905. The station was refurbished in 2008, and on 28 March 2012 it was renamed Titanic Quarter to coincide with the opening of new developments in the area, the former Harland and Wolff shipyard where RMS Titanic was built.",
@@ -19,11 +20,14 @@
   },
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": false,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Close to Titanic Belfast museum, the SS Nomadic, Titanic Studios and the Titanic Quarter development. Metro bus services connect to the city centre.",
   "address": "Queens Road, Titanic Quarter, Belfast",
@@ -31,49 +35,15 @@
   "lng": -5.9064967,
   "wikidata": "Q936393",
   "images": [
-    {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bridge_End_railway_station_in_2007.jpg",
-      "caption": "Bridge End railway station in 2007",
-      "credit": {
-        "author": "Aubrey Dale",
-        "license": "CC BY-SA 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Bridge_End_railway_station_in_2007.jpg",
-        "source_name": "Wikimedia Commons",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
-      }
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/PW_train_approaching_Bridge_End_-_1976_%28geograph_3803508%29.jpg/960px-PW_train_approaching_Bridge_End_-_1976_%28geograph_3803508%29.jpg",
-      "caption": "PW train approaching Bridge End - 1976",
-      "credit": {
-        "author": "The Carlisle Kid",
-        "license": "CC BY-SA 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:PW_train_approaching_Bridge_End_-_1976_(geograph_3803508).jpg",
-        "source_name": "Wikimedia Commons",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
-      }
-    },
-    {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Bridge_End_station%2C_Belfast_%281%29_-_geograph.org.uk_-_598611.jpg",
-      "caption": "Bridge End station, Belfast (1) (2007)",
-      "credit": {
-        "author": "Albert Bridge",
-        "license": "CC BY-SA 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Bridge_End_station,_Belfast_(1)_-_geograph.org.uk_-_598611.jpg",
-        "source_name": "Wikimedia Commons",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
-      }
-    },
-    {
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Titanic_Quarter_station_-_geograph.org.uk_-_7882240.jpg/960px-Titanic_Quarter_station_-_geograph.org.uk_-_7882240.jpg",
-      "caption": "Titanic Quarter station (2024)",
-      "credit": {
-        "author": "Marathon",
-        "license": "CC BY-SA 2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Titanic_Quarter_station_-_geograph.org.uk_-_7882240.jpg",
-        "source_name": "Wikimedia Commons",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
-      }
-    }
-  ]
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bridge_End_railway_station_in_2007.jpg", "caption": "Bridge End railway station in 2007", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bridge_End_railway_station_in_2007.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/PW_train_approaching_Bridge_End_-_1976_%28geograph_3803508%29.jpg/960px-PW_train_approaching_Bridge_End_-_1976_%28geograph_3803508%29.jpg", "caption": "PW train approaching Bridge End - 1976", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:PW_train_approaching_Bridge_End_-_1976_(geograph_3803508).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Bridge_End_station%2C_Belfast_%281%29_-_geograph.org.uk_-_598611.jpg", "caption": "Bridge End station, Belfast (1) (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bridge_End_station,_Belfast_(1)_-_geograph.org.uk_-_598611.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Titanic_Quarter_station_-_geograph.org.uk_-_7882240.jpg/960px-Titanic_Quarter_station_-_geograph.org.uk_-_7882240.jpg", "caption": "Titanic Quarter station (2024)", "credit": {"author": "Marathon", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Titanic_Quarter_station_-_geograph.org.uk_-_7882240.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/titanic-quarter-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000010&Name=Titanic%20Quarter,%20Titanic%20Quarter%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

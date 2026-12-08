@@ -1,0 +1,61 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Former approach to Great Victoria Street",
+        "line": "belfast-derry",
+        "year_opened": "1995",
+        "year_closed": "2024",
+        "description": "Trains reached Great Victoria Street on this short line from the junction near Blythefield until the station closed on 10 May 2024. Services now use Belfast Grand Central, just to the west.",
+        "attribution": "Former route: <a href=\"https://www.openhistoricalmap.org/\" target=\"_blank\" rel=\"noopener\">OpenHistoricalMap</a> (CC0)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.9362,
+            54.5942
+          ],
+          [
+            -5.9369138,
+            54.5943065
+          ],
+          [
+            -5.9369924,
+            54.5942943
+          ],
+          [
+            -5.9371722,
+            54.5942664
+          ],
+          [
+            -5.9382474,
+            54.5940994
+          ],
+          [
+            -5.9400123,
+            54.5935552
+          ],
+          [
+            -5.9436878,
+            54.5923257
+          ],
+          [
+            -5.9442483,
+            54.5920285
+          ],
+          [
+            -5.9444608,
+            54.5919158
+          ],
+          [
+            -5.9447549,
+            54.5914423
+          ]
+        ]
+      }
+    }
+  ]
+}

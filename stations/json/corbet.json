@@ -1,0 +1,18 @@
+{
+  "id": "corbet",
+  "name": "Corbet",
+  "opened": "1 March 1880",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Banbridge–Newcastle"],
+  "overview": "Corbet station served the Corbet area east of Banbridge, the first stop on the line towards Castlewellan.",
+  "history": "The Great Northern Railway (Ireland) opened the station on 1 March 1880, on its new line from Banbridge. It closed on 2 May 1955, when the GNR Board closed the line.",
+  "address": "County Down",
+  "lat": 54.336317,
+  "lng": -6.209172,
+  "wikidata": "Q5169726",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/At_the_Corbet_Station_-_geograph.org.uk_-_1407701.jpg", "caption": "At the Corbet Station (2009)", "credit": {"author": "Dean Molyneaux", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:At_the_Corbet_Station_-_geograph.org.uk_-_1407701.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

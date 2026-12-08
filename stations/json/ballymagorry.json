@@ -1,0 +1,19 @@
+{
+  "id": "ballymagorry",
+  "name": "Ballymagorry",
+  "opened": "7 August 1900",
+  "closed": "1 January 1955",
+  "status": "closed",
+  "operator": "County Donegal Railways Joint Committee",
+  "lines": ["County Donegal Railways Strabane–Derry"],
+  "overview": "Ballymagorry station served the village of Ballymagorry, the first stop north of Strabane on the narrow-gauge line to Derry.",
+  "history": "The Donegal Railway Company opened the station in August 1900, with the line from Strabane to Derry. From 1906 the line was worked by the County Donegal Railways Joint Committee. The station closed with the line on 1 January 1955. Its station building still stands.",
+  "address": "County Tyrone",
+  "lat": 54.856495,
+  "lng": -7.426897,
+  "wikidata": "Q4852206",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ballymagorry_Railway_Station_-_geograph.org.uk_-_2228258.jpg", "caption": "Ballymagorry Railway Station (2011)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymagorry_Railway_Station_-_geograph.org.uk_-_2228258.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Rear_of_Ballymagorry_Railway_Station_-_geograph.org.uk_-_2228263.jpg", "caption": "Rear of Ballymagorry Railway Station (2011)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Rear_of_Ballymagorry_Railway_Station_-_geograph.org.uk_-_2228263.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

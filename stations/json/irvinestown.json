@@ -1,0 +1,15 @@
+{
+  "id": "irvinestown",
+  "name": "Irvinestown",
+  "opened": "13 June 1866",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Bundoran Branch"],
+  "overview": "Irvinestown station served the town of Irvinestown, the first stop on the branch from Bundoran Junction.",
+  "history": "The Enniskillen and Bundoran Railway opened the station on 13 June 1866, with services run by the Irish North Western Railway. Before then the nearest station had been on the main line at Irvinestown Road, which became Bundoran Junction. The Great Northern Railway (Ireland) took over the working in 1876. The station closed with the line on 1 October 1957.",
+  "address": "County Fermanagh",
+  "lat": 54.46988,
+  "lng": -7.629487,
+  "wikidata": "Q6074427"
+}

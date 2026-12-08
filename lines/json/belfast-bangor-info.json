@@ -11,6 +11,42 @@
     },
     {
       "id": "caf-4000"
+    },
+    {
+      "id": "bcdr-early",
+      "past": true
+    },
+    {
+      "id": "bcdr-0-6-0",
+      "past": true
+    },
+    {
+      "id": "bcdr-2-4-2t",
+      "past": true
+    },
+    {
+      "id": "bcdr-4-4-2t",
+      "past": true
+    },
+    {
+      "id": "bcdr-4-6-4t",
+      "past": true
+    },
+    {
+      "id": "bcdr-heavy-4-4-2t",
+      "past": true
+    },
+    {
+      "id": "uta-med",
+      "past": true
+    },
+    {
+      "id": "nir-80-class",
+      "past": true
+    },
+    {
+      "id": "nir-450-class",
+      "past": true
     }
   ],
   "gauge": "5ft 3in (Irish standard gauge)",

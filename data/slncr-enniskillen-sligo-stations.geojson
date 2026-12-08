@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Enniskillen",
+        "status": "closed",
+        "type": "station",
+        "line": "slncr-enniskillen-sligo",
+        "notes": "Start of the Sligo, Leitrim & Northern Counties Railway."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.62706,
+          54.34497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Florencecourt",
+        "status": "closed",
+        "type": "station",
+        "line": "slncr-enniskillen-sligo",
+        "notes": "Opened 18 March 1879; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.712711,
+          54.302998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Abohill",
+        "status": "closed",
+        "type": "halt",
+        "line": "slncr-enniskillen-sligo",
+        "notes": "Opened 1886; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.782977,
+          54.291389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belcoo",
+        "status": "closed",
+        "type": "station",
+        "line": "slncr-enniskillen-sligo",
+        "notes": "Terminus 1879–1880; last station in Northern Ireland. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.872451,
+          54.297666
+        ]
+      }
+    }
+  ]
+}

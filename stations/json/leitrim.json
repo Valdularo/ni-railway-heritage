@@ -1,0 +1,20 @@
+{
+  "id": "leitrim",
+  "name": "Leitrim",
+  "opened": "1906",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Banbridge–Newcastle"],
+  "overview": "Leitrim station served the village of Leitrim, between Ballyward and Castlewellan.",
+  "history": "The station opened in 1906, with the extension from Ballyroney to Castlewellan, and closed with the line in 1955. It was left to decay and later demolished. A housing estate in the village, Old Railway Close, is named after the line.",
+  "address": "County Down",
+  "lat": 54.283104,
+  "lng": -5.997638,
+  "wikidata": "Q6520446",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Old_railway_station%2C_Leitrim_near_Castlewellan_%281980-2%29_%28geograph_3384495%29.jpg", "caption": "Old railway station, Leitrim near Castlewellan (1980-2)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway_station,_Leitrim_near_Castlewellan_(1980-2)_(geograph_3384495).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Leitrim_station_-_Geograph-3384515-by-Albert-Bridge.jpg", "caption": "Leitrim station - Geograph-3384515-by-Albert-Bridge (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Leitrim_station_-_Geograph-3384515-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Leitrim_station_-_Geograph-3384478-by-Albert-Bridge.jpg", "caption": "Leitrim station - Geograph-3384478-by-Albert-Bridge (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Leitrim_station_-_Geograph-3384478-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

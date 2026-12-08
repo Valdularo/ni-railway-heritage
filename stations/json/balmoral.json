@@ -9,11 +9,14 @@
   "history": "Balmoral station has served the suburban communities of south Belfast for many decades. The nearby Kings Hall was one of Northern Ireland's most important exhibition and entertainment venues.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Translink Metro bus services connect to the surrounding south Belfast area.",
   "address": "Stockman's Lane, Belfast",
@@ -25,5 +28,11 @@
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Dublin_bound_train_near_Balmoral_station_%28geograph_3460208%29.jpg/960px-Dublin_bound_train_near_Balmoral_station_%28geograph_3460208%29.jpg", "caption": "Dublin bound train near Balmoral station (1987)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dublin_bound_train_near_Balmoral_station_(geograph_3460208).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Railway%2C_Balmoral%2C_Belfast_-_geograph.org.uk_-_2002424.jpg", "caption": "Railway, Balmoral, Belfast (2010)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway,_Balmoral,_Belfast_-_geograph.org.uk_-_2002424.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Balmoral_Station_Platform_2_Feb_25.jpg/960px-Balmoral_Station_Platform_2_Feb_25.jpg", "caption": "Balmoral Station Platform 2 Feb 25 (2025)", "credit": {"author": "RooneyDonal21", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Balmoral_Station_Platform_2_Feb_25.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/balmoral-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000008&Name=Balmoral,%20Balmoral%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

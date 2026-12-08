@@ -1,0 +1,14 @@
+{
+  "id": "tassagh",
+  "name": "Tassagh",
+  "opened": "1 May 1911",
+  "closed": "1 February 1932",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Armagh–Keady–Castleblayney"],
+  "overview": "Tassagh was a halt near the Tassagh Viaduct, the largest structure on the line from Armagh to Keady.",
+  "history": "The halt opened on 1 May 1911, just before the Great Northern Railway (Ireland) took over the line. Nearby, the 570-foot Tassagh Viaduct carried the railway across the valley on eleven arches. The halt closed when passenger trains ended on 1 February 1932. The viaduct still stands. The halt's position on the map here is approximate.",
+  "address": "County Armagh",
+  "lat": 54.281644,
+  "lng": -6.67911
+}

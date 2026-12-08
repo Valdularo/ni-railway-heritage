@@ -10,7 +10,7 @@
   "headquarters": "Belfast",
   "area": "Northern Ireland",
   "overview": "The Ulster Transport Authority (UTA) was the state body responsible for public transport in Northern Ireland from 1948 to 1967. It absorbed the remaining private railway companies of Northern Ireland — including the NCC, BCDR, and GNR(I) — and oversaw one of the most dramatic programmes of railway closure in Irish history.",
-  "history": "The UTA was established by the Transport Act (Northern Ireland) 1948. It immediately took over the NCC and BCDR networks, and in 1953 absorbed the Northern Ireland portion of the GNR(I) following that company's joint takeover with CIÉ. The UTA inherited a wide network of lines, many of them financially marginal. Under pressure from road competition and with little appetite for subsidy, it closed the BCDR and Ballycastle Railway in 1950, followed by large portions of the former GNR(I) network in the late 1950s. By the time the UTA was wound up in 1967, the Northern Ireland rail network had been reduced to the core routes that survive today. The UTA was replaced by two successor bodies — Northern Ireland Railways for rail, and Ulster bus for bus services.",
+  "history": "The UTA was established by the Transport Act (Northern Ireland) 1948. It immediately took over the NCC and BCDR networks, and in 1958 took over the Northern Ireland lines of the GNR(I), which the two Irish governments had jointly run as the GNR(I) Board since 1953. The UTA inherited a wide network of lines, many of them financially marginal. Under pressure from road competition and with little appetite for subsidy, it closed the BCDR and Ballycastle Railway in 1950, followed by large portions of the former GNR(I) network in the late 1950s. By the time the UTA was wound up in 1967, the Northern Ireland rail network had been reduced to the core routes that survive today. The UTA was replaced by two successor bodies — Northern Ireland Railways for rail, and Ulster bus for bus services.",
   "timeline": [
     {
       "year": 1948,
@@ -21,12 +21,12 @@
       "event": "BCDR network and Ballycastle Railway closed"
     },
     {
-      "year": 1953,
-      "event": "UTA absorbs Northern Ireland portion of GNR(I)"
-    },
-    {
       "year": 1957,
       "event": "Closure of Omagh–Enniskillen and Fintona Branch"
+    },
+    {
+      "year": 1958,
+      "event": "UTA takes over the Northern Ireland lines of the GNR(I) Board"
     },
     {
       "year": 1965,
@@ -40,12 +40,114 @@
   "logo": "Logo_UTA.png",
   "lines": [
     {
-      "id": "gnri-portadown-derry",
-      "name": "GNR(I) Portadown–L/Derry"
+      "id": "belfast-derry",
+      "name": "Belfast–L/Derry",
+      "years": "1948–1967"
     },
     {
-      "id": "gnri-omagh-enniskillen",
-      "name": "GNR(I) Omagh–Enniskillen"
+      "id": "belfast-larne",
+      "name": "Belfast–Larne",
+      "years": "1948–1967"
+    },
+    {
+      "id": "coleraine-portrush",
+      "name": "Coleraine–Portrush",
+      "years": "1948–1967"
+    },
+    {
+      "id": "belfast-bangor",
+      "name": "Belfast–Bangor",
+      "years": "1948–1967"
+    },
+    {
+      "id": "belfast-newry",
+      "name": "Belfast–Newry",
+      "years": "1958–1967"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise — Belfast–Dublin",
+      "years": "1958–1967"
+    },
+    {
+      "id": "antrim-lisburn",
+      "name": "Antrim–Lisburn Line",
+      "years": "1958–1967"
+    },
+    {
+      "id": "gnri-portadown-derry",
+      "name": "GNR(I) Portadown–L/Derry",
+      "years": "1958–1965"
+    },
+    {
+      "id": "ncc-cookstown-branch",
+      "name": "NCC Cookstown Branch",
+      "years": "1948–1959"
+    },
+    {
+      "id": "derry-central-railway",
+      "name": "Derry Central Railway",
+      "years": "1948–1959"
+    },
+    {
+      "id": "draperstown-railway",
+      "name": "Draperstown Railway",
+      "years": "1948–1950"
+    },
+    {
+      "id": "ballymena-larne-doagh",
+      "name": "Ballymena & Larne Railway",
+      "years": "1948–1950"
+    },
+    {
+      "id": "ballymena-larne-doagh-branch",
+      "name": "Ballymena & Larne Railway (Doagh branch)",
+      "years": "1948–1950"
+    },
+    {
+      "id": "ballycastle-railway",
+      "name": "Ballycastle Railway",
+      "years": "1948–1950"
+    },
+    {
+      "id": "bcdr-belfast-newcastle",
+      "name": "BCDR Belfast–Newcastle",
+      "years": "1948–1950"
+    },
+    {
+      "id": "bcdr-donaghadee-branch",
+      "name": "BCDR Donaghadee Branch",
+      "years": "1948–1950"
+    },
+    {
+      "id": "bcdr-ballynahinch-branch",
+      "name": "BCDR Ballynahinch Branch",
+      "years": "1948–1950"
+    },
+    {
+      "id": "bcdr-ardglass-branch",
+      "name": "BCDR Ardglass Branch",
+      "years": "1948–1950"
+    },
+    {
+      "id": "gnri-goraghwood-warrenpoint",
+      "name": "GNR(I) Goraghwood–Warrenpoint",
+      "years": "1958–1965"
+    },
+    {
+      "id": "ncc-limavady-dungiven",
+      "name": "NCC Limavady–Dungiven Branch",
+      "years": "1948–1955"
+    },
+    {
+      "id": "ncc-ballyclare-branch",
+      "name": "NCC Ballyclare Branch",
+      "years": "1948–1950"
+    },
+    {
+      "id": "belfast-central-railway",
+      "name": "Belfast Central Railway",
+      "years": "1958–1965"
     }
   ]
 }

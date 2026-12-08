@@ -1,0 +1,20 @@
+{
+  "id": "craigavad",
+  "name": "Craigavad",
+  "opened": "1 May 1865",
+  "closed": "1961",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Craigavad station was in the townland of Ballygrainey, between Cultra and Seahill, 6.7 miles (10.8 km) from Queen's Quay.",
+  "history": "The Belfast, Holywood and Bangor Railway opened the station on 1 May 1865. That company was taken over by the Belfast and County Down Railway in 1884. The station closed to passengers in 1957, reopened in 1960, and closed for good in 1961.",
+  "address": "Ballygrainey, County Down",
+  "lat": 54.655487,
+  "lng": -5.792285,
+  "wikidata": "Q118875037",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/MED_at_Craigavad_station_-_1975_-_%281%29_%28geograph_3752770%29.jpg", "caption": "MED at Craigavad station - 1975 - (1)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_at_Craigavad_station_-_1975_-_(1)_(geograph_3752770).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Train_passing_Craigavad_station_-_1986_%28geograph_3752778%29.jpg", "caption": "Train passing Craigavad station - 1986", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_passing_Craigavad_station_-_1986_(geograph_3752778).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Craigavad_Station_-_geograph.org.uk_-_348517.jpg", "caption": "Craigavad Station (1990)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Craigavad_Station_-_geograph.org.uk_-_348517.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

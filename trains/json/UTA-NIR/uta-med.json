@@ -1,0 +1,32 @@
+{
+  "id": "uta-med",
+  "name": "UTA Multi-Engined Diesels (MED)",
+  "type": "Diesel Multiple Unit",
+  "manufacturer": "Ulster Transport Authority, Duncrue Street works (converted from steam-hauled coaches)",
+  "operator": "Ulster Transport Authority → NIR",
+  "era": "modern",
+  "introduced": 1952,
+  "retired": 1978,
+  "status": "scrapped",
+  "number_built": "28 power cars (15 trains)",
+  "fleet_numbers": "8–35 (power cars)",
+  "summary": "The UTA's first diesel trains, converted from ordinary coaches, which took over every Bangor line service by 1954.",
+  "lines": ["belfast-bangor"],
+  "overview": "The busy Bangor line had no goods traffic, so the UTA chose it to test diesel trains. After borrowing a GNR railcar, it built its own three-coach prototype at Duncrue Street in 1951 by fitting underfloor engines and sliding doors to existing coaches. The trains were called Multi-Engined Diesels because each power car had two engines.",
+  "history": "The prototype entered service in March 1952, and fourteen more trains followed over two years. By spring 1954 every Bangor train was a diesel. Production cars had Leyland engines instead of AEC. As passenger numbers grew, a fourth coach was added from 1956 and the engines were uprated to 165 hp. The MEDs were withdrawn between 1973 and 1978. Because they contained blue asbestos, they ended up dumped in Crosshill quarry near Crumlin.",
+  "specifications": {
+    "engines": "two underfloor diesels per power car (AEC on the prototype, then Leyland, 125–165 hp)",
+    "formation": "3 cars, later 4"
+  },
+  "sources": [
+    { "title": "UTA MED — Wikipedia", "url": "https://en.wikipedia.org/wiki/UTA_MED" }
+  ],
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/MED_set_at_Helens_Bay_-_1971_%28geograph_3753991%29.jpg", "caption": "MED set at Helens Bay - 1971", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_set_at_Helens_Bay_-_1971_(geograph_3753991).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/MED_set_at_Helens_Bay_-_1975_%282%29_%28geograph_3753986%29.jpg/960px-MED_set_at_Helens_Bay_-_1975_%282%29_%28geograph_3753986%29.jpg", "caption": "MED set at Helens Bay - 1975 (2)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_set_at_Helens_Bay_-_1975_(2)_(geograph_3753986).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Queen%27s_Quay_-_Geograph-3788615-by-The-Carlisle-Kid.jpg/960px-Queen%27s_Quay_-_Geograph-3788615-by-The-Carlisle-Kid.jpg", "caption": "Queen's Quay - Geograph-3788615-by-The-Carlisle-Kid (1976)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Queen%27s_Quay_-_Geograph-3788615-by-The-Carlisle-Kid.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/MED_set_at_Bridge_End_-_1977_%28geograph_3803525%29.jpg/960px-MED_set_at_Bridge_End_-_1977_%28geograph_3803525%29.jpg", "caption": "MED set at Bridge End - 1977", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_set_at_Bridge_End_-_1977_(geograph_3803525).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ],
+  "commons_category": "UTA MED"
+}

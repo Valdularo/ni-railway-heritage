@@ -1,0 +1,18 @@
+{
+  "id": "barmouth",
+  "name": "Barmouth",
+  "opened": "1 May 1855",
+  "closed": "1 February 1856",
+  "status": "closed",
+  "operator": "Londonderry and Coleraine Railway",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Barmouth station served Articlave and the surrounding countryside near the mouth of the River Bann, west of Coleraine.",
+  "history": "The Londonderry and Coleraine Railway opened the station on 1 May 1855. It was some distance from any town, was very lightly used, and closed on 1 February 1856, after only nine months. The station building still stands as a private house.",
+  "address": "Articlave, County Londonderry",
+  "lat": 55.160205,
+  "lng": -6.769636,
+  "wikidata": "Q4861276",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Barmouth_level_crossing_near_Castlerock_%282%29_-_geograph.org.uk_-_213340.jpg", "caption": "Barmouth level crossing near Castlerock (2) (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Barmouth_level_crossing_near_Castlerock_(2)_-_geograph.org.uk_-_213340.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

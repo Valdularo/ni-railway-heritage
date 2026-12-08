@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Londonderry Graving Dock",
+        "status": "closed",
+        "type": "station",
+        "line": "llsr-derry-buncrana",
+        "notes": "Terminus. Closed to passengers 6 September 1948, goods 1953."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.318486,
+          55.009062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gallagh Road",
+        "status": "closed",
+        "type": "station",
+        "line": "llsr-derry-buncrana",
+        "notes": "Opened 1 March 1881; closed 1 February 1924."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.345843,
+          55.028764
+        ]
+      }
+    }
+  ]
+}

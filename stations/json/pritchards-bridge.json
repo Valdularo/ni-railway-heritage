@@ -1,0 +1,15 @@
+{
+  "id": "pritchards-bridge",
+  "name": "Pritchard's Bridge",
+  "opened": "1 October 1842",
+  "closed": "1844",
+  "status": "closed",
+  "operator": "Ulster Railway",
+  "lines": ["Belfast-Newry"],
+  "overview": "Pritchard's Bridge was an early request stop on the Ulster Railway near Kilmore, between Moira and Lurgan.",
+  "history": "The Ulster Railway opened the stop on 1 October 1842, shortly after the line was extended from Seagoe to Portadown. It closed at some point in 1844; the exact date is not known. The Craigavon Historical Society has recorded that it stood between Kerr's Bridge and Kilmore crossing, and that a lot of its stonework could still be seen.",
+  "address": "near Kilmore, County Armagh",
+  "lat": 54.489553,
+  "lng": -6.282371,
+  "wikidata": "Q7245934"
+}

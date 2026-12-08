@@ -1,0 +1,15 @@
+{
+  "id": "ballyheather-halt",
+  "name": "Ballyheather Halt",
+  "opened": "1 February 1902",
+  "closed": "1 January 1955",
+  "status": "closed",
+  "operator": "County Donegal Railways Joint Committee",
+  "lines": ["County Donegal Railways Strabane–Derry"],
+  "overview": "Ballyheather was a halt on the Strabane–Derry line between Ballymagorry and Donemana.",
+  "history": "The Donegal Railway Company opened the halt on 1 February 1902. It closed with the line on 1 January 1955.",
+  "address": "County Tyrone",
+  "lat": 54.879266,
+  "lng": -7.399181,
+  "wikidata": "Q4852166"
+}

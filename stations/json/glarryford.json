@@ -1,0 +1,20 @@
+{
+  "id": "glarryford",
+  "name": "Glarryford",
+  "opened": "1 July 1856",
+  "closed": "2 July 1973",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Glarryford station served the hamlet of Glarryford, between Cullybackey and Killagan.",
+  "history": "The Ballymena, Ballymoney, Coleraine and Portrush Junction Railway opened the station on 1 July 1856. The Belfast and Northern Counties Railway took over the line in January 1861. The station closed to passengers on 2 July 1973.",
+  "address": "Glarryford, County Antrim",
+  "lat": 54.953371,
+  "lng": -6.354444,
+  "wikidata": "Q5566688",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Glarryford_Station_-_geograph.org.uk_-_344186.jpg", "caption": "Glarryford Station (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Glarryford_Station_-_geograph.org.uk_-_344186.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Glarryford_Station_-_geograph.org.uk_-_344191.jpg", "caption": "Glarryford Station (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Glarryford_Station_-_geograph.org.uk_-_344191.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Glarryford_Station_-_geograph.org.uk_-_344199.jpg", "caption": "Glarryford Station (1996)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Glarryford_Station_-_geograph.org.uk_-_344199.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "mount",
+  "name": "Mount",
+  "opened": "1 April 1925",
+  "closed": "8 May 1977",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Larne"],
+  "former_names": [
+    { "name": "Mount Halt" }
+  ],
+  "overview": "Mount (also called Mount Halt) was a semi-private halt near Carrickfergus that served the Courtaulds nylon factory. It was the first of a tight cluster of stations, each about a minute apart, that ran through to Kilroot.",
+  "history": "The halt opened on 1 April 1925. It closed in 1977 when Northern Ireland Railways cut back services, although the factory stayed open until the 1990s. Most of the platforms have gone, but the path from the factory to the station, with its tarmac area, fencing and old lamp posts, can still be seen.",
+  "address": "Carrickfergus, County Antrim",
+  "lat": 54.717627,
+  "lng": -5.826011,
+  "wikidata": "Q6924828",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Train_at_Mount_station_-_1978_%282%29.jpg/960px-Train_at_Mount_station_-_1978_%282%29.jpg", "caption": "Train at Mount station - 1978 (2)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Mount_station_-_1978_(2).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Train_at_Mount_station_-_1978_%281%29_%28geograph_3793207%29.jpg", "caption": "Train at Mount station - 1978 (1)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Mount_station_-_1978_(1)_(geograph_3793207).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "cullion",
+  "name": "Cullion",
+  "opened": "6 August 1900",
+  "closed": "1 January 1955",
+  "status": "closed",
+  "operator": "County Donegal Railways Joint Committee",
+  "lines": ["County Donegal Railways Strabane–Derry"],
+  "overview": "Cullion station served the Cullion area on the Strabane–Derry line.",
+  "history": "The Donegal Railway Company opened the station on 6 August 1900. It became an unstaffed halt in July 1924 and closed with the line on 1 January 1955.",
+  "address": "County Tyrone",
+  "lat": 54.913725,
+  "lng": -7.36421,
+  "wikidata": "Q5193040"
+}

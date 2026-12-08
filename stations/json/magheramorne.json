@@ -9,11 +9,14 @@
   "history": "Magheramorne is a small coastal village known for its former limestone quarrying and cement industry. The disused quarry and works have been used as a filming location for the HBO series Game of Thrones, most notably as the Castle Black set.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": false,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Limited local connections. The former quarry used as a Game of Thrones filming location is nearby.",
   "address": "Magheramorne, County Antrim",
@@ -25,5 +28,11 @@
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Spoil_train_at_Magheramorne_%28geograph_3505762%29.jpg/960px-Spoil_train_at_Magheramorne_%28geograph_3505762%29.jpg", "caption": "Spoil train at Magheramorne (1975)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Spoil_train_at_Magheramorne_(geograph_3505762).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Train%2C_Magheramorne_%282012-2%29_-_geograph.org.uk_-_2924803.jpg", "caption": "Train, Magheramorne (2012-2)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Magheramorne_(2012-2)_-_geograph.org.uk_-_2924803.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Train%2C_Magheramorne_%282012-1%29_-_geograph.org.uk_-_2923273.jpg", "caption": "Train, Magheramorne (2012-1)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Magheramorne_(2012-1)_-_geograph.org.uk_-_2923273.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/magheramorne-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000040&Name=Magheramorne,%20Magheramorne%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

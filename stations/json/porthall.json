@@ -7,7 +7,10 @@
   "operator": "Great Northern Railway (Ireland)",
   "lines": ["GNR(I) Portadown–L/Derry"],
   "overview": "Porthall was the first station north of Strabane, just across the border in County Donegal, on the west bank of the River Foyle.",
-  "history": "The Londonderry and Enniskillen Railway opened Porthall on 1 May 1848, a year after its line from Derry to Strabane. North of Strabane the line ran through County Donegal, so after partition in 1921 trains between Strabane and Derry crossed the border twice. The station closed with the line on 15 February 1965.",
+  "history": "The Londonderry and Enniskillen Railway opened Porthall on 1 May 1848, a year after its line from Derry to Strabane. It was the fourth intermediate station, in a sparsely populated stretch on the west bank of the Foyle, with a level crossing next to it. By the late nineteenth century it had a single-storey GNR(I) building like those at Balmoral and on the Antrim branch, and a single platform that was lengthened in 1879. North of Strabane the line ran through County Donegal, so after partition in 1921 trains between Strabane and Derry crossed the border twice, and Porthall became a customs post. The station closed with the line on 15 February 1965 and has since been demolished.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/p/porthall/index.shtml", "by": "Jim McBride & Paul Wright" }
+  ],
   "address": "County Donegal",
   "lat": 54.87163,
   "lng": -7.4568,

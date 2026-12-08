@@ -1,0 +1,18 @@
+{
+  "id": "muckamore",
+  "name": "Muckamore",
+  "opened": "1 July 1905",
+  "closed": "9 September 1961",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Muckamore station served the village of Muckamore, just south of Antrim.",
+  "history": "The station was opened on 1 July 1905, on the line built by the Belfast and Ballymena Railway. The Ulster Transport Authority closed it to passengers on 9 September 1961.",
+  "address": "Muckamore, County Antrim",
+  "lat": 54.703236,
+  "lng": -6.175852,
+  "commons_files": ["Weed-spraying train, Muckamore - geograph.org.uk - 3035197.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Weed-spraying_train%2C_Muckamore_-_geograph.org.uk_-_3035197.jpg", "caption": "Weed-spraying train, Muckamore (1985)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Weed-spraying_train,_Muckamore_-_geograph.org.uk_-_3035197.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

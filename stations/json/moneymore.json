@@ -1,0 +1,15 @@
+{
+  "id": "moneymore",
+  "name": "Moneymore",
+  "opened": "10 November 1856",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Cookstown Branch"],
+  "overview": "Moneymore station served the village of Moneymore, between Magherafelt and Cookstown.",
+  "history": "The Belfast and Ballymena Railway opened the station on 10 November 1856, when it extended its Randalstown branch to Cookstown. The buildings were designed by Charles Lanyon. The company became the Belfast and Northern Counties Railway in 1860, and in 1903 part of the Midland Railway's Northern Counties Committee. Passenger trains were withdrawn on 28 August 1950, and the station closed to goods on 2 May 1955.",
+  "address": "County Londonderry",
+  "lat": 54.697737,
+  "lng": -6.672809,
+  "wikidata": "Q6899340"
+}

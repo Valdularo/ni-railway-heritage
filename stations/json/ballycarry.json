@@ -9,11 +9,14 @@
   "history": "Ballycarry station serves the small village of the same name on the Antrim coast between Whitehead and Magheramorne. The village is close to the Islandmagee peninsula.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Limited local connections in the Ballycarry area.",
   "address": "Lough Road, Ballycarry",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Ballycarry_station_%281977%29_-_geograph.org.uk_-_1014074.jpg", "caption": "Ballycarry station (1977)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballycarry_station_(1977)_-_geograph.org.uk_-_1014074.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ballycarry_Station_-_geograph.org.uk_-_312053.jpg", "caption": "Ballycarry Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballycarry_Station_-_geograph.org.uk_-_312053.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ballycarry_%282%29.jpg/960px-Ballycarry_%282%29.jpg", "caption": "Ballycarry (2) (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Ballycarry_(2).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/ballycarry-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000002&Name=Gransha%2520(Islandmagee),%2520Ballycarry%2520Train%2520Station&LocationType=&TransportMode=Train&page=1"
 }

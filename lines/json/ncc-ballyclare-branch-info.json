@@ -1,0 +1,61 @@
+{
+  "id": "ncc-ballyclare-branch",
+  "name": "NCC Ballyclare Branch",
+  "subtitle": "Belfast and Northern Counties Railway / Northern Counties Committee",
+  "opened": 1884,
+  "closed": 1950,
+  "length_miles": 4,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Ballyclare branch was a short standard-gauge line of about three and a half miles from Kingsbog Junction, on the main line between Belfast and Antrim, north to the town of Ballyclare. It is not the same as the narrow-gauge Ballymena and Larne line, which had its own station in Ballyclare.",
+  "history": "The Belfast and Northern Counties Railway opened the branch and its Ballyclare station on 3 November 1884. On the same day the main-line station at Ballynure Road, close to the junction, was renamed Ballyclare Junction, although the branch actually left the main line a little further towards Antrim, at Kingsbog Junction. The line passed to the Northern Counties Committee in 1903.",
+  "closure": "Passenger trains ended on 1 January 1938 and goods on 2 May 1938. The branch reopened in about June 1940 as a siding for wartime traffic, serving a military supply depot near Ballyclare, and closed for good on 3 July 1950.",
+  "stations": [
+    {
+      "name": "Ballyclare (NCC)",
+      "status": "closed",
+      "notes": "Terminus. Closed to passengers 1 January 1938; final closure 3 July 1950."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1884,
+      "event": "Branch opens from Kingsbog Junction to Ballyclare on 3 November"
+    },
+    {
+      "year": 1903,
+      "event": "Line passes to the Northern Counties Committee"
+    },
+    {
+      "year": 1938,
+      "event": "Passenger trains end on 1 January; goods on 2 May"
+    },
+    {
+      "year": 1940,
+      "event": "Reopened as a siding for wartime traffic"
+    },
+    {
+      "year": 1950,
+      "event": "Branch closes on 3 July"
+    }
+  ],
+  "colour": "#90a4ae",
+  "sources": [
+    {
+      "name": "Wikipedia: Northern Counties Committee",
+      "url": "https://en.wikipedia.org/wiki/Northern_Counties_Committee"
+    },
+    {
+      "name": "Wikipedia: Ballyclare Junction railway station",
+      "url": "https://en.wikipedia.org/wiki/Ballyclare_Junction_railway_station"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Northern_Counties_Committee_network.map"
+    }
+  ],
+  "company_id": "ncc"
+}

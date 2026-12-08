@@ -22,7 +22,11 @@
 
   <div class="layout">
 
-    <aside class="sidebar">
+    <aside class="sidebar" id="sidebar">
+  <div class="sidebar-mobile-head">
+    <span>Lines on the map</span>
+    <button type="button" class="sidebar-close" id="sidebar-close" aria-label="Close the line list">&times;</button>
+  </div>
   <div class="sidebar-reset">
     <div class="sidebar-reset">
   <button id="reset-btn" class="reset-btn">Reset to default</button>
@@ -66,6 +70,12 @@
 
     <main id="map"></main>
 
+    <!-- Phones: the sidebar slides in over the map from this button -->
+    <button type="button" class="map-lines-toggle" id="map-lines-toggle" aria-controls="sidebar" aria-expanded="false">
+      <span class="map-lines-toggle-icon" aria-hidden="true"></span>Lines
+    </button>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
   </div>
 
   <!-- Leaflet JS - the mapping library itself -->
@@ -75,6 +85,44 @@
   <script src="js/lines-config.js"></script>
   <script src="js/nav.js"></script>
   <script src="js/map.js"></script>
+
+  <script>
+    // -------------------------------------------------------
+    // Phones: line list drawer and one-line map credits
+    // -------------------------------------------------------
+    // Below 700px the sidebar is a drawer over the map (CSS
+    // "MAP PAGE — PHONES"). The Lines button opens it; the ×,
+    // the dimmed map behind it and Esc close it.
+    (function() {
+      const layout   = document.querySelector('.layout');
+      const toggle   = document.getElementById('map-lines-toggle');
+      function setOpen(open) {
+        layout.classList.toggle('sidebar-open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      toggle.addEventListener('click', function() { setOpen(true); });
+      document.getElementById('sidebar-close').addEventListener('click', function() { setOpen(false); });
+      document.getElementById('sidebar-backdrop').addEventListener('click', function() { setOpen(false); });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && layout.classList.contains('sidebar-open')) setOpen(false);
+      });
+
+      // The credits line is cut to one line on phones; the first
+      // tap shows it all (and doesn't follow a link), the next
+      // tap on the map side folds it again.
+      const credits = document.querySelector('.leaflet-control-attribution');
+      if (credits) {
+        credits.addEventListener('click', function(e) {
+          if (!window.matchMedia('(max-width: 700px)').matches) return;
+          if (!credits.classList.contains('expanded')) {
+            e.preventDefault();
+            credits.classList.add('expanded');
+          }
+        });
+        map.on('click', function() { credits.classList.remove('expanded'); });
+      }
+    })();
+  </script>
 
   <div class="welcome-overlay" id="welcome-overlay">
   <div class="welcome-modal">
@@ -146,7 +194,9 @@
     const box      = document.getElementById('line-hint');
     const dontShow = document.getElementById('line-hint-dont-show');
     const sidebar  = document.querySelector('.sidebar');
+    const text     = box.querySelector('.line-hint-text');
     let target = null;
+    const isPhone = function() { return window.matchMedia('(max-width: 700px)').matches; };
 
     function place() {
       if (!target || box.hidden) return;
@@ -154,7 +204,7 @@
       if (window.innerWidth < 600) {
         // Narrow screens: sit below the button, arrow pointing up
         box.classList.add('below');
-        box.style.left = Math.max(8, r.left + 12) + 'px';
+        box.style.left = Math.max(8, Math.min(r.left + 12, window.innerWidth - box.offsetWidth - 8)) + 'px';
         box.style.top  = (r.bottom + 10) + 'px';
       } else {
         // Beside the sidebar, arrow pointing left at the button
@@ -175,7 +225,13 @@
       // Sidebar buttons are built once the line data loads; wait for the first one
       const started = Date.now();
       (function waitForButton() {
-        target = document.querySelector('.sidebar-current .line-btn');
+        // On phones the line list is folded away, so point at its button
+        target = isPhone()
+          ? document.getElementById('map-lines-toggle')
+          : document.querySelector('.sidebar-current .line-btn');
+        if (isPhone()) {
+          text.innerHTML = '<strong>All lines are showing.</strong> Tap <strong>Lines</strong> to choose which ones you see.';
+        }
         if (!target) {
           if (Date.now() - started < 10000) setTimeout(waitForButton, 150);
           return;
@@ -190,6 +246,7 @@
     sidebar.addEventListener('click', function(e) {
       if (e.target.closest('.line-btn') && !e.target.closest('.line-btn-info')) close();
     });
+    document.getElementById('map-lines-toggle').addEventListener('click', close);
     window.addEventListener('resize', place);
     sidebar.addEventListener('scroll', place);
 

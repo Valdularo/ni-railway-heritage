@@ -1,0 +1,36 @@
+{
+  "id": "ie-201",
+  "name": "201 Class locomotives (Enterprise)",
+  "type": "Diesel Locomotive",
+  "manufacturer": "General Motors Electro-Motive Division, London, Ontario",
+  "operator": "Iarnród Éireann & NI Railways",
+  "era": "modern",
+  "introduced": 1994,
+  "retired": null,
+  "status": "active",
+  "number_built": "34 (32 for Iarnród Éireann, 2 for NI Railways)",
+  "fleet_numbers": "201–234 (NIR-owned: 8208 and 8209)",
+  "summary": "The American-built diesel locomotives that haul the Enterprise. Two of them, 8208 and 8209, belong to NI Railways.",
+  "lines": ["enterprise"],
+  "overview": "The 201 Class is a General Motors diesel-electric locomotive, the most powerful in Ireland. On the Enterprise one sits at one end of each set of De Dietrich coaches, pulling in one direction and pushing in the other. Most of the class belongs to Iarnród Éireann, but NI Railways bought two, which carry English-only nameplates named after rivers like the rest of the class.",
+  "history": "Iarnród Éireann ordered 32 locomotives from General Motors in the early 1990s, and NI Railways bought two more for the jointly run Enterprise. They were delivered in 1994–95; the first was flown from Canada to Dublin in an Antonov An-124 so testing could start early. They were meant to power the train's heating and lighting as well as pull it, but running the engine flat out all the time caused failures, so from 2012 converted Mark 3 generator vans took over that job. Away from the Enterprise the class now works mainly Dublin–Cork trains and freight. Both the locomotives and the De Dietrich coaches are due to be replaced by new Stadler trains from 2030.",
+  "specifications": {
+    "model": "GM-EMD JT42HCW",
+    "engine": "EMD 12-710G3B, 3,200 hp (2,400 kW)",
+    "weight": "109 tonnes",
+    "top_speed": "100 mph (160 km/h)",
+    "gauge": "5 ft 3 in (Irish gauge)"
+  },
+  "sources": [
+    { "title": "IÉ 201 Class — Wikipedia", "url": "https://en.wikipedia.org/wiki/IÉ_201_Class" },
+    { "title": "Enterprise (train service) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Enterprise_(train_service)" }
+  ],
+  "commons_category": "IÉ 201 Class",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Sirocco_view%2C_Belfast_-_geograph.org.uk_-_1724251.jpg", "caption": "Sirocco view, Belfast (1995)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Sirocco_view,_Belfast_-_geograph.org.uk_-_1724251.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Drumbane_Level_Crossing_-_geograph.org.uk_-_649984.jpg", "caption": "Drumbane Level Crossing (2008)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Drumbane_Level_Crossing_-_geograph.org.uk_-_649984.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Balmoral_1.jpg/960px-Balmoral_1.jpg", "caption": "Balmoral 1 (2014)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Balmoral_1.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/RPSI_railtour_at_Maynooth_-_geograph.org.uk_-_7467471.jpg/960px-RPSI_railtour_at_Maynooth_-_geograph.org.uk_-_7467471.jpg", "caption": "RPSI railtour at Maynooth (2023)", "credit": {"author": "Gareth James", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:RPSI_railtour_at_Maynooth_-_geograph.org.uk_-_7467471.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

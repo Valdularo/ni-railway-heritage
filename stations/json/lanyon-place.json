@@ -5,15 +5,21 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Bangor", "Belfast-Larne", "Belfast-L/Derry"],
+  "former_names": [
+    { "name": "Belfast Central", "until": "2018" }
+  ],
   "overview": "Lanyon Place is a station in Belfast city centre, situated on East Bridge Street near the River Lagan. It was previously known as Belfast Central and served as the main Belfast terminus before the opening of Belfast Grand Central in 2024. It remains an important stop on all cross-city services.",
-  "history": "The station opened in 1976 as Belfast Central, built to replace several of Belfast's historic termini that had been closed. It was renamed Lanyon Place in 2019 in recognition of the surrounding regenerated waterfront quarter. Following the opening of Belfast Grand Central in 2024 it became an intermediate stop rather than a terminus.",
+  "history": "The station opened in 1976 as Belfast Central, built to replace several of Belfast's historic termini that had been closed. It was renamed Lanyon Place in 2018 in recognition of the surrounding regenerated waterfront quarter. Following the opening of Belfast Grand Central in 2024 it became an intermediate stop rather than a terminus.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
-    "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": true
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
+    "car_park": true,
+    "bicycle_storage": true
   },
   "connections": "Close to the Waterfront Hall, Belfast Waterfront and the Cathedral Quarter. Metro bus services connect to the city centre.",
   "address": "East Bridge Street, Belfast",
@@ -25,5 +31,11 @@
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Belfast_Central_station_-_interior_%281976%29_%28geograph_3583659%29.jpg/960px-Belfast_Central_station_-_interior_%281976%29_%28geograph_3583659%29.jpg", "caption": "Belfast Central station - interior (1976)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Belfast_Central_station_-_interior_(1976)_(geograph_3583659).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Central_Railway_Station%2C_Belfast_-_geograph.org.uk_-_2359719.jpg", "caption": "Central Railway Station, Belfast (2011)", "credit": {"author": "Andrew Abbott", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Central_Railway_Station,_Belfast_-_geograph.org.uk_-_2359719.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bahnhof_Belfast_Lanyon_Place.jpg/960px-Bahnhof_Belfast_Lanyon_Place.jpg", "caption": "Bahnhof Belfast Lanyon Place (2026)", "credit": {"author": "Andreas Wolf 01", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Bahnhof_Belfast_Lanyon_Place.jpg", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/lanyon-place-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/using-translink/station-finder/lanyon-place-train-station"
 }

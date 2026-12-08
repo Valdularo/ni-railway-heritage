@@ -9,11 +9,13 @@
   "history": "Glynn is a small village on the Antrim coast providing a stop on the approach to Larne from the south.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Limited local connections in the Glynn area.",
   "address": "Glynn, County Antrim",
@@ -23,5 +25,11 @@
   "images": [
     { "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Glynn_railway_station_in_2006.jpg", "caption": "Glynn railway station in 2006", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Glynn_railway_station_in_2006.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Glynn_station%2C_Northern_Ireland_Railways_%282%29_-_geograph.org.uk_-_248499.jpg", "caption": "Glynn station, Northern Ireland Railways (2) (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Glynn_station,_Northern_Ireland_Railways_(2)_-_geograph.org.uk_-_248499.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/glynn-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000028&Name=Glynn,%20Glynn%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

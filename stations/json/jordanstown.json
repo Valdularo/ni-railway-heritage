@@ -9,11 +9,14 @@
   "history": "Jordanstown station serves the area around the Ulster University campus at Jordanstown, providing rail access for students and staff. The surrounding area is a largely residential suburb of Newtownabbey.",
   "facilities": {
     "ticket_office": false,
-    "waiting_room": false,
-    "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "ticket_machine": true,
+    "waiting_room": true,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
+    "car_park": true,
+    "bicycle_storage": true
   },
   "connections": "Close to Ulster University Jordanstown campus. Local bus services connect to Newtownabbey and Belfast.",
   "address": "Jordanstown Road, Jordanstown",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Jordanstown_station_and_level_crossing_-_geograph.org.uk_-_511778.jpg", "caption": "Jordanstown station and level crossing (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Jordanstown_station_and_level_crossing_-_geograph.org.uk_-_511778.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Jordanstown_Station_-_geograph.org.uk_-_368470.jpg", "caption": "Jordanstown Station (2005)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Jordanstown_Station_-_geograph.org.uk_-_368470.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Station_Entrance_-_geograph.org.uk_-_609322.jpg", "caption": "Station Entrance (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Station_Entrance_-_geograph.org.uk_-_609322.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/jordanstown-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000033&Name=Jordanstown,%20Jordanstown%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

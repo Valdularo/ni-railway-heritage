@@ -1,0 +1,23 @@
+{
+  "id": "limavady-junction",
+  "name": "Limavady Junction",
+  "opened": "1 March 1855",
+  "closed": "17 October 1976",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry", "NCC Limavady–Dungiven Branch"],
+  "former_names": [
+    { "name": "Newton Junction", "until": "1875" }
+  ],
+  "overview": "Limavady Junction was where the branch to Limavady and Dungiven left the Coleraine–Londonderry line.",
+  "history": "The Londonderry and Coleraine Railway opened the station as Newton Junction on 1 March 1855. It was renamed Limavady Junction on 1 October 1875, and new buildings designed by John Lanyon were provided at that time. The Limavady branch closed in 1955. The station closed on 17 October 1976, and its remains have been demolished since 2013.",
+  "address": "County Londonderry",
+  "lat": 55.073433,
+  "lng": -7.002379,
+  "wikidata": "Q6548917",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Limavady_Junction_-_geograph.org.uk_-_344871.jpg", "caption": "Limavady Junction (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Limavady_Junction_-_geograph.org.uk_-_344871.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Limavady_Junction_station_-_geograph.org.uk_-_2359957.jpg", "caption": "Limavady Junction station (1976)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Limavady_Junction_station_-_geograph.org.uk_-_2359957.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/UTA_4_Limavady_Junction_-_geograph.org.uk_-_344894.jpg", "caption": "UTA 4 Limavady Junction (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:UTA_4_Limavady_Junction_-_geograph.org.uk_-_344894.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

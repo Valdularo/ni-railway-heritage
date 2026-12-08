@@ -1,0 +1,124 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hillsborough",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-knockmore-banbridge",
+        "notes": "Opened 13 July 1863; closed 30 April 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.086925,
+          54.470044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballygowan Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-knockmore-banbridge",
+        "notes": "Opened 10 September 1929; closed 30 April 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.12139,
+          54.454075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Magherabeg",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-knockmore-banbridge",
+        "notes": "Opened 1 October 1929; closed 30 April 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.14021,
+          54.433201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dromore",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-knockmore-banbridge",
+        "notes": "Opened 13 July 1863; closed 30 April 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.156857,
+          54.415026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ashfield Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-knockmore-banbridge",
+        "notes": "Opened 1 August 1863; closed 30 April 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.178022,
+          54.394263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mullafernaghan",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-knockmore-banbridge",
+        "notes": "Opened 1 August 1863; closed 30 April 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.212819,
+          54.384696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Banbridge",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-knockmore-banbridge",
+        "notes": "Terminus; junction for Scarva and Newcastle. Closed 30 April 1956."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.272447,
+          54.352727
+        ]
+      }
+    }
+  ]
+}

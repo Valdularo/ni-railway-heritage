@@ -1,0 +1,15 @@
+{
+  "id": "ashfield-halt",
+  "name": "Ashfield Halt",
+  "opened": "1 August 1863",
+  "closed": "30 April 1956",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Knockmore–Banbridge"],
+  "overview": "Ashfield Halt served the countryside about two miles south of Dromore.",
+  "history": "Ashfield is recorded as opening on 1 August 1863, when the line was extended from Dromore to Banbridge. It closed on 30 April 1956, and no trace of it remains.",
+  "address": "County Down",
+  "lat": 54.394263,
+  "lng": -6.178022,
+  "wikidata": "Q4804963"
+}

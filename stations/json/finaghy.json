@@ -5,15 +5,21 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Newry"],
+  "former_names": [
+    { "name": "Finaghy Halt" }
+  ],
   "overview": "Finaghy is a suburban station on the Belfast to Newry line, situated on Finaghy Road North in south Belfast. It serves the Finaghy and Musgrave Park area.",
   "history": "The station has served the Finaghy area of south Belfast as part of the original Ulster Railway route out of Belfast heading south towards Lisburn and beyond.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
-    "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
+    "car_park": true,
+    "bicycle_storage": true
   },
   "connections": "Translink Metro bus services serve the Finaghy Road corridor.",
   "address": "Finaghy Road North, Belfast",
@@ -25,5 +31,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Finaghy_station%2C_Belfast_-_geograph.org.uk_-_1037197.jpg", "caption": "Finaghy station, Belfast (1970)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Finaghy_station,_Belfast_-_geograph.org.uk_-_1037197.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Train_entering_Finaghy_Railway_Station_-_geograph.org.uk_-_79833.jpg", "caption": "Train entering Finaghy Railway Station (2005)", "credit": {"author": "Brian Shaw", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_entering_Finaghy_Railway_Station_-_geograph.org.uk_-_79833.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Finaghy%2C_Belfast.jpg/960px-Finaghy%2C_Belfast.jpg", "caption": "Finaghy, Belfast (2026)", "credit": {"author": "Greentreetown", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Finaghy,_Belfast.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/finaghy-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000027&Name=Finaghy,%20Finaghy%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

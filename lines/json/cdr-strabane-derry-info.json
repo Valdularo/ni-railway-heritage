@@ -1,0 +1,99 @@
+{
+  "id": "cdr-strabane-derry",
+  "name": "County Donegal Railways Strabane–Derry",
+  "subtitle": "Donegal Railway Company / County Donegal Railways Joint Committee",
+  "opened": 1900,
+  "closed": 1954,
+  "length_miles": 14,
+  "gauge": "3ft (narrow gauge)",
+  "overview": "The Strabane–Derry line was a 3ft-gauge railway that ran north from Strabane along the east bank of the River Foyle, through Ballymagorry, Donemana, Cullion and New Buildings, to its own terminus at Victoria Road in the Waterside of Derry. It let the narrow-gauge trains of County Donegal reach Derry without changing to the Great Northern, whose broad-gauge line ran along the opposite bank of the river.",
+  "history": "The Donegal Railway Company opened the line on 6 August 1900, with Victoria Road station built in red brick to designs by James Barton. In 1906 the Donegal Railway was bought jointly by the Great Northern Railway (Ireland) and the Midland Railway of England. The Strabane–Derry line, about 14½ miles, became the property of the Midland's Northern Counties Committee, but it was worked with the rest of the system by the new County Donegal Railways Joint Committee. Halts were added at Ballyheather in 1902 and Desertone in 1908. On 7 September 1913 a train from Derry ran into Donemana station too fast; one person was killed, and the inquiry blamed excessive speed and a drunken driver and fireman. Salmon caught in the Foyle went from New Buildings to Billingsgate Market in London.",
+  "closure": "The line closed on 1 January 1955, the last trains running on 31 December 1954. Victoria Road station became a grocery warehouse and, from 1972 to 1978, housed the Foyle Valley Railway Museum; the building still stands facing the Craigavon Bridge.",
+  "stations": [
+    {
+      "name": "Strabane",
+      "status": "closed",
+      "notes": "Start of the County Donegal Railways Strabane–Derry."
+    },
+    {
+      "name": "Ballymagorry",
+      "status": "closed",
+      "notes": "Opened August 1900; closed 1 January 1955."
+    },
+    {
+      "name": "Ballyheather Halt",
+      "status": "closed",
+      "notes": "Opened 1 February 1902; closed 1 January 1955."
+    },
+    {
+      "name": "Donemana",
+      "status": "closed",
+      "notes": "Scene of a fatal accident in 1913. Closed 1 January 1955."
+    },
+    {
+      "name": "Cullion",
+      "status": "closed",
+      "notes": "Unstaffed from 1924. Closed 1 January 1955."
+    },
+    {
+      "name": "Desertone Halt",
+      "status": "closed",
+      "notes": "Opened 1 May 1908; closed 1 January 1955."
+    },
+    {
+      "name": "New Buildings",
+      "status": "closed",
+      "notes": "Opened 6 August 1900; closed 1 January 1955."
+    },
+    {
+      "name": "Londonderry Victoria Road",
+      "status": "closed",
+      "notes": "Terminus. Closed 1 January 1955; building survives."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1900,
+      "event": "Donegal Railway Company opens the line on 6 August"
+    },
+    {
+      "year": 1902,
+      "event": "Ballyheather halt opens"
+    },
+    {
+      "year": 1906,
+      "event": "Line becomes Northern Counties Committee property, worked by the new County Donegal Railways Joint Committee"
+    },
+    {
+      "year": 1908,
+      "event": "Desertone halt opens"
+    },
+    {
+      "year": 1913,
+      "event": "Accident at Donemana on 7 September"
+    },
+    {
+      "year": 1955,
+      "event": "Line closes on 1 January"
+    }
+  ],
+  "colour": "#c62828",
+  "sources": [
+    {
+      "name": "Wikipedia: County Donegal Railways Joint Committee",
+      "url": "https://en.wikipedia.org/wiki/County_Donegal_Railways_Joint_Committee"
+    },
+    {
+      "name": "Wikipedia: Londonderry Victoria Road railway station",
+      "url": "https://en.wikipedia.org/wiki/Londonderry_Victoria_Road_railway_station"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:County_Donegal_Railways_Joint_Committee_network.map"
+    }
+  ]
+}

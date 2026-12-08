@@ -1,0 +1,35 @@
+{
+  "id": "ncc-w",
+  "name": "NCC Class W \"Moguls\"",
+  "type": "Steam Tender Locomotive",
+  "manufacturer": "LMS Derby Works and NCC York Road works",
+  "operator": "Northern Counties Committee (LMS) → UTA",
+  "era": "steam",
+  "introduced": 1933,
+  "retired": 1965,
+  "status": "scrapped",
+  "number_built": "15",
+  "summary": "Fast 2-6-0s that ran the North Atlantic Express, the quickest trains in Ireland in the late 1930s. None survived, but a new one is being built.",
+  "lines": [
+    "belfast-derry",
+    "coleraine-portrush"
+  ],
+  "overview": "The Class W was an Irish-gauge tender version of the LMS Fowler 2-6-4T, designed under H. P. Stewart with parts and drawings from the parent LMS. From 1933 the fifteen Moguls took over the NCC's principal expresses, reaching over 80 mph while using very little coal.",
+  "history": "When the Greenisland loop opened in 1934, the Moguls headed the new North Atlantic Express to Portrush, which took 80 minutes. By 1938 its Ballymena–Belfast run was timed at a mile a minute start to stop, the fastest schedule in Ireland. Some were named after British nobility, others after places. The first, Duke of Abercorn, was named after the Governor of Northern Ireland. They stayed on NCC lines until diesel railcars took over the Derry trains in 1958. Afterwards some worked to Dundalk and on excursions to Dublin. The last six were withdrawn in 1965 and none was preserved. The Railway Preservation Society of Ireland has a spare set of wheels and motion and is building a new Mogul, No. 105.",
+  "specifications": {
+    "wheel_arrangement": "2-6-0",
+    "driving_wheels": "6 ft 0 in",
+    "cylinders": "19 × 26 in",
+    "boiler_pressure": "200 psi",
+    "tractive_effort": "22,160 lbf",
+    "weight": "62.5 tons (engine)"
+  },
+  "sources": [
+    {
+      "title": "NCC Class W — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/NCC_Class_W"
+    }
+  ],
+  "individual_locomotives": [],
+  "images": []
+}

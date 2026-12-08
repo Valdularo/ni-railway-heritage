@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bundoran Junction",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-bundoran-branch",
+        "notes": "Start of the GNR(I) Bundoran Branch."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.55585,
+          54.44595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Irvinestown",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-bundoran-branch",
+        "notes": "Opened 13 June 1866; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.629487,
+          54.46988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kesh",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-bundoran-branch",
+        "notes": "Opened 13 June 1866; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.719556,
+          54.522709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pettigo",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-bundoran-branch",
+        "notes": "In County Donegal; customs station after partition. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.83122,
+          54.547514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Castlecaldwell",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-bundoran-branch",
+        "notes": "Opened 13 June 1866; moved 1870; closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.983062,
+          54.492788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belleek",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-bundoran-branch",
+        "notes": "Last station in Northern Ireland. Closed 1 October 1957."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.089941,
+          54.479553
+        ]
+      }
+    }
+  ]
+}

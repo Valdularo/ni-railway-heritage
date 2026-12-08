@@ -61,6 +61,11 @@
     {
       "id": "enterprise",
       "name": "Enterprise — Belfast–Dublin"
+    },
+    {
+      "id": "antrim-lisburn",
+      "name": "Antrim–Lisburn Line",
+      "years": "1968–2003"
     }
   ]
 }

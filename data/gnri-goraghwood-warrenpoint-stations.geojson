@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Goraghwood",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-warrenpoint",
+        "notes": "Start of the GNR(I) Goraghwood–Warrenpoint."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.365028,
+          54.224129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newry Edward Street",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-warrenpoint",
+        "notes": "Opened 1 March 1854; closed 4 January 1965. Terminus of the Bessbrook tramway."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.344649,
+          54.178702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newry Kilmorey Street",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-warrenpoint",
+        "notes": "First Newry terminus. Opened May 1849; closed 2 September 1861. Position approximate."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.341036,
+          54.172196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newry Dublin Bridge",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-warrenpoint",
+        "notes": "Opened 2 September 1861; closed 4 January 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.338783,
+          54.171117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Narrow Water",
+        "status": "closed",
+        "type": "halt",
+        "line": "gnri-goraghwood-warrenpoint",
+        "notes": "Opened 1 September 1849; closed 4 January 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.281561,
+          54.11203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Warrenpoint",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-warrenpoint",
+        "notes": "Terminus. Opened May 1849; closed 4 January 1965."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.257905,
+          54.101695
+        ]
+      }
+    }
+  ]
+}

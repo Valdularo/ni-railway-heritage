@@ -1,0 +1,127 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "NCC Ballyclare Branch",
+        "color": "#90a4ae",
+        "year_opened": 1884,
+        "year_closed": 1950,
+        "operator": "Belfast and Northern Counties Railway / Northern Counties Committee",
+        "description": "A short standard-gauge branch from Kingsbog Junction on the Belfast–Antrim line north to Ballyclare. Passengers until 1938, wartime goods until 1950.",
+        "source": "Route traced by Madfly2 on Wikimedia Commons (Data:Northern Counties Committee network.map, CC BY 4.0).",
+        "attribution": "Route: <a href=\"https://commons.wikimedia.org/wiki/Data:Northern_Counties_Committee_network.map\" target=\"_blank\" rel=\"noopener\">Madfly2, Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.990638,
+            54.703282
+          ],
+          [
+            -5.991573,
+            54.70384
+          ],
+          [
+            -5.992145,
+            54.704476
+          ],
+          [
+            -5.998554,
+            54.713071
+          ],
+          [
+            -5.99934,
+            54.714236
+          ],
+          [
+            -5.999941,
+            54.715583
+          ],
+          [
+            -6.000399,
+            54.717186
+          ],
+          [
+            -6.001028,
+            54.718327
+          ],
+          [
+            -6.002674,
+            54.720235
+          ],
+          [
+            -6.004061,
+            54.721466
+          ],
+          [
+            -6.005277,
+            54.722714
+          ],
+          [
+            -6.006193,
+            54.723796
+          ],
+          [
+            -6.007065,
+            54.725448
+          ],
+          [
+            -6.008152,
+            54.727018
+          ],
+          [
+            -6.009154,
+            54.728067
+          ],
+          [
+            -6.009783,
+            54.729348
+          ],
+          [
+            -6.010985,
+            54.734064
+          ],
+          [
+            -6.011271,
+            54.73584
+          ],
+          [
+            -6.010928,
+            54.737037
+          ],
+          [
+            -6.010312,
+            54.73802
+          ],
+          [
+            -6.008868,
+            54.739242
+          ],
+          [
+            -6.000928,
+            54.7448
+          ],
+          [
+            -5.999584,
+            54.74603
+          ],
+          [
+            -5.998912,
+            54.747377
+          ],
+          [
+            -5.998407,
+            54.748146
+          ],
+          [
+            -5.996655,
+            54.749232
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Strabane",
+        "status": "closed",
+        "type": "station",
+        "line": "cdr-strabane-derry",
+        "notes": "Start of the County Donegal Railways Strabane–Derry."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.47028,
+          54.83035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballymagorry",
+        "status": "closed",
+        "type": "station",
+        "line": "cdr-strabane-derry",
+        "notes": "Opened August 1900; closed 1 January 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.426897,
+          54.856495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballyheather Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "cdr-strabane-derry",
+        "notes": "Opened 1 February 1902; closed 1 January 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.399181,
+          54.879266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Donemana",
+        "status": "closed",
+        "type": "station",
+        "line": "cdr-strabane-derry",
+        "notes": "Scene of a fatal accident in 1913. Closed 1 January 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.374816,
+          54.88724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cullion",
+        "status": "closed",
+        "type": "station",
+        "line": "cdr-strabane-derry",
+        "notes": "Unstaffed from 1924. Closed 1 January 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.36421,
+          54.913725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Desertone Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "cdr-strabane-derry",
+        "notes": "Opened 1 May 1908; closed 1 January 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.351712,
+          54.93266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New Buildings",
+        "status": "closed",
+        "type": "station",
+        "line": "cdr-strabane-derry",
+        "notes": "Opened 6 August 1900; closed 1 January 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.354403,
+          54.959398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Londonderry Victoria Road",
+        "status": "closed",
+        "type": "station",
+        "line": "cdr-strabane-derry",
+        "notes": "Terminus. Closed 1 January 1955; building survives."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.316974,
+          54.989181
+        ]
+      }
+    }
+  ]
+}

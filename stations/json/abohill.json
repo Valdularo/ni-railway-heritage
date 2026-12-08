@@ -1,0 +1,15 @@
+{
+  "id": "abohill",
+  "name": "Abohill",
+  "opened": "1886",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Sligo, Leitrim and Northern Counties Railway",
+  "lines": ["Sligo, Leitrim & Northern Counties Railway"],
+  "overview": "Abohill was a small station on the Sligo, Leitrim and Northern Counties Railway between Florencecourt and Belcoo.",
+  "history": "The station opened in the summer of 1886, seven years after the line. Because the railway crossed the border it was not taken into the Great Southern Railways in 1925, and it remained privately owned, pioneering the use of railbuses on its quieter services. Abohill closed with the line on 1 October 1957.",
+  "address": "County Fermanagh",
+  "lat": 54.291389,
+  "lng": -7.782977,
+  "wikidata": "Q4668210"
+}

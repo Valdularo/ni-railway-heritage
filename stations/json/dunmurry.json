@@ -9,11 +9,14 @@
   "history": "Dunmurry station has been part of the main line south from Belfast since the Ulster Railway era. The town of Dunmurry grew significantly during the twentieth century as Belfast expanded outward.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Translink bus services connect Dunmurry to surrounding areas including Lisburn and south Belfast.",
   "address": "Upper Dunmurry Lane, Dunmurry",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Train_passing_remains_of_Dunmurry_signal_cabin_-_geograph.org.uk_-_2436976.jpg", "caption": "Train passing remains of Dunmurry signal cabin (1973)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_passing_remains_of_Dunmurry_signal_cabin_-_geograph.org.uk_-_2436976.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Dunmurry_Station_-_geograph.org.uk_-_577993.jpg", "caption": "Dunmurry Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dunmurry_Station_-_geograph.org.uk_-_577993.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Dunmurry_-_geograph-3559498-by-Albert-Bridge.jpg", "caption": "Dunmurry (2013)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dunmurry_-_geograph-3559498-by-Albert-Bridge.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/dunmurry-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000026&Name=Dunmurry,%20Dunmurry%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

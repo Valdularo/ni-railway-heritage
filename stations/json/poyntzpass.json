@@ -9,12 +9,14 @@
   "history": "Poyntzpass station became sadly well known in March 1998 when two friends, one Catholic and one Protestant, were shot dead in the village bar in one of the last sectarian murders of the Troubles. The tragedy shocked Northern Ireland and the story of the two friends became a symbol of the cost of the conflict.",
   "facilities": {
     "ticket_office": false,
-    "ticket_machine": true,
+    "ticket_machine": false,
     "waiting_room": false,
-    "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
+    "car_park": true,
+    "bicycle_storage": false
   },
   "connections": "Limited local bus connections in the Poyntzpass area.",
   "address": "Poyntzpass, County Armagh",
@@ -26,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Train_passing_Poyntzpass_cabin_%28geograph_3503957%29.jpg", "caption": "Train passing Poyntzpass cabin (1990)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_passing_Poyntzpass_cabin_(geograph_3503957).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Disused_Signal_Box%2C_Poyntzpass_Railway_Station_-_geograph.org.uk_-_683910.jpg", "caption": "Disused Signal Box, Poyntzpass Railway Station (2008)", "credit": {"author": "P Flannagan", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Disused_Signal_Box,_Poyntzpass_Railway_Station_-_geograph.org.uk_-_683910.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Poyntzpass_%283%29.jpg/960px-Poyntzpass_%283%29.jpg", "caption": "Poyntzpass (3) (2014)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Poyntzpass_(3).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/poyntzpass-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/using-translink/station-finder/poyntzpass-train-station"
 }

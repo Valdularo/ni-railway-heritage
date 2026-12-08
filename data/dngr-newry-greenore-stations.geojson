@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Newry Bridge Street",
+        "status": "closed",
+        "type": "station",
+        "line": "dngr-newry-greenore",
+        "notes": "Opened 1 August 1876; closed at the end of 1951."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.34044,
+          54.169149
+        ]
+      }
+    }
+  ]
+}

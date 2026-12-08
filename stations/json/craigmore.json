@@ -1,0 +1,19 @@
+{
+  "id": "craigmore",
+  "name": "Craigmore",
+  "opened": "1 October 1885",
+  "closed": "12 January 1948",
+  "status": "closed",
+  "operator": "Bessbrook and Newry Tramway",
+  "lines": ["Bessbrook & Newry Tramway"],
+  "overview": "Craigmore was a stop on the Bessbrook and Newry Tramway, where the line passed beneath the great arches of the Craigmore Viaduct on the Belfast–Dublin main line.",
+  "history": "The stop opened with the tramway on 1 October 1885 and closed when the line closed in 1948. The eighteen-arch Craigmore Viaduct above it still carries trains between Belfast and Dublin. The stop's position on the map here is approximate.",
+  "address": "County Armagh",
+  "lat": 54.192522,
+  "lng": -6.372001,
+  "commons_files": ["Approaching the Craigmore Viaduct along the route of the former Bessbrook Tramway - geograph.org.uk - 6102011.jpg", "Craigmore Viaduct - geograph.org.uk - 4671769.jpg"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Craigmore_Viaduct_-_geograph.org.uk_-_4671769.jpg/960px-Craigmore_Viaduct_-_geograph.org.uk_-_4671769.jpg", "caption": "Craigmore Viaduct (2015)", "credit": {"author": "James Emmans", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Craigmore_Viaduct_-_geograph.org.uk_-_4671769.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Approaching_the_Craigmore_Viaduct_along_the_route_of_the_former_Bessbrook_Tramway_-_geograph.org.uk_-_6102011.jpg/960px-Approaching_the_Craigmore_Viaduct_along_the_route_of_the_former_Bessbrook_Tramway_-_geograph.org.uk_-_6102011.jpg", "caption": "Approaching the Craigmore Viaduct along the route of the former Bessbrook Tramway (2019)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Approaching_the_Craigmore_Viaduct_along_the_route_of_the_former_Bessbrook_Tramway_-_geograph.org.uk_-_6102011.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

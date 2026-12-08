@@ -9,11 +9,13 @@
   "history": "Ballymoney station was previously a junction where passengers could change to the narrow gauge Ballycastle Railway for services to the north Antrim coast. The Ballycastle line closed in 1950 leaving Ballymoney as a through station on the main line.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
     "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": true
   },
   "connections": "Bus services connect Ballymoney to Ballycastle, Coleraine and surrounding areas.",
   "address": "Seymour Street, Ballymoney",
@@ -25,5 +27,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ballymoney_railway_station_-_geograph.org.uk_-_2422723.jpg", "caption": "Ballymoney railway station (1979)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymoney_railway_station_-_geograph.org.uk_-_2422723.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ballymoney_Railway_Station_-_geograph.org.uk_-_3494667.jpg/960px-Ballymoney_Railway_Station_-_geograph.org.uk_-_3494667.jpg", "caption": "Ballymoney Railway Station (2013)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymoney_Railway_Station_-_geograph.org.uk_-_3494667.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ballymoney_Station_and_car_park_-_geograph.org.uk_-_7250431.jpg/960px-Ballymoney_Station_and_car_park_-_geograph.org.uk_-_7250431.jpg", "caption": "Ballymoney Station and car park (2022)", "credit": {"author": "Colin Pyle", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballymoney_Station_and_car_park_-_geograph.org.uk_-_7250431.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/ballymoney-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000004&Name=Ballymoney,%20Ballymoney%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

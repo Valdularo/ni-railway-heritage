@@ -1,0 +1,15 @@
+{
+  "id": "londonderry-victoria-road",
+  "name": "Londonderry Victoria Road",
+  "opened": "6 August 1900",
+  "closed": "1 January 1955",
+  "status": "closed",
+  "operator": "County Donegal Railways Joint Committee",
+  "lines": ["County Donegal Railways Strabane–Derry"],
+  "overview": "Victoria Road was the Derry terminus of the narrow-gauge line from Strabane, in the Waterside beside the Craigavon Bridge.",
+  "history": "The Donegal Railway Company opened the station on 6 August 1900, having built its own line to Derry so that its trains no longer had to hand over to the Great Northern at Strabane. The red-brick building, by R. Campbell and Son of Belfast to designs by James Barton, faced the bridge over the Foyle. The station closed on 1 January 1955. The building became a wholesale grocer's store and from 1972 to 1978 housed the Foyle Valley Railway Museum; it is now used by an office furniture business.",
+  "address": "County Londonderry",
+  "lat": 54.989181,
+  "lng": -7.316974,
+  "wikidata": "Q6671224"
+}

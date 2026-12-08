@@ -1,0 +1,155 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dundalk, Newry & Greenore Railway",
+        "color": "#26a69a",
+        "year_opened": 1876,
+        "year_closed": 1951,
+        "operator": "Dundalk, Newry and Greenore Railway (London and North Western Railway)",
+        "description": "The English-owned line from Newry Bridge Street down the western shore of Carlingford Lough to the ferry port of Greenore. Only its first few miles were in Northern Ireland. Closed at the end of 1951.",
+        "source": "Route traced by Madfly2 on Wikimedia Commons (Data:Dundalk, Newry and Greenore Railway.map, CC BY 4.0).",
+        "attribution": "Route: <a href=\"https://commons.wikimedia.org/wiki/Data:Dundalk,_Newry_and_Greenore_Railway.map\" target=\"_blank\" rel=\"noopener\">Madfly2, Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.34044,
+            54.169149
+          ],
+          [
+            -6.339171,
+            54.167798
+          ],
+          [
+            -6.339081,
+            54.166982
+          ],
+          [
+            -6.338294,
+            54.164176
+          ],
+          [
+            -6.33631,
+            54.160239
+          ],
+          [
+            -6.335965,
+            54.159224
+          ],
+          [
+            -6.335193,
+            54.158177
+          ],
+          [
+            -6.334335,
+            54.157256
+          ],
+          [
+            -6.332432,
+            54.155614
+          ],
+          [
+            -6.328541,
+            54.151995
+          ],
+          [
+            -6.327783,
+            54.15114
+          ],
+          [
+            -6.326796,
+            54.149599
+          ],
+          [
+            -6.325737,
+            54.148468
+          ],
+          [
+            -6.324764,
+            54.147848
+          ],
+          [
+            -6.323406,
+            54.147186
+          ],
+          [
+            -6.322705,
+            54.146532
+          ],
+          [
+            -6.321832,
+            54.145326
+          ],
+          [
+            -6.320959,
+            54.143432
+          ],
+          [
+            -6.32013,
+            54.141907
+          ],
+          [
+            -6.31548,
+            54.13579
+          ],
+          [
+            -6.315037,
+            54.134868
+          ],
+          [
+            -6.314422,
+            54.133879
+          ],
+          [
+            -6.313063,
+            54.13247
+          ],
+          [
+            -6.31023,
+            54.129227
+          ],
+          [
+            -6.309444,
+            54.128238
+          ],
+          [
+            -6.308814,
+            54.127223
+          ],
+          [
+            -6.307541,
+            54.125505
+          ],
+          [
+            -6.306225,
+            54.124356
+          ],
+          [
+            -6.303221,
+            54.120752
+          ],
+          [
+            -6.30056,
+            54.117993
+          ],
+          [
+            -6.297842,
+            54.115922
+          ],
+          [
+            -6.293508,
+            54.113138
+          ],
+          [
+            -6.291843,
+            54.112165
+          ]
+        ]
+      }
+    }
+  ]
+}

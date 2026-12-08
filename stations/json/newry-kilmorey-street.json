@@ -1,0 +1,14 @@
+{
+  "id": "newry-kilmorey-street",
+  "name": "Newry Kilmorey Street",
+  "opened": "May 1849",
+  "closed": "2 September 1861",
+  "status": "closed",
+  "operator": "Newry, Warrenpoint and Rostrevor Railway",
+  "lines": ["GNR(I) Goraghwood–Warrenpoint"],
+  "overview": "Kilmorey Street was the first Newry terminus of the Newry, Warrenpoint and Rostrevor Railway, used for only twelve years.",
+  "history": "The Newry, Warrenpoint and Rostrevor Railway opened Kilmorey Street in May 1849 as the Newry end of its line to Warrenpoint, which at first had no connection with any other railway. When the connecting line across the Newry Canal opened on 2 September 1861, the company moved its Newry station to Dublin Bridge and Kilmorey Street closed. All trace of it had gone by 1903. Its position on the map here is approximate.",
+  "address": "County Down",
+  "lat": 54.172196,
+  "lng": -6.341036
+}

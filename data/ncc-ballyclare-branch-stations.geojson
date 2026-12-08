@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballyclare (NCC)",
+        "status": "closed",
+        "type": "station",
+        "line": "ncc-ballyclare-branch",
+        "notes": "Terminus. Closed to passengers 1 January 1938; final closure 3 July 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.996655,
+          54.749232
+        ]
+      }
+    }
+  ]
+}

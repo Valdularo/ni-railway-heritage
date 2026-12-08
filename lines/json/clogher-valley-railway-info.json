@@ -99,5 +99,10 @@
       "event": "Line formally closed on 1 January"
     }
   ],
-  "company_id": "clogher-valley-railway"
+  "company_id": "clogher-valley-railway",
+  "trains": [
+    {
+      "id": "clogher-valley-stock"
+    }
+  ]
 }

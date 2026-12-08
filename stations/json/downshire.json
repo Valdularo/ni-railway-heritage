@@ -5,15 +5,19 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Larne"],
+  "former_names": [
+    { "name": "Downshire Park", "until": "1979" }
+  ],
   "overview": "Downshire is a station on the Belfast to Larne line, serving the Downshire area of Carrickfergus on the Antrim coast north of the town centre.",
   "history": "Downshire station serves the northern part of the Carrickfergus area as the line continues along the Antrim coast toward Whitehead.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Local bus connections to Carrickfergus and Whitehead.",
   "address": "Marine Highway, Carrickfergus",
@@ -25,5 +29,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/The_%22perishable%22_at_Downshire_-_geograph.org.uk_-_2763728.jpg", "caption": "The \"perishable\" at Downshire (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_%22perishable%22_at_Downshire_-_geograph.org.uk_-_2763728.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Downshire_station%2C_Northern_Ireland_Railways_-_geograph.org.uk_-_233759.jpg", "caption": "Downshire station, Northern Ireland Railways (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Downshire_station,_Northern_Ireland_Railways_-_geograph.org.uk_-_233759.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Downshire_%281%29.jpg/960px-Downshire_%281%29.jpg", "caption": "Downshire (1) (2015)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Downshire_(1).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/downshire-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000025&Name=Carrickfergus,%20Downshire%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

@@ -9,11 +9,14 @@
   "history": "Marino station serves a small residential area between Holywood and Cultra on the shores of Belfast Lough. The station is a request stop serving the local community.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": false,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Limited local connections in the Marino area.",
   "address": "Marino, County Down",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/MED_approaching_Marino_station_-_1975_%28geograph_3752276%29.jpg", "caption": "MED approaching Marino station - 1975", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_approaching_Marino_station_-_1975_(geograph_3752276).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Bridge%2C_Marino_station_%281%29_-_geograph.org.uk_-_2240779.jpg", "caption": "Bridge, Marino station (1) (2011)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bridge,_Marino_station_(1)_-_geograph.org.uk_-_2240779.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/NIR_MPV_no._11.jpg/960px-NIR_MPV_no._11.jpg", "caption": "NIR MPV no. 11 (2021)", "credit": {"author": "WakefulNI", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_MPV_no._11.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/marino-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000041&Name=Cultra,%20Marino%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

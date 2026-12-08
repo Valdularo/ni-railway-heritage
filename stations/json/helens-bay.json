@@ -5,15 +5,21 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Bangor"],
+  "former_names": [
+    { "name": "Clandeboye", "until": "1885" }
+  ],
   "overview": "Helen's Bay is a station on the Belfast to Bangor line, serving the picturesque village of Helen's Bay in County Down. The station is notable for its Victorian architecture and is a popular destination for walkers and visitors to the nearby Crawfordsburn Country Park.",
   "history": "Helen's Bay station was built by the Marquis of Dufferin and Ava in the 1860s to serve his estate at Clandeboye. The station building is a fine example of Victorian railway architecture and is a listed building. The nearby Crawfordsburn Country Park is one of the most popular in Northern Ireland.",
   "facilities": {
     "ticket_office": false,
-    "waiting_room": true,
-    "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "ticket_machine": true,
+    "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": false,
+    "car_park": true,
+    "bicycle_storage": false
   },
   "connections": "Walking distance from Crawfordsburn Country Park and Helen's Bay beach. Local bus connections to Bangor and Holywood.",
   "address": "Helen's Bay, County Down",
@@ -25,5 +31,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Helen%27s_Bay_station_building_-_geograph.org.uk_-_2410160.jpg", "caption": "Helen's Bay station building (1971)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Helen%27s_Bay_station_building_-_geograph.org.uk_-_2410160.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Helen%27s_Bay_Railway_Station_-_geograph.org.uk_-_5998.jpg", "caption": "Helen's Bay Railway Station (2005)", "credit": {"author": "Michael Parry", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Helen%27s_Bay_Railway_Station_-_geograph.org.uk_-_5998.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Station_Platforms_Helen%27s_Bay_Station.jpg/960px-Station_Platforms_Helen%27s_Bay_Station.jpg", "caption": "Station Platforms Helen's Bay Station (2020)", "credit": {"author": "Slowtech2000", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Station_Platforms_Helen%27s_Bay_Station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/helens-bay-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000030&Name=Helens%20Bay,%20Helen's%20Bay%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

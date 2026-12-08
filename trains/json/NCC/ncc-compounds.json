@@ -1,0 +1,45 @@
+{
+  "id": "ncc-compounds",
+  "name": "BNCR Compounds and NCC \"Whippets\" (Classes A, A1, B3)",
+  "type": "Steam Tender Locomotive",
+  "manufacturer": "Beyer, Peacock & Co; BNCR/NCC York Road works, Belfast; Midland Railway, Derby",
+  "operator": "Belfast & Northern Counties Railway → NCC → UTA",
+  "era": "steam",
+  "introduced": 1890,
+  "retired": 1956,
+  "status": "scrapped",
+  "number_built": "Several classes; 5 rebuilt as B3 and a larger group as A1",
+  "summary": "Bowman Malcolm's two-cylinder compound 4-4-0s, the mainstay of the Northern Counties for decades, and their tall-boilered rebuilds nicknamed \"Whippets\".",
+  "lines": [
+    "belfast-derry",
+    "belfast-larne",
+    "coleraine-portrush",
+    "ncc-cookstown-branch",
+    "derry-central-railway"
+  ],
+  "overview": "Under its locomotive engineer Bowman Malcolm, the Belfast & Northern Counties Railway standardised on two-cylinder compound engines, which used steam twice, first in a small high-pressure cylinder and then in a larger low-pressure one. The \"Light Compounds\" (Classes B and C) came from Beyer Peacock in the 1890s and the \"Heavy Compounds\" (Class A) from 1901. After the First World War the NCC rebuilt many of them as ordinary engines with higher-pitched Midland-style boilers, which gave them a lean look and the nickname \"Whippet\".",
+  "history": "The Class A Heavy Compounds were built from 1901, first at York Road and then, after the Midland Railway took over the BNCR in 1903, partly at Derby. Worn out after the war, the NCC rebuilt them rather than replace them. Those rebuilt as Class A1 got new 18 × 24 in cylinders and a Midland boiler, and were named after mountains. The Light Compounds became Class B3 in 1927–28 and were named after Ulster counties. They worked throughout the system. No. 62 was based at Cookstown, and in 1936 two-coach trains on the Derry Central line were still hauled by a 2-4-0 compound. The B3s were scrapped in 1946–47. Most A1s passed to the Ulster Transport Authority in 1949 and were scrapped in the mid-1950s. None survives.",
+  "specifications": {
+    "wheel_arrangement": "4-4-0",
+    "driving_wheels": "6 ft 0 in",
+    "cylinders_as_rebuilt": "18 × 24 in (two, simple)",
+    "boiler_pressure": "160–200 psi",
+    "nickname": "Whippet"
+  },
+  "sources": [
+    {
+      "title": "NCC Class A1 — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/NCC_Class_A1"
+    },
+    {
+      "title": "NCC Class B3 — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/NCC_Class_B3"
+    },
+    {
+      "title": "Derry Central Railway — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Derry_Central_Railway"
+    }
+  ],
+  "individual_locomotives": [],
+  "images": []
+}

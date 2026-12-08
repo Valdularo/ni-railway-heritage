@@ -1,0 +1,19 @@
+{
+  "id": "tillysburn",
+  "name": "Tillysburn",
+  "opened": "1 July 1849",
+  "closed": "1 April 1931",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Tillysburn station was on the Bangor line between Sydenham and Holywood, 2 miles 48 chains (4.2 km) from Queen's Quay. A new station on the site has been proposed.",
+  "history": "Railscot's Irish station list gives the opening as 1 July 1849 and the final closure to passengers as 1 April 1931, with spells of closure from 1874 to 1877 and 1878 to 1880; it later became an unstaffed halt. Wikipedia gives 1848 to 1945 instead. In the 2000s a new station at Tillysburn was proposed to serve the Holywood Exchange retail park and George Best Belfast City Airport and as a park and ride, and the 2014 Belfast Metropolitan Area Plan included it. The pressure group Rail 21 argued that a separate airport station would be better.",
+  "address": "Tillysburn, Belfast",
+  "lat": 54.61898,
+  "lng": -5.863239,
+  "wikidata": "Q7802923",
+  "commons_files": ["Train near the site of Tillysburn Halt - 2002 (geograph 3750271).jpg"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Train_near_the_site_of_Tillysburn_Halt_-_2002_%28geograph_3750271%29.jpg/960px-Train_near_the_site_of_Tillysburn_Halt_-_2002_%28geograph_3750271%29.jpg", "caption": "Train near the site of Tillysburn Halt - 2002", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_near_the_site_of_Tillysburn_Halt_-_2002_(geograph_3750271).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

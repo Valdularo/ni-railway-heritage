@@ -6,6 +6,10 @@
   "status": "closed",
   "operator": "Belfast and County Down Railway",
   "lines": ["BCDR Donaghadee Branch"],
+  "former_names": [
+    { "name": "Groomsport & Bangor" },
+    { "name": "Groomsport Road" }
+  ],
   "overview": "Ballygrainey station was a country station on the Donaghadee line.",
   "history": "The BCDR opened the station on 3 June 1861 with the extension to Donaghadee. It closed on 24 April 1950.",
   "address": "County Down",

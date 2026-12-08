@@ -1,0 +1,38 @@
+{
+  "id": "clogher-valley-stock",
+  "name": "Clogher Valley Railway locomotives and railcar",
+  "type": "Steam Tank Locomotive",
+  "manufacturer": "Sharp, Stewart & Co (steam); Walker Brothers, Wigan (railbus and rail lorry); Atkinson Walker (tram locomotive)",
+  "operator": "Clogher Valley Railway",
+  "era": "steam",
+  "introduced": 1887,
+  "retired": 1941,
+  "status": "preserved",
+  "number_built": "6 steam tank engines, plus diesel railbus and rail lorry",
+  "summary": "Six Sharp Stewart tank engines that ran down the main streets of Fivemiletown and Caledon, later helped by an early diesel railbus.",
+  "lines": [
+    "clogher-valley-railway"
+  ],
+  "overview": "The Clogher Valley line began as a roadside tramway, and until the 1930s six Sharp Stewart tank engines worked all of it, running down the middle of the main streets in Fivemiletown and Caledon. Under a new management committee, Henry Forbes of the County Donegal Railways introduced diesel traction: a 28-seat Walker railbus in 1932 and a rail lorry in 1933.",
+  "history": "The railway also tried an Atkinson Walker steam tram locomotive, which was not a success. In 1932 the County Donegal Railways bought it and rebuilt it with a diesel engine as Phoenix. When the Clogher Valley closed at the end of 1941, the Donegal company bought the railbus and rail lorry too. Phoenix is now in the Ulster Transport Museum at Cultra.",
+  "specifications": {
+    "gauge": "3 ft (914 mm)",
+    "steam_engines": "6 Sharp Stewart tank engines",
+    "railbus": "Walker Brothers, 28 seats (1932)"
+  },
+  "preserved": [
+    {
+      "number": "Phoenix",
+      "location": "Ulster Transport Museum, Cultra, County Down",
+      "notes": "Former CVR steam tram locomotive, rebuilt with a diesel engine by the County Donegal Railways."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Clogher Valley Railway — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Clogher_Valley_Railway"
+    }
+  ],
+  "individual_locomotives": [],
+  "images": []
+}

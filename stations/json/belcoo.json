@@ -1,0 +1,20 @@
+{
+  "id": "belcoo",
+  "name": "Belcoo",
+  "opened": "18 March 1879",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Sligo, Leitrim and Northern Counties Railway",
+  "lines": ["Sligo, Leitrim & Northern Counties Railway"],
+  "overview": "Belcoo station served the border village of Belcoo, facing Blacklion in County Cavan across the river.",
+  "history": "The Sligo, Leitrim and Northern Counties Railway opened its line from Enniskillen as far as Belcoo on 18 March 1879, and Belcoo was the terminus until the line was extended to Manorhamilton the next year. After partition the line crossed the border just beyond the station. The station closed with the line on 1 October 1957.",
+  "address": "County Fermanagh",
+  "lat": 54.297666,
+  "lng": -7.872451,
+  "wikidata": "Q110941431",
+  "commons_files": ["Belcoo Railway Station - geograph.org.uk - 492562.jpg", "Sign, Belcoo ^ Blacklion Railway Station - geograph.org.uk - 5702795.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Belcoo_Railway_Station_-_geograph.org.uk_-_492562.jpg", "caption": "Belcoo Railway Station (2007)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Belcoo_Railway_Station_-_geograph.org.uk_-_492562.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Sign%2C_Belcoo_%5E_Blacklion_Railway_Station_-_geograph.org.uk_-_5702795.jpg", "caption": "Sign, Belcoo ^ Blacklion Railway Station (2018)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Sign,_Belcoo_%5E_Blacklion_Railway_Station_-_geograph.org.uk_-_5702795.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

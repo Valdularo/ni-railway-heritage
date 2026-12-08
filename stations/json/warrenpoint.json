@@ -1,0 +1,15 @@
+{
+  "id": "warrenpoint",
+  "name": "Warrenpoint",
+  "opened": "May 1849",
+  "closed": "4 January 1965",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["GNR(I) Goraghwood–Warrenpoint"],
+  "overview": "Warrenpoint was the end of the branch from Goraghwood and Newry, beside the harbour of the seaside town on Carlingford Lough.",
+  "history": "The Newry, Warrenpoint and Rostrevor Railway opened its line to Warrenpoint in May 1849; the extension to Rostrevor in the company's name was never built. The company was absorbed by the Great Northern Railway (Ireland) in 1886, and in 1891 the GNR rebuilt the station about 100 metres further north with a new building. The line passed to the Ulster Transport Authority in 1958, and the last train left on 2 January 1965; the station closed on 4 January.",
+  "address": "County Down",
+  "lat": 54.101695,
+  "lng": -6.257905,
+  "wikidata": "Q111015642"
+}

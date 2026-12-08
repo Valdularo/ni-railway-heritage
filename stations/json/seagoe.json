@@ -1,0 +1,18 @@
+{
+  "id": "seagoe",
+  "name": "Seagoe",
+  "opened": "31 January 1842",
+  "closed": "12 September 1842",
+  "status": "closed",
+  "operator": "Ulster Railway",
+  "lines": ["Belfast-Newry"],
+  "overview": "Seagoe was the Ulster Railway's temporary terminus between Lurgan and Portadown, used for just over seven months in 1842.",
+  "history": "The Ulster Railway opened Seagoe on 31 January 1842 as the end of its line from Belfast. It closed on 12 September 1842, when the line was finished to Portadown and Portadown station opened.",
+  "address": "Seagoe, County Armagh",
+  "lat": 54.439277,
+  "lng": -6.423659,
+  "wikidata": "Q7440438",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/GSWR_186_passing_Seagoe_-_geograph.org.uk_-_334859.jpg", "caption": "GSWR 186 passing Seagoe (2005)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:GSWR_186_passing_Seagoe_-_geograph.org.uk_-_334859.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -96,6 +96,152 @@ nav a.nav-highlight.active {
   border-color: transparent;
 }
 
+/* Page links box (built by nav.js) */
+.nav-links { display: flex; align-items: center; gap: 4px; }
+
+/* Menu button: narrow screens only */
+.nav-toggle { display: none; }
+
+/* -------------------------------------------------------
+   MOBILE NAVIGATION — links fold into a drop-down menu
+------------------------------------------------------- */
+@media (max-width: 960px) {
+  .site-header { position: relative; padding: 0 14px; height: 64px; gap: 10px; }
+  .site-logo { height: 46px; }
+  .site-title { min-width: 0; }
+  .site-title-text { font-size: 15px; margin-left: 10px; white-space: normal; line-height: 1.2; }
+  nav { gap: 6px; flex-shrink: 0; }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 36px;
+    padding: 0 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.06);
+    color: white;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .nav-toggle-bars,
+  .nav-toggle-bars::before,
+  .nav-toggle-bars::after {
+    display: block;
+    width: 16px;
+    height: 2px;
+    border-radius: 1px;
+    background: currentColor;
+    position: relative;
+    transition: transform 0.2s, opacity 0.2s;
+  }
+  .nav-toggle-bars::before,
+  .nav-toggle-bars::after { content: ''; position: absolute; left: 0; }
+  .nav-toggle-bars::before { top: -5px; }
+  .nav-toggle-bars::after  { top: 5px; }
+  nav.open .nav-toggle-bars { background: transparent; }
+  nav.open .nav-toggle-bars::before { transform: translateY(5px) rotate(45deg); }
+  nav.open .nav-toggle-bars::after  { transform: translateY(-5px) rotate(-45deg); }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 5000;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    padding: 8px 12px 14px;
+    background: #16213e;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+  }
+  nav.open .nav-links { display: flex; }
+  .nav-links a { font-size: 15px; padding: 12px 14px; border-radius: 6px; }
+  .nav-links a.nav-highlight { margin-top: 6px; text-align: center; }
+}
+
+@media (max-width: 420px) {
+  .site-title-text { font-size: 13px; }
+  .nav-toggle-text { display: none; }
+  .nav-toggle { padding: 0 10px; }
+}
+
+/* -------------------------------------------------------
+   SITE SEARCH (button added by nav.js, box by search.js)
+------------------------------------------------------- */
+.nav-search {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-right: 8px; padding: 6px 12px;
+  font: inherit; font-size: 13px; font-weight: 500;
+  color: rgba(255,255,255,0.7);
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 4px; cursor: pointer;
+  transition: all 0.15s;
+}
+.nav-search:hover, .nav-search:focus-visible { color: white; background: rgba(255,255,255,0.12); }
+.nav-search svg, .search-icon { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; flex-shrink: 0; }
+
+body.search-open { overflow: hidden; }
+.search-overlay {
+  position: fixed; inset: 0; z-index: 5000;
+  background: rgba(10,14,30,0.55);
+  display: flex; justify-content: center; align-items: flex-start;
+  padding: 10vh 16px 16px;
+}
+.search-overlay[hidden] { display: none; }
+.search-panel {
+  width: 100%; max-width: 640px; max-height: 76vh;
+  display: flex; flex-direction: column;
+  background: white; border-radius: 10px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+  overflow: hidden;
+}
+.search-bar { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-bottom: 1px solid #eee; color: #888; }
+.search-bar .search-icon { width: 18px; height: 18px; }
+.search-input {
+  flex: 1; min-width: 0; border: none; outline: none;
+  font: inherit; font-size: 17px; color: #1a1a2e; background: none;
+}
+.search-input::-webkit-search-cancel-button { display: none; }
+.search-close {
+  font: inherit; font-size: 11px; color: #888; background: #f3f3f3;
+  border: 1px solid #e3e3e3; border-radius: 4px; padding: 3px 7px; cursor: pointer;
+}
+.search-status { margin: 0; padding: 8px 18px; font-size: 12px; color: #999; }
+.search-results { list-style: none; margin: 0; padding: 0 8px 8px; overflow-y: auto; }
+.search-results a {
+  display: flex; align-items: center; gap: 12px;
+  padding: 9px 10px; border-radius: 6px;
+  text-decoration: none; color: #333;
+}
+.search-results li.active a, .search-results a:hover { background: #eef8f4; }
+.search-dot { width: 10px; height: 10px; border-radius: 50%; background: #ccc; flex-shrink: 0; }
+.search-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.search-name { font-size: 14px; font-weight: 500; color: #1a1a2e; }
+.search-name mark { background: none; color: #0F6E56; font-weight: 700; }
+.search-also { font-size: 12px; font-weight: 400; color: #999; }
+.search-sub { font-size: 12px; color: #888; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.search-type {
+  font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 2px 8px; border-radius: 10px; background: #f0f0f0; color: #777; flex-shrink: 0;
+}
+.search-type-line { background: #e1f5ee; color: #0F6E56; }
+.search-type-station { background: #e8eefb; color: #2c4a8a; }
+.search-type-train { background: #fdf0e1; color: #9a5a12; }
+.search-type-company { background: #f1e8fa; color: #6a3d8f; }
+@media (max-width: 700px) {
+  .nav-search span { display: none; }
+  .search-overlay { padding-top: 12px; }
+  .search-panel { max-height: 88vh; }
+}
+
 /* -------------------------------------------------------
    LAYOUT
 ------------------------------------------------------- */
@@ -468,7 +614,7 @@ body.info-page {
 .line-hero {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr auto auto 320px;
+  grid-template-columns: minmax(0, 1fr) 320px; /* text, then the mini map */
   align-items: stretch;
   min-height: 180px;
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
@@ -522,6 +668,14 @@ body.info-page {
 .btn-view-map:hover {
   background: #0F6E56;
 }
+
+.btn-timetable {
+  margin-left: 8px;
+  background: rgba(255,255,255,0.1);
+  border-color: rgba(255,255,255,0.3);
+}
+
+.btn-timetable:hover { background: rgba(255,255,255,0.2); }
 
 .btn-old-map {
   margin-left: 8px;
@@ -789,6 +943,17 @@ body.info-page {
   flex-direction: column;
 }
 
+/* "In service today" / "Earlier rolling stock" labels on open lines */
+.line-trains-sub {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #888;
+  margin: 14px 0 2px;
+}
+.line-trains-sub:first-of-type { margin-top: 4px; }
+
 .line-train-item {
   display: flex;
   align-items: center;
@@ -854,6 +1019,15 @@ body.info-page {
   padding-left: 12px;
   border-left: 4px solid rgba(29,158,117,0.06);
 }
+
+.company-line-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.company-line-years { font-size: 12px; color: #888; white-space: nowrap; }
+.line-train-years.is-open { background: #e1f5ee; color: #0F6E56; }
+@media (max-width: 560px) { .company-line-years { display: none; } }
 
 /* -------------------------------------------------------
    LINES LISTING PAGE
@@ -1227,6 +1401,27 @@ a.line-info-badge:hover {
 
 .train-hero {
   grid-template-columns: 1fr;
+}
+.train-hero.has-photo { grid-template-columns: 1fr 380px; }
+.train-hero-photo { position: relative; overflow: hidden; }
+.train-hero-photo img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.92;
+}
+.train-hero-credit {
+  position: absolute; right: 0; bottom: 0;
+  max-width: 100%;
+  padding: 3px 8px;
+  font-size: 10px;
+  color: rgba(255,255,255,0.85);
+  background: rgba(0,0,0,0.45);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+@media (max-width: 700px) {
+  .train-hero.has-photo { grid-template-columns: 1fr; }
+  .train-hero-photo { height: 200px; }
 }
 
 .train-status-badge {
@@ -1890,40 +2085,45 @@ a.line-info-badge:hover {
 
 .border-arrow-marker { background: none; border: none; }
 
+/* The marker box stays 26px; the circle inside is sized by
+   --border-arrow-size, set on the map from the zoom level */
 .border-arrow {
-  position: relative;
-  width: 26px;
-  height: 26px;
-}
-
-.border-arrow-icon {
   display: flex;
   align-items: center;
   justify-content: center;
   width: 26px;
   height: 26px;
+  cursor: pointer;
+}
+
+.border-arrow-icon {
+  --s: var(--border-arrow-size, 26px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--s);
+  height: var(--s);
   border-radius: 50%;
   background: var(--line-color, #1D9E75);
   border: 2px solid white;
   box-shadow: 0 1px 4px rgba(0,0,0,0.45);
   box-sizing: border-box;
+  transition: width 0.15s, height 0.15s;
 }
 
 .border-arrow-icon svg {
-  width: 15px;
-  height: 15px;
+  width: 58%;
+  height: 58%;
   fill: white;
 }
 
-.border-arrow-label {
-  position: absolute;
-  top: 50%;
-  left: 32px;
-  transform: translateY(-50%);
+/* Hover label (a Leaflet tooltip) */
+.leaflet-tooltip.border-arrow-label {
   display: flex;
   flex-direction: column;
   padding: 4px 8px;
   background: rgba(30,30,46,0.92);
+  border: none;
   border-left: 3px solid var(--line-color, #1D9E75);
   border-radius: 4px;
   color: #ddd;
@@ -1933,15 +2133,15 @@ a.line-info-badge:hover {
   box-shadow: 0 1px 4px rgba(0,0,0,0.35);
 }
 
+.leaflet-tooltip.border-arrow-label::before { display: none; }
+
 .border-arrow-label strong {
   color: white;
   font-size: 11px;
   font-weight: 600;
 }
 
-.border-arrow.label-left .border-arrow-label {
-  left: auto;
-  right: 32px;
+.leaflet-tooltip.border-arrow-label.label-left {
   border-left: none;
   border-right: 3px solid var(--line-color, #1D9E75);
   text-align: right;
@@ -2215,6 +2415,22 @@ body.station-page {
 
 .stn-map-btn:hover { background: #0F6E56; border-color: #0F6E56; }
 
+/* Link to the station's timetable on the Translink website */
+.stn-timetable-btn {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.stn-timetable-btn:hover { background: rgba(255,255,255,0.2); }
+
 .stn-back-btn {
   background: rgba(255,255,255,0.1);
   border-color: rgba(255,255,255,0.25);
@@ -2230,27 +2446,77 @@ body.station-page {
   border-left: 1px solid rgba(255,255,255,0.08);
 }
 
+/* Hero photo (the gallery's first image), between the text and the map */
+.stn-hero.has-photo { grid-template-columns: 1fr 380px 300px; }
+
+.stn-hero-photo {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-left: 1px solid rgba(255,255,255,0.08);
+  background: #0f1a30;
+  cursor: zoom-in;
+  min-height: 220px;
+}
+.stn-hero-photo img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.94;
+  transition: opacity 0.15s, transform 0.4s;
+}
+.stn-hero-photo:hover img { opacity: 1; transform: scale(1.02); }
+.stn-hero-credit,
+.stn-hero-count {
+  position: absolute; bottom: 0;
+  padding: 3px 8px;
+  font-size: 10px;
+  color: rgba(255,255,255,0.88);
+  background: rgba(0,0,0,0.5);
+  white-space: nowrap;
+}
+.stn-hero-credit { left: 0; max-width: 70%; overflow: hidden; text-overflow: ellipsis; }
+.stn-hero-count { right: 0; font-weight: 600; }
+
 /* Body grid */
 .stn-body {
-  max-width: 1100px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 28px 24px;
   display: grid;
-  grid-template-columns: 1fr 380px;
-  gap: 16px;
-  align-items: stretch;
+  grid-template-columns: minmax(0, 1fr) 390px;
+  gap: 18px;
+  align-items: start;
 }
 
-.stn-card-overview    { grid-column: 1; grid-row: 1; }
-.stn-card-history     { grid-column: 1; grid-row: 2; }
-.stn-card-services    { grid-column: 1; grid-row: 3; }
-.stn-card-online      { grid-column: 1; grid-row: 4; }
-.stn-card-lineinfo    { grid-column: 2; grid-row: 1; }
-.stn-card-connections { grid-column: 2; grid-row: 2; }
-.stn-card-facilities  { grid-column: 2; grid-row: 3; }
-.stn-card-gallery     { grid-column: 2; grid-row: 4; }
-.stn-card-formerly    { grid-column: 1 / -1; }
-.stn-card-address     { grid-column: 1 / -1; }
+/* About: overview as a lead paragraph, then the history */
+.stn-card .stn-lead { font-size: 15px; line-height: 1.7; color: #2d3748; }
+.stn-card-about h3,
+.stn-detail h3 {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #8a95a3;
+  margin: 18px 0 6px;
+}
+.stn-card-about p + p { margin-top: 10px; }
+
+/* Count badge beside a card heading */
+.stn-count {
+  display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 10px;
+  background: #edf0f4; color: #6b7684; letter-spacing: 0; font-size: 10px;
+}
+
+/* Station details: address, rolling stock, facilities, connections */
+.stn-detail + .stn-detail { margin-top: 14px; padding-top: 12px; border-top: 1px solid #edf0f4; }
+.stn-detail h3 { margin: 0 0 6px; }
+.stn-train-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* Main and side columns stack their cards independently (see buildPage) */
+.stn-col { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.stn-body-single { grid-template-columns: 1fr; }
 
 /* Shared card */
 .stn-card {
@@ -2403,7 +2669,7 @@ a.stn-nav-stop:hover .stn-nav-dot,
 a.stn-nav-stop:focus-visible .stn-nav-dot { transform: scale(1.25); }
 a.stn-nav-stop.selected .stn-nav-dot { transform: scale(1.3); background: var(--c); opacity: 0.55; }
 a.stn-nav-stop:focus-visible .stn-nav-label { text-decoration: underline; }
-.stn-nav-label { line-height: 1.25; word-break: break-word; }
+.stn-nav-label { line-height: 1.25; overflow-wrap: normal; word-break: normal; hyphens: manual; }
 
 .stn-nav-preview {
   display: grid;
@@ -2432,6 +2698,17 @@ a.stn-nav-stop:focus-visible .stn-nav-label { text-decoration: underline; }
 .stn-nav-status { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; }
 .stn-nav-status.open { color: #1D9E75; }
 .stn-nav-status.closed { color: #aaa; }
+
+/* Historical railways: same route strip as Line Information (station-nav.js) */
+.stn-hist-intro { font-size: 12px !important; line-height: 1.6 !important; color: #6b7684 !important; margin-bottom: 10px !important; }
+.stn-hist-today { font-size: 11px !important; line-height: 1.5 !important; color: #8a95a3 !important; margin: -4px 0 8px !important; }
+.stn-hist-today a { color: #6b7684; }
+.stn-nav-choose { font-size: 10px !important; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #8a95a3 !important; margin: 0 0 6px !important; }
+
+/* "Formerly known as …" under the station name */
+.stn-former-names { font-size: 13px; color: rgba(255,255,255,0.6); margin: -4px 0 12px; }
+.stn-former-names strong { color: white; font-weight: 600; }
+.stn-former-names span { color: rgba(255,255,255,0.45); }
 .stn-nav-dist { font-size: 11px; color: #999; }
 .stn-nav-go {
   display: inline-block;
@@ -2451,44 +2728,39 @@ a.stn-nav-stop:focus-visible .stn-nav-label { text-decoration: underline; }
   .stn-nav-thumb { width: 90px; height: 64px; }
 }
 
-/* Facilities */
-.stn-facilities {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 5px 10px;
-}
+/* Facilities (chips in the Station details card) */
+.stn-facilities { display: flex; flex-wrap: wrap; gap: 6px; }
 
 .stn-facility {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
+  padding: 3px 9px 3px 7px;
+  border-radius: 12px;
   font-size: 12px;
-  color: #555;
+  color: #22543d;
+  background: #e6f6f1;
 }
 
-.stn-fac-icon {
-  font-size: 11px;
-  font-weight: 700;
-  width: 13px;
-  text-align: center;
-  flex-shrink: 0;
-}
+.stn-fac-icon { font-size: 11px; font-weight: 700; color: #1D9E75; }
 
-.stn-fac-yes { color: #1D9E75; }
-.stn-fac-no  { color: #ddd; }
+.stn-facility.is-no { color: #8a95a3; background: #f3f4f6; text-decoration: line-through; }
+.stn-facility.is-no .stn-fac-icon { color: #b8c0cc; }
+.stn-card p.stn-fac-source { margin-top: 8px; font-size: 11px; line-height: 1.5; color: #8a95a3; }
+.stn-fac-source a { color: #6b7684; }
 
-/* Gallery */
+/* Gallery (main column) */
 .stn-gallery {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
 }
 
 .stn-gallery figure { margin: 0; }
 
 .stn-gallery img {
   width: 100%;
-  height: 145px;
+  height: 150px;
   object-fit: cover;
   border-radius: 5px;
   cursor: pointer;
@@ -2526,13 +2798,14 @@ a.stn-nav-stop:focus-visible .stn-nav-label { text-decoration: underline; }
   background: rgba(255,255,255,0.7);
 }
 
-/* On this line */
+/* On this line: the full station list, flowing into columns
+   down the wide main column (a column per ~190px) */
 .stn-route-list {
-  display: flex;
-  flex-direction: column;
-  max-height: 360px;
-  overflow-y: auto;
+  columns: 190px 3;
+  column-gap: 28px;
 }
+
+.stn-route-list > .stn-route-item { break-inside: avoid; }
 
 .stn-route-item {
   display: flex;
@@ -2588,48 +2861,49 @@ a.stn-nav-stop:focus-visible .stn-nav-label { text-decoration: underline; }
 
 .stn-route-line-link:hover { text-decoration: underline; }
 
-/* Address footer — always below the grid */
-.stn-address-footer {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 0 24px 28px;
+/* Sources line at the foot of the History card */
+.stn-card p.stn-sources {
+  margin-top: 12px; padding-top: 10px; border-top: 1px solid #edf0f4;
+  font-size: 12px; line-height: 1.6; color: #6b7684;
 }
-
-/* Rolling stock tags in hero */
-.stn-trains {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 14px;
+.stn-sources span {
+  display: inline-block; margin-right: 8px; font-size: 10px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.09em; color: #8a95a3;
 }
+.stn-sources a { color: #6b7684; }
 
-.stn-trains-label {
-  font-size: 12px;
-  color: rgba(255,255,255,0.45);
+/* Address line at the foot of the Overview card */
+.stn-card p.stn-overview-address {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #edf0f4;
+  color: #555;
+}
+.stn-overview-address span {
+  display: inline-block;
+  margin-right: 8px;
+  font-size: 10px;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-right: 2px;
-  flex-shrink: 0;
+  letter-spacing: 0.09em;
+  color: #8a95a3;
 }
 
+/* Rolling stock tags (Station details card) */
 .stn-train-tag {
   display: inline-block;
   padding: 3px 10px;
   border-radius: 4px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
-  color: rgba(255,255,255,0.85);
-  background: rgba(255,255,255,0.1);
-  border: 1px solid rgba(255,255,255,0.18);
+  color: #16213e;
+  background: #f0f2f6;
+  border: 1px solid #dde2ea;
   text-decoration: none;
-  transition: background 0.12s, color 0.12s;
+  transition: background 0.12s, border-color 0.12s;
 }
 
-.stn-train-tag:hover {
-  background: rgba(255,255,255,0.2);
-  color: white;
-}
+.stn-train-tag:hover { background: #e6f6f1; border-color: #1D9E75; }
 
 /* -------------------------------------------------------
    About page
@@ -3469,6 +3743,18 @@ a.stn-nav-stop:focus-visible .stn-nav-label { text-decoration: underline; }
 
 .stns-card.closed-stn { background: #fafbfc; }
 
+/* Station photo thumbnail (added by stations.html where a photo exists) */
+.stns-card-thumb {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 5px;
+  flex-shrink: 0;
+  background: #edf0f4;
+}
+
+.stns-card.has-thumb { padding: 9px 13px 9px 9px; }
+
 .stns-card-body { flex: 1; min-width: 0; }
 
 .stns-card-name {
@@ -3504,6 +3790,16 @@ a.stn-nav-stop:focus-visible .stn-nav-label { text-decoration: underline; }
 
 .stns-badge-open  { background: #e6f6f1; color: #178c65; }
 .stns-badge-closed { background: #fef3ec; color: #c0540a; }
+
+/* "Former stations on this line" under each current line */
+.stns-former-head {
+  margin: 18px 0 10px; font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; color: #8a95a3;
+}
+.stns-former-head span {
+  display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 10px;
+  background: #edf0f4; color: #6b7684; letter-spacing: 0;
+}
 .stns-badge-terminus { background: #edf0f4; color: #6b7a8d; }
 
 .stns-card-arrow {
@@ -3532,4 +3828,155 @@ a.stn-nav-stop:focus-visible .stn-nav-label { text-decoration: underline; }
   .stations-filter-bar { gap: 10px; }
   .stations-search { max-width: 100%; min-width: 0; flex: 1; }
   .stations-filter-count { display: none; }
+}
+
+/* -------------------------------------------------------
+   STATION PAGE — narrower screens
+------------------------------------------------------- */
+@media (max-width: 1100px) {
+  .stn-hero.has-photo { grid-template-columns: 1fr 320px; }
+  .stn-hero.has-photo #line-mini-map { display: none; }
+  .stn-body { grid-template-columns: minmax(0, 1fr) 340px; }
+}
+
+@media (max-width: 800px) {
+  .stn-hero,
+  .stn-hero.has-photo { grid-template-columns: 1fr; }
+  .stn-hero-inner { padding: 22px 20px; }
+  .stn-name { font-size: 26px; }
+  .stn-hero-photo { min-height: 0; height: 220px; border-left: 0; }
+  .stn-hero #line-mini-map { min-height: 0; height: 170px; border-left: 0; }
+  .stn-hero.has-photo #line-mini-map { display: none; }
+  /* One column: cards interleaved so the quick facts and line
+     navigation come straight after About, before the photos */
+  .stn-body { display: flex; flex-direction: column; align-items: stretch; gap: 16px; padding: 18px 14px; }
+  .stn-col { display: contents; }
+  .stn-card-about       { order: 1; }
+  .stn-card-details     { order: 2; }
+  .stn-card-lineinfo    { order: 3; }
+  .stn-card-historic    { order: 4; }
+  .stn-card-gallery     { order: 5; }
+  .stn-card-services    { order: 6; }
+  .stn-card-online      { order: 7; }
+  .stn-card-formerly    { order: 8; }
+  .stn-gallery { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  .stn-gallery img { height: 120px; }
+}
+
+/* -------------------------------------------------------
+   MAP PAGE — PHONES
+   The map fills the screen; the line list is a drawer that
+   slides in from the left (opened by the Lines button, see
+   index.html). The legend is hidden (the list shows the same
+   colours) and the map credits fold to one line until tapped.
+------------------------------------------------------- */
+.sidebar-mobile-head,
+.map-lines-toggle,
+.sidebar-backdrop { display: none; }
+
+@media (max-width: 700px) {
+  body { height: 100vh; height: 100dvh; }
+  .nav-search { height: 36px; margin-right: 0; }
+  .layout { position: relative; }
+
+  .sidebar {
+    position: absolute;
+    top: 0; bottom: 0; left: 0;
+    z-index: 1500;
+    width: min(320px, 86vw);
+    transform: translateX(-102%);
+    transition: transform 0.25s ease;
+    box-shadow: 6px 0 24px rgba(0,0,0,0.4);
+  }
+  .layout.sidebar-open .sidebar { transform: none; }
+
+  .sidebar-mobile-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 12px 12px 16px;
+    border-bottom: 1px solid #2a2a3e;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    background: #1e1e2e;
+    z-index: 1;
+  }
+  .sidebar-close {
+    width: 36px; height: 36px;
+    border: 0; border-radius: 6px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    font-size: 22px; line-height: 1;
+    cursor: pointer;
+  }
+
+  .layout.sidebar-open .sidebar-backdrop {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 1400;
+    background: rgba(10,14,28,0.5);
+  }
+
+  .map-lines-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    position: absolute;
+    top: 10px; right: 10px;
+    z-index: 1000;
+    padding: 9px 14px;
+    border: 0;
+    border-radius: 8px;
+    background: #1e1e2e;
+    color: white;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.35);
+    cursor: pointer;
+  }
+  .map-lines-toggle-icon,
+  .map-lines-toggle-icon::before,
+  .map-lines-toggle-icon::after {
+    display: block; width: 14px; height: 2px; border-radius: 1px;
+    background: currentColor; position: relative;
+  }
+  .map-lines-toggle-icon::before,
+  .map-lines-toggle-icon::after { content: ''; position: absolute; left: 0; }
+  .map-lines-toggle-icon::before { top: -5px; }
+  .map-lines-toggle-icon::after  { top: 5px; }
+
+  .map-legend-wrapper { display: none !important; }
+
+  .leaflet-control-attribution {
+    max-width: calc(100vw - 20px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .leaflet-control-attribution.expanded {
+    white-space: normal;
+    max-height: 40vh;
+    overflow-y: auto;
+  }
+
+  .leaflet-touch .leaflet-bar a { width: 36px; height: 36px; line-height: 36px; }
+}
+
+/* -------------------------------------------------------
+   LINE PAGE HERO — PHONES AND SMALL TABLETS
+------------------------------------------------------- */
+@media (max-width: 800px) {
+  .line-hero { grid-template-columns: 1fr; min-height: 0; }
+  .line-hero-inner { padding: 22px 20px; }
+  .line-hero h1 { font-size: 24px; }
+  .line-meta-row { gap: 6px 18px; }
+  .line-hero #line-mini-map,
+  .line-hero .line-hero-right { min-height: 0; height: 180px; }
+  .line-hero .btn-view-map { margin: 6px 8px 0 0; }
+  .btn-timetable, .btn-old-map { margin-left: 0; }
 }

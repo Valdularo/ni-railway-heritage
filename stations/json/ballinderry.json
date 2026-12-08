@@ -1,13 +1,16 @@
 {
   "id": "ballinderry",
   "name": "Ballinderry",
-  "opened": 1871,
-  "closed": 2003,
+  "opened": "13 November 1871",
+  "closed": "30 June 2003",
   "status": "closed",
   "operator": "Translink NI Railways",
   "lines": ["Antrim–Lisburn Line"],
   "overview": "Ballinderry was a station on the Antrim–Lisburn line, serving the Ballinderry area near the western shore of Lough Neagh. It was one of the more substantial intermediate stops on the southern half of the branch, providing a rail connection to the village and the broader loughside community.",
-  "history": "Ballinderry station opened with the branch in 1871, positioned to serve the community around the Ballinderry River where it flows into Lough Neagh. The surrounding area is one of the oldest settled parts of County Antrim, with a history of linen weaving and agriculture. The railway gave local residents access to the commercial centres of Lisburn and Antrim for the first time without a long road journey. The station closed in 2003 as part of the withdrawal of all passenger services on the Antrim–Lisburn branch.",
+  "history": "Ballinderry opened with the line on 13 November 1871, a quarter of a mile north of the village and 5¼ miles from Knockmore Junction. It had a passing loop and two platforms joined by barrow crossings, with the main facilities and a goods shed on the Antrim-bound side. In 1882 the GNR(I) added a William Mills brick building, a glass-fronted timber shelter on the other platform, a signal box and a station master's house. For most of its life the station saw four trains each way on weekdays and one on Sundays. During the war a branch from near Crumlin to the US air depot at Langford Lodge brought extra traffic to the line. One loop line was lifted in 1959, and passenger services ended on 12 September 1960; the goods sidings and the second shelter went soon after. Northern Ireland Railways rebuilt the branch in the 1970s to carry Derry trains into the new Belfast Central. The loop at Ballinderry was relaid, and part of the old building became an open waiting shelter with signalling equipment in the rest. Local trains returned on 26 January 1974, though most Derry expresses ran through without stopping. When those expresses moved back to the Bleach Green route in October 2001, only a handful of trains remained, and they were withdrawn on 30 June 2003. The building still stands. The loop was finally removed in 2017.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/b/ballinderry/index.shtml", "by": "Les Fifoot & Paul Wright" }
+  ],
   "lat": 54.544153,
   "lng": -6.20344,
   "wikidata": "Q4851732",

@@ -1,0 +1,18 @@
+{
+  "id": "aghadowey",
+  "name": "Aghadowey",
+  "opened": "1880",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Aghadowey station served the village of Aghadowey, south of Coleraine.",
+  "history": "The station was opened by the Derry Central Railway. The line was taken over by the Belfast and Northern Counties Railway in 1901, which became the Northern Counties Committee after its purchase by the Midland Railway. The station closed on 28 August 1950, when the line north of Kilrea closed completely.",
+  "address": "County Londonderry",
+  "lat": 55.034292,
+  "lng": -6.623366,
+  "wikidata": "Q4692349",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Aghadowey_Railway_Station._-_geograph.org.uk_-_496412.jpg", "caption": "Aghadowey Railway Station. (2007)", "credit": {"author": "Shane Killen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Aghadowey_Railway_Station._-_geograph.org.uk_-_496412.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

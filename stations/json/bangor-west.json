@@ -9,11 +9,14 @@
   "history": "Bangor West station serves the growing western residential areas of Bangor, providing a convenient stop for commuters who live on the western side of the town.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Local bus services connect Bangor West to Bangor town centre and surrounding areas.",
   "address": "Bangor West, County Down",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/MED_set_at_Bangor_West_-_1975_%281%29_%28geograph_3759877%29.jpg", "caption": "MED set at Bangor West - 1975 (1)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_set_at_Bangor_West_-_1975_(1)_(geograph_3759877).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Suburban_liveried_80-class_approaching_Bangor_West_-_1989_%28geograph_3760302%29.jpg/960px-Suburban_liveried_80-class_approaching_Bangor_West_-_1989_%28geograph_3760302%29.jpg", "caption": "Suburban liveried 80-class approaching Bangor West - 1989", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Suburban_liveried_80-class_approaching_Bangor_West_-_1989_(geograph_3760302).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Train%2C_Bangor_West_-_geograph.org.uk_-_6303792.jpg/960px-Train%2C_Bangor_West_-_geograph.org.uk_-_6303792.jpg", "caption": "Train, Bangor West (2019)", "credit": {"author": "Rossographer", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Bangor_West_-_geograph.org.uk_-_6303792.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/bangor-west-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000006&Name=Bangor,%20Bangor%20West%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

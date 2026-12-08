@@ -1,0 +1,15 @@
+{
+  "id": "knockloughrim",
+  "name": "Knockloughrim",
+  "opened": "February 1880",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Knockloughrim station served the village of Knockloughrim, the first stop on the Derry Central line north of Magherafelt.",
+  "history": "The Derry Central Railway opened the station with its line from Magherafelt to Macfin in February 1880. The line was worked from the start by the Belfast and Northern Counties Railway, which bought it in 1901. The station closed to passengers on 28 August 1950, and goods trains through it ended in 1959. The station building is now a private house, and the A6 road has been built along part of the trackbed towards Magherafelt.",
+  "address": "County Londonderry",
+  "lat": 54.813058,
+  "lng": -6.625102,
+  "wikidata": "Q6422883"
+}

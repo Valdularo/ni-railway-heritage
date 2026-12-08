@@ -1,0 +1,20 @@
+{
+  "id": "goraghwood",
+  "name": "Goraghwood",
+  "opened": "6 March 1854",
+  "closed": "15 February 1965",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Belfast-Newry", "Enterprise Belfast - Dublin", "GNR(I) Goraghwood–Warrenpoint", "GNR(I) Goraghwood–Markethill–Armagh"],
+  "overview": "Goraghwood was an important junction on the Belfast–Dublin line, with branches to Armagh and to Newry town and Warrenpoint.",
+  "history": "The Dublin and Belfast Junction Railway opened the station on 6 March 1854. From 1864 the Newry and Armagh Railway also ran trains from here towards Armagh. The Armagh line closed in 1955. The Ulster Transport Authority closed Goraghwood to goods on 4 January 1965 and to passengers on 15 February 1965, and the branch to Newry and Warrenpoint closed the same year.",
+  "address": "County Armagh",
+  "lat": 54.224129,
+  "lng": -6.365028,
+  "wikidata": "Q5584364",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Goraghwood_Station_-_geograph.org.uk_-_340322.jpg", "caption": "Goraghwood Station (1957)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Goraghwood_Station_-_geograph.org.uk_-_340322.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Remains_of_Goraghwood_station_-_1974_%28geograph_3604865%29.jpg/960px-Remains_of_Goraghwood_station_-_1974_%28geograph_3604865%29.jpg", "caption": "Remains of Goraghwood station - 1974", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Remains_of_Goraghwood_station_-_1974_(geograph_3604865).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Goraghwood_-_geograph.org.uk_-_340325.jpg", "caption": "Goraghwood (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Goraghwood_-_geograph.org.uk_-_340325.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

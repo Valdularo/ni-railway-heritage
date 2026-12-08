@@ -1,0 +1,15 @@
+{
+  "id": "kilrea",
+  "name": "Kilrea",
+  "opened": "February 1880",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Kilrea station served the town of Kilrea, near the River Bann.",
+  "history": "The Derry Central Railway opened the station with its line from Magherafelt to Macfin in February 1880. The line was worked from the start by the Belfast and Northern Counties Railway, which bought it in 1901. Passenger trains ended on 28 August 1950, and the line north of Kilrea to Macfin closed completely on the same day. Kilrea was then the end of a goods-only line from Magherafelt until 1959.",
+  "address": "County Londonderry",
+  "lat": 54.947555,
+  "lng": -6.56015,
+  "wikidata": "Q6408164"
+}

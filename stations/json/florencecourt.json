@@ -1,0 +1,15 @@
+{
+  "id": "florencecourt",
+  "name": "Florencecourt",
+  "opened": "18 March 1879",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Sligo, Leitrim and Northern Counties Railway",
+  "lines": ["Sligo, Leitrim & Northern Counties Railway"],
+  "overview": "Florencecourt station served the village of Florencecourt and the Florence Court estate, south-west of Enniskillen.",
+  "history": "The Sligo, Leitrim and Northern Counties Railway opened the station on 18 March 1879, with the first section of its line from Enniskillen to Belcoo. The company stayed independent until the line closed on 1 October 1957. The station house still stands as a private home.",
+  "address": "County Fermanagh",
+  "lat": 54.302998,
+  "lng": -7.712711,
+  "wikidata": "Q110941441"
+}

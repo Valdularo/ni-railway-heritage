@@ -1,0 +1,20 @@
+{
+  "id": "crawfordsburn",
+  "name": "Crawfordsburn",
+  "opened": "1965",
+  "closed": "1997",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Bangor"],
+  "overview": "Crawfordsburn halt, between Helen's Bay and Carnalea, served Crawfordsburn Hospital and Crawfordsburn Country Park.",
+  "history": "The halt opened in 1965. Crawfordsburn Hospital closed in the early 1990s, and the halt closed in 1997 because of low passenger numbers. Its platforms were removed in 2001, when the Bangor line was relaid.",
+  "address": "Crawfordsburn, County Down",
+  "lat": 54.66373,
+  "lng": -5.72163,
+  "wikidata": "Q5182938",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/MED_approaching_Crawfordsburn_station_-_1975_%28geograph_3757558%29.jpg/960px-MED_approaching_Crawfordsburn_station_-_1975_%28geograph_3757558%29.jpg", "caption": "MED approaching Crawfordsburn station - 1975", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MED_approaching_Crawfordsburn_station_-_1975_(geograph_3757558).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Train_leaving_Crawfordsburn_station_-_1983_%28geograph_3756524%29.jpg", "caption": "Train leaving Crawfordsburn station - 1983", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_leaving_Crawfordsburn_station_-_1983_(geograph_3756524).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bangor_bound_train_at_Crawfordsburn_station_-_1983_%28geograph_3757569%29.jpg/960px-Bangor_bound_train_at_Crawfordsburn_station_-_1983_%28geograph_3757569%29.jpg", "caption": "Bangor bound train at Crawfordsburn station - 1983", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bangor_bound_train_at_Crawfordsburn_station_-_1983_(geograph_3757569).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

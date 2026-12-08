@@ -5,6 +5,9 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Newry"],
+  "former_names": [
+    { "name": "Adelaide and Windsor", "until": "1935" }
+  ],
   "overview": "Adelaide is a suburban station on the Belfast to Newry line, situated in the south Belfast suburb of Adelaide close to the Lisburn Road. It is one of the first stops south of Belfast Grand Central on the Newry line.",
   "history": "The station has served the south Belfast suburbs since the early days of the Ulster Railway. The surrounding area developed significantly during the twentieth century as Belfast expanded southward.",
   "facilities": {
@@ -12,11 +15,10 @@
     "ticket_machine": true,
     "waiting_room": false,
     "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
     "car_park": false,
-    "bicycle_storage": false,
-    "park_ride": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Translink Metro bus services serve the surrounding area along the Lisburn Road and Donegall Road corridors.",
   "address": "43 Adelaide Ave, Belfast, BT9 7FY, Northern Ireland",
@@ -31,5 +33,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Former_goods_yard%2C_Adelaide%2C_Belfast_-_geograph.org.uk_-_1392333.jpg", "caption": "Former goods yard, Adelaide, Belfast (2009)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_goods_yard,_Adelaide,_Belfast_-_geograph.org.uk_-_1392333.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Adelaide_Train_Station_and_Depot_in_background.jpg/960px-Adelaide_Train_Station_and_Depot_in_background.jpg", "caption": "Adelaide Train Station and Depot in background (2025)", "credit": {"author": "RooneyDonal21", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Adelaide_Train_Station_and_Depot_in_background.jpg", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} }
   ],
-  "wikidata": "Q3968825"
+  "wikidata": "Q3968825",
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/adelaide-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000007&Name=Windsor,%20Adelaide%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

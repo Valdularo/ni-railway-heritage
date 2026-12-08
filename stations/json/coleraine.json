@@ -9,11 +9,14 @@
   "history": "Coleraine has been a railway junction since the 1850s when both the main line from Belfast and the branch to Portrush opened. The town is one of the largest in Northern Ireland and home to Ulster University's main campus.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
     "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": true
+    "bicycle_storage": true
   },
   "connections": "Bus services connect Coleraine to Portstewart, Portrush, Limavady, Ballymoney and surrounding areas. Ulster University Coleraine campus is nearby.",
   "address": "Railway Place, Coleraine",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Train_entering_Coleraine_station_-_geograph.org.uk_-_2425373.jpg", "caption": "Train entering Coleraine station (1975)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_entering_Coleraine_station_-_geograph.org.uk_-_2425373.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Portrush_train%2C_Coleraine_-_geograph.org.uk_-_2825611.jpg", "caption": "Portrush train, Coleraine (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Portrush_train,_Coleraine_-_geograph.org.uk_-_2825611.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Coleraine_railway_station_4.jpg/960px-Coleraine_railway_station_4.jpg", "caption": "Coleraine railway station 4 (2021)", "credit": {"author": "Mx. Granger", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Coleraine_railway_station_4.jpg", "source_name": "Wikimedia Commons", "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/coleraine-bus-and-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000021&Name=Coleraine,%20Coleraine%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

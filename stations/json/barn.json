@@ -1,0 +1,23 @@
+{
+  "id": "barn",
+  "name": "Barn",
+  "opened": "1 April 1925",
+  "closed": "9 May 1977",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Larne"],
+  "former_names": [
+    { "name": "Barn Halt" }
+  ],
+  "overview": "Barn (also called Barn Halt) was a station in Carrickfergus, part of a tight cluster of stations each about a minute apart.",
+  "history": "The halt opened on 1 April 1925 and closed on 9 May 1977, when Northern Ireland Railways cut back services. All remains of the station were cleared during track relaying in 1997, but its old footbridge is still used as a pedestrian crossing over the line.",
+  "address": "Carrickfergus, County Antrim",
+  "lat": 54.719095,
+  "lng": -5.79968,
+  "wikidata": "Q4861312",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Barn_station%2C_Carrickfergus_%28geograph_2426958%29.jpg", "caption": "Barn station, Carrickfergus (1984)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Barn_station,_Carrickfergus_(geograph_2426958).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Special_train_passing_Barn_station_-_1985_%28geograph_3600753%29.jpg/960px-Special_train_passing_Barn_station_-_1985_%28geograph_3600753%29.jpg", "caption": "Special train passing Barn station - 1985", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Special_train_passing_Barn_station_-_1985_(geograph_3600753).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/A_Railway_Footbridge_-_geograph.org.uk_-_394917.jpg", "caption": "A Railway Footbridge (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:A_Railway_Footbridge_-_geograph.org.uk_-_394917.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

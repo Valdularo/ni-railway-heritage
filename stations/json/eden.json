@@ -1,0 +1,22 @@
+{
+  "id": "eden",
+  "name": "Eden",
+  "opened": "1 April 1925",
+  "closed": "9 May 1977",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Larne"],
+  "former_names": [
+    { "name": "Eden Halt" }
+  ],
+  "overview": "Eden (also called Eden Halt) served the townland of Eden on the edge of Carrickfergus, part of the cluster of stations from Mount through to Kilroot.",
+  "history": "The halt opened on 1 April 1925 and closed on 9 May 1977, when Northern Ireland Railways rationalised services. It has been dismantled.",
+  "address": "Eden, Carrickfergus, County Antrim",
+  "lat": 54.723657,
+  "lng": -5.77351,
+  "wikidata": "Q5336969",
+  "commons_files": ["Permanent way train, Eden, Carrickfergus (1986) - geograph.org.uk - 3863856.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Permanent_way_train%2C_Eden%2C_Carrickfergus_%281986%29_-_geograph.org.uk_-_3863856.jpg", "caption": "Permanent way train, Eden, Carrickfergus (1986)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Permanent_way_train,_Eden,_Carrickfergus_(1986)_-_geograph.org.uk_-_3863856.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

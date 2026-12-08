@@ -1,0 +1,38 @@
+{
+  "id": "ncc-u2",
+  "name": "NCC Class U2 \"Scotch Engines\"",
+  "type": "Steam Tender Locomotive",
+  "manufacturer": "North British Locomotive Co, Glasgow (7); NCC York Road works, Belfast (11, including rebuilds)",
+  "operator": "Northern Counties Committee (LMS) → UTA",
+  "era": "steam",
+  "introduced": 1924,
+  "retired": 1962,
+  "status": "preserved",
+  "number_built": "18",
+  "fleet_numbers": "70–87",
+  "summary": "Eighteen Midland-style 4-4-0s that ran the NCC's best expresses until 1933 and then its locals and Derry Central trains. No. 74 Dunluce Castle survives at Cultra.",
+  "lines": ["belfast-derry", "belfast-larne", "coleraine-portrush", "derry-central-railway"],
+  "overview": "The U2 was the NCC's most numerous class, eighteen 4-4-0 passenger engines built or rebuilt between 1924 and 1937. Seven came new from the North British Locomotive Company in Glasgow, which gave the whole class the nickname \"Scotch Engines\". Eleven were named after Ulster castles. They headed the Portrush and Larne boat expresses until the Class W Moguls arrived, and worked local and Derry Central trains after that.",
+  "history": "Ten U2s were new engines, seven from Glasgow and three from York Road works. The other eight were \"renewals\" of older Class A and Class U engines, an accounting device that probably kept little of the originals. In 1932 a U2 was timed to cover the 58 miles from Greenisland to Portrush in 82 minutes, much of it on single track. During the Second World War they hauled heavy troop trains to Larne Harbour. No. 77 was among the last engines over the Derry Central line before it closed. The Ulster Transport Authority began withdrawing them in 1956, and the last, No. 74 Dunluce Castle, went in 1962. It was restored in NCC crimson lake and is now in the Ulster Transport Museum, the only NCC tender engine to survive.",
+  "specifications": {
+    "wheel_arrangement": "4-4-0",
+    "cylinders": "19 × 24 in inside",
+    "boiler_pressure": "170 psi",
+    "weight": "51 tons 10 cwt (engine)",
+    "tender": "5 tons coal, 2,500 gal water (new engines)"
+  },
+  "preserved": [
+    { "number": "74", "location": "Ulster Transport Museum, Cultra, County Down", "notes": "Dunluce Castle; restored to LMS (NCC) livery in 1962–63." }
+  ],
+  "sources": [
+    { "title": "NCC Class U2 — Wikipedia", "url": "https://en.wikipedia.org/wiki/NCC_Class_U2" }
+  ],
+  "commons_category": "NCC U2 Class 74 Dunluce Castle",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Steam_train%2C_Ulster_Folk_and_Transport_Museum_-_panoramio.jpg/960px-Steam_train%2C_Ulster_Folk_and_Transport_Museum_-_panoramio.jpg", "caption": "Steam train, Ulster Folk and Transport Museum - panoramio (2004)", "credit": {"author": "Pastor Sam", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train,_Ulster_Folk_and_Transport_Museum_-_panoramio.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by/3.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%22Dunluce_Castle%22%2C_Cultra_-_geograph.org.uk_-_2760587.jpg", "caption": "\"Dunluce Castle\", Cultra (2012)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:%22Dunluce_Castle%22,_Cultra_-_geograph.org.uk_-_2760587.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ulster_Transport_Museum%2C_Cultra%2C_Railway_Gallery_01.jpg/960px-Ulster_Transport_Museum%2C_Cultra%2C_Railway_Gallery_01.jpg", "caption": "Ulster Transport Museum, Cultra, Railway Gallery 01 (2016)", "credit": {"author": "NearEMPTiness", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Ulster_Transport_Museum,_Cultra,_Railway_Gallery_01.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Class_U2_Dunluce_Castle.JPG/960px-Class_U2_Dunluce_Castle.JPG", "caption": "Class U2 Dunluce Castle", "credit": {"author": "Dawgz", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Class_U2_Dunluce_Castle.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/3.0"} }
+  ]
+}

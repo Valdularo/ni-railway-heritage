@@ -1,0 +1,18 @@
+{
+  "id": "ballygowan-halt",
+  "name": "Ballygowan Halt",
+  "opened": "10 September 1929",
+  "closed": "30 April 1956",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Knockmore–Banbridge"],
+  "overview": "Ballygowan Halt was a small country halt between Hillsborough and Dromore.",
+  "history": "The Great Northern Railway (Ireland) opened the halt on 10 September 1929. It had a single cinder platform, with an old railway carriage as a waiting room. It closed on 30 April 1956.",
+  "address": "County Down",
+  "lat": 54.454075,
+  "lng": -6.12139,
+  "wikidata": "Q4852142",
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ballygowan_Halt.jpg/960px-Ballygowan_Halt.jpg", "caption": "Ballygowan Halt (2017)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Ballygowan_Halt.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
+}

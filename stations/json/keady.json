@@ -1,0 +1,19 @@
+{
+  "id": "keady",
+  "name": "Keady",
+  "opened": "31 May 1909",
+  "closed": "1 February 1932",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Armagh–Keady–Castleblayney"],
+  "overview": "Keady station served the town of Keady, the main intermediate station between Armagh and Castleblayney.",
+  "history": "Goods trains reached Keady in 1908, and the station opened to passengers on 31 May 1909 as the end of the line from Armagh; it became a through station when the line reached Castleblayney in November 1910. The Great Northern Railway (Ireland) bought the line in 1911. After partition the GNR closed the line south of Keady on 2 April 1923, and Keady became a terminus again. Passenger trains ended on 1 February 1932, and goods on 1 October 1957. The station's position on the map here is approximate.",
+  "address": "County Armagh",
+  "lat": 54.251698,
+  "lng": -6.699452,
+  "commons_files": ["Keady Railway Viaduct - geograph.org.uk - 6406998.jpg", "Railway viaduct, Keady - geograph.org.uk - 3625537.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Railway_viaduct%2C_Keady_-_geograph.org.uk_-_3625537.jpg", "caption": "Railway viaduct, Keady (2013)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway_viaduct,_Keady_-_geograph.org.uk_-_3625537.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Keady_Railway_Viaduct_-_geograph.org.uk_-_6406998.jpg/960px-Keady_Railway_Viaduct_-_geograph.org.uk_-_6406998.jpg", "caption": "Keady Railway Viaduct (2020)", "credit": {"author": "Sean Davis", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Keady_Railway_Viaduct_-_geograph.org.uk_-_6406998.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

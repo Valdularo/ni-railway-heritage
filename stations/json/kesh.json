@@ -1,0 +1,15 @@
+{
+  "id": "kesh",
+  "name": "Kesh",
+  "opened": "13 June 1866",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Bundoran Branch"],
+  "overview": "Kesh station served the village of Kesh near the northern shore of Lower Lough Erne.",
+  "history": "The Enniskillen and Bundoran Railway opened the station on 13 June 1866, with services run by the Irish North Western Railway. The Great Northern Railway (Ireland) took over the working in 1876 and bought the company in 1896. The station closed with the line on 1 October 1957.",
+  "address": "County Fermanagh",
+  "lat": 54.522709,
+  "lng": -7.719556,
+  "wikidata": "Q16852047"
+}

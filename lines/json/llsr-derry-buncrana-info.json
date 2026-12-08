@@ -1,0 +1,73 @@
+{
+  "id": "llsr-derry-buncrana",
+  "name": "Londonderry & Lough Swilly Railway",
+  "subtitle": "Londonderry and Lough Swilly Railway",
+  "opened": 1863,
+  "closed": 1953,
+  "length_miles": 3,
+  "gauge": "3ft (narrow gauge)",
+  "overview": "The Londonderry and Lough Swilly Railway was a large narrow-gauge system serving Inishowen and north-west Donegal, reaching as far as Carndonagh and Burtonport. Its trains started at Graving Dock station on the Strand Road in Derry and ran north-west past Gallagh Road to the border near Bridge End; only those first three miles were in Northern Ireland.",
+  "history": "The company opened its first line, from Derry to Farland Point on Lough Swilly, at the end of 1863, using the embankments of an unfinished canal; it was built to the Irish broad gauge of 5ft 3in. A branch to Buncrana followed in 1864. In 1885 the company converted its lines to 3ft gauge so its trains could run through to Letterkenny, and it later worked long extensions to Carndonagh and Burtonport. Gallagh Road station opened in 1881. After partition the line crossed the border just beyond Gallagh Road, and the company began moving to buses and lorries in 1929.",
+  "closure": "Gallagh Road closed on 1 February 1924. Passenger trains from Graving Dock ended on 6 September 1948, and the last train, from Letterkenny, arrived on 8 August 1953; goods ended on 10 August. The company carried on running buses until it ceased trading in 2014. The All-Island Strategic Rail Review of 2024 suggested a new line from Derry to Letterkenny.",
+  "stations": [
+    {
+      "name": "Londonderry Graving Dock",
+      "status": "closed",
+      "notes": "Terminus. Closed to passengers 6 September 1948, goods 1953."
+    },
+    {
+      "name": "Gallagh Road",
+      "status": "closed",
+      "notes": "Opened 1 March 1881; closed 1 February 1924."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1863,
+      "event": "Line opens from Derry to Farland Point"
+    },
+    {
+      "year": 1864,
+      "event": "Buncrana branch opens"
+    },
+    {
+      "year": 1881,
+      "event": "Gallagh Road station opens"
+    },
+    {
+      "year": 1885,
+      "event": "Lines converted to 3ft gauge"
+    },
+    {
+      "year": 1924,
+      "event": "Gallagh Road closes"
+    },
+    {
+      "year": 1948,
+      "event": "Passenger trains from Derry end on 6 September"
+    },
+    {
+      "year": 1953,
+      "event": "Last train on 8 August; goods end on 10 August"
+    }
+  ],
+  "colour": "#1e88e5",
+  "sources": [
+    {
+      "name": "Wikipedia: Londonderry and Lough Swilly Railway",
+      "url": "https://en.wikipedia.org/wiki/Londonderry_and_Lough_Swilly_Railway"
+    },
+    {
+      "name": "Wikipedia: Londonderry Graving Dock railway station",
+      "url": "https://en.wikipedia.org/wiki/Londonderry_Graving_Dock_railway_station"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Londonderry_and_Lough_Swilly_Railway.map"
+    }
+  ]
+}

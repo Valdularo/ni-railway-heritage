@@ -31,13 +31,28 @@
 //   facilities  object?  — { ticket_office: bool, car_park: bool, ... }
 //   services    object?  — per-line service overrides { lineName: string }
 //   formerly    object?  — { name, line, line_id, opened, closed | renamed, history }
-//                            (renamed: the same station under an earlier name)
+//                            (renamed: the same station under an earlier name;
+//                            closed: an older station on the same site, e.g. Antrim (GNR))
+//   former_names array?  — [{ name, until? }] earlier names, oldest first;
+//                            shown under the name as "Formerly known as …"
+//   sources     array?   — [{ name, url, by? }] where the history comes from;
+//                            listed at the foot of the History card
 //   images      array?   — [{ file or url, caption, credit? }] (see gallery.js)
 // -------------------------------------------------------
 
 // Lines this station sits on, resolved by buildPage() and used by
 // initStationLineNav() (station-nav.js) to draw the route strip
 let lineNavContexts = [];
+
+// Closed lines this station was on (historical and tramway lines in
+// LINES_CONFIG); shown in the "Historical railways" card, not in
+// Line Information, which is only for lines that run today
+let pastLineContexts = [];
+
+// Neighbours on today's lines as they were before closures (from each
+// current line's "historic" list in LINES_CONFIG), resolved by
+// buildPage() and filled in with names and status by initHistoricNav()
+let historicContexts = [];
 
 // Read the station ID from the URL query string
 const params = new URLSearchParams(window.location.search);
@@ -63,12 +78,15 @@ if (!stationId) {
       initMiniMap(data);
       // Wire up gallery click-to-lightbox behaviour
       initGallery('.stn-gallery-img');
+      initHeroPhoto();
       // Inject a back button into the hero
       initBackButton();
       // Wire up "All Stations" line tab switcher (multi-line stations)
       initOtlTabs();
       // Interactive previous/next route strip (station-nav.js)
       initStationLineNav(data, lineNavContexts);
+      // Names and status for the "Historical railways" neighbours
+      initHistoricNav(data);
       // Swap the id-derived labels in the "All Stations" list for real names
       fillStationNames();
     })
@@ -113,16 +131,20 @@ function fillStationNames() {
 function buildPage(d) {
 
   // Human-readable labels for each facility key in the JSON
+  // Facilities come from Translink's station finder (see the
+  // "facilities_source" in the station JSON); each matches one of
+  // its questions, e.g. waiting_room = "Indoor seating available?"
   const facilityMeta = {
-    ticket_office:   { label: 'Ticket Office' },
-    ticket_machine:  { label: 'Ticket Machine' },
-    waiting_room:    { label: 'Waiting Room' },
-    shelter:         { label: 'Shelter' },
-    car_park:        { label: 'Car Park' },
-    bicycle_storage: { label: 'Bicycle Storage' },
-    park_ride:       { label: 'Park & Ride' },
-    accessibility:   { label: 'Accessible' },
-    toilets:         { label: 'Toilets' }
+    ticket_office:      { label: 'Ticket office' },
+    ticket_machine:     { label: 'Ticket machine' },
+    waiting_room:       { label: 'Indoor seating' },
+    shelter:            { label: 'Sheltered seating' },
+    toilets:            { label: 'Toilets' },
+    accessible_toilets: { label: 'Accessible toilets' },
+    step_free:          { label: 'Step Free' },
+    car_park:           { label: 'Car park' },
+    bicycle_storage:    { label: 'Bike parking' },
+    park_ride:          { label: 'Park & Ride' }
   };
 
   const hasFacilities = d.facilities && Object.keys(d.facilities).length > 0;
@@ -209,7 +231,8 @@ function buildPage(d) {
 
   const seenTrainIds = {};
   const uniqueTrains = [];
-  d.lines.forEach(function(lineName) {
+  // A closed station has no trains today, so no rolling stock either
+  (d.status === 'closed' ? [] : d.lines).forEach(function(lineName) {
     let trains = lineNameToTrains[lineName];
     // Fall back to fuzzy match if exact lookup fails
     if (!trains) {
@@ -226,11 +249,11 @@ function buildPage(d) {
     }
   });
 
-  // Render the trains row in the hero (empty string if no trains found)
+  // Rolling stock tags, shown in the Station details card
   const trainsHtml = uniqueTrains.length > 0
-    ? '<div class="stn-trains"><span class="stn-trains-label">Rolling Stock:</span>' +
+    ? '<div class="stn-train-tags">' +
         uniqueTrains.map(function(t) {
-          return '<a class="stn-train-tag" href="train.html?id=' + t.id + '">' + t.name + '</a>';
+          return '<a class="stn-train-tag" href="train.html?id=' + t.id + '">' + escapeHtml(t.name) + '</a>';
         }).join('') +
       '</div>'
     : '';
@@ -300,6 +323,14 @@ function buildPage(d) {
     };
   }).filter(Boolean);
 
+  // Line Information is for lines that run today; closed lines go to
+  // the Historical railways card
+  const isCurrentLine = function(x) {
+    return typeof LINES_CONFIG !== 'undefined' && LINES_CONFIG.current.some(function(l) { return l.id === x.id; });
+  };
+  pastLineContexts = lineNavContexts.filter(function(x) { return !isCurrentLine(x); });
+  lineNavContexts  = lineNavContexts.filter(isCurrentLine);
+
   // Fallback content (replaced by initStationLineNav)
   const lineInfoFallback = lineNavContexts.map(function(x) {
     const p = x.stations[x.idx - 1], n = x.stations[x.idx + 1];
@@ -314,12 +345,53 @@ function buildPage(d) {
     ? '<div class="stn-card stn-card-lineinfo"><h2>Line Information</h2><div id="stn-line-nav">' + lineInfoFallback + '</div></div>'
     : '';
 
+  // ── Historical railways card ───────────────────────────
+  // Today's lines as they were when every station on them was open,
+  // from each current line's "historic" list in LINES_CONFIG, drawn
+  // with the same route strip as Line Information by
+  // initHistoricNav(). Lines with the same old company where one old
+  // route contains the other (Belfast–Newry inside the Enterprise's
+  // Belfast–Dublin) are shown once, on the longer route.
+  historicContexts = [];
+  if (typeof LINES_CONFIG !== 'undefined') {
+    LINES_CONFIG.current.forEach(function(l) {
+      const h = l.historic;
+      if (!h || !h.stations || h.stations.indexOf(d.id) === -1) return;
+      const within = function(a, b) { return a.every(function(id, k) { return b[k] === id; }); };
+      const same = historicContexts.find(function(x) {
+        return x.name === h.name && (within(x.stations, h.stations) || within(h.stations, x.stations));
+      });
+      if (same) {
+        same.lines.push(l);
+        if (h.stations.length > same.stations.length) {
+          same.stations = h.stations; same.after = h.after || null; same.before = h.before || null;
+        }
+        return;
+      }
+      historicContexts.push({
+        name: h.name, colour: l.colour, id: l.id, stations: h.stations,
+        before: h.before || null, after: h.after || null, lines: [l]
+      });
+    });
+  }
+
+  const historicCardHtml = (historicContexts.length > 0 || pastLineContexts.length > 0)
+    ? '<div class="stn-card stn-card-historic"><h2>Historical railways</h2>' +
+        '<p class="stn-hist-intro">' + (lineNavContexts.length > 0
+          ? 'Closed lines that served ' + escapeHtml(d.name) + ', and today\'s lines as they were before their smaller stations closed.'
+          : (isClosed && historicContexts.length > 0 && pastLineContexts.length === 0
+              ? 'The line as it was while ' + escapeHtml(d.name) + ' was open. Trains still run here but no longer stop.'
+              : 'The lines ' + escapeHtml(d.name) + ' was on, with the stations around it while it was open.')) + '</p>' +
+        '<div id="stn-hist-nav"><p class="stn-nav-fallback">Loading…</p></div></div>'
+    : '';
+
   // ── Services card ──────────────────────────────────────
   // One entry per line, showing the service frequency text.
   // Station JSON can override the LINES_CONFIG service text
   // via a "services" object keyed by line name.
+  // Skipped for closed stations: trains on the line no longer call.
   const stationServiceOverrides = d.services || {};
-  const serviceItems = d.lines.map(function(lineName) {
+  const serviceItems = (isClosed ? [] : d.lines).map(function(lineName) {
     let resolvedKey = lineName;
     // If no exact match, try fuzzy to find the canonical key
     if (!lineNameToService[lineName] && !stationServiceOverrides[lineName]) {
@@ -344,26 +416,27 @@ function buildPage(d) {
   // ── Facilities card ────────────────────────────────────
   // Shows a tick/cross grid for each facility key in d.facilities.
   // Only rendered if the station JSON includes a facilities object.
-  const facilitiesCardHtml = hasFacilities ? (function() {
+  const facilitiesHtml = hasFacilities ? (function() {
     const items = Object.keys(d.facilities).map(function(key) {
       const meta      = facilityMeta[key] || { label: key };
       const available = d.facilities[key];
-      const iconClass = available ? 'stn-fac-yes' : 'stn-fac-no';
-      const icon      = available ? '✓' : '✗';
-      return '<div class="stn-facility">' +
-        '<span class="stn-fac-icon ' + iconClass + '">' + icon + '</span>' +
-        meta.label +
-        '</div>';
+      return '<span class="stn-facility' + (available ? '' : ' is-no') + '">' +
+        '<span class="stn-fac-icon">' + (available ? '✓' : '✗') + '</span>' +
+        escapeHtml(meta.label) +
+        '</span>';
     }).join('');
-    return '<div class="stn-card stn-card-facilities"><h2>Station Facilities</h2><div class="stn-facilities">' + items + '</div></div>';
+    const src = d.facilities_source;
+    const srcHtml = src && safeUrl(src.url)
+      ? '<p class="stn-fac-source">Source: <a href="' + escapeHtml(src.url) + '" target="_blank" rel="noopener">' +
+          escapeHtml(src.name) + '</a>' + (src.checked ? ', checked ' + escapeHtml(fmtChecked(src.checked)) : '') + '</p>'
+      : '';
+    return '<div class="stn-facilities">' + items + '</div>' + srcHtml;
   })() : '';
 
   // ── Connections card ───────────────────────────────────
   // Simple text card describing onward transport options.
   // Only rendered if d.connections is present in the JSON.
-  const connectionsCardHtml = d.connections
-    ? '<div class="stn-card stn-card-connections"><h2>Connections</h2><p>' + d.connections + '</p></div>'
-    : '';
+  const connectionsHtml = d.connections ? '<p>' + d.connections + '</p>' : '';
 
   // ── Gallery card ───────────────────────────────────────
   // Renders a grid of thumbnail images with a lightbox overlay.
@@ -372,7 +445,7 @@ function buildPage(d) {
   let galleryCardHtml = '';
   if (d.images && d.images.length > 0) {
     galleryCardHtml =
-      '<div class="stn-card stn-card-gallery"><h2>Gallery</h2>' +
+      '<div class="stn-card stn-card-gallery"><h2>Photos <span class="stn-count">' + d.images.length + '</span></h2>' +
         '<div class="stn-gallery">' + buildGalleryItems(d.images, 'stations', 'stn-gallery-img') + '</div>' +
         buildLightboxHtml() +
       '</div>';
@@ -458,7 +531,7 @@ function buildPage(d) {
     if (resolved.length === 1) {
       const r = resolved[0];
       onThisLineCardHtml =
-        '<div class="stn-card stn-card-online"><h2>All Stations — ' + r.displayName + '</h2>' +
+        '<div class="stn-card stn-card-online"><h2>All stations — ' + escapeHtml(r.displayName) + ' <span class="stn-count">' + r.stations.length + '</span></h2>' +
           '<div class="stn-route-list">' + buildList(r.stations, r.colour) + '</div>' +
         '</div>';
       return;
@@ -481,7 +554,7 @@ function buildPage(d) {
 
     onThisLineCardHtml =
       '<div class="stn-card stn-card-online">' +
-        '<h2>All Stations</h2>' +
+        '<h2>All stations</h2>' +
         '<div class="stn-otl-tabs" id="stn-otl-tabs">' + tabsHtml + '</div>' +
         panelsHtml +
       '</div>';
@@ -493,7 +566,7 @@ function buildPage(d) {
   // built on a site that previously had a historical station).
   const formerlyHtml = d.formerly
     ? `<div class="stn-card stn-card-formerly">
-        <h2>Formerly: ${d.formerly.name}</h2>
+        <h2>${d.formerly.renamed ? 'Formerly' : 'Former station'}: ${d.formerly.name}</h2>
         <div style="font-size:13px;color:#666;display:flex;gap:20px;margin-bottom:12px;flex-wrap:wrap">
           ${d.formerly.line_id ? `<span>Line: <a href="line.html?id=${d.formerly.line_id}">${d.formerly.line}</a></span>` : ''}
           <span>Opened: <strong>${d.formerly.opened}</strong></span>
@@ -505,62 +578,116 @@ function buildPage(d) {
       </div>`
     : '';
 
-  // ── Address ─────────────────────────────────────────────
-  // Rendered outside the main grid so it always appears last,
-  // regardless of how many cards are in the grid above it.
-  const addressFooterHtml = d.address
-    ? '<div class="stn-address-footer"><div class="stn-card"><h2>Address</h2><p>' + d.address + '</p></div></div>'
+  // ── Former names ───────────────────────────────────────
+  // "Formerly known as A, B or C" under the station name, from
+  // former_names, plus the name in a "formerly" card if it was a
+  // rename of the same station.
+  const formerNames = (d.former_names || []).slice();
+  if (d.formerly && d.formerly.renamed && !formerNames.some(function(f) { return f.name === d.formerly.name; })) {
+    const yr = String(d.formerly.renamed).match(/\d{4}/);
+    formerNames.push({ name: d.formerly.name, until: yr ? yr[0] : null });
+  }
+  const formerNamesHtml = formerNames.length > 0
+    ? '<p class="stn-former-names">Formerly known as ' + formerNames.map(function(f, i) {
+        const sep = i === 0 ? '' : (i === formerNames.length - 1 ? ' or ' : ', ');
+        return sep + '<strong>' + escapeHtml(f.name) + '</strong>' + (f.until ? ' <span>(until ' + escapeHtml(String(f.until)) + ')</span>' : '');
+      }).join('') + '</p>'
+    : '';
+
+  // ── Sources ────────────────────────────────────────────
+  const sourcesHtml = (d.sources || []).length > 0
+    ? '<p class="stn-sources"><span>Sources</span>' + d.sources.map(function(src) {
+        const label = escapeHtml(src.name) + (src.by ? ' (' + escapeHtml(src.by) + ')' : '');
+        return src.url ? '<a href="' + escapeHtml(src.url) + '" target="_blank" rel="noopener">' + label + '</a>' : label;
+      }).join(' · ') + '</p>'
+    : '';
+
+  // ── Station details card ───────────────────────────────
+  // The practical facts in one place at the top of the side
+  // column: where it is, what runs there, what it has and how
+  // to get on from it. Rows without data are left out.
+  const detailRows = [
+    d.address ? ['Address', '<p>' + d.address + '</p>'] : null,
+    trainsHtml ? ['Rolling stock', trainsHtml] : null,
+    facilitiesHtml ? ['Facilities', facilitiesHtml] : null,
+    connectionsHtml ? ['Connections', connectionsHtml] : null
+  ].filter(Boolean);
+  const detailsCardHtml = detailRows.length > 0
+    ? '<div class="stn-card stn-card-details"><h2>Station details</h2>' +
+        detailRows.map(function(r) {
+          return '<div class="stn-detail"><h3>' + r[0] + '</h3>' + r[1] + '</div>';
+        }).join('') +
+      '</div>'
+    : '';
+
+  // ── Hero photo ─────────────────────────────────────────
+  // The first gallery photo beside the map; clicking it opens
+  // the gallery's lightbox (wired up in initHeroPhoto).
+  const heroImg = d.images && d.images[0];
+  const heroPhotoHtml = heroImg
+    ? '<button type="button" class="stn-hero-photo" aria-label="View photo' +
+        (heroImg.caption ? ': ' + escapeHtml(heroImg.caption) : '') + '">' +
+        '<img src="' + escapeHtml(galleryImageSrc(heroImg, 'stations')) + '" alt="" decoding="async" />' +
+        (heroImg.credit && heroImg.credit.author
+          ? '<span class="stn-hero-credit">Photo: ' + escapeHtml(heroImg.credit.author) + '</span>'
+          : '') +
+        (d.images.length > 1 ? '<span class="stn-hero-count">' + d.images.length + ' photos</span>' : '') +
+      '</button>'
     : '';
 
   // ── Final assembly ─────────────────────────────────────
+  // Hero: name, dates and lines, then the lead photo and a map.
+  // Body: two columns that stack their cards independently.
+  //   Main — the story (About), photos, services and the full
+  //          station list, all of which use the wider column.
+  //   Side — quick facts, then getting around: today's lines
+  //          and the historical routes.
+  const sideHtml = [detailsCardHtml, lineInfoCardHtml, historicCardHtml].join('\n');
   return `
-    <div class="stn-hero">
+    <div class="stn-hero${heroPhotoHtml ? ' has-photo' : ''}">
       <div class="stn-hero-inner">
         <div>
           <p class="stn-operator">${d.operator}</p>
           <h1 class="stn-name">${d.name}</h1>
+          ${formerNamesHtml}
           <div class="stn-meta">
             <span>Opened: <strong>${d.opened}</strong></span>
             ${statusHtml}
           </div>
-          ${trainsHtml}
           <div class="stn-lines">${linesPillsHtml}</div>
         </div>
         <div class="stn-hero-bottom">
           <a class="stn-map-btn" href="index.html?lat=${d.lat}&lng=${d.lng}&zoom=15">View on map</a>
+          ${!isClosed && safeUrl(d.timetable_url)
+            ? '<a class="stn-timetable-btn" href="' + escapeHtml(d.timetable_url) + '" target="_blank" rel="noopener" title="Timetables for ' + escapeHtml(d.name) + ' on the Translink website">Timetables ↗</a>'
+            : ''}
         </div>
       </div>
+      ${heroPhotoHtml}
       <div id="line-mini-map"></div>
     </div>
 
-    <div class="stn-body">
-      <div class="stn-card stn-card-overview">
-        <h2>Overview</h2>
-        <p>${d.overview}</p>
+    <div class="stn-body${sideHtml.trim() ? '' : ' stn-body-single'}">
+      <div class="stn-col stn-col-main">
+        <div class="stn-card stn-card-about">
+          <h2>About ${escapeHtml(d.name)}</h2>
+          <p class="stn-lead">${d.overview}</p>
+          ${d.history ? '<h3>History</h3><p>' + d.history + '</p>' : ''}
+          ${sourcesHtml}
+        </div>
+
+        ${galleryCardHtml}
+
+        ${servicesCardHtml}
+
+        ${onThisLineCardHtml}
+
+        ${formerlyHtml}
       </div>
 
-      ${lineInfoCardHtml}
-
-      <div class="stn-card stn-card-history">
-        <h2>History</h2>
-        <p>${d.history}</p>
-      </div>
-
-      ${connectionsCardHtml}
-
-      ${servicesCardHtml}
-
-      ${facilitiesCardHtml}
-
-      ${onThisLineCardHtml}
-
-      ${galleryCardHtml}
-
-      ${formerlyHtml}
-
+      ${sideHtml.trim() ? '<div class="stn-col stn-col-side">' + sideHtml + '</div>' : ''}
     </div>
 
-    ${addressFooterHtml}
   `;
 }
 
@@ -605,6 +732,13 @@ function initMiniMap(d) {
     opacity: 1,
     fillOpacity: 1
   }).addTo(miniMap).bindPopup('<strong>' + d.name + '</strong>');
+
+  // The map is hidden on narrower screens when the hero has a photo;
+  // redraw it to its new size if the window is resized to show it
+  window.addEventListener('resize', function() {
+    miniMap.invalidateSize();
+    miniMap.setView([d.lat, d.lng], miniMap.getZoom());
+  });
 }
 
 // -------------------------------------------------------
@@ -673,6 +807,24 @@ function initBackButton() {
   }
 }
 
+// "2026-12-08" → "December 2026"
+function fmtChecked(iso) {
+  const m = /^(\d{4})-(\d{2})/.exec(iso || '');
+  if (!m) return iso;
+  return ['January','February','March','April','May','June','July','August','September','October','November','December'][+m[2] - 1] + ' ' + m[1];
+}
+
+// -------------------------------------------------------
+// initHeroPhoto()
+// -------------------------------------------------------
+// The hero photo is the gallery's first image: clicking it
+// opens the same lightbox, so the arrows step through the rest.
+function initHeroPhoto() {
+  const btn = document.querySelector('.stn-hero-photo');
+  const first = document.querySelector('.stn-gallery-img');
+  if (btn && first) btn.addEventListener('click', function() { first.click(); });
+}
+
 // -------------------------------------------------------
 // initOtlTabs()
 // -------------------------------------------------------
@@ -698,6 +850,79 @@ function initOtlTabs() {
     const panelId = tab.dataset.panel;
     document.querySelectorAll('.stn-card-online .stn-route-list').forEach(function(panel) {
       panel.style.display = panel.id === panelId ? '' : 'none';
+    });
+  });
+}
+
+// -------------------------------------------------------
+// initHistoricNav(station)
+// -------------------------------------------------------
+// Draws the "Historical railways" card with the route strip from
+// station-nav.js. Each old route is cut down to the stations that
+// were open at some point while this one was (so Portadown's
+// neighbour is Lurgan, not Seagoe, which closed the day Portadown
+// opened). A route whose neighbours are the same as today's is
+// dropped, and the card goes if none is left.
+function _histYears(s) {
+  const o = String(s.opened || '').match(/\d{4}/);
+  const c = String(s.closed || '').match(/\d{4}/);
+  return { from: o ? +o[0] : -Infinity, to: s.status === 'closed' && c ? +c[0] : Infinity };
+}
+
+function initHistoricNav(station) {
+  const card = document.querySelector('.stn-card-historic');
+  if (!card) return;
+  const ids = [];
+  historicContexts.concat(pastLineContexts).forEach(function(h) {
+    h.stations.forEach(function(id) { if (id !== station.id && ids.indexOf(id) === -1) ids.push(id); });
+  });
+  Promise.all(ids.map(_loadNavStation)).then(function(list) {
+    const byId = {};
+    ids.forEach(function(id, i) { byId[id] = list[i]; });
+    const span = _histYears(station);
+    const contexts = historicContexts.map(function(h) {
+      const stations = h.stations.filter(function(id) {
+        if (id === station.id) return true;
+        const s = byId[id];
+        if (!s) return false;
+        const y = _histYears(s);
+        return y.to > span.from && y.from < span.to;
+      });
+      const idx = stations.indexOf(station.id);
+      const same = h.lines.some(function(l) {
+        const now = lineNavContexts.find(function(x) { return x.id === l.id; });
+        return now && now.stations[now.idx - 1] === stations[idx - 1] && now.stations[now.idx + 1] === stations[idx + 1];
+      });
+      if (same || stations.length < 2) return null;
+      return {
+        kind: 'then', label: h.name, name: h.name, short: h.short, id: h.id, colour: h.colour,
+        stations: stations, idx: idx, before: h.before, after: h.after, lines: h.lines
+      };
+    }).filter(Boolean).concat(pastLineContexts.map(function(x) {
+      return Object.assign({ kind: 'past' }, x);
+    }));
+    if (contexts.length === 0) { card.remove(); return; }
+    initStationLineNav(station, contexts, {
+      host: 'stn-hist-nav',
+      keys: false,
+      chooseLabel: 'Choose a line',
+      // A closed line by its own name; today's line "as it was" by
+      // today's name and the company of the time, e.g. "Belfast–L/Derry · NCC era"
+      tabLabel: function(x) {
+        if (x.kind === 'past') return _navLineName(x);
+        return x.lines[0].name + ' · ' + (x.short || x.name) + ' era';
+      },
+      panelTop: function(x) {
+        if (x.kind === 'past') {
+          const conf = [].concat(LINES_CONFIG.historical, LINES_CONFIG.tramway).find(function(l) { return l.id === x.id; });
+          return '<p class="stn-hist-today">' + escapeHtml(conf && conf.sub ? conf.sub : 'Closed line') +
+            ' · <a href="line.html?id=' + encodeURIComponent(x.id) + '">About this line</a></p>';
+        }
+        return '<p class="stn-hist-today">' + escapeHtml(x.name) + ', with the stations that have since closed. Still open today as ' +
+          x.lines.map(function(l) {
+            return '<a href="line.html?id=' + l.id + '">' + escapeHtml(l.name) + '</a>';
+          }).join(' and ') + '.</p>';
+      }
     });
   });
 }

@@ -1,0 +1,23 @@
+{
+  "id": "eglinton",
+  "name": "Eglinton",
+  "opened": "29 November 1852",
+  "closed": "2 July 1973",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "former_names": [
+    { "name": "Willsborough", "until": "1853" },
+    { "name": "Muff", "until": "1854" }
+  ],
+  "overview": "Eglinton station served the village of Eglinton, the last stop before Londonderry for most of its life.",
+  "history": "The Londonderry and Coleraine Railway opened the station as Willsborough on 29 November 1852. It was renamed Muff on 1 October 1853, and Eglinton on 1 February 1854. New buildings designed by John Lanyon were put up between 1873 and 1875. The station closed on 2 July 1973.",
+  "address": "Eglinton, County Londonderry",
+  "lat": 55.0505,
+  "lng": -7.1847,
+  "wikidata": "Q5348083",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Steam_train_at_Eglinton_station_-_geograph.org.uk_-_2422828.jpg", "caption": "Steam train at Eglinton station (1979)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train_at_Eglinton_station_-_geograph.org.uk_-_2422828.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Eglinton_signal_cabin_-_geograph.org.uk_-_2422805.jpg", "caption": "Eglinton signal cabin (1975)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Eglinton_signal_cabin_-_geograph.org.uk_-_2422805.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

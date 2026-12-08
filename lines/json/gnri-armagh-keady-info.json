@@ -1,0 +1,95 @@
+{
+  "id": "gnri-armagh-keady",
+  "name": "GNR(I) Armagh–Keady–Castleblayney",
+  "subtitle": "Castleblayney, Keady and Armagh Railway / Great Northern Railway (Ireland)",
+  "opened": 1909,
+  "closed": 1957,
+  "length_miles": 18,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Castleblayney, Keady and Armagh Railway ran south from Armagh through Milford and over the Tassagh Viaduct to Keady, then climbed to Carnagh, the highest point on the Great Northern system at 613 feet, before crossing into County Monaghan to Castleblayney. It was one of the last railways built in Ireland.",
+  "history": "The line was the surviving part of a larger plan to link Armagh with Kingscourt and the Midland Great Western Railway. The company was reincorporated in 1902 to build only the 18 miles from Armagh to Castleblayney, with Sir Benjamin Baker as engineer. Goods trains reached Keady in 1908, passenger trains began on 31 May 1909, and the line to Castleblayney opened on 11 November 1910. The Great Northern Railway (Ireland), which worked the line, took the company over on 1 June 1911. The 570-foot Tassagh Viaduct north of Keady is unusual in having concrete piers faced with brick and stone. Traffic was always light, and some trains were a single carriage pushed and pulled by an old tank engine.",
+  "closure": "Partition put the new border between Carnagh and Creaghanroe, and the GNR closed the line south of Keady on 2 April 1923. Passenger trains between Armagh and Keady ended on 1 February 1932. Goods trains to Keady continued until the Government of Northern Ireland made the GNR Board close much of its network on 1 October 1957. The Tassagh Viaduct still stands.",
+  "stations": [
+    {
+      "name": "Armagh",
+      "status": "closed",
+      "notes": "Start of the GNR(I) Armagh–Keady–Castleblayney."
+    },
+    {
+      "name": "Irish Street Halt",
+      "status": "closed",
+      "notes": "Opened 1 January 1913; closed 1 February 1932."
+    },
+    {
+      "name": "Milford",
+      "status": "closed",
+      "notes": "Opened 31 May 1909; closed 1 February 1932. Position approximate."
+    },
+    {
+      "name": "Ballyards",
+      "status": "closed",
+      "notes": "Level-crossing halt. Opened 1 December 1909; closed 1932–33."
+    },
+    {
+      "name": "Tassagh",
+      "status": "closed",
+      "notes": "Opened 1 May 1911; closed 1 February 1932. Position approximate."
+    },
+    {
+      "name": "Keady",
+      "status": "closed",
+      "notes": "Terminus 1909–1910 and again from 1923. Closed to passengers 1 February 1932, goods 1957."
+    },
+    {
+      "name": "Carnagh",
+      "status": "closed",
+      "notes": "Opened 1911; closed 2 April 1923 when the line south of Keady closed."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1902,
+      "event": "Castleblayney, Keady and Armagh Railway reincorporated"
+    },
+    {
+      "year": 1909,
+      "event": "Passenger trains begin between Armagh and Keady on 31 May"
+    },
+    {
+      "year": 1910,
+      "event": "Line opens to Castleblayney on 11 November"
+    },
+    {
+      "year": 1911,
+      "event": "Taken over by the GNR(I) on 1 June"
+    },
+    {
+      "year": 1923,
+      "event": "Keady–Castleblayney closed on 2 April after partition"
+    },
+    {
+      "year": 1932,
+      "event": "Passenger trains withdrawn on 1 February"
+    },
+    {
+      "year": 1957,
+      "event": "Armagh–Keady closes to goods on 1 October"
+    }
+  ],
+  "colour": "#e65100",
+  "sources": [
+    {
+      "name": "Wikipedia: Castleblayney, Keady and Armagh Railway",
+      "url": "https://en.wikipedia.org/wiki/Castleblayney,_Keady_and_Armagh_Railway"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Great_Northern_Railway_(Ireland)_network.map"
+    }
+  ],
+  "company_id": "gnri"
+}

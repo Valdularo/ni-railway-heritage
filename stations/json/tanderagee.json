@@ -1,0 +1,24 @@
+{
+  "id": "tanderagee",
+  "name": "Tanderagee",
+  "opened": "6 January 1852",
+  "closed": "4 January 1965",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Belfast-Newry", "Enterprise Belfast - Dublin"],
+  "former_names": [
+    { "name": "Madden Bridge" },
+    { "name": "Tanderagee and Gilford" }
+  ],
+  "overview": "Tanderagee station was on Madden Road, between Tandragee in County Armagh and Gilford in County Down.",
+  "history": "The Dublin and Belfast Junction Railway opened the station on 6 January 1852 as Madden Bridge. It was later called Tanderagee and Gilford, after the two places it served, and its name was spelt both Tanderagee and Tandragee over the years. It became part of the Great Northern Railway (Ireland) in 1876 and passed to the Ulster Transport Authority in 1958. By the time it closed to passengers on 4 January 1965 it was officially called Tanderagee.",
+  "address": "Madden Road, County Armagh",
+  "lat": 54.363902,
+  "lng": -6.384454,
+  "wikidata": "Q7682446",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/A_Disused_Railway_Station_-_geograph.org.uk_-_494155.jpg", "caption": "A Disused Railway Station (2007)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:A_Disused_Railway_Station_-_geograph.org.uk_-_494155.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Passengers_and_train%2C_Tanderagee_station_%281980%29_-_geograph.org.uk_-_3105138.jpg", "caption": "Passengers and train, Tanderagee station (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Passengers_and_train,_Tanderagee_station_(1980)_-_geograph.org.uk_-_3105138.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Tanderagee_%28geograph_4207479%29.jpg/960px-Tanderagee_%28geograph_4207479%29.jpg", "caption": "Tanderagee (2014)", "credit": {"author": "Milepost98", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Tanderagee_(geograph_4207479).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

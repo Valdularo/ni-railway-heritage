@@ -1,0 +1,38 @@
+{
+  "id": "nir-80-class",
+  "name": "NIR 80 Class \"Thumpers\"",
+  "type": "Diesel Multiple Unit",
+  "manufacturer": "British Rail Engineering Ltd (Mark 2b bodies; English Electric engines)",
+  "operator": "Northern Ireland Railways",
+  "era": "modern",
+  "introduced": 1974,
+  "retired": 2011,
+  "status": "preserved",
+  "number_built": "22 power cars plus trailers",
+  "fleet_numbers": "67–69, 81–99 (power cars)",
+  "summary": "NIR's workhorse for thirty years, nicknamed \"Thumpers\" for the sound of their engines. They ran on almost every line until 2011.",
+  "lines": ["belfast-bangor", "belfast-newry", "belfast-derry", "belfast-larne", "coleraine-portrush", "antrim-lisburn"],
+  "overview": "The 80 Class were diesel-electric trains built by BREL on British Rail's Mark 2b coach body. Each set had one power car with a 560 hp English Electric engine, plus trailers. They replaced the ageing MED, MPD, AEC and BUT railcars, and the thump of the engine gave them their nickname.",
+  "history": "Nine sets arrived in 1974–75, and a second batch followed in 1977–78 after the first proved so successful. They worked Bangor–Portadown suburban trains, the old NCC lines, and the Antrim branch when Derry trains ran that way. Three were lent to Iarnród Éireann from 1987 to 1990. The Class 3000 replaced most of them in 2004–05, but a few refurbished sets lasted on the Larne line until 25 September 2011. Afterwards one set worked as NIR's leaf-fall sandite train until 2017. The Downpatrick and County Down Railway preserves power cars 69 and 90 and driving trailers 749 and 752. No. 69 worked the last Peace Train in 1995.",
+  "specifications": {
+    "engine": "English Electric, 560 hp (420 kW) per power car",
+    "transmission": "electric",
+    "body": "BR Mark 2b"
+  },
+  "preserved": [
+    { "number": "69, 90, 749, 752", "location": "Downpatrick and County Down Railway", "notes": "69 and 749 restored in original maroon and blue." },
+    { "number": "99", "location": "East Lancashire Railway, England", "notes": "Used as a store." }
+  ],
+  "sources": [
+    { "title": "NIR 80 Class — Wikipedia", "url": "https://en.wikipedia.org/wiki/NIR_80_Class" },
+    { "title": "Crumlin — Disused Stations", "url": "http://www.disused-stations.org.uk/c/crumlin/index.shtml" }
+  ],
+  "commons_category": "NIR Class 80",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/80-class_%26_MED_-_Great_Victoria_Street_station%2C_Belfast_%28geograph_3386313%29.jpg/960px-80-class_%26_MED_-_Great_Victoria_Street_station%2C_Belfast_%28geograph_3386313%29.jpg", "caption": "80-class & MED - Great Victoria Street station, Belfast (1975)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:80-class_%26_MED_-_Great_Victoria_Street_station,_Belfast_(geograph_3386313).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bangor_bound_train_at_Crawfordsburn_station_-_1983_%28geograph_3757569%29.jpg/960px-Bangor_bound_train_at_Crawfordsburn_station_-_1983_%28geograph_3757569%29.jpg", "caption": "Bangor bound train at Crawfordsburn station - 1983", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Bangor_bound_train_at_Crawfordsburn_station_-_1983_(geograph_3757569).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Derailed_train%2C_Downhill_-_geograph.org.uk_-_1429625.jpg", "caption": "Derailed train, Downhill (2002)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Derailed_train,_Downhill_-_geograph.org.uk_-_1429625.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/69%2C_North_Junction.jpg/960px-69%2C_North_Junction.jpg", "caption": "69, North Junction (2019)", "credit": {"author": "Milepost98", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:69,_North_Junction.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
+}

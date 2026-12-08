@@ -11,6 +11,30 @@
     },
     {
       "id": "caf-4000"
+    },
+    {
+      "id": "ncc-compounds",
+      "past": true
+    },
+    {
+      "id": "ncc-u2",
+      "past": true
+    },
+    {
+      "id": "ncc-wt",
+      "past": true
+    },
+    {
+      "id": "uta-mpd",
+      "past": true
+    },
+    {
+      "id": "nir-80-class",
+      "past": true
+    },
+    {
+      "id": "nir-450-class",
+      "past": true
     }
   ],
   "gauge": "5ft 3in (Irish standard gauge)",

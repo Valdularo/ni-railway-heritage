@@ -16,6 +16,11 @@
       "notes": "Start of the Ardglass branch, on the triangle south of Downpatrick."
     },
     {
+      "name": "Downpatrick Racecourse Platform",
+      "status": "closed",
+      "notes": "Race-day exchange platform. Opened 8 March 1893; closed 16 January 1950."
+    },
+    {
       "name": "Ballynoe",
       "status": "closed",
       "notes": "Opened 8 July 1892; closed 16 January 1950."
@@ -63,5 +68,22 @@
       "event": "Branch closes on 16 January"
     }
   ],
-  "company_id": "bcdr"
+  "company_id": "bcdr",
+  "trains": [
+    {
+      "id": "bcdr-early"
+    },
+    {
+      "id": "bcdr-0-6-0"
+    },
+    {
+      "id": "bcdr-2-4-2t"
+    },
+    {
+      "id": "bcdr-4-4-2t"
+    },
+    {
+      "id": "bcdr-heavy-4-4-2t"
+    }
+  ]
 }

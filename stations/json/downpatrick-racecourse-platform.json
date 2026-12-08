@@ -1,0 +1,19 @@
+{
+  "id": "downpatrick-racecourse-platform",
+  "name": "Downpatrick Racecourse Platform",
+  "opened": "8 March 1893",
+  "closed": "16 January 1950",
+  "status": "closed",
+  "operator": "Belfast and County Down Railway",
+  "lines": ["BCDR Ardglass Branch"],
+  "overview": "Downpatrick Racecourse Platform was an exchange platform beside Downpatrick racecourse, used only on race days.",
+  "history": "The Downpatrick, Killough and Ardglass Railway opened the platform on 8 March 1893. The line was worked by the Belfast and County Down Railway and later became part of it. The platform was used only on race days. It closed on 16 January 1950, by which time the line had passed to the Ulster Transport Authority.",
+  "address": "County Down",
+  "lat": 54.315577,
+  "lng": -5.733448,
+  "wikidata": "Q5303245",
+  "commons_files": ["View across farmland from the Ballydugan Road towards the Downpatrick and Co Down Railway - geograph.org.uk - 2307431.jpg"],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/View_across_farmland_from_the_Ballydugan_Road_towards_the_Downpatrick_and_Co_Down_Railway_-_geograph.org.uk_-_2307431.jpg/960px-View_across_farmland_from_the_Ballydugan_Road_towards_the_Downpatrick_and_Co_Down_Railway_-_geograph.org.uk_-_2307431.jpg", "caption": "View across farmland from the Ballydugan Road towards the Downpatrick and Co Down Railway (2011)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:View_across_farmland_from_the_Ballydugan_Road_towards_the_Downpatrick_and_Co_Down_Railway_-_geograph.org.uk_-_2307431.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

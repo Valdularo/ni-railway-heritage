@@ -1,0 +1,15 @@
+{
+  "id": "newry-bridge-street",
+  "name": "Newry Bridge Street",
+  "opened": "1 August 1876",
+  "closed": "1 January 1952",
+  "status": "closed",
+  "operator": "Dundalk, Newry and Greenore Railway",
+  "lines": ["Dundalk, Newry & Greenore Railway"],
+  "overview": "Bridge Street was the Newry station of the Dundalk, Newry and Greenore Railway, the start of its line along Carlingford Lough to Greenore.",
+  "history": "The station opened on 1 August 1876 as the temporary terminus of the line from Greenore, which was joined to the rest of the railways in Newry in 1880. It was closed from 1882 to 1884 and became a halt in 1932. From 1933 the line was worked by the Great Northern Railway (Ireland). The station closed with the line at the end of 1951.",
+  "address": "County Down",
+  "lat": 54.169149,
+  "lng": -6.34044,
+  "wikidata": "Q111011954"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "castledawson",
+  "name": "Castledawson",
+  "opened": "10 November 1856",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Cookstown Branch"],
+  "overview": "Castledawson station served the village of Castledawson, between Toome and Magherafelt.",
+  "history": "The Belfast and Ballymena Railway opened the station on 10 November 1856, when it extended its Randalstown branch to Cookstown. The buildings were designed by Charles Lanyon. The Ulster Transport Authority withdrew passenger trains on 28 August 1950, and goods traffic ended on 1 October 1959.",
+  "address": "County Londonderry",
+  "lat": 54.775798,
+  "lng": -6.5585,
+  "wikidata": "Q5050488"
+}

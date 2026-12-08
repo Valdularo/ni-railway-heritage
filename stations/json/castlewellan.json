@@ -1,0 +1,19 @@
+{
+  "id": "castlewellan",
+  "name": "Castlewellan",
+  "opened": "24 March 1906",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Banbridge–Newcastle"],
+  "overview": "Castlewellan was where the Great Northern line from Banbridge met the Belfast and County Down Railway's branch from Newcastle.",
+  "history": "The station opened on 24 March 1906, when the GNR's extension from Ballyroney and the BCDR's line from Newcastle both opened. GNR trains ran through Castlewellan to Newcastle. The BCDR's own line from Belfast to Newcastle closed on 16 January 1950, but GNR trains from Banbridge to Newcastle continued until the line closed on 2 May 1955. Since the mid-2000s the site has been an industrial estate.",
+  "address": "County Down",
+  "lat": 54.261202,
+  "lng": -5.924294,
+  "wikidata": "Q5050665",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Castlewellan_Station_-_geograph.org.uk_-_346424.jpg", "caption": "Castlewellan Station (1997)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Castlewellan_Station_-_geograph.org.uk_-_346424.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Former_Station_Masters_House_-_geograph.org.uk_-_346416.jpg", "caption": "Former Station Masters House (1997)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Station_Masters_House_-_geograph.org.uk_-_346416.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

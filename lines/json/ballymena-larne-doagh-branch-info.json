@@ -49,5 +49,10 @@
       "event": "Goods to Ballyclare end on 3 July"
     }
   ],
-  "company_id": "ballymena-larne-railway"
+  "company_id": "ballymena-larne-railway",
+  "trains": [
+    {
+      "id": "bl-locos"
+    }
+  ]
 }

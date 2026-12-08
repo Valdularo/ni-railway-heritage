@@ -1,0 +1,19 @@
+{
+  "id": "ballyrobert",
+  "name": "Ballyrobert",
+  "opened": "1 July 1905",
+  "closed": "1 June 1920",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Ballyrobert station served the village of Ballyrobert, between Ballyclare Junction and Doagh.",
+  "history": "The station was opened on 1 July 1905. It was short-lived, closing to passengers on 1 June 1920.",
+  "address": "Ballyrobert, County Antrim",
+  "lat": 54.708198,
+  "lng": -5.999674,
+  "wikidata": "Q4852282",
+  "commons_files": ["Broken-down train at Ballyrobert - geograph.org.uk - 1021197.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Broken-down_train_at_Ballyrobert_-_geograph.org.uk_-_1021197.jpg", "caption": "Broken-down train at Ballyrobert (1984)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Broken-down_train_at_Ballyrobert_-_geograph.org.uk_-_1021197.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

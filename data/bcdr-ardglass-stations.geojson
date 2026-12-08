@@ -21,6 +21,23 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "Downpatrick Racecourse Platform",
+        "status": "closed",
+        "type": "halt",
+        "line": "bcdr-ardglass-branch",
+        "notes": "Race-day exchange platform. Opened 8 March 1893; closed 16 January 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.733448,
+          54.315577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "Ballynoe",
         "status": "closed",
         "type": "station",

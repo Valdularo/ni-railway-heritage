@@ -1,0 +1,15 @@
+{
+  "id": "ardmore",
+  "name": "Ardmore",
+  "opened": "4 July 1883",
+  "closed": "1 January 1933",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Limavady–Dungiven Branch"],
+  "overview": "Ardmore station served the village of Ardmore, the first stop south of Limavady on the line to Dungiven.",
+  "history": "The station opened with the extension from Limavady to Dungiven on 4 July 1883. It closed completely on 1 January 1933, when passenger trains beyond Limavady ended.",
+  "address": "County Londonderry",
+  "lat": 55.027938,
+  "lng": -6.90154,
+  "wikidata": "Q4788211"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "limavady",
+  "name": "Limavady",
+  "opened": "29 December 1852",
+  "closed": "3 July 1950",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["NCC Limavady–Dungiven Branch"],
+  "overview": "Limavady station served the market town of Limavady, and from 1883 was the junction for the line up the Roe valley to Dungiven.",
+  "history": "The Londonderry and Coleraine Railway opened the station on 29 December 1852. The line passed to the Belfast and Northern Counties Railway in 1861 and to the Northern Counties Committee in 1903, and in 1883 it was extended to Dungiven. Passenger trains to Limavady ended on 3 July 1950, and the station closed to goods on 2 May 1955. The All-Island Strategic Rail Review has recommended reopening the line to the town.",
+  "address": "County Londonderry",
+  "lat": 55.054037,
+  "lng": -6.948467,
+  "wikidata": "Q6548920"
+}

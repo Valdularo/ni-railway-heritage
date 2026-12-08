@@ -1,0 +1,35 @@
+{
+  "id": "bcrb-locos",
+  "name": "Ballymena, Cushendall & Red Bay Railway locomotives",
+  "type": "Steam Tank Locomotive",
+  "manufacturer": "Black, Hawthorn & Co, Gateshead",
+  "operator": "BC&RB → BNCR → NCC",
+  "era": "steam",
+  "introduced": 1874,
+  "retired": 1923,
+  "status": "scrapped",
+  "number_built": "3",
+  "summary": "Three small saddle tanks that worked Ireland's first narrow-gauge railway approved by Parliament, a mineral line climbing to the highest summit on any Irish railway.",
+  "lines": [
+    "ballymena-cushendall-redbay"
+  ],
+  "overview": "The BC&RB was built to carry iron ore from the Antrim hills, and its three Black Hawthorn 0-4-2 saddle tanks of 1874–75 had to climb to 1,045 ft at Essathohan, the highest point reached by any Irish railway. Passengers, carried from 1886 in tram-style bogie carriages, took 50 minutes for the climb from Ballymena.",
+  "history": "The BNCR took over the line in 1884 and gave the engines Class O, renumbering them 60–62 and later 101–103. They were withdrawn between 1911 and 1923, and BNCR and NCC engines worked the line until goods traffic ended in 1940.",
+  "specifications": {
+    "gauge": "3 ft (914 mm)",
+    "wheel_arrangement": "0-4-2ST"
+  },
+  "sources": [
+    {
+      "title": "Ballymena, Cushendall and Redbay Railway — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ballymena,_Cushendall_and_Redbay_Railway"
+    },
+    {
+      "title": "Steam locomotives of Ireland — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steam_locomotives_of_Ireland"
+    }
+  ],
+  "individual_locomotives": [],
+  "images": [],
+  "commons_category": "Ballymena, Cushendall and Red Bay Railway"
+}

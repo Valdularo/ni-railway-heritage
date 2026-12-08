@@ -43,6 +43,13 @@
   // still match their own nav link correctly.
   const currentPage = window.location.href.split('?')[0];
 
+  // The page links sit in their own box: a row on wide screens,
+  // a drop-down opened by the menu button on phones (see CSS
+  // "MOBILE NAVIGATION").
+  const linksBox = document.createElement('div');
+  linksBox.className = 'nav-links';
+  linksBox.id = 'nav-links';
+
   links.forEach(function(link) {
     const a = document.createElement('a');
     a.href = link.href;
@@ -60,7 +67,51 @@
       a.classList.add('nav-highlight');
     }
 
-    nav.appendChild(a);
+    linksBox.appendChild(a);
   });
+  nav.appendChild(linksBox);
+
+  // Search button, then load the search box itself (js/search.js,
+  // next to this file). "/" or Ctrl/Cmd+K also opens it.
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'nav-search';
+  btn.setAttribute('aria-label', 'Search the site');
+  btn.title = 'Search (press /)';
+  btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span>';
+  btn.addEventListener('click', function() { if (window.openSiteSearch) window.openSiteSearch(); });
+  nav.insertBefore(btn, nav.firstChild);
+
+  // Menu button (shown on narrow screens only, via CSS)
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'nav-toggle';
+  toggle.setAttribute('aria-controls', 'nav-links');
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.setAttribute('aria-label', 'Menu');
+  toggle.innerHTML = '<span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-text">Menu</span>';
+  nav.insertBefore(toggle, linksBox);
+
+  function setOpen(open) {
+    nav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  toggle.addEventListener('click', function(e) {
+    e.stopPropagation();
+    setOpen(!nav.classList.contains('open'));
+  });
+  // Close on a link tap, a tap elsewhere, or Esc
+  linksBox.addEventListener('click', function(e) { if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('click', function(e) {
+    if (nav.classList.contains('open') && !nav.contains(e.target)) setOpen(false);
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setOpen(false); toggle.focus(); }
+  });
+
+  const thisScript = document.currentScript;
+  const s = document.createElement('script');
+  s.src = thisScript ? thisScript.src.replace(/nav\.js(\?.*)?$/, 'search.js') : 'js/search.js';
+  document.head.appendChild(s);
 
 })();

@@ -1,0 +1,53 @@
+{
+  "id": "draperstown-railway",
+  "name": "Draperstown Railway",
+  "subtitle": "Draperstown Railway / Northern Counties Committee",
+  "opened": 1883,
+  "closed": 1930,
+  "length_miles": 8,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Draperstown Railway was a short single-track branch, about eight miles long, from Draperstown Junction on the Cookstown line just south of Magherafelt, through Desertmartin to Draperstown at the foot of the Sperrins. Trains ran to and from Magherafelt.",
+  "history": "The line was authorised in 1878 and built between 1881 and 1883, with John Lanyon as engineer and J & W Grainger as contractors. It opened on 20 July 1883. The Belfast and Northern Counties Railway worked it from the start and took the company over in July 1895.",
+  "closure": "Passenger trains ended on 1 October 1930. Goods trains continued until the Ulster Transport Authority closed the line on 3 July 1950.",
+  "stations": [
+    {
+      "name": "Magherafelt",
+      "status": "closed",
+      "notes": "Junction for the Derry Central line and Draperstown. Closed to passengers 28 August 1950."
+    },
+    {
+      "name": "Desertmartin",
+      "status": "closed",
+      "notes": "Opened 20 July 1883; closed to passengers 1 October 1930."
+    },
+    {
+      "name": "Draperstown",
+      "status": "closed",
+      "notes": "Terminus. Opened 20 July 1883; closed to passengers 1 October 1930."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1878,
+      "event": "Draperstown Railway authorised"
+    },
+    {
+      "year": 1883,
+      "event": "Line opens on 20 July"
+    },
+    {
+      "year": 1895,
+      "event": "Taken over by the Belfast and Northern Counties Railway"
+    },
+    {
+      "year": 1930,
+      "event": "Passenger trains withdrawn on 1 October"
+    },
+    {
+      "year": 1950,
+      "event": "Line closes to goods on 3 July"
+    }
+  ],
+  "colour": "#b388ff",
+  "company_id": "ncc"
+}

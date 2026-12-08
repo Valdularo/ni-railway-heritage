@@ -1,0 +1,44 @@
+{
+  "id": "nir-70-class",
+  "name": "UTA/NIR 70 Class \"River\" DEMUs",
+  "type": "Diesel Multiple Unit",
+  "manufacturer": "Ulster Transport Authority, York Road works, Belfast (English Electric engines)",
+  "operator": "Ulster Transport Authority → NIR",
+  "era": "modern",
+  "introduced": 1966,
+  "retired": 1986,
+  "status": "scrapped",
+  "number_built": "8 power cars",
+  "summary": "The last trains built in Northern Ireland, which ran the Enterprise and the Derry line from 1966. Their power cars were named after rivers.",
+  "lines": [
+    "belfast-derry",
+    "enterprise"
+  ],
+  "overview": "The 70 Class were diesel-electric multiple units assembled at the UTA's York Road works using English Electric engines and bought-in underframes, much like British Rail's Southern Region \"Thumpers\". The eight power cars were named after Ulster rivers, so they were also known as the \"River\" class. They normally ran as three-car sets, sometimes five.",
+  "history": "The first unit appeared in July 1966, in the UTA's final year, and the 70s soon displaced the BUT railcars from the Enterprise. They also worked the Derry line. A 70 Class train called at Magilligan Halt in 1976, four weeks before it closed. Power car 78 River Bann was wrecked by a bomb and withdrawn in 1978. The last unit ran in 1986. Their engines and traction motors were reused in the 450 Class. The power car bodies, which contained blue asbestos, were sunk in Crosshill quarry near Crumlin.",
+  "specifications": {
+    "engine": "English Electric 4SRKT",
+    "transmission": "electric",
+    "formation": "3 cars, sometimes 5"
+  },
+  "sources": [
+    {
+      "title": "Magilligan Halt — Disused Stations",
+      "url": "http://www.disused-stations.org.uk/m/magilligan/index.shtml"
+    },
+    {
+      "title": "GNRI BUT Class — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GNRI_BUT_Class"
+    },
+    {
+      "title": "NIR 450 Class — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/NIR_450_Class"
+    },
+    {
+      "title": "NIR 80 Class — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/NIR_80_Class"
+    }
+  ],
+  "individual_locomotives": [],
+  "images": []
+}

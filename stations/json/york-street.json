@@ -8,12 +8,14 @@
   "overview": "York Street is a station in north Belfast serving the York Street and North Queen Street areas, providing rail access to the north of the city centre. The station was previously known as Yorkgate.",
   "history": "The station was renamed from Yorkgate to York Street in recent years. It serves as the first stop north of Lanyon Place on both the Larne and L/Derry lines, providing a connection to the north Belfast area.",
   "facilities": {
-    "ticket_office": false,
-    "waiting_room": false,
-    "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "ticket_office": true,
+    "ticket_machine": true,
+    "waiting_room": true,
+    "shelter": false,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
+    "car_park": false
   },
   "connections": "Metro bus services connect York Street to north Belfast, the city centre and surrounding areas. Close to the north Belfast bus interchange.",
   "address": "York Street, Belfast",
@@ -25,5 +27,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Weir_and_cross-harbour_bridges%2C_Belfast_%2856%29_-_geograph.org.uk_-_2654104.jpg", "caption": "Weir and cross-harbour bridges, Belfast (56) (1992)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Weir_and_cross-harbour_bridges,_Belfast_(56)_-_geograph.org.uk_-_2654104.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Yorkgate_station%2C_Belfast_-_geograph.org.uk_-_1611531.jpg", "caption": "Yorkgate station, Belfast (1994)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Yorkgate_station,_Belfast_-_geograph.org.uk_-_1611531.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Train_at_Yorkgate_Station_-_geograph.org.uk_-_5474679.jpg", "caption": "Train at Yorkgate Station (2017)", "credit": {"author": "David Dixon", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Yorkgate_Station_-_geograph.org.uk_-_5474679.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/york-street-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000015&Name=Duncairn,%2520Yorkgate%2520Train%2520Station&LocationType=&TransportMode=Train&page=1"
 }

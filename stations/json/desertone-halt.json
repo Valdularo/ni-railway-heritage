@@ -1,0 +1,15 @@
+{
+  "id": "desertone-halt",
+  "name": "Desertone Halt",
+  "opened": "1 May 1908",
+  "closed": "1 January 1955",
+  "status": "closed",
+  "operator": "County Donegal Railways Joint Committee",
+  "lines": ["County Donegal Railways Strabane–Derry"],
+  "overview": "Desertone Halt served Disertowen and Magheramason on the Strabane–Derry line.",
+  "history": "The Donegal Railway Company opened the halt on 1 May 1908. It closed with the line on 1 January 1955.",
+  "address": "County Londonderry",
+  "lat": 54.93266,
+  "lng": -7.351712,
+  "wikidata": "Q5264109"
+}

@@ -9,11 +9,14 @@
   "history": "Cullybackey is a small village in the Braid valley of County Antrim. The station has served the local community since the opening of the line through this part of Antrim.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Local bus connections to Ballymena and Ballymoney.",
   "address": "Station Road, Cullybackey",
@@ -25,5 +28,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Steam_train_at_Cullybackey_station_-_geograph.org.uk_-_2407352.jpg", "caption": "Steam train at Cullybackey station (1974)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train_at_Cullybackey_station_-_geograph.org.uk_-_2407352.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Cullybackey_Station_17_years_later_-_geograph.org.uk_-_344176.jpg", "caption": "Cullybackey Station 17 years later (1996)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cullybackey_Station_17_years_later_-_geograph.org.uk_-_344176.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Train%2C_Cullybackey_-_April_2014%283%29_-_geograph.org.uk_-_3925743.jpg", "caption": "Train, Cullybackey - April 2014(3)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Cullybackey_-_April_2014(3)_-_geograph.org.uk_-_3925743.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/cullybackey-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000054&Name=Cullybackey,%20Cullybackey%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

@@ -1,0 +1,33 @@
+{
+  "id": "bncr-class-s",
+  "name": "BNCR Class S narrow-gauge compounds (S, S1, S2)",
+  "type": "Steam Tank Locomotive",
+  "manufacturer": "Beyer, Peacock & Co (2); NCC York Road works, Belfast (4)",
+  "operator": "BNCR → NCC → UTA",
+  "era": "steam",
+  "introduced": 1892,
+  "retired": 1954,
+  "status": "scrapped",
+  "number_built": "6",
+  "summary": "Six 2-4-2T compound tank engines for the Antrim 3 ft lines. One clocked up more than a million miles in 58 years.",
+  "lines": ["ballymena-larne-doagh", "ballymena-cushendall-redbay", "ballycastle-railway"],
+  "overview": "The Class S applied Bowman Malcolm's compound system to the County Antrim narrow gauge. The frames were too narrow for inside cylinders, so they had outside cylinders, a small high-pressure one on the left and a larger low-pressure one on the right. Two came from Beyer Peacock in 1892 and four more were built at York Road between 1908 and 1920, the last compounds of their type ever built.",
+  "history": "The first pair worked the Ballymena & Larne line. In 1908–09 York Road built two more to carry iron ore from Parkmore to Larne Harbour. After the NCC took over the Ballycastle Railway in 1924, several moved there. Two were given a rear coal bunker as Class S1 in 1928–30. No. 41, one of these, was trapped in a snowdrift between Capecastle and Armoy for three days in March 1947. No. 110 was rebuilt in 1931 as a 2-4-4T with a much bigger standard-gauge boiler (Class S2). It was a failure: it derailed often, saw little use, and was withdrawn in 1946. No. 44 (originally No. 70 of 1892) ran more than a million miles before withdrawal. Nos. 41–44 were all scrapped in 1954.",
+  "specifications": {
+    "wheel_arrangement": "2-4-2T (S2: 2-4-4T)",
+    "driving_wheels": "3 ft 9 in",
+    "boiler_pressure": "160 psi",
+    "tractive_effort": "13,150 lbf",
+    "gauge": "3 ft (914 mm)"
+  },
+  "sources": [
+    { "title": "BNCR Class S — Wikipedia", "url": "https://en.wikipedia.org/wiki/BNCR_Class_S" },
+    { "title": "NCC Class S1 — Wikipedia", "url": "https://en.wikipedia.org/wiki/NCC_Class_S1" },
+    { "title": "NCC Class S2 — Wikipedia", "url": "https://en.wikipedia.org/wiki/NCC_Class_S2" }
+  ],
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/110_train_which_has_stopped_on_tracks_%2813714893334%29.jpg/960px-110_train_which_has_stopped_on_tracks_%2813714893334%29.jpg", "caption": "110 train which has stopped on tracks (2014)", "credit": {"author": "Public Record Office of Northern Ireland", "license": "No restrictions", "source": "https://commons.wikimedia.org/wiki/File:110_train_which_has_stopped_on_tracks_(13714893334).jpg", "source_name": "Wikimedia Commons", "license_url": "https://www.flickr.com/commons/usage/"} }
+  ],
+  "commons_category": "Belfast and Northern Counties Railway Class S"
+}

@@ -9,11 +9,14 @@
   "history": "Bangor station was opened in 1865 when the Belfast & County Down Railway extended its line from Holywood. The town quickly became a popular seaside resort for Belfast day-trippers, and special excursion trains were a regular feature of summer Sundays. The line to Bangor was one of the few BCDR routes retained when the rest of the network closed in 1950.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
     "car_park": true,
-    "bicycle_storage": true,
-    "accessibility": true,
-    "toilets": true
+    "bicycle_storage": false
   },
   "connections": "Bangor town centre is adjacent to the station. Bus services connect to Newtownards, Donaghadee and surrounding areas. The marina and seafront are a short walk away.",
   "address": "Abbey Street, Bangor",
@@ -25,5 +28,11 @@
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Robert_French%2C_Bangor_Railway_Station_in_County_Down%2C_WL_6489.jpg/960px-Robert_French%2C_Bangor_Railway_Station_in_County_Down%2C_WL_6489.jpg", "caption": "Robert French, Bangor Railway Station in County Down, WL 6489 (1893)", "credit": {"author": "National Library of Ireland on The Commons", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Robert_French,_Bangor_Railway_Station_in_County_Down,_WL_6489.jpg", "source_name": "Wikimedia Commons"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Track_renewal_-_Bangor_station_-_2002_%28geograph_3786711%29.jpg/960px-Track_renewal_-_Bangor_station_-_2002_%28geograph_3786711%29.jpg", "caption": "Track renewal - Bangor station - 2002", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Track_renewal_-_Bangor_station_-_2002_(geograph_3786711).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/NIR_C3k_no._3001.jpg/960px-NIR_C3k_no._3001.jpg", "caption": "NIR C3k no. 3001 (2021)", "credit": {"author": "WakefulNI", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:NIR_C3k_no._3001.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/bangor-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/using-translink/station-finder/bangor-train-station"
 }

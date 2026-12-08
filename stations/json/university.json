@@ -9,11 +9,14 @@
   "history": "University station was opened to serve the Ulster University campus at Coleraine, providing a direct rail connection between the campus and the main line at Coleraine.",
   "facilities": {
     "ticket_office": false,
+    "ticket_machine": true,
     "waiting_room": false,
+    "shelter": true,
+    "toilets": false,
+    "accessible_toilets": false,
+    "step_free": true,
     "car_park": false,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
+    "bicycle_storage": false
   },
   "connections": "Direct access to Ulster University Coleraine campus. Local bus connections to Coleraine town centre.",
   "address": "Coleraine, County Londonderry",
@@ -23,5 +26,11 @@
   "images": [
     { "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/University_station%2C_Coleraine_%28geograph_2859367%29.jpg", "caption": "University station, Coleraine (1979)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:University_station,_Coleraine_(geograph_2859367).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/University_station%2C_Coleraine_-_geograph.org.uk_-_7724856.jpg/960px-University_station%2C_Coleraine_-_geograph.org.uk_-_7724856.jpg", "caption": "University station, Coleraine (2024)", "credit": {"author": "Rossographer", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:University_station,_Coleraine_-_geograph.org.uk_-_7724856.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/university-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000051&Name=Carrickfergus,%20Trooperslane%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

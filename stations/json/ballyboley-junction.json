@@ -6,6 +6,9 @@
   "status": "closed",
   "operator": "Ballymena & Larne Railway",
   "lines": ["Ballymena & Larne Railway", "Ballymena & Larne Railway (Doagh branch)"],
+  "former_names": [
+    { "name": "Ballyclare Junction", "until": "1890" }
+  ],
   "overview": "Ballyboley Junction was where the branch to Ballyclare and Doagh left the line from Larne to Ballymena.",
   "history": "The station opened on 24 August 1878 as Ballyclare Junction and was renamed Ballyboley Junction on 1 January 1890. Passengers stopped using it on 1 October 1930. Goods trains between here and Ballymena ended in 1940, but goods trains from Larne continued through the junction to Ballyclare until 1950.",
   "address": "County Antrim",

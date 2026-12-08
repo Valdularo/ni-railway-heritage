@@ -1,0 +1,36 @@
+{
+  "id": "nir-450-class",
+  "name": "NIR 450 Class \"Castles\"",
+  "type": "Diesel Multiple Unit",
+  "manufacturer": "British Rail Engineering Ltd, Derby (Mark 3 bodies on Mark 1 underframes)",
+  "operator": "Northern Ireland Railways",
+  "era": "modern",
+  "introduced": 1985,
+  "retired": 2012,
+  "status": "preserved",
+  "number_built": "9 three-car trains",
+  "fleet_numbers": "451–459 (power cars)",
+  "summary": "Nine three-car trains built in 1985–87 with engines recycled from the 70 Class. Their power cars were named after Northern Irish castles.",
+  "lines": ["belfast-larne", "belfast-bangor", "coleraine-portrush", "belfast-newry", "belfast-derry"],
+  "overview": "The 450 Class combined new Mark 3-style bodies with power doors, old Mark 1 underframes, and the engines and traction motors from the withdrawn 70 Class. Each train had one power car, an intermediate trailer and a driving trailer. Enthusiasts called them \"Castles\" after the names on the power cars.",
+  "history": "They first ran Larne and Bangor suburban trains, with occasional trips to Newry and Derry. In 1995 a 450 formed the royal train when the Queen opened the Dargan Bridge. After the Class 3000 arrived they were concentrated on the Larne line and the Portrush shuttle, until the Class 4000 replaced them in 2012. Eight were scrapped. Unit 458 Antrim Castle is preserved at the Downpatrick and County Down Railway, where it serves as a buffet train and appeared in Derry Girls.",
+  "specifications": {
+    "formation": "3 cars (power car, intermediate, driving trailer)",
+    "engine": "English Electric 4SRKT, reused from the 70 Class",
+    "body": "BR Mark 3"
+  },
+  "preserved": [
+    { "number": "458", "location": "Downpatrick and County Down Railway", "notes": "Antrim Castle; used as a buffet train." }
+  ],
+  "sources": [
+    { "title": "NIR 450 Class — Wikipedia", "url": "https://en.wikipedia.org/wiki/NIR_450_Class" }
+  ],
+  "commons_category": "NIR Class 450",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/25.10.85_Belfast_York_Road.jpg/960px-25.10.85_Belfast_York_Road.jpg", "caption": "25.10.85 Belfast York Road (1985)", "credit": {"author": "Phil Richards", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:25.10.85_Belfast_York_Road.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belfast_Cross_Harbour_Links_-_geograph.org.uk_-_4750.jpg", "caption": "Belfast Cross Harbour Links (2005)", "credit": {"author": "Michael Parry", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Belfast_Cross_Harbour_Links_-_geograph.org.uk_-_4750.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ballycarry_station%2C_2009_%286%29_-_geograph.org.uk_-_1419773.jpg", "caption": "Ballycarry station, 2009 (6)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballycarry_station,_2009_(6)_-_geograph.org.uk_-_1419773.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/458_At_Downpatrick.JPG/960px-458_At_Downpatrick.JPG", "caption": "458 At Downpatrick (2016)", "credit": {"author": "Own work", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:458_At_Downpatrick.JPG", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
+  ]
+}

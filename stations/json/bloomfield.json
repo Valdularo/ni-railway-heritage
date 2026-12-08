@@ -11,5 +11,9 @@
   "address": "Belfast",
   "lat": 54.595236,
   "lng": -5.883152,
-  "wikidata": "Q4928280"
+  "wikidata": "Q4928280",
+  "commons_files": ["Site of Bloomfield station, Belfast - geograph.org.uk - 449797.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Site_of_Bloomfield_station%2C_Belfast_-_geograph.org.uk_-_449797.jpg", "caption": "Site of Bloomfield station, Belfast (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Site_of_Bloomfield_station,_Belfast_-_geograph.org.uk_-_449797.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
 }

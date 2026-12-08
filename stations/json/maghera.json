@@ -1,0 +1,18 @@
+{
+  "id": "maghera",
+  "name": "Maghera",
+  "opened": "February 1880",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Maghera station served the town of Maghera on the Derry Central line.",
+  "history": "The Derry Central Railway opened the station with its line from Magherafelt to Macfin in February 1880. The line was worked from the start by the Belfast and Northern Counties Railway, which bought it in 1901. The station closed to passengers on 28 August 1950, and the line through it closed completely in 1959. The station building is now part of the Maghera Business Centre, and the goods shed is preserved at the Downpatrick and County Down Railway.",
+  "address": "County Londonderry",
+  "lat": 54.845197,
+  "lng": -6.668081,
+  "wikidata": "Q6730402",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Maghera_Goods_Shed%2C_Downpatrick_-_geograph.org.uk_-_350046.jpg", "caption": "Maghera Goods Shed, Downpatrick (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Maghera_Goods_Shed,_Downpatrick_-_geograph.org.uk_-_350046.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

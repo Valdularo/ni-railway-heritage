@@ -1,0 +1,179 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Belfast Central Railway",
+        "color": "#616161",
+        "year_opened": 1878,
+        "year_closed": 1885,
+        "operator": "Belfast Central Railway / Great Northern Railway (Ireland)",
+        "description": "The link line through central Belfast from Ulster Junction to Queen's Bridge and across the Lagan to the County Down line. Passenger trains lasted only from 1878 to 1885; the route was relaid for today's trains in 1976.",
+        "source": "Route traced by Madfly2 on Wikimedia Commons (Data:Great Northern Railway (Ireland) network.map, CC BY 4.0).",
+        "attribution": "Route: <a href=\"https://commons.wikimedia.org/wiki/Data:Great_Northern_Railway_(Ireland)_network.map\" target=\"_blank\" rel=\"noopener\">Madfly2, Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>)"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              -5.948425,
+              54.589108
+            ],
+            [
+              -5.947555,
+              54.589558
+            ],
+            [
+              -5.946674,
+              54.589796
+            ],
+            [
+              -5.946241,
+              54.589882
+            ],
+            [
+              -5.945261,
+              54.589941
+            ],
+            [
+              -5.94439,
+              54.589886
+            ],
+            [
+              -5.938419,
+              54.588305
+            ],
+            [
+              -5.936532,
+              54.587992
+            ],
+            [
+              -5.935646,
+              54.587962
+            ],
+            [
+              -5.933651,
+              54.588263
+            ],
+            [
+              -5.931627,
+              54.588484
+            ],
+            [
+              -5.930504,
+              54.588413
+            ],
+            [
+              -5.929085,
+              54.58818
+            ],
+            [
+              -5.927745,
+              54.58805
+            ],
+            [
+              -5.926579,
+              54.588084
+            ],
+            [
+              -5.925369,
+              54.58825
+            ],
+            [
+              -5.924202,
+              54.588576
+            ],
+            [
+              -5.923359,
+              54.588914
+            ],
+            [
+              -5.922257,
+              54.589628
+            ],
+            [
+              -5.917424,
+              54.593467
+            ],
+            [
+              -5.916712,
+              54.594456
+            ],
+            [
+              -5.916906,
+              54.595416
+            ],
+            [
+              -5.917584,
+              54.596173
+            ],
+            [
+              -5.917637,
+              54.596606
+            ],
+            [
+              -5.91703,
+              54.598446
+            ],
+            [
+              -5.916758,
+              54.598858
+            ],
+            [
+              -5.91644,
+              54.59913
+            ],
+            [
+              -5.915622,
+              54.5996
+            ],
+            [
+              -5.912221,
+              54.600944
+            ],
+            [
+              -5.911222,
+              54.601239
+            ],
+            [
+              -5.908591,
+              54.601535
+            ],
+            [
+              -5.904924,
+              54.602107
+            ]
+          ],
+          [
+            [
+              -5.917584,
+              54.596173
+            ],
+            [
+              -5.918233,
+              54.596657
+            ],
+            [
+              -5.920336,
+              54.597582
+            ],
+            [
+              -5.92069,
+              54.597806
+            ],
+            [
+              -5.92091,
+              54.598078
+            ],
+            [
+              -5.921159,
+              54.598699
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

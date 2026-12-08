@@ -1,0 +1,15 @@
+{
+  "id": "belleek",
+  "name": "Belleek",
+  "opened": "13 June 1866",
+  "closed": "1 October 1957",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Bundoran Branch"],
+  "overview": "Belleek station served the village of Belleek, home of the Belleek pottery, the last stop in Northern Ireland on the way to Ballyshannon and Bundoran.",
+  "history": "The Enniskillen and Bundoran Railway opened the station on 13 June 1866, with services run by the Irish North Western Railway and, from 1876, the Great Northern Railway (Ireland). After partition the line crossed the border just west of the station. Belleek closed with the line on 1 October 1957, and the station building is now used by a children's playgroup.",
+  "address": "County Fermanagh",
+  "lat": 54.479553,
+  "lng": -8.089941,
+  "wikidata": "Q4883747"
+}

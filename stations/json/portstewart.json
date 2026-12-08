@@ -1,15 +1,19 @@
 {
   "id": "portstewart",
-  "name": "Portstewart",
-  "opened": 1855,
-  "closed": 1956,
+  "name": "Cromore",
+  "opened": "1 January 1856",
+  "closed": "15 May 1988",
   "status": "closed",
-  "operator": "NCC / Ulster Transport Authority",
-  "lines": ["Belfast-L/Derry (closed station)", "Portstewart Tramway (closed 1926)"],
-  "overview": "Portstewart was a station on the NCC main Belfast to Londonderry line, and the junction point for the Portstewart Tramway which ran into the nearby seaside town. The station lay some distance from the town itself, which is why the tramway existed. It was later renamed Cromore before finally closing.",
-  "history": "The station served as the interchange point for travellers wishing to reach Portstewart town. The Portstewart Tramway connected the station to the town from 1882 until the tramway's closure in 1926. After the tramway closed, the station continued in use but was renamed Cromore. It closed to passengers in 1956 as part of the rationalisation of intermediate stations on the main line.",
-  "lat": 55.178207944461064,
-  "lng": -6.688073226273853,
+  "operator": "Northern Ireland Railways",
+  "lines": ["Coleraine-Portrush", "Portstewart Tramway"],
+  "former_names": [
+    { "name": "Portstewart", "until": "1963" }
+  ],
+  "overview": "Cromore, first called Portstewart, served the seaside town of Portstewart from the Portrush branch. From 1882 to 1926 a tramway ran from the station into the town.",
+  "history": "The Ballymena, Ballymoney, Coleraine and Portrush Junction Railway opened the station as Portstewart in 1856. The Portstewart Tramway ran from here into the town from 1882 to 1926. The station closed to passengers on 9 September 1963. After the line was upgraded it reopened as a request stop called Cromore on 10 March 1969, and closed again on 15 May 1988.",
+  "address": "Cromore, County Londonderry",
+  "lat": 55.178201,
+  "lng": -6.687641,
   "wikidata": "Q5187631",
   "images": [
     { "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Cromore_station_near_Portstewart_%282%29_-_geograph.org.uk_-_1085573.jpg", "caption": "Cromore station near Portstewart (2) (1983)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Cromore_station_near_Portstewart_(2)_-_geograph.org.uk_-_1085573.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },

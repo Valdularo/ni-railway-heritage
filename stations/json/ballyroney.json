@@ -1,0 +1,21 @@
+{
+  "id": "ballyroney",
+  "name": "Ballyroney",
+  "opened": "14 December 1880",
+  "closed": "2 May 1955",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Banbridge–Newcastle"],
+  "overview": "Ballyroney was the end of the line from Banbridge for its first 26 years, until it was extended to Castlewellan.",
+  "history": "The Great Northern Railway (Ireland) opened the station on 14 December 1880 as the terminus of its line from Banbridge. The line was extended from Ballyroney to Castlewellan on 24 March 1906. The station closed on 2 May 1955.",
+  "address": "County Down",
+  "lat": 54.273303,
+  "lng": -6.124221,
+  "wikidata": "Q4852285",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Old_railway_station_at_Ballyroney%2C_Co_Down_-_geograph.org.uk_-_258341.jpg", "caption": "Old railway station at Ballyroney, Co Down (2006)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway_station_at_Ballyroney,_Co_Down_-_geograph.org.uk_-_258341.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ballyroney_Station_-_geograph.org.uk_-_346564.jpg", "caption": "Ballyroney Station (1997)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballyroney_Station_-_geograph.org.uk_-_346564.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Ballyroney_Old_Railway_Station_-_geograph.org.uk_-_1370416.jpg", "caption": "Ballyroney Old Railway Station (2009)", "credit": {"author": "HENRY CLARK", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Ballyroney_Old_Railway_Station_-_geograph.org.uk_-_1370416.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/The_former_Ballyroney_Railway_Station_-_geograph.org.uk_-_4130831.jpg/960px-The_former_Ballyroney_Railway_Station_-_geograph.org.uk_-_4130831.jpg", "caption": "The former Ballyroney Railway Station (2014)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_former_Ballyroney_Railway_Station_-_geograph.org.uk_-_4130831.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

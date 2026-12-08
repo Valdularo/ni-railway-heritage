@@ -5,10 +5,10 @@
   "opened": 1882,
   "closed": 1926,
   "length_miles": 1.5,
-  "gauge": "Standard gauge",
-  "overview": "The Portstewart Tramway was a short steam-worked roadside tramway connecting the NCC main line station at Portstewart (later renamed Cromore) with the seaside resort town of Portstewart. Though only a mile and a half long, it was an important link for visitors arriving by train who wished to reach the town itself, which lay some distance from the main line.",
-  "history": "The tramway opened in 1882, operated by steam tram locomotives running along the public road between the railway station and the town. It was one of the earliest tramways in Ireland and predated the more celebrated Giant's Causeway electric tramway by a year. The line served a purely local function, shuttling passengers between the NCC station and the seafront. The station it connected to was known as Portstewart throughout the tramway's life, though it was later renamed Cromore when it briefly remained open after the tramway closed.",
-  "closure": "The tramway closed on 31 January 1926, a victim of increasing competition from motor bus services which could run directly into the town without requiring a change of mode. The NCC station at Portstewart (Cromore) survived a little longer but also eventually closed.",
+  "gauge": "3ft (narrow gauge)",
+  "overview": "The Portstewart Tramway was a short steam-worked roadside tramway connecting the NCC station at Portstewart (later renamed Cromore), on the Coleraine–Portrush branch, with the seaside resort town of Portstewart. Though only a mile and a half long, it was an important link for visitors arriving by train who wished to reach the town itself, which lay some distance from the railway.",
+  "history": "The tramway opened in 1882, operated by steam tram locomotives running along the public road between the railway station and the town. It was one of the earliest tramways in Ireland and predated the more celebrated Giant's Causeway electric tramway by a year. The line served a purely local function, shuttling passengers between the NCC station and the seafront. The station it connected to was known as Portstewart throughout the tramway's life. It kept that name until it closed to passengers in 1963, and was called Cromore when it reopened in 1969.",
+  "closure": "The tramway closed on 31 January 1926, a victim of increasing competition from motor bus services which could run directly into the town without requiring a change of mode. The station at Portstewart closed to passengers in 1963, reopened as Cromore in 1969 and closed for good in 1988.",
   "stations": [
     {
       "name": "Portstewart",
@@ -43,5 +43,10 @@
       "event": "Portstewart (Cromore) NCC station also closes"
     }
   ],
-  "company_id": "portstewart-tramway"
+  "company_id": "portstewart-tramway",
+  "trains": [
+    {
+      "id": "portstewart-tram-engines"
+    }
+  ]
 }

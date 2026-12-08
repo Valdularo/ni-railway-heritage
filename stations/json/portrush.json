@@ -9,11 +9,12 @@
   "history": "Portrush station is historically significant as the site of the world's first electric railway, when in 1883 a section of the line to the Giant's Causeway was electrified using hydroelectric power from the River Bann. The station was significantly upgraded ahead of The Open Championship at Royal Portrush in 2019, with a new platform and improved facilities.",
   "facilities": {
     "ticket_office": true,
-    "waiting_room": true,
-    "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": true
+    "ticket_machine": true,
+    "waiting_room": false,
+    "shelter": true,
+    "step_free": true,
+    "car_park": false,
+    "bicycle_storage": false
   },
   "connections": "Bus services connect Portrush to the Giant's Causeway, Bushmills, Portstewart and Coleraine. Royal Portrush Golf Club is adjacent. The town centre and beaches are a short walk away.",
   "address": "Eglinton Street, Portrush",
@@ -24,5 +25,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Portrush_Railway_Station%2C_Ulster_-_geograph.org.uk_-_1553018.jpg", "caption": "Portrush Railway Station, Ulster (2000)", "credit": {"author": "nick macneill", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Portrush_Railway_Station,_Ulster_-_geograph.org.uk_-_1553018.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Portrush_Rly_Station%2C_1890s.jpg/960px-Portrush_Rly_Station%2C_1890s.jpg", "caption": "Portrush Rly Station, 1890s", "credit": {"author": "W. Lawrence", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Portrush_Rly_Station,_1890s.jpg", "source_name": "Wikimedia Commons"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Train%2C_Portrush_%282012-2%29.jpg", "caption": "Train, Portrush (2012-2)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train,_Portrush_(2012-2).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/portrush-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000047&Name=Portrush,%20Portrush%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

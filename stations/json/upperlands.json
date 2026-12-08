@@ -1,0 +1,15 @@
+{
+  "id": "upperlands",
+  "name": "Upperlands",
+  "opened": "February 1880",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Upperlands station served the village of Upperlands, north of Maghera.",
+  "history": "The Derry Central Railway opened the station with its line from Magherafelt to Macfin in February 1880. The line was worked from the start by the Belfast and Northern Counties Railway, which bought it in 1901. The station closed to passengers on 28 August 1950, and the line through it closed completely in 1959.",
+  "address": "County Londonderry",
+  "lat": 54.877375,
+  "lng": -6.642674,
+  "wikidata": "Q7899066"
+}

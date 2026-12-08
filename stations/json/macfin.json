@@ -1,0 +1,18 @@
+{
+  "id": "macfin",
+  "name": "Macfin",
+  "opened": "1 July 1856",
+  "closed": "20 September 1954",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Macfin was the junction where the Derry Central Railway met the main line between Ballymoney and Coleraine.",
+  "history": "The Ballymena, Ballymoney, Coleraine and Portrush Junction Railway opened a station at Macfin on 1 July 1856, but it closed to passengers in 1867. It reopened on 19 February 1880 on a new site to the south-east, as Macfin Junction for the Derry Central Railway. Just west of the junction the Derry Central crossed the River Bann on a lattice girder bridge, the only large structure on the line. Derry Central trains ended on 28 August 1950, when the line from Macfin to Kilrea closed. The station closed on 20 September 1954.",
+  "address": "County Antrim",
+  "lat": 55.081526,
+  "lng": -6.597745,
+  "wikidata": "Q6723288",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Macfin_Level_Crossing_-_geograph.org.uk_-_344304.jpg", "caption": "Macfin Level Crossing (2005)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Macfin_Level_Crossing_-_geograph.org.uk_-_344304.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

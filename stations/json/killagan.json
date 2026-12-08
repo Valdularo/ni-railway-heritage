@@ -1,0 +1,22 @@
+{
+  "id": "killagan",
+  "name": "Killagan",
+  "opened": "4 December 1855",
+  "closed": "2 July 1973",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "former_names": [
+    { "name": "Bellaghy", "until": "1876" }
+  ],
+  "overview": "Killagan station served the villages of Bellaghy and Killagan in north County Antrim.",
+  "history": "The Ballymena, Ballymoney, Coleraine and Portrush Junction Railway opened the station on 4 December 1855 as Bellaghy. The Belfast and Northern Counties Railway took over the line in January 1861, and the station was renamed Killagan on 1 January 1876. Its signal box was destroyed in 1921 and again in 1957 during periods of civil disturbance. The station closed to passengers on 2 July 1973.",
+  "address": "County Antrim",
+  "lat": 54.984099,
+  "lng": -6.368523,
+  "wikidata": "Q6407258",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Killagan_Station_-_geograph.org.uk_-_344227.jpg", "caption": "Killagan Station (1996)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Killagan_Station_-_geograph.org.uk_-_344227.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Killagan_Station_-_geograph.org.uk_-_344219.jpg", "caption": "Killagan Station (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Killagan_Station_-_geograph.org.uk_-_344219.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kilroot",
+  "name": "Kilroot",
+  "opened": "1 October 1862",
+  "closed": "9 May 1977",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-Larne"],
+  "overview": "Kilroot station served the village of Kilroot, east of Carrickfergus. It was the last of the cluster of stations that began at Mount.",
+  "history": "The station opened on 1 October 1862, when the Carrickfergus and Larne Railway opened. It closed on 9 May 1977, when Northern Ireland Railways cut back services. All traces were lost when Kilroot power station was built in the late 1970s.",
+  "address": "Kilroot, County Antrim",
+  "lat": 54.724356,
+  "lng": -5.763824,
+  "wikidata": "Q6408170",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Train_at_Kilroot_railway_station.jpg", "caption": "Train at Kilroot railway station (1974)", "credit": {"author": "TheTurfBurner", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Kilroot_railway_station.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

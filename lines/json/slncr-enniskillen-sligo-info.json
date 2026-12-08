@@ -1,0 +1,79 @@
+{
+  "id": "slncr-enniskillen-sligo",
+  "name": "Sligo, Leitrim & Northern Counties Railway",
+  "subtitle": "Sligo, Leitrim and Northern Counties Railway",
+  "opened": 1879,
+  "closed": 1957,
+  "length_miles": 43,
+  "gauge": "5ft 3in (Irish standard gauge)",
+  "overview": "The Sligo, Leitrim and Northern Counties Railway ran west from Enniskillen through Florencecourt and Abohill to Belcoo, where it crossed into County Cavan at Blacklion, and on through Manorhamilton to Collooney and Sligo, about 43 miles in all. Its Northern Ireland section was the first 13 miles or so, in County Fermanagh. Its main traffic was cattle from the west of Ireland heading for Belfast and Britain.",
+  "history": "The company was formed in 1875, beating the Enniskillen and Bundoran Railway to the route to Sligo, and it marked the victory with a company seal showing two locomotives colliding, one of them derailed. It opened from Enniskillen to Belcoo on 18 March 1879, to Manorhamilton in 1880 and to Collooney in 1881–82, with running powers into Sligo. Because it crossed the new border it was left out of the Great Southern Railways in 1925 and stayed independent to the end, the last privately owned railway in Ireland. Its tank engines carried names but no numbers, and in later years it pioneered railbuses to cut costs. Both governments subsidised it.",
+  "closure": "The SL&NCR closed on 1 October 1957, when the Government of Northern Ireland made the GNR Board close its lines through Enniskillen, leaving the SL&NCR with no connection to the rest of the network. The station house at Florencecourt survives as a private home.",
+  "stations": [
+    {
+      "name": "Enniskillen",
+      "status": "closed",
+      "notes": "Start of the Sligo, Leitrim & Northern Counties Railway."
+    },
+    {
+      "name": "Florencecourt",
+      "status": "closed",
+      "notes": "Opened 18 March 1879; closed 1 October 1957."
+    },
+    {
+      "name": "Abohill",
+      "status": "closed",
+      "notes": "Opened 1886; closed 1 October 1957."
+    },
+    {
+      "name": "Belcoo",
+      "status": "closed",
+      "notes": "Terminus 1879–1880; last station in Northern Ireland. Closed 1 October 1957."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1875,
+      "event": "Sligo, Leitrim and Northern Counties Railway incorporated"
+    },
+    {
+      "year": 1879,
+      "event": "Line opens from Enniskillen to Belcoo on 18 March"
+    },
+    {
+      "year": 1880,
+      "event": "Line reaches Manorhamilton"
+    },
+    {
+      "year": 1882,
+      "event": "Line completed to Collooney and Sligo"
+    },
+    {
+      "year": 1886,
+      "event": "Abohill station opens"
+    },
+    {
+      "year": 1925,
+      "event": "Left out of the Great Southern Railways because it crosses the border"
+    },
+    {
+      "year": 1957,
+      "event": "Line closes on 1 October"
+    }
+  ],
+  "colour": "#43a047",
+  "sources": [
+    {
+      "name": "Wikipedia: Sligo, Leitrim and Northern Counties Railway",
+      "url": "https://en.wikipedia.org/wiki/Sligo,_Leitrim_and_Northern_Counties_Railway"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Sligo,_Leitrim_and_Northern_Counties_Railway.map"
+    }
+  ]
+}

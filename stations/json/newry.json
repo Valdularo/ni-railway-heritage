@@ -5,15 +5,23 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-Newry", "Enterprise"],
+  "former_names": [
+    { "name": "Newry Main Line", "until": "1866" },
+    { "name": "Bessbrook & Newry Main Line", "until": "1880" },
+    { "name": "Bessbrook", "until": "1984" }
+  ],
   "overview": "Newry is a major station on the NI Railways network, serving one of Northern Ireland's largest cities and an important stop on the Enterprise cross-border service between Belfast and Dublin. The city straddles the border between Counties Down and Armagh and is close to the Irish border.",
   "history": "Newry has been served by rail since 1852 when the line from Belfast was completed. The station was formerly named Bessbrook. The city's position close to the Irish border made it an important junction on the cross-border Enterprise service. Newry has grown significantly in recent decades as a retail and commercial centre.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
     "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": true
+    "bicycle_storage": true
   },
   "connections": "Translink bus services connect Newry to Armagh, Dundalk, Warrenpoint and surrounding areas. Cross-border bus services are also available.",
   "address": "Newry, County Down",
@@ -25,5 +33,11 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/The_%22Enterprise%22_at_Newry_%281984%29_-_geograph.org.uk_-_3250664.jpg", "caption": "The \"Enterprise\" at Newry (1984)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_%22Enterprise%22_at_Newry_(1984)_-_geograph.org.uk_-_3250664.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/The_Dublin-bound_Enterprise_Train_arriving_at_Newry_Railway_Station_-_geograph.org.uk_-_3758792.jpg/960px-The_Dublin-bound_Enterprise_Train_arriving_at_Newry_Railway_Station_-_geograph.org.uk_-_3758792.jpg", "caption": "The Dublin-bound Enterprise Train arriving at Newry Railway Station (2012)", "credit": {"author": "Eric Jones", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_Dublin-bound_Enterprise_Train_arriving_at_Newry_Railway_Station_-_geograph.org.uk_-_3758792.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/An_Irish_Rail_29000_Class_railcar_at_Newry_Railway_Station_in_August_2024..webp/960px-An_Irish_Rail_29000_Class_railcar_at_Newry_Railway_Station_in_August_2024..webp", "caption": "An Irish Rail 29000 Class railcar at Newry Railway Station in August 2024.", "credit": {"author": "Irishtrainscenes", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:An_Irish_Rail_29000_Class_railcar_at_Newry_Railway_Station_in_August_2024..webp", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/newry-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000044&Name=Newry,%20Newry%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

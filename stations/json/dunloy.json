@@ -1,0 +1,20 @@
+{
+  "id": "dunloy",
+  "name": "Dunloy",
+  "opened": "1 July 1856",
+  "closed": "17 October 1976",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Dunloy station served the village of Dunloy, between Killagan and Ballymoney. There have been calls to reopen it.",
+  "history": "The Ballymena, Ballymoney, Coleraine and Portrush Junction Railway opened the station on 1 July 1856, and the Belfast and Northern Counties Railway took over the line in January 1861. The signal box was destroyed in 1921 and again in 1957 during periods of civil disturbance. The station closed to passengers on 17 October 1976.",
+  "address": "Dunloy, County Antrim",
+  "lat": 55.015281,
+  "lng": -6.402559,
+  "wikidata": "Q5315476",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Dunloy_station_-_geograph.org.uk_-_1197019.jpg", "caption": "Dunloy station (1983)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dunloy_station_-_geograph.org.uk_-_1197019.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Dunloy_Station_-_geograph.org.uk_-_344239.jpg", "caption": "Dunloy Station (1979)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dunloy_Station_-_geograph.org.uk_-_344239.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Dunloy_Station_Site_in_2004_-_geograph.org.uk_-_344262.jpg", "caption": "Dunloy Station Site in 2004", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dunloy_Station_Site_in_2004_-_geograph.org.uk_-_344262.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

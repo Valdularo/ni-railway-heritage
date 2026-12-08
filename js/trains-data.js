@@ -18,7 +18,11 @@ const TRAIN_GLOSSARY = {
   'Locomotive-hauled coaches': 'Passenger carriages with no engine of their own, moved by a separate locomotive.',
   'Steam Tank Locomotive': 'A steam engine that carries its coal and water on the locomotive itself, in tanks and a bunker, so it can run equally well in either direction.',
   'Steam Tender Locomotive': 'A steam engine that pulls its coal and water behind it in a separate wagon called a tender, allowing longer runs between stops.',
-  'Steam Locomotives (various)': 'A group of different steam engine designs used by the railway in its early years.'
+  'Diesel Locomotive': 'A locomotive with a diesel engine, usually driving a generator that powers electric motors on the axles. It pulls or pushes separate carriages.',
+  'Electric Tram': 'A light passenger car that takes electricity from a rail or an overhead wire, often pulling one or more unpowered trailers.',
+  'Steam Tram Engine': 'A small steam locomotive with its wheels and moving parts boxed in, so it could run safely along a public street pulling tramcars.',
+  'Horse Tram': 'A tramcar running on rails and pulled by a horse. Rails let one horse pull far more passengers than it could on the road.',
+  'Steam Locomotives (various)':'A group of different steam engine designs used by the railway in its early years.'
 };
 
 // Further terms for the glossary on trains.html
@@ -36,7 +40,7 @@ let _trainIndexPromise = null;
 // Load trains/index.json once per page
 function loadTrainIndex() {
   if (!_trainIndexPromise) {
-    _trainIndexPromise = fetch('trains/index.json').then(function(r) {
+    _trainIndexPromise = fetch('trains/index.json', { cache: 'no-cache' }).then(function(r) {
       if (!r.ok) throw new Error('Train index not found');
       return r.json();
     });
@@ -50,7 +54,7 @@ function loadTrain(id) {
   return loadTrainIndex().then(function(index) {
     const entry = index.trains.find(function(t) { return t.id === id; });
     if (!entry) throw new Error('Unknown train: ' + id);
-    return fetch('trains/json/' + entry.folder + '/' + entry.id + '.json')
+    return fetch('trains/json/' + entry.folder + '/' + entry.id + '.json', { cache: 'no-cache' })
       .then(function(r) {
         if (!r.ok) throw new Error('Train not found');
         return r.json();

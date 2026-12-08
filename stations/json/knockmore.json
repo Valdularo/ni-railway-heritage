@@ -1,13 +1,16 @@
 {
   "id": "knockmore",
   "name": "Knockmore",
-  "opened": 1871,
-  "closed": 2003,
+  "opened": "1 July 1974",
+  "closed": "25 March 2005",
   "status": "closed",
   "operator": "Translink NI Railways",
   "lines": ["Antrim–Lisburn Line"],
-  "overview": "Knockmore was the southern terminus of the Antrim–Lisburn branch, situated at the junction with the Belfast–Dublin main line on the western outskirts of Lisburn. It was the point at which the cross-country branch diverged from the Great Northern Railway's main line, giving the Antrim–Lisburn route its connection to the wider Northern Ireland network.",
-  "history": "Knockmore Junction was where the Antrim–Lisburn branch met the Great Northern Railway's Belfast to Dublin main line, and the station here served passengers transferring between the two routes. The junction gave the branch its strategic value as a cross-country link — a train could travel from Antrim to Lisburn without passing through Belfast, and the branch also served as a useful diversionary route when engineering works or incidents affected either main line. The station and the branch closed in 2003 when Translink withdrew all passenger services. The infrastructure has largely remained in place since closure, and the site has periodically featured in proposals to reopen the branch as an airport rail link serving Belfast International Airport.",
+  "overview": "Knockmore was a small Northern Ireland Railways station on the western side of Lisburn, beside the Ballinderry Road bridge just east of Knockmore Junction, where the Antrim branch leaves the Belfast–Dublin main line.",
+  "history": "There had been a junction at Knockmore since the Antrim branch opened in 1871, but no passenger station until Northern Ireland Railways opened one on 1 July 1974 for the housing estates that had grown up nearby. It began with a timber platform on the Belfast-bound line and a concrete one on the Dublin-bound line, either side of the Ballinderry Road bridge. Both Portadown and Antrim trains called. To get rid of the junction and a level crossing, NIR then laid a separate 'third line' alongside the main line from Knockmore to Lisburn, carrying Antrim branch trains on their own track. Work began in 1975, but planning objections and a public inquiry held it up for two years. In the meantime the Belfast-bound platform was closed, so only trains towards Portadown stopped. The third line finally opened on 30 May 1977, with a new platform for branch services, and Knockmore Junction signal box was demolished. A bomb damaged all three lines here in March 1982. Derry services left the branch in 2001 and the last Antrim trains ran on 30 June 2003. After that only a one-way service towards Portadown stopped, which was little use to local people. The station closed after the last train on 24 March 2005, and the platforms were removed in 2014.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/k/knockmore/index.shtml", "by": "Les Fifoot & Paul Wright" }
+  ],
   "lat": 54.51139,
   "lng": -6.06806,
   "wikidata": "Q6422889",

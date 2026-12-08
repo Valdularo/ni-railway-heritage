@@ -1,0 +1,15 @@
+{
+  "id": "garvagh",
+  "name": "Garvagh",
+  "opened": "February 1880",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["Derry Central Railway"],
+  "overview": "Garvagh station served the town of Garvagh, about a kilometre from the station.",
+  "history": "The Derry Central Railway opened the station with its line from Magherafelt to Macfin in February 1880. The line was worked from the start by the Belfast and Northern Counties Railway, which bought it in 1901. It had a station house, a signal box and a goods shed. The line through Garvagh closed completely on 28 August 1950. The goods shed still stands.",
+  "address": "County Londonderry",
+  "lat": 54.988279,
+  "lng": -6.676844,
+  "wikidata": "Q5524497"
+}

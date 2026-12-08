@@ -1,0 +1,15 @@
+{
+  "id": "queens-bridge",
+  "name": "Queen's Bridge",
+  "opened": "5 August 1878",
+  "closed": "30 November 1885",
+  "status": "closed",
+  "operator": "Belfast Central Railway",
+  "lines": ["Belfast Central Railway"],
+  "overview": "Queen's Bridge was the terminus of the Belfast Central Railway, on the west bank of the Lagan beside the Queen's Bridge.",
+  "history": "The Belfast Central Railway opened to goods in 1876 and to passengers on 5 August 1878. Queen's Bridge had a single platform with a single-storey brick building. A goods line ran on through a tunnel under the bridge to the harbour railways. The Great Northern Railway (Ireland) bought the company in 1885 and ended passenger trains on 30 November 1885, but Queen's Bridge stayed in use for goods. The building was demolished in 1960, and the line closed in 1963.",
+  "address": "County Antrim",
+  "lat": 54.598528,
+  "lng": -5.921091,
+  "wikidata": "Q28971062"
+}

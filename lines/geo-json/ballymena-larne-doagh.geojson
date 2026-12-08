@@ -9,7 +9,9 @@
         "year_opened": 1877,
         "year_closed": 1950,
         "operator": "Ballymena & Larne Railway / NCC",
-        "description": "A 3 ft narrow-gauge line from Larne Harbour inland via Ballyboley Junction, Ballynashee and Kells to Ballymena, built mainly for iron ore. Passenger trains ended in 1933; goods between Ballymena and Ballyboley in 1940, and from Larne to Ballyclare in 1950."
+        "description": "A 3 ft narrow-gauge line from Larne Harbour inland via Ballyboley Junction, Ballynashee and Kells to Ballymena, built mainly for iron ore. Passenger trains ended in 1933; goods between Ballymena and Ballyboley in 1940, and from Larne to Ballyclare in 1950.",
+        "attribution": "Route into Ballymena: <a href=\"https://commons.wikimedia.org/wiki/Data:Northern_Counties_Committee.map\" target=\"_blank\" rel=\"noopener\">Madfly2, Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>)",
+        "source": "The last stretch into Ballymena station follows the route traced by Madfly2 on Wikimedia Commons (Data:Northern Counties Committee.map, CC BY 4.0)."
       },
       "geometry": {
         "type": "LineString",

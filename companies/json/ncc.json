@@ -48,12 +48,63 @@
   "logo": "Logo_NCC.png",
   "lines": [
     {
-      "id": "ballymena-cushendall-redbay",
-      "name": "Ballymena, Cushendall & Red Bay Railway"
+      "id": "belfast-derry",
+      "name": "Belfast–L/Derry",
+      "years": "1903–1948"
+    },
+    {
+      "id": "belfast-larne",
+      "name": "Belfast–Larne",
+      "years": "1903–1948"
+    },
+    {
+      "id": "coleraine-portrush",
+      "name": "Coleraine–Portrush",
+      "years": "1903–1948"
+    },
+    {
+      "id": "ncc-cookstown-branch",
+      "name": "NCC Cookstown Branch"
+    },
+    {
+      "id": "derry-central-railway",
+      "name": "Derry Central Railway"
+    },
+    {
+      "id": "draperstown-railway",
+      "name": "Draperstown Railway"
     },
     {
       "id": "ballymena-larne-doagh",
       "name": "Ballymena & Larne Railway"
+    },
+    {
+      "id": "ballymena-larne-doagh-branch",
+      "name": "Ballymena & Larne Railway (Doagh branch)"
+    },
+    {
+      "id": "ballymena-cushendall-redbay",
+      "name": "Ballymena, Cushendall & Red Bay Railway"
+    },
+    {
+      "id": "ballycastle-railway",
+      "name": "Ballycastle Railway",
+      "years": "1924–1948"
+    },
+    {
+      "id": "portstewart-tramway",
+      "name": "Portstewart Tramway",
+      "years": "1903–1926"
+    },
+    {
+      "id": "ncc-limavady-dungiven",
+      "name": "NCC Limavady–Dungiven Branch",
+      "years": "1903–1948"
+    },
+    {
+      "id": "ncc-ballyclare-branch",
+      "name": "NCC Ballyclare Branch",
+      "years": "1903–1948"
     }
   ]
 }

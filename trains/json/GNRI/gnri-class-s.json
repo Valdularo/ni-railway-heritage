@@ -1,0 +1,37 @@
+{
+  "id": "gnri-class-s",
+  "name": "GNR(I) Classes S and S2",
+  "type": "Steam Tender Locomotive",
+  "manufacturer": "Beyer, Peacock & Co, Manchester",
+  "operator": "Great Northern Railway (Ireland) → UTA / CIÉ",
+  "era": "steam",
+  "introduced": 1913,
+  "retired": 1965,
+  "status": "preserved",
+  "number_built": "8 (5 S, 3 S2)",
+  "fleet_numbers": "170–174 (S), 190–192 (S2)",
+  "summary": "The Belfast–Dublin express engines of 1913–15, named after Irish mountains. No. 171 Slieve Gullion survives with the RPSI.",
+  "lines": ["enterprise", "belfast-newry", "gnri-portadown-derry"],
+  "overview": "Five S class 4-4-0s arrived from Beyer Peacock in 1913 to haul Belfast–Dublin expresses, followed by three similar S2s in 1915. In the late 1930s, when they were rebuilt, all eight were given the names of Irish mountains.",
+  "history": "Pushing their boiler pressure up for more power led to broken crank axles, and that problem prompted the GNR to order the larger V class compounds in 1932. When the company was split in 1958, CIÉ and the Ulster Transport Authority shared the class. CIÉ sold its three S engines to the UTA in 1963, and the UTA ran them on the Belfast–Portadown line and the Derry Road until 1965. No. 171 Slieve Gullion was preserved and ran railtours all over Ireland until 2002. After a long overhaul it was steamed again at Whitehead in July 2024.",
+  "specifications": {
+    "wheel_arrangement": "4-4-0",
+    "driving_wheels": "6 ft 7 in",
+    "cylinders": "19 × 26 in"
+  },
+  "preserved": [
+    { "number": "171", "location": "Railway Preservation Society of Ireland, Whitehead, County Antrim", "notes": "Slieve Gullion; steamed again in 2024 after overhaul." }
+  ],
+  "sources": [
+    { "title": "GNRI Class S — Wikipedia", "url": "https://en.wikipedia.org/wiki/GNRI_Class_S" },
+    { "title": "Steam locomotives of Ireland — Wikipedia", "url": "https://en.wikipedia.org/wiki/Steam_locomotives_of_Ireland" }
+  ],
+  "commons_category": "GNRI Class S 171 Slieve Gullion",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Steam_train_at_Waterside_-_1970_%283%29_-_geograph.org.uk_-_2359781.jpg", "caption": "Steam train at Waterside - 1970 (3)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train_at_Waterside_-_1970_(3)_-_geograph.org.uk_-_2359781.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Steam_train_leaving_Great_Victoria_Street_station_-_1975_%28geograph_3393960%29.jpg", "caption": "Steam train leaving Great Victoria Street station - 1975", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train_leaving_Great_Victoria_Street_station_-_1975_(geograph_3393960).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Steam_at_Lisburn_-_geograph.org.uk_-_1085909.jpg", "caption": "Steam at Lisburn (1985)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_at_Lisburn_-_geograph.org.uk_-_1085909.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/171_Dundalk.jpg/960px-171_Dundalk.jpg", "caption": "171 Dundalk (2026)", "credit": {"author": "TwinBoo", "license": "CC BY 4.0", "source": "https://commons.wikimedia.org/wiki/File:171_Dundalk.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by/4.0"} }
+  ]
+}

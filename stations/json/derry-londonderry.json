@@ -5,15 +5,22 @@
   "status": "open",
   "operator": "Translink NI Railways",
   "lines": ["Belfast-L/Derry"],
+  "former_names": [
+    { "name": "Londonderry Waterside" },
+    { "name": "Londonderry" }
+  ],
   "overview": "Derry~Londonderry station, also known as Waterside station, is the western terminus of the NI Railways network and serves the second largest city in Northern Ireland. The station sits on the eastern bank of the River Foyle in the Waterside area of the city.",
   "history": "The station was originally known as Londonderry Waterside and has served the city since 1855. It sits on the eastern bank of the River Foyle, separated from the walled city by the river. The station was the terminus of lines from both Belfast and from Enniskillen via Omagh, the latter closing in 1965. The city's naming convention reflects its complex history, with the station officially using the combined name Derry~Londonderry.",
   "facilities": {
     "ticket_office": true,
+    "ticket_machine": true,
     "waiting_room": true,
+    "shelter": true,
+    "toilets": true,
+    "accessible_toilets": true,
+    "step_free": true,
     "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": true
+    "bicycle_storage": true
   },
   "connections": "Bus services connect Waterside to the city centre across the Foyle Bridge and Craigavon Bridge. Ulsterbus services connect to Letterkenny, Omagh and surrounding areas.",
   "address": "Railway Road, Waterside, Derry~Londonderry",
@@ -24,5 +31,11 @@
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DerryLondonderryStation.jpg/960px-DerryLondonderryStation.jpg", "caption": "DerryLondonderryStation (2023)", "credit": {"author": "BevLDY", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:DerryLondonderryStation.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Derry~Londonderry_Station_2019_01.jpg/960px-Derry~Londonderry_Station_2019_01.jpg", "caption": "Derry~Londonderry Station 2019 01", "credit": {"author": "Samuel McKittrick", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Derry~Londonderry_Station_2019_01.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Londonderry_Station_10.jpg/960px-Londonderry_Station_10.jpg", "caption": "Londonderry Station 10 (2019)", "credit": {"author": "Samuel McKittrick", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Londonderry_Station_10.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/4.0"} }
-  ]
+  ],
+  "facilities_source": {
+    "name": "Translink station finder",
+    "url": "https://www.translink.co.uk/using-translink/station-finder/derry-londonderry-train-station",
+    "checked": "2026-12-08"
+  },
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000037&Name=Derry%20Londonderry,%20Derry~Londonderry%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

@@ -1,13 +1,16 @@
 {
   "id": "brookmount",
   "name": "Brookmount",
-  "opened": 1871,
-  "closed": 2003,
+  "opened": "13 November 1871",
+  "closed": "12 September 1960",
   "status": "closed",
   "operator": "Translink NI Railways",
   "lines": ["Antrim–Lisburn Line"],
-  "overview": "Brookmount was a halt close to Knockmore Junction on the outskirts of Lisburn, forming one of the final stops on the Antrim–Lisburn branch before it met the Belfast–Dublin main line. It served the western edge of Lisburn and the surrounding rural area throughout the branch's history.",
-  "history": "Brookmount Halt sat near the end of the Antrim–Lisburn branch, close to where the line curved in to join the Great Northern Railway's Belfast to Dublin main line at Knockmore Junction. As Lisburn grew during the twentieth century, the area around Brookmount gradually became more suburban, though the halt itself remained a modest stopping point with basic facilities. The halt closed in 2003 with the rest of the Antrim–Lisburn branch when Translink withdrew all passenger services.",
+  "overview": "Brookmount was one of the original stations on the Antrim–Lisburn line, in open country 1¾ miles north of Knockmore Junction on the western edge of Lisburn.",
+  "history": "Brookmount was one of the five original stations on the line, opened on 13 November 1871 in thinly populated country 1¾ miles north of Knockmore Junction. A loop served a goods platform on the south side, and passengers used a platform on the north side, where the GNR(I) added a William Mills brick building in 1882. Besides the ordinary trains, there were specials such as the 1886 Antrim Fair train, which carried both passengers and livestock. Services followed the usual pattern for the branch: four trains each way on weekdays in 1895 and 1922, rising to five or six by 1956. Brookmount still handled goods and livestock right up to the end. It closed with the rest of the branch on 12 September 1960, and when passengers returned to the line in 1974 it was not reopened. Its building had been demolished by then, but a short stretch of platform remains.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/b/brookmount/index.shtml", "by": "Les Fifoot & Paul Wright" }
+  ],
   "lat": 54.5201,
   "lng": -6.1256
 }

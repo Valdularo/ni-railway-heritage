@@ -1,0 +1,20 @@
+{
+  "id": "dromore",
+  "name": "Dromore",
+  "opened": "13 July 1863",
+  "closed": "30 April 1956",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Knockmore–Banbridge"],
+  "overview": "Dromore station served the town of Dromore, beside the viaduct that carried the line over the River Lagan.",
+  "history": "The Banbridge, Lisburn and Belfast Railway opened the station on 13 July 1863, as the end of its first section from Knockmore Junction; the line went on to Banbridge on 1 August. It had two platforms, a two-road goods shed, three sidings and a signal cabin. Just west of the station the line crossed the Lagan on Dromore Viaduct, 74 feet high and seven arches long, the main engineering work on the line. The station closed on 30 April 1956. The station building is now a children's nursery, and the viaduct still stands over Dromore Town Park.",
+  "address": "County Down",
+  "lat": 54.415026,
+  "lng": -6.156857,
+  "wikidata": "Q5308305",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Former_railway_station%2C_Dromore_%281980%29_-_geograph.org.uk_-_3207475.jpg", "caption": "Former railway station, Dromore (1980)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Dromore_(1980)_-_geograph.org.uk_-_3207475.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Old_railway_wall%2C_Dromore_-_geograph.org.uk_-_3098730.jpg", "caption": "Old railway wall, Dromore (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway_wall,_Dromore_-_geograph.org.uk_-_3098730.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Former_railway_station%2C_Dromore_%282012%29_-_geograph.org.uk_-_3207499.jpg", "caption": "Former railway station, Dromore (2012)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Dromore_(2012)_-_geograph.org.uk_-_3207499.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

@@ -11,14 +11,14 @@
   "number_built": "28 coaches",
   "summary": "French-built coaches, pushed and pulled by 201 Class diesel locomotives, that have run the cross-border Enterprise between Belfast and Dublin since 1997.",
   "lines": ["enterprise"],
-  "overview": "The Enterprise between Belfast and Dublin is worked by trains of seven De Dietrich coaches with a 201 Class diesel locomotive at one end and a driving cab at the other, so the train can be driven from either end without the locomotive moving round. The coaches were bought jointly by NI Railways and Iarnród Éireann and have run the service since 1997. They are due to be replaced by new trains from around 2028.",
-  "history": "NIR and Iarnród Éireann ordered new locomotives and coaches for the Enterprise together in 1994. The 28 coaches, built by De Dietrich Ferroviaire in France, are based on the design of the Eurostar trains, with interiors that matched the original Eurostar ones, although unlike Eurostar they are ordinary separate coaches. They were delivered as four sets of seven and entered service in 1997 as three sets of eight. The two operators share ownership: NIR maintains the coaches and Iarnród Éireann the locomotives. Because the original driving coaches could not generate power, the locomotives also had to supply all the train’s heating and lighting, which caused reliability problems; from 10 September 2012 converted Mark 3 generator vans were added to take over that job. In 2023 the two operators sought tenders for eight new battery-equipped electro-diesel trains, and in September 2025 the contract went to Stadler. The new trains, able to run on electric, diesel or battery power, are expected from late 2028, with the De Dietrich coaches fully replaced by 2030.",
+  "overview": "The Enterprise between Belfast and Dublin is worked by trains of seven De Dietrich coaches with a 201 Class diesel locomotive at one end and a driving cab at the other, so the train can be driven from either end without the locomotive moving round. The coaches were bought jointly by NI Railways and Iarnród Éireann and have run the service since 1997. They are due to be replaced by new Stadler trains from 2030.",
+  "history": "NIR and Iarnród Éireann ordered new locomotives and coaches for the Enterprise together in 1994. The 28 coaches, built by De Dietrich Ferroviaire in France, are based on the design of the Eurostar trains, with interiors that matched the original Eurostar ones, although unlike Eurostar they are ordinary separate coaches. They were delivered as four sets of seven and entered service in 1997 as three sets of eight. The two operators share ownership: NIR maintains the coaches and Iarnród Éireann the locomotives. Because the original driving coaches could not generate power, the locomotives also had to supply all the train’s heating and lighting, which caused reliability problems; from 10 September 2012 converted Mark 3 generator vans were added to take over that job. In 2023 the two operators sought tenders for eight new battery-equipped trains. Stadler was chosen in September 2025, and after a legal challenge from the losing bidder CAF, the contract (about €698 million, or £548 million, including 15 years' maintenance) was signed at Belfast Grand Central on 7 May 2026. The new trains are Stadler FLIRTs that can run on electric, diesel or battery power, with about 400 seats each. Testing is due to begin in 2028 and passenger service in 2030, when the De Dietrich coaches will be retired.",
   "specifications": {
     "formation": "7 coaches, a 201 Class locomotive and a generator van",
     "locomotives": "GM-EMD 201 Class diesel",
     "accommodation": "Standard and first class",
     "gauge": "5 ft 3 in (Irish gauge)",
-    "replacement": "New Stadler tri-mode trains due from late 2028"
+    "replacement": "Eight Stadler FLIRT tri-mode trains, ordered May 2026, due in service from 2030"
   },
   "individual_locomotives": [],
   "images": [
@@ -28,7 +28,9 @@
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Enterprise_train_at_Belfast_Lanyon_Place_-_geograph.org.uk_-_6289796.jpg/960px-Enterprise_train_at_Belfast_Lanyon_Place_-_geograph.org.uk_-_6289796.jpg", "caption": "The Enterprise at Lanyon Place, Belfast (2019)", "credit": {"author": "Gareth James", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Enterprise_train_at_Belfast_Lanyon_Place_-_geograph.org.uk_-_6289796.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
   ],
   "sources": [
-    { "title": "Enterprise (train service) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Enterprise_(train_service)" }
+    { "title": "Enterprise (train service) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Enterprise_(train_service)" },
+    { "title": "Premiere: Eight Stadler trains for Ireland — Stadler (2026)", "url": "https://www.stadlerrail.com/en/media/media-releases/premiere-eight-stadler-trains-for-ireland" },
+    { "title": "New Belfast trains will cut travel times to Dublin to under two hours — Irish Times (7 May 2026)", "url": "https://www.irishtimes.com/politics/2026/05/07/new-belfast-trains-will-cut-travel-times-to-dublin-to-under-two-hours/" }
   ],
   "commons_files": ["The Belfast to Dublin Enterprise Train crossing the Craigmore Viaduct - geograph.org.uk - 5073389.jpg", "Enterprise Class 201 no. 8208.jpg", "The \"Enterprise\" at Poyntzpass - geograph.org.uk - 1719543.jpg", "Enterprise train at Belfast Lanyon Place - geograph.org.uk - 6289796.jpg"]
 }

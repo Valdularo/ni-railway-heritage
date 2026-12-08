@@ -1,0 +1,192 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Magherafelt",
+        "status": "closed",
+        "type": "station",
+        "line": "derry-central-railway",
+        "notes": "Junction for the Derry Central line and Draperstown. Closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.605024,
+          54.76048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Knockloughrim",
+        "status": "closed",
+        "type": "station",
+        "line": "derry-central-railway",
+        "notes": "Opened February 1880; closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.625102,
+          54.813058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maghera",
+        "status": "closed",
+        "type": "station",
+        "line": "derry-central-railway",
+        "notes": "Opened February 1880; closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.668081,
+          54.845197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Upperlands",
+        "status": "closed",
+        "type": "station",
+        "line": "derry-central-railway",
+        "notes": "Opened February 1880; closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.642674,
+          54.877375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tamlaght",
+        "status": "closed",
+        "type": "halt",
+        "line": "derry-central-railway",
+        "notes": "Level-crossing halt. Opened 1 May 1917; closed 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.594317,
+          54.911324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kilrea",
+        "status": "closed",
+        "type": "station",
+        "line": "derry-central-railway",
+        "notes": "Opened February 1880; closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.56015,
+          54.947555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Garvagh",
+        "status": "closed",
+        "type": "station",
+        "line": "derry-central-railway",
+        "notes": "Opened February 1880; closed 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.676844,
+          54.988279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moneycarrie",
+        "status": "closed",
+        "type": "station",
+        "line": "derry-central-railway",
+        "notes": "Opened 1 May 1894; closed 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.666517,
+          55.011502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aghadowey",
+        "status": "closed",
+        "type": "station",
+        "line": "derry-central-railway",
+        "notes": "Closed 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.623366,
+          55.034292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Curragh Bridge Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "derry-central-railway",
+        "notes": "Opened 1 December 1908; closed 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6088,
+          55.057367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Macfin",
+        "status": "closed",
+        "type": "station",
+        "line": "derry-central-railway",
+        "notes": "Junction with the Ballymoney–Coleraine main line. Closed 20 September 1954."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.597745,
+          55.081526
+        ]
+      }
+    }
+  ]
+}

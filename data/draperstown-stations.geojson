@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Magherafelt",
+        "status": "closed",
+        "type": "station",
+        "line": "draperstown-railway",
+        "notes": "Junction for the Derry Central line and Draperstown. Closed to passengers 28 August 1950."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.605024,
+          54.76048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Desertmartin",
+        "status": "closed",
+        "type": "station",
+        "line": "draperstown-railway",
+        "notes": "Opened 20 July 1883; closed to passengers 1 October 1930."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.67548,
+          54.77102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Draperstown",
+        "status": "closed",
+        "type": "station",
+        "line": "draperstown-railway",
+        "notes": "Terminus. Opened 20 July 1883; closed to passengers 1 October 1930."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.780988,
+          54.795265
+        ]
+      }
+    }
+  ]
+}

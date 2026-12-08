@@ -1,0 +1,71 @@
+{
+  "id": "bessbrook-newry-tramway",
+  "name": "Bessbrook & Newry Tramway",
+  "subtitle": "Bessbrook and Newry Tramway Company",
+  "opened": 1885,
+  "closed": 1948,
+  "length_miles": 3,
+  "gauge": "3ft (narrow gauge)",
+  "overview": "The Bessbrook and Newry Tramway was one of the first electric railways in the world. Its 3ft-gauge line ran about three miles from beside the Great Northern's Edward Street station in Newry, under the arches of the Craigmore Viaduct and past Millvale, up to Bessbrook, the model village built around the Richardson family's flax mill.",
+  "history": "The Richardsons' Bessbrook Spinning Company built the line mostly on its own land, to carry workers, coal and flax between the railway at Newry and the mill. Construction began in 1883, the company was incorporated in 1884, and the line opened on 1 October 1885. The electrical engineer Edward Hopkinson designed the system: water from the Camlough River drove a turbine and generators at Millvale, and the current was picked up from a centre rail, which was left out at level crossings. The line climbed steadily all the way to Bessbrook and had reversing loops at each end.",
+  "closure": "The tramway closed on 12 January 1948.",
+  "stations": [
+    {
+      "name": "Newry Edward Street",
+      "status": "closed",
+      "notes": "Opened 1 March 1854; closed 4 January 1965. Terminus of the Bessbrook tramway."
+    },
+    {
+      "name": "Craigmore",
+      "status": "closed",
+      "notes": "Beneath the Craigmore Viaduct. Position approximate."
+    },
+    {
+      "name": "Millvale",
+      "status": "closed",
+      "notes": "Site of the tramway's power house. Position approximate."
+    },
+    {
+      "name": "Bessbrook (Tramway)",
+      "status": "closed",
+      "notes": "Terminus by the Bessbrook mill. Opened 1 October 1885; closed 12 January 1948."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1883,
+      "event": "Construction begins"
+    },
+    {
+      "year": 1884,
+      "event": "Bessbrook and Newry Tramway Company incorporated"
+    },
+    {
+      "year": 1885,
+      "event": "Tramway opens on 1 October"
+    },
+    {
+      "year": 1886,
+      "event": "Electric working passes its six-month trial"
+    },
+    {
+      "year": 1948,
+      "event": "Tramway closes on 12 January"
+    }
+  ],
+  "colour": "#ffb300",
+  "sources": [
+    {
+      "name": "Wikipedia: Bessbrook and Newry Tramway",
+      "url": "https://en.wikipedia.org/wiki/Bessbrook_and_Newry_Tramway"
+    },
+    {
+      "name": "Railscot: Irish railways chronology",
+      "url": "http://www.railscot.co.uk/Ireland/Irish_railways.pdf"
+    },
+    {
+      "name": "Route: Madfly2, Wikimedia Commons (CC BY 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/Data:Bessbrook_and_Newry_Tramway.map"
+    }
+  ]
+}

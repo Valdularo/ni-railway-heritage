@@ -1,0 +1,36 @@
+{
+  "id": "ncc-wt",
+  "name": "NCC Class WT \"Jeeps\"",
+  "type": "Steam Tank Locomotive",
+  "manufacturer": "LMS Derby Works",
+  "operator": "Northern Counties Committee (LMS) → UTA → NIR",
+  "era": "steam",
+  "introduced": 1946,
+  "retired": 1971,
+  "status": "preserved",
+  "number_built": "18",
+  "fleet_numbers": "1–10, 50–57",
+  "summary": "Eighteen 2-6-4 tank engines from Derby, the last steam engines in main-line service anywhere in the British Isles. No. 4 is kept by the RPSI at Whitehead.",
+  "lines": ["belfast-larne", "coleraine-portrush", "belfast-derry", "belfast-newry", "enterprise"],
+  "overview": "The WT was a tank-engine version of the Class W Mogul, built at Derby to George Ivatt's design between 1946 and 1950. Because a tank engine runs equally well in either direction, it needed no turning at the end of a trip, which made it ideal for Larne commuter trains and short main-line runs. Railwaymen called them \"Jeeps\".",
+  "history": "The WTs first worked Larne, Portrush and some Derry trains. After the Ulster Transport Authority took over the former GNR lines in 1958 they also ran from Belfast to Portadown and Dundalk. Their last big job, from 1966 to 1970, was hauling some 7,600 trains of spoil from Magheramorne to Greencastle for motorway building, with an engine at each end of every train. The last one in traffic ran on 22 October 1970, after British Railways steam had ended in 1968 and CIÉ steam in 1962. No. 4 was saved by the Railway Preservation Society of Ireland, which ran it on main-line specials for decades. It is now under overhaul at Whitehead.",
+  "specifications": {
+    "wheel_arrangement": "2-6-4T",
+    "top_speed": "over 70 mph",
+    "coal_consumption": "about one ton every 40 miles"
+  },
+  "preserved": [
+    { "number": "4", "location": "Railway Preservation Society of Ireland, Whitehead, County Antrim", "notes": "One of seven given an extended bunker in the 1960s; under overhaul since 2020." }
+  ],
+  "sources": [
+    { "title": "NCC Class WT — Wikipedia", "url": "https://en.wikipedia.org/wiki/NCC_Class_WT" }
+  ],
+  "commons_category": "NCC Class WT 4",
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Steam_train_at_Cullybackey_station_-_geograph.org.uk_-_2407352.jpg", "caption": "Steam train at Cullybackey station (1974)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train_at_Cullybackey_station_-_geograph.org.uk_-_2407352.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Steam_train_leaving_Whitehead_%28geograph_3570038%29.jpg/960px-Steam_train_leaving_Whitehead_%28geograph_3570038%29.jpg", "caption": "Steam train leaving Whitehead (2002)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Steam_train_leaving_Whitehead_(geograph_3570038).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/UTA_4_at_Londonderry_Waterside_Station_-_geograph.org.uk_-_344960.jpg", "caption": "UTA 4 at Londonderry Waterside Station (2006)", "credit": {"author": "Wilson Adams", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:UTA_4_at_Londonderry_Waterside_Station_-_geograph.org.uk_-_344960.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Live_steam_-_geograph.org.uk_-_4961220.jpg/960px-Live_steam_-_geograph.org.uk_-_4961220.jpg", "caption": "Live steam (2016)", "credit": {"author": "Robert Ashby", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Live_steam_-_geograph.org.uk_-_4961220.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

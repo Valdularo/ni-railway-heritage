@@ -1,0 +1,15 @@
+{
+  "id": "smyths-siding",
+  "name": "Smyth's Siding",
+  "opened": "c. 1903",
+  "closed": "c. 1937",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Scarva–Banbridge"],
+  "overview": "Smyth's Siding was a passenger halt on the Banbridge Junction line between Lenaderg and Banbridge. It was close to the Smyth family's Milltown bleach works at Lenaderg; John Smyth was one of the railway's first shareholders.",
+  "history": "Sources disagree on the dates. Railscot gives an opening in 1903 and a closure to passengers in 1937, both uncertain; Butt's Directory of Railway Stations has it open by 1904 and closed some time after 1929. The line itself closed in 1955. The exact site of the halt is not recorded in the sources used here, so the map marker is placed halfway between Lenaderg and Banbridge.",
+  "address": "near Lenaderg, County Down",
+  "lat": 54.363327,
+  "lng": -6.280529,
+  "wikidata": "Q7546756"
+}

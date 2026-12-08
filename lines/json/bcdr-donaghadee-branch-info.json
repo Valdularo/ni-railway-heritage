@@ -67,5 +67,22 @@
       "event": "Line closes on 24 April"
     }
   ],
-  "company_id": "bcdr"
+  "company_id": "bcdr",
+  "trains": [
+    {
+      "id": "bcdr-early"
+    },
+    {
+      "id": "bcdr-0-6-0"
+    },
+    {
+      "id": "bcdr-2-4-2t"
+    },
+    {
+      "id": "bcdr-4-4-2t"
+    },
+    {
+      "id": "bcdr-heavy-4-4-2t"
+    }
+  ]
 }

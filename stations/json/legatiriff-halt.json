@@ -1,13 +1,16 @@
 {
   "id": "legatiriff-halt",
   "name": "Legatiriff Halt",
-  "opened": 1871,
-  "closed": 2003,
+  "opened": "1936",
+  "closed": "12 September 1960",
   "status": "closed",
   "operator": "Translink NI Railways",
   "lines": ["Antrim–Lisburn Line"],
   "overview": "Legatiriff Halt was a small rural stopping point on the Antrim–Lisburn line, situated between Glenavy and Ballinderry in the west Antrim countryside. As a halt rather than a full station, it had minimal infrastructure and served the scattered rural population of the surrounding townlands.",
-  "history": "Legatiriff Halt provided a basic stopping point for passengers in the sparsely populated countryside between Glenavy and Ballinderry. Rural halts of this type were common on cross-country branches in Ireland, where the dispersed nature of rural settlement made it impractical to build full stations at every community. The halt closed in 2003 alongside all other stations on the Antrim–Lisburn branch when Translink withdrew passenger services.",
+  "history": "Legatiriff Halt was opened by the GNR(I) in 1936 to serve scattered farms about a mile north of Ballinderry, beside the Lough Road bridge. It was a basic stop: a timber platform on the east side of the line, with an old goods van and a grounded carriage body for shelter. Local trains between Belfast Great Victoria Street and Antrim called here; in 1956 there were four to Antrim, one to Crumlin and six towards Belfast on weekdays, and no Sunday trains. The halt passed to the Ulster Transport Authority in 1958 and closed on 12 September 1960. The branch reopened to passengers in 1974, but Legatiriff did not, and nothing remains.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/l/legatiriff_halt/index.shtml", "by": "Les Fifoot & Paul Wright" }
+  ],
   "lat": 54.55969,
   "lng": -6.21604,
   "wikidata": "Q110722831",

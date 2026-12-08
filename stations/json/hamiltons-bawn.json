@@ -1,0 +1,15 @@
+{
+  "id": "hamiltons-bawn",
+  "name": "Hamilton's Bawn",
+  "opened": "25 August 1864",
+  "closed": "1 February 1933",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Goraghwood–Markethill–Armagh"],
+  "overview": "Hamilton's Bawn station served the village of Hamiltonsbawn, the last stop before Armagh on the line from Goraghwood.",
+  "history": "The Newry and Armagh Railway opened the station on 25 August 1864. On 12 June 1889 a packed Sunday school excursion from Armagh stalled on the steep climb towards Hamilton's Bawn; when the train was divided, the rear carriages ran back down the hill and collided with a following train, killing 80 people. The Great Northern Railway (Ireland) had taken the line over in 1879. The station closed on 1 February 1933, when passenger trains ended.",
+  "address": "County Armagh",
+  "lat": 54.346482,
+  "lng": -6.543368,
+  "wikidata": "Q111016662"
+}

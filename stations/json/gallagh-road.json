@@ -1,0 +1,15 @@
+{
+  "id": "gallagh-road",
+  "name": "Gallagh Road",
+  "opened": "1 March 1881",
+  "closed": "1 February 1924",
+  "status": "closed",
+  "operator": "Londonderry and Lough Swilly Railway",
+  "lines": ["Londonderry & Lough Swilly Railway"],
+  "overview": "Gallagh Road station served the north-western edge of Derry on the Lough Swilly line, close to what became the border.",
+  "history": "The Londonderry and Lough Swilly Railway opened the station on 1 March 1881. It closed on 1 February 1924, not long after partition put the border just beyond it.",
+  "address": "County Londonderry",
+  "lat": 55.028764,
+  "lng": -7.345843,
+  "wikidata": "Q5518816"
+}

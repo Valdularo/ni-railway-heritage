@@ -1,0 +1,19 @@
+{
+  "id": "newry-dublin-bridge",
+  "name": "Newry Dublin Bridge",
+  "opened": "2 September 1861",
+  "closed": "4 January 1965",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["GNR(I) Goraghwood–Warrenpoint"],
+  "overview": "Dublin Bridge was the Warrenpoint line's station in Newry, on the south side of the town by the Newry River.",
+  "history": "The station opened on 2 September 1861, when the short connecting line across the Newry Canal joined the Warrenpoint railway to the line from Goraghwood, and it replaced the original terminus at Kilmorey Street. The Warrenpoint company was absorbed by the Great Northern Railway (Ireland) in 1886. The station passed to the Ulster Transport Authority in 1958 and closed with the line on 4 January 1965.",
+  "address": "County Down",
+  "lat": 54.171117,
+  "lng": -6.338783,
+  "wikidata": "Q111015629",
+  "commons_files": ["Former Dublin Bridge station, Newry - geograph.org.uk - 622550.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Former_Dublin_Bridge_station%2C_Newry_-_geograph.org.uk_-_622550.jpg", "caption": "Former Dublin Bridge station, Newry (1982)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Dublin_Bridge_station,_Newry_-_geograph.org.uk_-_622550.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

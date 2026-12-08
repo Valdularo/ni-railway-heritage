@@ -19,7 +19,8 @@
 //   history      string   — full history paragraph
 //   logo         string?  — filename under images/companies/
 //   large_logo   boolean? — if true, applies a wider CSS class to the logo
-//   lines        array?   — [{ id, name }] linked lines
+//   lines        array?   — [{ id, name, years? }] lines the company ran;
+//                            years = when it ran them, if not the whole life
 //   images       array?   — [{ file, caption }] gallery images
 //   timeline     array    — [{ year, event }] chronological events
 // -------------------------------------------------------
@@ -33,7 +34,7 @@ if (!companyId) {
   document.getElementById('company-content').innerHTML = '<p class="error">No company specified.</p>';
 } else {
   // Fetch the JSON data file for this company
-  fetch('companies/json/' + companyId + '.json')
+  fetch('companies/json/' + companyId + '.json', { cache: 'no-cache' })
     .then(function(r) {
       if (!r.ok) throw new Error('Company not found');
       return r.json();
@@ -52,6 +53,54 @@ if (!companyId) {
       document.getElementById('company-content').innerHTML =
         '<p class="error">Could not load company information.</p>';
     });
+}
+
+// -------------------------------------------------------
+// buildLinesOperated(lines)
+// -------------------------------------------------------
+function buildLinesOperated(lines) {
+  if (!lines || lines.length === 0) return '';
+  const all = [].concat(LINES_CONFIG.current, LINES_CONFIG.historical, LINES_CONFIG.tramway);
+  const items = lines.map(function(l) {
+    const cfg = all.find(function(c) { return c.id === l.id; }) || {};
+    const open = LINES_CONFIG.current.some(function(c) { return c.id === l.id; });
+    const closed = (cfg.sub || '').match(/Closed (?:to passengers )?(\d{4})/);
+    return {
+      id: l.id,
+      name: cfg.name || l.name,
+      colour: cfg.colour || '#888',
+      open: open,
+      years: l.years,
+      // The year in LINES_CONFIG is often when passenger trains stopped,
+      // and goods could run on for years, so it is left out when the
+      // company's own years are shown, to avoid an apparent clash.
+      status: open ? 'Open' : (closed && !l.years ? 'Closed ' + closed[1] : 'Closed')
+    };
+  });
+
+  function itemHtml(it) {
+    return '<a class="line-train-item company-line-item" href="line.html?id=' + encodeURIComponent(it.id) + '">' +
+      '<span class="company-line-dot" style="background:' + escapeHtml(it.colour) + '"></span>' +
+      '<span class="line-train-name">' + escapeHtml(it.name) + '</span>' +
+      (it.years ? '<span class="company-line-years" title="Years this company ran the line">Ran it ' + escapeHtml(it.years) + '</span>' : '') +
+      '<span class="line-train-years' + (it.open ? ' is-open' : '') + '">' + escapeHtml(it.status) + '</span>' +
+      '<span class="line-train-arrow">→</span>' +
+    '</a>';
+  }
+
+  const openItems = items.filter(function(it) { return it.open; });
+  const closedItems = items.filter(function(it) { return !it.open; });
+  function group(title, list) {
+    if (list.length === 0) return '';
+    return (openItems.length && closedItems.length ? '<h3 class="line-trains-sub">' + title + '</h3>' : '') +
+      '<div class="line-trains-list">' + list.map(itemHtml).join('') + '</div>';
+  }
+
+  return '<section class="line-section lines-operated">' +
+    '<h2>Lines Operated</h2>' +
+    group('Still open', openItems) +
+    group('Closed', closedItems) +
+  '</section>';
 }
 
 // -------------------------------------------------------
@@ -88,20 +137,11 @@ function buildPage(d) {
     ? '<span>Year of Closure: <strong>' + d.year_closure + '</strong></span>'
     : '';
 
-  // Linked lines section (optional — only if the JSON includes a lines array)
-  const linesHtml = d.lines && d.lines.length > 0
-    ? '<section class="line-section lines-operated">' +
-      '<h2>Lines Operated</h2>' +
-      '<div class="line-trains-list">' +
-      d.lines.map(function(line) {
-        return '<a class="line-train-item" href="line.html?id=' + line.id + '">' +
-          '<span class="line-train-name">' + line.name + '</span>' +
-          '<span class="line-train-arrow">→</span>' +
-          '</a>';
-      }).join('') +
-      '</div>' +
-      '</section>'
-    : '';
+  // Lines the company ran, split into those still open and those
+  // closed. Name, colour and status come from LINES_CONFIG, so the
+  // list stays in step with the line pages. A `years` value is
+  // shown when the company only ran the line for part of its life.
+  const linesHtml = buildLinesOperated(d.lines);
 
   // Company logo — large_logo flag widens the image via a CSS modifier class
   const logoClass = d.large_logo ? 'company-hero-logo company-hero-logo--large' : 'company-hero-logo';

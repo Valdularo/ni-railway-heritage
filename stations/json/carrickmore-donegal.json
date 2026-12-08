@@ -1,0 +1,18 @@
+{
+  "id": "carrickmore-donegal",
+  "name": "Carrickmore (Donegal)",
+  "opened": "19 April 1847",
+  "closed": "1 February 1858",
+  "status": "closed",
+  "operator": "Londonderry and Enniskillen Railway",
+  "lines": ["GNR(I) Portadown–L/Derry"],
+  "overview": "Carrickmore was a short-lived stop on the line between Strabane and Derry, in the townland of Carrickmore in County Donegal. It is not the same as Carrickmore station in County Tyrone.",
+  "history": "The Londonderry and Enniskillen Railway opened the station on 19 April 1847, as one of three intermediate stops on its first section from Derry to Strabane. It was in a remote spot about a mile east of the village it was named after, and no maps or photographs of it are known. In 1850 it had four trains each way, including the 'Dublin Mail' and 'Sligo Mail', which connected with road coaches at Strabane. Traffic was very light, and once Porthall opened 1¾ miles to the south in 1848 there was little reason to keep both. Disused Stations says regular trains stopped calling on 1 February 1853 and that the station then served only as a request stop on market days until it closed completely in 1861. Other sources give 1858 as the closing date. Either way it was gone long before the line became part of the GNR(I)'s 'Derry Road', which closed on 15 February 1965.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/c/carrickmore/index.shtml", "by": "Jim McBride & Paul Wright" }
+  ],
+  "address": "County Donegal",
+  "lat": 54.897006,
+  "lng": -7.455506,
+  "wikidata": "Q5046178"
+}

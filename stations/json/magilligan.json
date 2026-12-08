@@ -1,0 +1,23 @@
+{
+  "id": "magilligan",
+  "name": "Magilligan",
+  "opened": "1 November 1853",
+  "closed": "17 October 1976",
+  "status": "closed",
+  "operator": "Northern Ireland Railways",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Magilligan station served the Magilligan peninsula, between Downhill and Bellarena.",
+  "history": "The Londonderry and Coleraine Railway opened the station on 1 November 1853. In 1855 a short-lived horse-drawn tramway ran from here to Magilligan Point, lasting only from July to October. The Belfast & Northern Counties Railway, which leased the line from 1861, put up a station building designed by John Lanyon between 1873 and 1875. The line then passed through the Midland Railway's Northern Counties Committee, the LMS and the Ulster Transport Authority to Northern Ireland Railways. Near the end, the station was used by people visiting HMP Magilligan. It closed on 17 October 1976, though trains made at least one unadvertised stop afterwards, collecting a group of children on 14 July 1993. The listed building, with its signal cabin built into the west end, stood empty for years before being converted into a guest house. Trains still pass on the Coleraine–Derry line.",
+  "sources": [
+    { "name": "Disused Stations", "url": "http://www.disused-stations.org.uk/m/magilligan/index.shtml", "by": "Nick Catford" }
+  ],
+  "address": "Magilligan, County Londonderry",
+  "lat": 55.151823,
+  "lng": -6.891213,
+  "wikidata": "Q15243628",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Magilligan_Railway_Station_-_geograph.org.uk_-_791666.jpg", "caption": "Magilligan Railway Station (2008)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Magilligan_Railway_Station_-_geograph.org.uk_-_791666.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/The_train_now_passing_._._._-_geograph.org.uk_-_213481.jpg", "caption": "The train now passing . . . (2006)", "credit": {"author": "Aubrey Dale", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:The_train_now_passing_._._._-_geograph.org.uk_-_213481.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Former_railway_station%2C_Magilligan_%28geograph_1859733%29.jpg", "caption": "Former railway station, Magilligan (2010)", "credit": {"author": "Rossographer", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_station,_Magilligan_(geograph_1859733).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

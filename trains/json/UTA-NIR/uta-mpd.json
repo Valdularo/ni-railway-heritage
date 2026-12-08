@@ -1,0 +1,37 @@
+{
+  "id": "uta-mpd",
+  "name": "UTA Multi-Purpose Diesels (MPD)",
+  "type": "Diesel Multiple Unit",
+  "manufacturer": "Ulster Transport Authority (converted from steam-hauled coaches)",
+  "operator": "Ulster Transport Authority → NIR",
+  "era": "modern",
+  "introduced": 1957,
+  "retired": 1983,
+  "status": "scrapped",
+  "number_built": "30 power cars, 18 trailers",
+  "fleet_numbers": "36–65 (power cars)",
+  "summary": "Railcars built for the Belfast–Derry main line that were powerful enough to haul goods trains as well, which is why they were called \"Multi-Purpose\".",
+  "lines": ["belfast-derry", "belfast-larne"],
+  "overview": "The MED was fine for the short Bangor run but not for the 94-mile Derry line, where trains had to reach 68 mph. The UTA developed the Multi-Purpose Diesel, again rebuilt from existing coaches but with one larger engine per power car driving through a torque converter. That gave enough pulling power for MPDs, usually in pairs, to haul goods trains on the old NCC lines in place of steam engines.",
+  "history": "The MPDs were built between 1957 and 1962. The first ten power cars were for Derry expresses, sometimes four power cars and a restaurant car together, and the rest for Belfast locals. No. 58 was written off after a level-crossing crash only six weeks into service in 1958. The troublesome Leyland engines were replaced with AEC or Rolls-Royce engines in the mid-1960s. The 80 Class replaced them in the 1970s, and the last power car went in 1983. Buffet car 87 is preserved by the RPSI, and driving trailer 728 is at the Downpatrick and County Down Railway.",
+  "specifications": {
+    "engine": "Leyland 275 hp, later AEC 260 hp or Rolls-Royce 275 hp",
+    "transmission": "hydraulic (torque converter)",
+    "top_speed": "68 mph (110 km/h)"
+  },
+  "preserved": [
+    { "number": "87 (ex-550)", "location": "Railway Preservation Society of Ireland", "notes": "Buffet car, in LMS NCC livery." },
+    { "number": "728", "location": "Downpatrick and County Down Railway", "notes": "Former MPD driving trailer." }
+  ],
+  "sources": [
+    { "title": "UTA MPD — Wikipedia", "url": "https://en.wikipedia.org/wiki/UTA_MPD" }
+  ],
+  "individual_locomotives": [],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/MPD_train_at_Lurgan_station_-_geograph.org.uk_-_2437046.jpg", "caption": "MPD train at Lurgan station (1972)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MPD_train_at_Lurgan_station_-_geograph.org.uk_-_2437046.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/MPD_train_leaving_Ballymoney_-_geograph.org.uk_-_2358264.jpg", "caption": "MPD train leaving Ballymoney (1975)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MPD_train_leaving_Ballymoney_-_geograph.org.uk_-_2358264.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Train_at_Mount_station_-_1978_%281%29_%28geograph_3793207%29.jpg", "caption": "Train at Mount station - 1978 (1)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Train_at_Mount_station_-_1978_(1)_(geograph_3793207).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Withdrawn_rolling_stock%2C_Antrim_station_%282%29_-_geograph.org.uk_-_1150889.jpg", "caption": "Withdrawn rolling stock, Antrim station (2) (1983)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Withdrawn_rolling_stock,_Antrim_station_(2)_-_geograph.org.uk_-_1150889.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ],
+  "commons_category": "UTA MPD"
+}

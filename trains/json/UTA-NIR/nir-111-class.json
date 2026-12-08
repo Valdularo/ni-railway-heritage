@@ -1,0 +1,33 @@
+{
+  "id": "nir-111-class",
+  "name": "NIR 111 Class locomotives",
+  "type": "Diesel Locomotive",
+  "manufacturer": "General Motors Electro-Motive Division, La Grange, Illinois",
+  "operator": "Northern Ireland Railways",
+  "era": "modern",
+  "introduced": 1981,
+  "retired": null,
+  "status": "active",
+  "number_built": "3",
+  "fleet_numbers": "111–113 (now 8111–8113)",
+  "summary": "Three American diesels that hauled the Enterprise from 1981 until 1997, named after the three companies that built NIR's lines. They are still used on engineering trains.",
+  "lines": [
+    "enterprise"
+  ],
+  "overview": "The 111 Class (later reclassified 110) is identical to Iarnród Éireann's 071 Class, a General Motors Co-Co diesel-electric. NIR named its three Great Northern, Northern Counties and Belfast & County Down, after the companies whose lines make up its network.",
+  "history": "The first two arrived in December 1980 and entered service in February 1981, replacing the 101 Class on the Enterprise with second-hand Mark 2 coaches. The third followed in 1984. The new De Dietrich Enterprise and its 201 Class locomotives replaced them in 1997. A plan to use them in push-pull trains came to nothing. They no longer haul passengers, but they are still in NIR service for shunting and engineering work.",
+  "specifications": {
+    "model": "EMD JT22CW",
+    "wheel_arrangement": "Co-Co",
+    "engine": "EMD 12-645E3B",
+    "gauge": "5 ft 3 in (Irish gauge)"
+  },
+  "sources": [
+    {
+      "title": "CIÉ 071 Class — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CIÉ_071_Class"
+    }
+  ],
+  "individual_locomotives": [],
+  "images": []
+}

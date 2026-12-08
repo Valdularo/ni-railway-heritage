@@ -7,14 +7,6 @@
   "lines": ["Belfast-Newry"],
   "overview": "Moira is a station on the Belfast to Newry line, serving the village of Moira in County Down. The village is known for its historic demesne and castle ruins and is a popular commuter village for Belfast and Lisburn.",
   "history": "Moira station has served the village since the expansion of the Ulster Railway in the early 1840s. The village itself has historic connections to the Battle of Moira fought nearby in 637 AD.",
-  "facilities": {
-    "ticket_office": false,
-    "waiting_room": true,
-    "car_park": true,
-    "bicycle_storage": false,
-    "accessibility": true,
-    "toilets": false
-  },
   "connections": "Local bus connections to Lisburn and Lurgan.",
   "address": "Moira, County Down",
   "lat": 54.4921069,
@@ -25,5 +17,6 @@
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Moira_railway_station_%28geograph_2423550%29.jpg", "caption": "Moira railway station (1971)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Moira_railway_station_(geograph_2423550).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Light_engine%2C_Moira_station_-_geograph.org.uk_-_944848.jpg", "caption": "Light engine, Moira station (2008)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Light_engine,_Moira_station_-_geograph.org.uk_-_944848.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
     { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Buildings%2C_Moira_Railway_Station_-_geograph.org.uk_-_5917223.jpg/960px-Buildings%2C_Moira_Railway_Station_-_geograph.org.uk_-_5917223.jpg", "caption": "Buildings, Moira Railway Station (2018)", "credit": {"author": "Kenneth Allen", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Buildings,_Moira_Railway_Station_-_geograph.org.uk_-_5917223.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
-  ]
+  ],
+  "timetable_url": "https://www.translink.co.uk/timetables?LocationId=10000042&Name=Moira,%20Moira%20Train%20Station&LocationType=&TransportMode=Train&page=1"
 }

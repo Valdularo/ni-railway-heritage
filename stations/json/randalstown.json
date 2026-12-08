@@ -1,0 +1,18 @@
+{
+  "id": "randalstown",
+  "name": "Randalstown",
+  "opened": "11 April 1848",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Cookstown Branch"],
+  "overview": "Randalstown station served the town of Randalstown, the first stop on the Cookstown branch.",
+  "history": "The Belfast and Ballymena Railway opened a station at Randalstown on 11 April 1848, as the end of a short branch from the main line at Drumsough. When the branch was extended to Cookstown, a new station was opened slightly further south on 10 November 1856. Its buildings were designed by the architect Charles Lanyon. The Ulster Transport Authority withdrew passenger trains on 28 August 1950, and goods traffic ended on 1 October 1959.",
+  "address": "County Antrim",
+  "lat": 54.749554,
+  "lng": -6.312239,
+  "wikidata": "Q7291636",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Former_railway_viaduct_at_Randalstown_%281%29_-_geograph.org.uk_-_347159.jpg", "caption": "Former railway viaduct at Randalstown (1) (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_viaduct_at_Randalstown_(1)_-_geograph.org.uk_-_347159.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

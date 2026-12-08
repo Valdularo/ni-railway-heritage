@@ -8,13 +8,30 @@
         "status": "open",
         "type": "station",
         "line": "antrim-lisburn",
-        "notes": "Northern terminus of the line; connects with the Belfast\u2013Londonderry main line. Still served by Translink NI Railways."
+        "notes": "Northern terminus of the line; connects with the Belfast–Londonderry main line. Still served by Translink NI Railways. The Great Northern Railway had its own Antrim station here, opened 13 November 1871 and closed 12 September 1960."
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.2112,
-          54.7176
+          -6.2114756,
+          54.7180968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Millar's Bridge Halt",
+        "status": "closed",
+        "type": "halt",
+        "line": "antrim-lisburn",
+        "notes": "Opened 2 May 1938; closed 12 September 1960. No platform."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.225604,
+          54.679965
         ]
       }
     },
@@ -25,7 +42,7 @@
         "status": "closed",
         "type": "halt",
         "line": "antrim-lisburn",
-        "notes": "Halt near the Aldergrove area, close to Belfast International Airport. Closed 2003."
+        "notes": "Original 1871 station near the aerodrome, later Belfast International Airport. Closed 1960."
       },
       "geometry": {
         "type": "Point",
@@ -76,7 +93,7 @@
         "status": "closed",
         "type": "halt",
         "line": "antrim-lisburn",
-        "notes": "Small rural halt between Glenavy and Ballinderry. Closed 2003."
+        "notes": "Timber-platform halt opened by the GNR in 1936. Closed 1960."
       },
       "geometry": {
         "type": "Point",
@@ -110,7 +127,7 @@
         "status": "closed",
         "type": "halt",
         "line": "antrim-lisburn",
-        "notes": "Halt on the southern section of the line approaching Lisburn. Closed 2003."
+        "notes": "Halt opened by the GNR in 1933. Closed 1960."
       },
       "geometry": {
         "type": "Point",
@@ -127,7 +144,7 @@
         "status": "closed",
         "type": "halt",
         "line": "antrim-lisburn",
-        "notes": "Halt close to Knockmore on the outskirts of Lisburn. Closed 2003."
+        "notes": "Original 1871 station 1¾ miles from Knockmore Junction. Closed 1960."
       },
       "geometry": {
         "type": "Point",
@@ -144,7 +161,7 @@
         "status": "closed",
         "type": "junction",
         "line": "antrim-lisburn",
-        "notes": "Junction with the Belfast\u2013Dublin main line where the Antrim\u2013Lisburn branch diverged. Closed 2003."
+        "notes": "NIR station by Knockmore Junction, open 1974–2005."
       },
       "geometry": {
         "type": "Point",

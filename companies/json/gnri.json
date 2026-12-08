@@ -40,8 +40,24 @@
   "logo": "Logo_GNRI.jpg",
   "lines": [
     {
+      "id": "belfast-newry",
+      "name": "Belfast–Newry",
+      "years": "1876–1958"
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise — Belfast–Dublin",
+      "years": "1876–1958"
+    },
+    {
+      "id": "antrim-lisburn",
+      "name": "Antrim–Lisburn Line",
+      "years": "1876–1958"
+    },
+    {
       "id": "gnri-portadown-derry",
-      "name": "GNR(I) Portadown–L/Derry"
+      "name": "GNR(I) Portadown–L/Derry",
+      "years": "1876–1958"
     },
     {
       "id": "gnri-omagh-enniskillen",
@@ -62,6 +78,44 @@
     {
       "id": "gnri-enniskillen-newtownbutler",
       "name": "GNR(I) Enniskillen–Newtownbutler"
+    },
+    {
+      "id": "gnri-knockmore-banbridge",
+      "name": "GNR(I) Knockmore–Banbridge"
+    },
+    {
+      "id": "gnri-scarva-banbridge",
+      "name": "GNR(I) Scarva–Banbridge"
+    },
+    {
+      "id": "gnri-banbridge-newcastle",
+      "name": "GNR(I) Banbridge–Newcastle"
+    },
+    {
+      "id": "gnri-goraghwood-warrenpoint",
+      "name": "GNR(I) Goraghwood–Warrenpoint"
+    },
+    {
+      "id": "gnri-goraghwood-armagh",
+      "name": "GNR(I) Goraghwood–Markethill–Armagh"
+    },
+    {
+      "id": "gnri-armagh-keady",
+      "name": "GNR(I) Armagh–Keady–Castleblayney"
+    },
+    {
+      "id": "gnri-bundoran-branch",
+      "name": "GNR(I) Bundoran Branch"
+    },
+    {
+      "id": "dngr-newry-greenore",
+      "name": "Dundalk, Newry & Greenore Railway",
+      "years": "1933–1951"
+    },
+    {
+      "id": "belfast-central-railway",
+      "name": "Belfast Central Railway",
+      "years": "1885–1958"
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "id": "carrichue",
+  "name": "Carrichue",
+  "opened": "29 December 1852",
+  "closed": "20 September 1954",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Belfast-L/Derry"],
+  "overview": "Carrichue station served the rural area of Carrichue, between Ballykelly and Eglinton.",
+  "history": "The Londonderry and Coleraine Railway opened the station on 29 December 1852. It closed on 20 September 1954.",
+  "address": "County Londonderry",
+  "lat": 55.047536,
+  "lng": -7.059914,
+  "wikidata": "Q5046128"
+}

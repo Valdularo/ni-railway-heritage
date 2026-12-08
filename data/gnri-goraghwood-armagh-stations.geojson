@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Goraghwood",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-armagh",
+        "notes": "Start of the GNR(I) Goraghwood–Markethill–Armagh."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.365028,
+          54.224129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Glen Anne",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-armagh",
+        "notes": "Opened as Loughgilly 25 August 1864; renamed 1924; closed 1 February 1933."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.46675,
+          54.274479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Markethill",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-armagh",
+        "notes": "Opened 25 August 1864; closed to passengers 1 February 1933, goods 1955."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.523795,
+          54.296115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hamilton's Bawn",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-armagh",
+        "notes": "Opened 25 August 1864; closed 1 February 1933. Near the site of the 1889 Armagh rail disaster."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.543368,
+          54.346482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Armagh",
+        "status": "closed",
+        "type": "station",
+        "line": "gnri-goraghwood-armagh",
+        "notes": "Junction with the GNR(I) Goraghwood–Markethill–Armagh."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.657243,
+          54.35701
+        ]
+      }
+    }
+  ]
+}

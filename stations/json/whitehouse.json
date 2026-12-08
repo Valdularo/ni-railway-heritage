@@ -1,0 +1,20 @@
+{
+  "id": "whitehouse",
+  "name": "Whitehouse",
+  "opened": "11 April 1848",
+  "closed": "20 September 1954",
+  "status": "closed",
+  "operator": "Ulster Transport Authority",
+  "lines": ["Belfast-L/Derry", "Belfast-Larne"],
+  "overview": "Whitehouse station served the village of Whitehouse on the shore of Belfast Lough, between Greencastle and Whiteabbey.",
+  "history": "The Belfast and Ballymena Railway opened the station on 11 April 1848. It was moved to a new site in June 1906. The Ulster Transport Authority closed it to passengers on 20 September 1954.",
+  "address": "Whitehouse, County Antrim",
+  "lat": 54.656914,
+  "lng": -5.908798,
+  "wikidata": "Q7996095",
+  "commons_files": ["MV and PW train at Whitehouse, Newtownabbey (geograph 3382087).jpg", "Railway bridge, Whitehouse (2) - geograph.org.uk - 1754545.jpg"],
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Railway_bridge%2C_Whitehouse_%282%29_-_geograph.org.uk_-_1754545.jpg", "caption": "Railway bridge, Whitehouse (2) (2010)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Railway_bridge,_Whitehouse_(2)_-_geograph.org.uk_-_1754545.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/MV_and_PW_train_at_Whitehouse%2C_Newtownabbey_%28geograph_3382087%29.jpg", "caption": "MV and PW train at Whitehouse, Newtownabbey (1989)", "credit": {"author": "The Carlisle Kid", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:MV_and_PW_train_at_Whitehouse,_Newtownabbey_(geograph_3382087).jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

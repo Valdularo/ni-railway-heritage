@@ -1,0 +1,18 @@
+{
+  "id": "toome-bridge",
+  "name": "Toome Bridge",
+  "opened": "10 November 1856",
+  "closed": "28 August 1950",
+  "status": "closed",
+  "operator": "Northern Counties Committee",
+  "lines": ["NCC Cookstown Branch"],
+  "overview": "Toome Bridge station served Toome, where the line crossed the River Bann just below Lough Neagh into County Londonderry.",
+  "history": "The Belfast and Ballymena Railway opened the station on 10 November 1856, when it extended its Randalstown branch to Cookstown. The buildings were designed by Charles Lanyon. The Ulster Transport Authority withdrew passenger trains on 28 August 1950, and goods traffic ended on 1 October 1959.",
+  "address": "County Antrim",
+  "lat": 54.753233,
+  "lng": -6.461553,
+  "wikidata": "Q7824126",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Former_railway_bridge_at_Toome_-_geograph.org.uk_-_374157.jpg", "caption": "Former railway bridge at Toome (2007)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_railway_bridge_at_Toome_-_geograph.org.uk_-_374157.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

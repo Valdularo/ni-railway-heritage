@@ -1,0 +1,19 @@
+{
+  "id": "banbridge",
+  "name": "Banbridge",
+  "opened": "1 August 1863",
+  "closed": "30 April 1956",
+  "status": "closed",
+  "operator": "Great Northern Railway (Ireland)",
+  "lines": ["GNR(I) Knockmore–Banbridge", "GNR(I) Scarva–Banbridge", "GNR(I) Banbridge–Newcastle"],
+  "overview": "Banbridge was the meeting point of three Great Northern lines: from Lisburn, from Scarva on the Belfast–Dublin main line, and from Ballyroney towards Castlewellan and Newcastle.",
+  "history": "Banbridge's first station was opened by the Banbridge Junction Railway, on its branch from Scarva, on 23 March 1859. The Banbridge, Lisburn and Belfast Railway reached the town on 1 August 1863 with its own station, and the first station closed that October. Both companies became part of the Great Northern Railway (Ireland). The GNR Board closed the lines to Scarva and Newcastle on 2 May 1955, and the line to Lisburn on 30 April 1956. The lines in the town had been lifted by September 1959, and the engine shed is now an Ulsterbus depot. Reopening the line from Lisburn to Banbridge has since been proposed.",
+  "address": "County Down",
+  "lat": 54.352727,
+  "lng": -6.272447,
+  "wikidata": "Q4853995",
+  "images": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Former_Engine_Shed_-_geograph.org.uk_-_635454.jpg", "caption": "Former Engine Shed (2007)", "credit": {"author": "Alistair McCann", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Former_Engine_Shed_-_geograph.org.uk_-_635454.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Old_railway_goods_shed%2C_Banbridge_-_geograph.org.uk_-_1015218.jpg", "caption": "Old railway goods shed, Banbridge (1981)", "credit": {"author": "Albert Bridge", "license": "CC BY-SA 2.0", "source": "https://commons.wikimedia.org/wiki/File:Old_railway_goods_shed,_Banbridge_-_geograph.org.uk_-_1015218.jpg", "source_name": "Wikimedia Commons", "license_url": "https://creativecommons.org/licenses/by-sa/2.0"} }
+  ]
+}

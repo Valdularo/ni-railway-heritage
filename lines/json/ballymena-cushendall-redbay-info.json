@@ -99,5 +99,13 @@
       "event": "Goods traffic ends and the line closes"
     }
   ],
-  "company_id": "ballymena-cushendall-redbay"
+  "company_id": "ballymena-cushendall-redbay",
+  "trains": [
+    {
+      "id": "bcrb-locos"
+    },
+    {
+      "id": "bncr-class-s"
+    }
+  ]
 }
