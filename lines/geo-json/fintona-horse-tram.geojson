@@ -9,38 +9,60 @@
         "year_opened": 1853,
         "year_closed": 1957,
         "operator": "Great Northern Railway (Ireland)",
-        "description": "The short Fintona branch ran from Fintona Junction on the Omagh–Enniskillen line into the village of Fintona. From 1883 until the line closed in 1957, passengers were carried in a horse-drawn tram. The horse was always called \"Dick\"."
+        "description": "The short Fintona branch ran from Fintona Junction on the Omagh–Enniskillen line into the village of Fintona. From 1883 until the line closed in 1957, passengers were carried in a horse-drawn tram. The horse was always called \"Dick\".",
+        "source": "Route traced by Madfly2 on Wikimedia Commons (Data:Great Northern Railway (Ireland) network.map, CC BY 4.0).",
+        "attribution": "Route: <a href=\"https://commons.wikimedia.org/wiki/Data:Great_Northern_Railway_(Ireland)_network.map\" target=\"_blank\" rel=\"noopener\">Madfly2, Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>)"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -7.326423,
-            54.50452
+            -7.325286,
+            54.505412
           ],
           [
-            -7.326890927627363,
-            54.5038674145718
+            -7.326058,
+            54.504688
           ],
           [
-            -7.327089218994849,
-            54.50281852917678
+            -7.326544,
+            54.50404
           ],
           [
-            -7.327089218994849,
-            54.501634297668915
+            -7.326673,
+            54.503475
           ],
           [
-            -7.325475162359322,
-            54.500231353639236
+            -7.326716,
+            54.50281
           ],
           [
-            -7.322619766667512,
-            54.49840892183241
+            -7.32643,
+            54.502246
           ],
           [
-            -7.320307654226799,
-            54.49700301363484
+            -7.325915,
+            54.501565
+          ],
+          [
+            -7.324656,
+            54.500476
+          ],
+          [
+            -7.323683,
+            54.499762
+          ],
+          [
+            -7.322424,
+            54.499031
+          ],
+          [
+            -7.320479,
+            54.497893
+          ],
+          [
+            -7.319506,
+            54.497253
           ]
         ]
       }
