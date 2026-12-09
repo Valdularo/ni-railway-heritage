@@ -9,298 +9,593 @@
         "year_opened": 1875,
         "year_closed": 1940,
         "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay.",
+        "section": "Main line, Ballymena–Retreat and beyond",
+        "source": "Main line traced by Madfly2 on Wikimedia Commons (Data:Northern Counties Committee network.map, CC BY 4.0); continuation beyond Retreat from OpenStreetMap (ways 925735785–925735788, ODbL; small gaps bridged); Knockanally mineral branch from OpenStreetMap (way 730226154, ODbL); other mineral branches hand-drawn approximations.",
+        "attribution": "Route: <a href=\"https://commons.wikimedia.org/wiki/Data:Northern_Counties_Committee_network.map\" target=\"_blank\" rel=\"noopener\">Madfly2, Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>); beyond Retreat and Knockanally branch: &copy; <a href=\"https://www.openstreetmap.org/way/730226154\" target=\"_blank\" rel=\"noopener\">OpenStreetMap</a> contributors (<a href=\"https://opendatacommons.org/licenses/odbl/\" target=\"_blank\" rel=\"noopener\">ODbL</a>)"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -6.2846354,
-            54.8640702
+            -6.287656,
+            54.866063
           ],
           [
-            -6.286557324333209,
-            54.86477649193975
+            -6.28817,
+            54.866964
           ],
           [
-            -6.28787359683537,
-            54.865856026650505
+            -6.288502,
+            54.868049
           ],
           [
-            -6.288669583984822,
-            54.86735176209237
+            -6.288535,
+            54.868838
           ],
           [
-            -6.288584663178231,
-            54.8693622229363
+            -6.288256,
+            54.869578
           ],
           [
-            -6.285668273286126,
-            54.87352658542653
+            -6.286885,
+            54.871359
           ],
           [
-            -6.281950079750966,
-            54.87466562303064
+            -6.28568,
+            54.873073
           ],
           [
-            -6.276788523328439,
-            54.87653650652257
+            -6.284782,
+            54.873708
           ],
           [
-            -6.272983954863286,
-            54.878441770124624
+            -6.283605,
+            54.874204
           ],
           [
-            -6.271864279844877,
-            54.879650269937656
+            -6.280315,
+            54.875105
           ],
           [
-            -6.2699989303466745,
-            54.88021293026725
+            -6.279138,
+            54.875608
           ],
           [
-            -6.267637724768891,
-            54.880798001677476
+            -6.273506,
+            54.878143
           ],
           [
-            -6.265495219350547,
-            54.88164857361454
+            -6.272741,
+            54.878716
           ],
           [
-            -6.2634091339201445,
-            54.882580601830625
+            -6.271248,
+            54.87991
           ],
           [
-            -6.260584062977591,
-            54.883305497761114
+            -6.270095,
+            54.880371
           ],
           [
-            -6.255924760777609,
-            54.88423732036108
+            -6.268857,
+            54.880559
           ],
           [
-            -6.250138222117532,
-            54.885592021492954
+            -6.267607,
+            54.88072
           ],
           [
-            -6.24660353895552,
-            54.887481467437
+            -6.266514,
+            54.88123
           ],
           [
-            -6.242991496428599,
-            54.89107744296487
+            -6.265543,
+            54.881802
           ],
           [
-            -6.240938855836408,
-            54.89355937874427
+            -6.264075,
+            54.882542
           ],
           [
-            -6.240378727502523,
-            54.896160237835716
+            -6.261683,
+            54.883199
           ],
           [
-            -6.239874728331898,
-            54.89862798021997
+            -6.251318,
+            54.885517
           ],
           [
-            -6.240095755088779,
-            54.901335700273535
+            -6.249679,
+            54.88611
           ],
           [
-            -6.240539553550622,
-            54.9040726670176
+            -6.248234,
+            54.886815
           ],
           [
-            -6.24031590937162,
-            54.906169745234564
+            -6.24577,
+            54.888337
           ],
           [
-            -6.241155811047767,
-            54.90771665080064
+            -6.24446,
+            54.889259
           ],
           [
-            -6.241578960957321,
-            54.91110635976386
+            -6.243464,
+            54.89046
           ],
           [
-            -6.243023196318729,
-            54.913694383835605
+            -6.241413,
+            54.892561
           ],
           [
-            -6.244926062200664,
-            54.915994059914595
+            -6.240891,
+            54.893503
           ],
           [
-            -6.247585653900236,
-            54.918628069831016
+            -6.240539,
+            54.894788
           ],
           [
-            -6.249615900992059,
-            54.92056644256925
+            -6.239556,
+            54.898808
           ],
           [
-            -6.252145784884305,
-            54.92234293759279
+            -6.239374,
+            54.900246
           ],
           [
-            -6.2545573031317465,
-            54.925077139254796
+            -6.239422,
+            54.901328
           ],
           [
-            -6.2551063801277875,
-            54.926200514710246
+            -6.239592,
+            54.902298
           ],
           [
-            -6.255614160019253,
-            54.92746339726588
+            -6.239993,
+            54.904273
           ],
           [
-            -6.255301814312819,
-            54.93107869532648
+            -6.240211,
+            54.90622
           ],
           [
-            -6.254935666040565,
-            54.93390587094237
+            -6.240406,
+            54.907106
           ],
           [
-            -6.25492286975464,
-            54.93580708490623
+            -6.241753,
+            54.912158
           ],
           [
-            -6.255313156475343,
-            54.93769049966426
+            -6.242238,
+            54.913253
           ],
           [
-            -6.255155529498725,
-            54.93881736536605
+            -6.243756,
+            54.915451
           ],
           [
-            -6.252773093719294,
-            54.940615774266234
+            -6.24486,
+            54.916818
           ],
           [
-            -6.2493812054752125,
-            54.942914747070404
+            -6.245892,
+            54.9179
           ],
           [
-            -6.24721252583566,
-            54.94482806309151
+            -6.247761,
+            54.919344
           ],
           [
-            -6.244048934965463,
-            54.947085872677576
+            -6.249897,
+            54.921325
           ],
           [
-            -6.2391174208649,
-            54.949791001533754
+            -6.254388,
+            54.925343
           ],
           [
-            -6.234586372348843,
-            54.952360504914594
+            -6.254983,
+            54.926208
           ],
           [
-            -6.232958626614287,
-            54.95365479766792
+            -6.255481,
+            54.927603
           ],
           [
-            -6.230029149611575,
-            54.9566265031024
+            -6.255954,
+            54.929116
           ],
           [
-            -6.226177758372926,
-            54.9609753677652
+            -6.255894,
+            54.930427
           ],
           [
-            -6.222804482908374,
-            54.96496714570935
+            -6.255554,
+            54.932296
           ],
           [
-            -6.220632895022019,
-            54.966946191191994
+            -6.255133,
+            54.935479
           ],
           [
-            -6.217090359593643,
-            54.969747641003465
+            -6.25502,
+            54.936383
           ],
           [
-            -6.2138261433841295,
-            54.9716376453176
+            -6.255153,
+            54.937101
           ],
           [
-            -6.205295964691928,
-            54.97845991763279
+            -6.255602,
+            54.938091
           ],
           [
-            -6.20068086784332,
-            54.980286760550285
+            -6.255687,
+            54.938656
           ],
           [
-            -6.195690115234955,
-            54.98219350476617
+            -6.25536,
+            54.939346
           ],
           [
-            -6.18892291575356,
-            54.98488375501927
+            -6.254619,
+            54.940134
           ],
           [
-            -6.186869111862649,
-            54.98574798113577
+            -6.253527,
+            54.940894
           ],
           [
-            -6.1842022495460744,
-            54.98586228653724
+            -6.250893,
+            54.942567
           ],
           [
-            -6.182163277713848,
-            54.986845800147734
+            -6.249994,
+            54.943536
           ],
           [
-            -6.1816863252384735,
-            54.989336681678765
+            -6.248756,
+            54.945042
           ],
           [
-            -6.181068904442608,
-            54.9949449375537
+            -6.247373,
+            54.945921
           ],
           [
-            -6.180435488289336,
-            54.99748636359001
+            -6.244047,
+            54.948207
           ],
           [
-            -6.178046945191622,
-            54.999193903272726
+            -6.242784,
+            54.948863
           ],
           [
-            -6.1731142677923385,
-            55.00053072467196
+            -6.239592,
+            54.950605
           ],
           [
-            -6.169340817567958,
-            55.00129019420203
+            -6.234907,
+            54.953156
           ],
           [
-            -6.165290793072796,
-            55.00173055650751
+            -6.233535,
+            54.954063
           ],
           [
-            -6.16136727731348,
-            55.002025129502925
+            -6.232249,
+            54.955387
           ],
           [
-            -6.156789406023925,
-            55.0042858968952
+            -6.228474,
+            54.959144
           ],
           [
-            -6.153184052464649,
-            55.00731439828675
+            -6.22635,
+            54.961478
           ],
           [
-            -6.1493498198821275,
-            55.01100990094298
+            -6.22612,
+            54.961816
           ],
           [
-            -6.147549905936948,
-            55.01435405482772
+            -6.224347,
+            54.964328
+          ],
+          [
+            -6.22249,
+            54.966589
+          ],
+          [
+            -6.218704,
+            54.969677
+          ],
+          [
+            -6.216306,
+            54.971229
+          ],
+          [
+            -6.215141,
+            54.971587
+          ],
+          [
+            -6.214295,
+            54.971914
+          ],
+          [
+            -6.212534,
+            54.973052
+          ],
+          [
+            -6.211827,
+            54.97345
+          ],
+          [
+            -6.210718,
+            54.974516
+          ],
+          [
+            -6.205213,
+            54.978567
+          ],
+          [
+            -6.203604,
+            54.979299
+          ],
+          [
+            -6.20079,
+            54.980365
+          ],
+          [
+            -6.189101,
+            54.984828
+          ],
+          [
+            -6.18587,
+            54.985521
+          ],
+          [
+            -6.183208,
+            54.985958
+          ],
+          [
+            -6.182043,
+            54.9863
+          ],
+          [
+            -6.18135,
+            54.98677
+          ],
+          [
+            -6.181031,
+            54.987637
+          ],
+          [
+            -6.180865,
+            54.989451
+          ],
+          [
+            -6.180365,
+            54.994924
+          ],
+          [
+            -6.180151,
+            54.996122
+          ],
+          [
+            -6.179826,
+            54.996844
+          ],
+          [
+            -6.179339,
+            54.997556
+          ],
+          [
+            -6.178396,
+            54.998574
+          ],
+          [
+            -6.177232,
+            54.999131
+          ],
+          [
+            -6.175637,
+            54.999775
+          ],
+          [
+            -6.17138,
+            55.00092
+          ],
+          [
+            -6.16772,
+            55.001533
+          ],
+          [
+            -6.164392,
+            55.002002
+          ],
+          [
+            -6.162839,
+            55.001922
+          ],
+          [
+            -6.161758,
+            55.001867
+          ],
+          [
+            -6.161231,
+            55.001907
+          ],
+          [
+            -6.160648,
+            55.002002
+          ],
+          [
+            -6.159664,
+            55.002551
+          ],
+          [
+            -6.15531,
+            55.005183
+          ],
+          [
+            -6.152759,
+            55.007155
+          ],
+          [
+            -6.150401,
+            55.009469
+          ],
+          [
+            -6.147531,
+            55.012458
+          ],
+          [
+            -6.146855,
+            55.013693
+          ],
+          [
+            -6.146729,
+            55.015785
+          ],
+          [
+            -6.146744,
+            55.017127
+          ],
+          [
+            -6.146771,
+            55.018405
+          ],
+          [
+            -6.146821,
+            55.019101
+          ],
+          [
+            -6.146722,
+            55.019657
+          ],
+          [
+            -6.146439,
+            55.02025
+          ],
+          [
+            -6.145742,
+            55.02137
+          ],
+          [
+            -6.144758,
+            55.022944
+          ],
+          [
+            -6.143413,
+            55.023731
+          ],
+          [
+            -6.142221,
+            55.024907
+          ],
+          [
+            -6.139461,
+            55.027594
+          ],
+          [
+            -6.130365,
+            55.035024
+          ],
+          [
+            -6.125887,
+            55.038981
+          ],
+          [
+            -6.12511,
+            55.040133
+          ],
+          [
+            -6.122864,
+            55.044058
+          ],
+          [
+            -6.122088,
+            55.045281
+          ],
+          [
+            -6.120729,
+            55.046735
+          ],
+          [
+            -6.119134,
+            55.048189
+          ],
+          [
+            -6.117928,
+            55.049023
+          ],
+          [
+            -6.116805,
+            55.049634
+          ],
+          [
+            -6.1136835,
+            55.0511078
+          ],
+          [
+            -6.1113172,
+            55.0523182
+          ],
+          [
+            -6.1099076,
+            55.0529293
+          ],
+          [
+            -6.1083549,
+            55.05359
+          ],
+          [
+            -6.1074042,
+            55.0539843
+          ],
+          [
+            -6.1067008,
+            55.0542967
+          ],
+          [
+            -6.1057054,
+            55.054633
+          ],
+          [
+            -6.1019916,
+            55.0559311
+          ],
+          [
+            -6.1010124,
+            55.0566091
+          ],
+          [
+            -6.1007725,
+            55.0568231
+          ],
+          [
+            -6.0981896,
+            55.0586587
+          ],
+          [
+            -6.0970174,
+            55.0594274
+          ],
+          [
+            -6.0954498,
+            55.0604993
+          ],
+          [
+            -6.0928063,
+            55.0622966
+          ],
+          [
+            -6.0860658,
+            55.0669886
           ]
         ]
       }
@@ -313,70 +608,152 @@
         "year_opened": 1875,
         "year_closed": 1940,
         "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay.",
+        "section": "Mineral branch east of Knockanally",
+        "source": "OpenStreetMap way 730226154 (ODbL)"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -6.14764675055542,
-            55.01444376649411
+            -6.226114,
+            54.961825
           ],
           [
-            -6.148019587795317,
-            55.01799938845244
+            -6.2254474,
+            54.9620874
           ],
           [
-            -6.147145368806918,
-            55.02043131629938
+            -6.2247608,
+            54.9622599
           ],
           [
-            -6.14581019270055,
-            55.02282541899271
+            -6.2244389,
+            54.9622352
           ],
           [
-            -6.142630606472946,
-            55.02481828372706
+            -6.2212256,
+            54.9612866
           ],
           [
-            -6.140088507944137,
-            55.02727546923535
+            -6.2207133,
+            54.9612543
           ],
           [
-            -6.135983517584436,
-            55.03076794749228
+            -6.2203029,
+            54.9613144
           ],
           [
-            -6.131987586479774,
-            55.033753615043224
+            -6.2192166,
+            54.9615992
           ],
           [
-            -6.129266921597377,
-            55.03590293127533
+            -6.21888,
+            54.9616324
           ],
           [
-            -6.125918075405952,
-            55.03864907497993
+            -6.2185112,
+            54.9616408
           ],
           [
-            -6.124445339225895,
-            55.041746135231506
+            -6.2174866,
+            54.9616439
           ],
           [
-            -6.122425852647235,
-            55.04529850259834
+            -6.2170199,
+            54.9617055
           ],
           [
-            -6.119374810928241,
-            55.047980023838704
+            -6.2167356,
+            54.9618533
           ],
           [
-            -6.11603730689934,
-            55.04988267202771
+            -6.2158129,
+            54.9627434
           ],
           [
-            -6.112288576772769,
-            55.05165745140607
+            -6.2153301,
+            54.9631314
+          ],
+          [
+            -6.2147105,
+            54.9633932
+          ],
+          [
+            -6.2139729,
+            54.9635811
+          ],
+          [
+            -6.2132487,
+            54.9636581
+          ],
+          [
+            -6.2119935,
+            54.9636396
+          ],
+          [
+            -6.2115469,
+            54.9636873
+          ],
+          [
+            -6.2111003,
+            54.9637905
+          ],
+          [
+            -6.2099174,
+            54.96404
+          ],
+          [
+            -6.2089518,
+            54.9642925
+          ],
+          [
+            -6.206511,
+            54.9651178
+          ],
+          [
+            -6.2057439,
+            54.9654504
+          ],
+          [
+            -6.2045047,
+            54.9660755
+          ],
+          [
+            -6.2031958,
+            54.9666822
+          ],
+          [
+            -6.2018386,
+            54.9672611
+          ],
+          [
+            -6.1945484,
+            54.9697123
+          ],
+          [
+            -6.1921344,
+            54.970402
+          ],
+          [
+            -6.1899028,
+            54.9710918
+          ],
+          [
+            -6.1894039,
+            54.9712757
+          ],
+          [
+            -6.1889479,
+            54.9714782
+          ],
+          [
+            -6.1881111,
+            54.9719077
+          ],
+          [
+            -6.1876658,
+            54.9722033
           ]
         ]
       }
@@ -389,14 +766,42 @@
         "year_opened": 1875,
         "year_closed": 1940,
         "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay.",
+        "section": "Mineral siding, Knockanally branch",
+        "source": "Hand-drawn approximation"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -6.181166850976124,
-            54.99524631274778
+            -6.188516,
+            54.9717
+          ],
+          [
+            -6.186251629683107,
+            54.96964960859026
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ballymena, Cushendall & Red Bay Railway",
+        "color": "#7cb342",
+        "year_opened": 1875,
+        "year_closed": 1940,
+        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay.",
+        "section": "Mineral branch north-west of Cargan",
+        "source": "Hand-drawn approximation; no survey data found"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.180316,
+            54.995196
           ],
           [
             -6.1810985071763,
@@ -465,14 +870,16 @@
         "year_opened": 1875,
         "year_closed": 1940,
         "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay.",
+        "section": "Mineral branch west of Parkmore",
+        "source": "Hand-drawn approximation; no survey data found"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -6.148502586205298,
-            55.012257525175215
+            -6.147905,
+            55.012069
           ],
           [
             -6.1501931500707565,
@@ -569,14 +976,16 @@
         "year_opened": 1875,
         "year_closed": 1940,
         "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
+        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay.",
+        "section": "Mineral spur south-east of Cargan",
+        "source": "Hand-drawn approximation; no survey data found"
       },
       "geometry": {
         "type": "LineString",
         "coordinates": [
           [
-            -6.180068987808722,
-            54.99768562610441
+            -6.17936,
+            54.997526
           ],
           [
             -6.179785142920939,
@@ -601,134 +1010,6 @@
           [
             -6.176088761236787,
             54.99229364769272
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Ballymena, Cushendall & Red Bay Railway",
-        "color": "#7cb342",
-        "year_opened": 1875,
-        "year_closed": 1940,
-        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -6.225813674216697,
-            54.96150362408014
-          ],
-          [
-            -6.224252818158566,
-            54.96172018385846
-          ],
-          [
-            -6.222715809724205,
-            54.961366040391766
-          ],
-          [
-            -6.2218904492820615,
-            54.96099603143614
-          ],
-          [
-            -6.220569232760338,
-            54.96092890850778
-          ],
-          [
-            -6.218370889003415,
-            54.96111775407249
-          ],
-          [
-            -6.216993543318431,
-            54.96138507505634
-          ],
-          [
-            -6.215639172783177,
-            54.96234531209049
-          ],
-          [
-            -6.214272005961995,
-            54.96305741880468
-          ],
-          [
-            -6.212267060617342,
-            54.963308030615025
-          ],
-          [
-            -6.210815554638931,
-            54.963730277091145
-          ],
-          [
-            -6.209065953363412,
-            54.96416220276171
-          ],
-          [
-            -6.206932463510151,
-            54.96508714586341
-          ],
-          [
-            -6.203858737466107,
-            54.966217083553516
-          ],
-          [
-            -6.200549443431178,
-            54.96737587109459
-          ],
-          [
-            -6.197603680246378,
-            54.96833312692897
-          ],
-          [
-            -6.194829794447525,
-            54.969255636862954
-          ],
-          [
-            -6.191959354854875,
-            54.97010767933304
-          ],
-          [
-            -6.189261665122208,
-            54.97100494197872
-          ],
-          [
-            -6.1883068876974185,
-            54.971220448960764
-          ],
-          [
-            -6.18729772605745,
-            54.97085270087305
-          ],
-          [
-            -6.186721893190839,
-            54.97040816021888
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "Ballymena, Cushendall & Red Bay Railway",
-        "color": "#7cb342",
-        "year_opened": 1875,
-        "year_closed": 1940,
-        "operator": "Ballymena, Cushendall & Red Bay Railway / NCC",
-        "description": "A 3 ft narrow-gauge mineral railway climbing from Ballymena up the Braid and Glenravel valleys to Retreat on the Antrim plateau, with branches to the iron mines around Cargan and Parkmore. Passenger trains ran to Parkmore from 1886 until 1930; goods ended in 1940. It never reached Cushendall or Red Bay."
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -6.186653840215693,
-            54.97050598295556
-          ],
-          [
-            -6.186251629683107,
-            54.96964960859026
           ]
         ]
       }
