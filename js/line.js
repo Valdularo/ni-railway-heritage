@@ -289,10 +289,10 @@ function buildPage(d, stationCoords = {}) {
 
       <div class="line-columns">
 
-        <section class="line-section">
+        ${stationRows ? `<section class="line-section">
           <h2>Stations &amp; Stops</h2>
           <ul class="station-list">${stationRows}</ul>
-        </section>
+        </section>` : ''}
 
         <section class="line-section">
           <h2>Timeline</h2>

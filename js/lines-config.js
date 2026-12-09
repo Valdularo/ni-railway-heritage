@@ -297,15 +297,6 @@ const LINES_CONFIG = {
       stations: ['ballymena', 'ballygarvey', 'ballycloughan', 'rathkenny', 'clough-road', 'knockanally', 'cross-roads', 'cargan', 'parkmore', 'retreat']
     },
     {
-      id: 'glenariff-railway',
-      name: 'Glenariff Iron Ore Railway',
-      colour: '#8d6e63',
-      file: 'lines/geo-json/glenariff-railway.geojson',
-      sub: 'Glenariff Iron Ore & Harbour Company · Closed 1875',
-      desc: 'Ireland\'s first 3 ft narrow-gauge railway: a four-mile mineral line carrying iron ore down Glenariff from the Cloghcor mines to a pier at Red Bay. It carried no passengers and was out of use within two years.',
-      stations: []
-    },
-    {
       id: 'ballymena-larne-doagh',
       name: 'Ballymena & Larne Railway',
       colour: '#33691e',
