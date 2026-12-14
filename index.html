@@ -27,26 +27,29 @@
     <span>Lines on the map</span>
     <button type="button" class="sidebar-close" id="sidebar-close" aria-label="Close the line list">&times;</button>
   </div>
-  <div class="sidebar-reset">
-    <div class="sidebar-reset">
-  <button id="reset-btn" class="reset-btn">Reset to default</button>
-  <div class="sidebar-toggle-all">
-    <button id="toggle-all-on" class="toggle-all-btn">All on</button>
-    <button id="toggle-all-off" class="toggle-all-btn">All off</button>
+  <div class="sidebar-controls">
+    <label class="visually-hidden" for="line-search">Find a line</label>
+    <input type="search" id="line-search" class="line-search" placeholder="Find a line, company or place…" autocomplete="off" />
+    <div class="filter-chips" data-filter="region" role="group" aria-label="Where the line ran">
+      <button type="button" class="filter-chip" data-value="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-chip" data-value="ni" aria-pressed="false">Northern Ireland</button>
+      <button type="button" class="filter-chip" data-value="roi" aria-pressed="false">Republic</button>
+    </div>
+    <div class="filter-chips" data-filter="status" role="group" aria-label="Open or closed">
+      <button type="button" class="filter-chip" data-value="all" aria-pressed="true">All lines</button>
+      <button type="button" class="filter-chip" data-value="open" aria-pressed="false">Open today</button>
+      <button type="button" class="filter-chip" data-value="closed" aria-pressed="false">Closed</button>
+    </div>
+    <div class="sidebar-toggle-all">
+      <button type="button" id="toggle-all-on" class="toggle-all-btn">Show all</button>
+      <button type="button" id="toggle-all-off" class="toggle-all-btn">Hide all</button>
+    </div>
+    <button type="button" id="reset-btn" class="reset-btn">Reset to default</button>
   </div>
-</div>
-  </div>
-  <div class="sidebar-section">
-    <div class="sidebar-section-title">Current Network</div>
-    <div class="sidebar-current"></div>
-  </div>
-  <div class="sidebar-section">
-    <div class="sidebar-section-title">Historical Lines</div>
-    <div class="sidebar-historical"></div>
-  </div>
-  <div class="sidebar-section">
-    <div class="sidebar-section-title">Tramways</div>
-    <div class="sidebar-tramway"></div>
+  <div class="sidebar-section sidebar-lines">
+    <div class="sidebar-section-title">Lines by company</div>
+    <div id="line-groups"></div>
+    <p class="line-groups-empty" id="line-groups-empty" hidden>No lines match. Try another word, or set the filters back to “All”.</p>
   </div>
   <div class="sidebar-section">
     <div class="sidebar-section-title">Old Map</div>
@@ -128,10 +131,10 @@
   <div class="welcome-modal">
     <div class="welcome-header">
       <h1>Ireland Railway Heritage</h1>
-      <p class="welcome-subtitle">An interactive guide to the railways of Northern Ireland</p>
+      <p class="welcome-subtitle">An interactive guide to the railways of Ireland, past and present</p>
     </div>
     <div class="welcome-body">
-      <p>Welcome to Ireland Railway Heritage — an interactive map exploring both the current rail network and the historical lines that once served communities across Northern Ireland.</p>
+      <p>Welcome to Ireland Railway Heritage — an interactive map exploring both the current rail network and the historical lines that once served communities across Ireland. It covers Northern Ireland today and is growing to take in the rest of the island, starting with the lines that crossed the border.</p>
       <div class="welcome-features">
         <div class="welcome-feature">
           <span class="welcome-feature-icon">🗺️</span>
@@ -175,7 +178,7 @@
 
 <div class="line-hint" id="line-hint" role="dialog" aria-label="Map tip" hidden>
   <button class="line-hint-close" id="line-hint-close" aria-label="Close tip">&times;</button>
-  <p class="line-hint-text"><strong>All lines are showing.</strong> Click a line to hide it, and click it again to bring it back.</p>
+  <p class="line-hint-text"><strong>Lines are grouped by company.</strong> Open a group to switch its lines on or off, or search for a line by name.</p>
   <label class="line-hint-remember">
     <input type="checkbox" id="line-hint-dont-show" />
     Don't show this again
@@ -228,9 +231,9 @@
         // On phones the line list is folded away, so point at its button
         target = isPhone()
           ? document.getElementById('map-lines-toggle')
-          : document.querySelector('.sidebar-current .line-btn');
+          : document.querySelector('#line-groups .line-group-head');
         if (isPhone()) {
-          text.innerHTML = '<strong>All lines are showing.</strong> Tap <strong>Lines</strong> to choose which ones you see.';
+          text.innerHTML = '<strong>Lines are grouped by company.</strong> Tap <strong>Lines</strong> to search for a line or choose which ones you see.';
         }
         if (!target) {
           if (Date.now() - started < 10000) setTimeout(waitForButton, 150);
@@ -244,7 +247,8 @@
     document.getElementById('line-hint-close').addEventListener('click', close);
     // Clicking a line means the tip has done its job (the info link doesn't count)
     sidebar.addEventListener('click', function(e) {
-      if (e.target.closest('.line-btn') && !e.target.closest('.line-btn-info')) close();
+      if ((e.target.closest('.line-btn') && !e.target.closest('.line-btn-info')) ||
+          e.target.closest('.line-group-head')) close();
     });
     document.getElementById('map-lines-toggle').addEventListener('click', close);
     window.addEventListener('resize', place);

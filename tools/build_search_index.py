@@ -25,8 +25,21 @@ for m in re.finditer(r"\n    \{\n(.*?)\n    \}", cfg, re.S):
     def field(f):
         r = re.search(r"^\s+" + f + r": (['\"])(.*?)(?<!\\)\1,?$", body, re.M)
         return r.group(2).replace("\\'", "'") if r else None
-    if field('id'): lines.append(dict(id=field('id'), name=field('name'), colour=field('colour'), sub=field('sub')))
+    if field('id'):
+        regions = re.search(r"^\s+regions: \[([^\]]*)\]", body, re.M)
+        lines.append(dict(id=field('id'), name=field('name'), colour=field('colour'), sub=field('sub'),
+                          company=field('company'),
+                          regions=re.findall(r"'([^']+)'", regions.group(1)) if regions else []))
 line_ids = {l['id'] for l in lines}
+
+# Company and region display names (LINE_COMPANIES, LINE_REGIONS), so a
+# search for a company or "Republic of Ireland" finds its lines
+def name_table(const):
+    block = re.search(const + r" = \{(.*?)\n\};", cfg, re.S)
+    if not block: return {}
+    return {k: v.replace("\\'", "'") for k, v in re.findall(r"^\s+'([^']+)':\s+(?:'|\")(.*?)(?:'|\"),?$", block.group(1), re.M)}
+company_names = name_table('LINE_COMPANIES')
+region_names = name_table('LINE_REGIONS')
 colour_by_name = {l['name']: l['colour'] for l in lines}
 
 def thumb(img, width=120):
@@ -52,7 +65,9 @@ for l in lines:
     info_path = 'lines/json/' + l['id'] + '-info.json'
     info = load(info_path) if os.path.exists(os.path.join(ROOT, info_path)) else {}
     out.append({"t": "line", "id": l['id'], "n": l['name'], "s": l['sub'] or info.get('subtitle', ''),
-                "a": [], "k": [info.get('subtitle', '')], "c": l['colour']})
+                "a": [], "k": [k for k in [info.get('subtitle', ''), company_names.get(l['company'])]
+                               + [region_names.get(r) for r in l['regions']] if k],
+                "c": l['colour']})
 
 for p in sorted(glob.glob(os.path.join(ROOT, 'stations/json/*.json'))):
     d = json.load(open(p, encoding='utf-8'))

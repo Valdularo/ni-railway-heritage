@@ -72,9 +72,10 @@
 
           <div class="contrib-form-group" id="stationGroup" style="display:none;">
             <label class="contrib-label" for="stationSelect">Station <span class="req">*</span></label>
-            <select class="contrib-select" id="stationSelect">
-              <option value="">— Select a station —</option>
-            </select>
+            <input class="contrib-input" type="text" id="stationSelect" list="stationList" autocomplete="off"
+                   placeholder="Start typing a station name…" aria-describedby="stationHint" />
+            <datalist id="stationList"></datalist>
+            <p class="contrib-field-hint" id="stationHint">Not in the list yet? Type its name anyway.</p>
           </div>
 
           <div class="contrib-form-group" id="lineGroup" style="display:none;">
@@ -200,42 +201,49 @@
 <script>
 (function() {
   // Populate station and line dropdowns from LINES_CONFIG
-  var stationSelect = document.getElementById('stationSelect');
   var lineSelect = document.getElementById('lineSelect');
 
-  // Stations — build a deduplicated flat list from all lines that have a stations array,
-  // plus a manually curated fallback label map
-  var stationIds = [];
-  var seenIds = {};
+  // Stations — suggestions for the station box, with the county or
+  // line as a hint. Names come from the site search index; if that
+  // can't be fetched, they are made from the LINES_CONFIG station ids.
+  var stationList = document.getElementById('stationList');
 
   function toTitleCase(id) {
     return id.replace(/-/g, ' ').replace(/\b\w/g, function(c) { return c.toUpperCase(); });
   }
 
-  var allLines = LINES_CONFIG.current.concat(LINES_CONFIG.historical).concat(LINES_CONFIG.tramway);
+  function fillStations(items) {
+    items.sort(function(a, b) { return a.name.localeCompare(b.name); });
+    stationList.innerHTML = '';
+    items.forEach(function(item) {
+      var opt = document.createElement('option');
+      opt.value = item.name;
+      if (item.hint) opt.label = item.hint;
+      stationList.appendChild(opt);
+    });
+  }
 
-  allLines.forEach(function(line) {
-    if (line.stations) {
-      line.stations.forEach(function(id) {
-        if (!seenIds[id]) {
-          seenIds[id] = true;
-          stationIds.push(id);
-        }
+  function stationsFromConfig() {
+    var seen = {}, items = [];
+    LINES_CONFIG.current.concat(LINES_CONFIG.historical, LINES_CONFIG.tramway).forEach(function(line) {
+      (line.stations || []).forEach(function(id) {
+        if (seen[id]) return;
+        seen[id] = true;
+        items.push({ name: toTitleCase(id) });
       });
-    }
-  });
+    });
+    return items;
+  }
 
-  // Sort alphabetically by display name
-  stationIds.sort(function(a, b) {
-    return toTitleCase(a).localeCompare(toTitleCase(b));
-  });
-
-  stationIds.forEach(function(id) {
-    var opt = document.createElement('option');
-    opt.value = id;
-    opt.textContent = toTitleCase(id);
-    stationSelect.appendChild(opt);
-  });
+  fetch('data/search-index.json')
+    .then(function(r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(index) {
+      fillStations(index.filter(function(e) { return e.t === 'station'; }).map(function(e) {
+        var county = (e.k || []).filter(function(k) { return /^County /.test(k); })[0];
+        return { name: e.n, hint: county || e.s || '' };
+      }));
+    })
+    .catch(function() { fillStations(stationsFromConfig()); });
 
   // Lines
   function addLineGroup(label, lines) {
@@ -308,7 +316,7 @@ function submitForm(e) {
 
   // Work out a readable subject ("Brookmount", "Belfast–Bangor Line", etc.)
   var subjectName = selectedText('relatedType');
-  if (related === 'station') subjectName = selectedText('stationSelect') + ' station';
+  if (related === 'station') subjectName = val('stationSelect') + ' station';
   if (related === 'line') subjectName = selectedText('lineSelect');
 
   var lines = [];

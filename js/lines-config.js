@@ -16,6 +16,13 @@
 //                 arrow there. Points found by intersecting each route with the
 //                 Natural Earth land border.
 //
+//   company     — id of the company the line is grouped under in the map
+//                 sidebar; names are in LINE_COMPANIES below
+//   regions     — where the line ran: 'ni' (Northern Ireland) and/or 'roi'
+//                 (Republic of Ireland). Lines crossing the border have both.
+//                 Lines in 'ni' are shown when the map opens.
+//   gauge       — optional; 'narrow' for 3 ft lines (searchable on the map)
+//
 // Current lines only:
 //   mapName     — matches feature.properties.name in current-network.geojson
 //   historic    — optional; the line as it was when its closed stations were
@@ -40,6 +47,8 @@ const LINES_CONFIG = {
     {
       id: 'belfast-newry',
       name: 'Belfast–Newry',
+      company: 'nir',
+      regions: ['ni'],
       mapName: 'Belfast-Newry',
       colour: '#1D9E75',
       sub: 'NI Railways · Operational',
@@ -60,6 +69,8 @@ const LINES_CONFIG = {
     {
       id: 'belfast-bangor',
       name: 'Belfast–Bangor',
+      company: 'nir',
+      regions: ['ni'],
       mapName: 'Belfast-Bangor',
       colour: '#f1c40f',
       sub: 'NI Railways · Operational',
@@ -79,6 +90,8 @@ const LINES_CONFIG = {
     {
       id: 'belfast-larne',
       name: 'Belfast–Larne',
+      company: 'nir',
+      regions: ['ni'],
       mapName: 'Belfast-Larne',
       colour: '#e74c3c',
       sub: 'NI Railways · Operational',
@@ -99,6 +112,8 @@ const LINES_CONFIG = {
     {
       id: 'belfast-derry',
       name: 'Belfast–L/Derry',
+      company: 'nir',
+      regions: ['ni'],
       mapName: 'Belfast-L/Derry',
       colour: '#2980b9',
       // Old routes drawn dotted in the line's colour, shown with the line
@@ -123,6 +138,8 @@ const LINES_CONFIG = {
     {
       id: 'coleraine-portrush',
       name: 'Coleraine–Portrush',
+      company: 'nir',
+      regions: ['ni'],
       mapName: 'Coleraine-Portrush',
       colour: '#2c3e88',
       sub: 'NI Railways · Operational',
@@ -141,6 +158,8 @@ const LINES_CONFIG = {
     {
       id: 'enterprise',
       name: 'Enterprise — Belfast–Dublin',
+      company: 'nir',
+      regions: ['ni', 'roi'],
       mapName: 'Enterprise Belfast - Dublin',
       colour: '#8e44ad',
       border: [{ lat: 54.06481, lng: -6.37470, bearing: 150, to: 'Dundalk & Dublin' }],
@@ -166,6 +185,8 @@ const LINES_CONFIG = {
     {
       id: 'antrim-lisburn',
       name: 'Antrim–Lisburn Line',
+      company: 'nir',
+      regions: ['ni'],
       colour: '#c2185b',
       file: 'lines/geo-json/antrim-lisburn.geojson',
       stationFile: 'data/antrim-lisburn-stations.geojson',
@@ -176,6 +197,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-portadown-derry',
       name: 'GNR(I) Portadown–L/Derry',
+      company: 'gnri',
+      regions: ['ni', 'roi'],
       colour: '#8e1b1b',
       border: [{ lat: 54.86115, lng: -7.45672, bearing: 357, to: 'Through Co. Donegal to Derry' }],
       file: 'lines/geo-json/gnri-portadown-derry.geojson',
@@ -187,6 +210,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-cookstown-branch',
       name: 'GNR(I) Cookstown Branch',
+      company: 'gnri',
+      regions: ['ni'],
       colour: '#ff8a65',
       file: 'lines/geo-json/gnri-cookstown-branch.geojson',
       stationFile: 'data/gnri-cookstown-stations.geojson',
@@ -197,6 +222,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-omagh-enniskillen',
       name: 'GNR(I) Omagh–Enniskillen',
+      company: 'gnri',
+      regions: ['ni'],
       colour: '#b5651d',
       file: 'lines/geo-json/gnri-omagh-enniskillen.geojson',
       stationFile: 'data/gnri-omagh-enniskillen-stations.geojson',
@@ -207,6 +234,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-portadown-tynan',
       name: 'GNR(I) Portadown–Armagh–Tynan',
+      company: 'gnri',
+      regions: ['ni', 'roi'],
       colour: '#bf360c',
       border: [{ lat: 54.32489, lng: -6.86380, bearing: 278, to: 'Monaghan & Clones' }],
       file: 'lines/geo-json/gnri-portadown-tynan.geojson',
@@ -218,6 +247,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-enniskillen-newtownbutler',
       name: 'GNR(I) Enniskillen–Newtownbutler',
+      company: 'gnri',
+      regions: ['ni', 'roi'],
       colour: '#5d4037',
       border: [{ lat: 54.17776, lng: -7.25784, bearing: 87, to: 'Clones' }],
       file: 'lines/geo-json/gnri-enniskillen-newtownbutler.geojson',
@@ -229,6 +260,8 @@ const LINES_CONFIG = {
     {
       id: 'bcdr-belfast-newcastle',
       name: 'BCDR Belfast–Newcastle',
+      company: 'bcdr',
+      regions: ['ni'],
       colour: '#00838f',
       file: 'lines/geo-json/bcdr-belfast-newcastle.geojson',
       stationFile: 'data/bcdr-stations.geojson',
@@ -239,6 +272,8 @@ const LINES_CONFIG = {
     {
       id: 'bcdr-donaghadee-branch',
       name: 'BCDR Donaghadee Branch',
+      company: 'bcdr',
+      regions: ['ni'],
       colour: '#4dd0e1',
       file: 'lines/geo-json/bcdr-donaghadee-branch.geojson',
       stationFile: 'data/bcdr-donaghadee-stations.geojson',
@@ -249,6 +284,8 @@ const LINES_CONFIG = {
     {
       id: 'bcdr-ballynahinch-branch',
       name: 'BCDR Ballynahinch Branch',
+      company: 'bcdr',
+      regions: ['ni'],
       colour: '#7986cb',
       file: 'lines/geo-json/bcdr-ballynahinch-branch.geojson',
       stationFile: 'data/bcdr-ballynahinch-stations.geojson',
@@ -259,6 +296,8 @@ const LINES_CONFIG = {
     {
       id: 'bcdr-ardglass-branch',
       name: 'BCDR Ardglass Branch',
+      company: 'bcdr',
+      regions: ['ni'],
       colour: '#ba68c8',
       file: 'lines/geo-json/bcdr-ardglass-branch.geojson',
       stationFile: 'data/bcdr-ardglass-stations.geojson',
@@ -269,6 +308,9 @@ const LINES_CONFIG = {
     {
       id: 'ballycastle-railway',
       name: 'Ballycastle Railway',
+      company: 'ballycastle-railway',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#37474f',
       file: 'lines/geo-json/ballycastle-railway.geojson',
       stationFile: 'data/ballycastle-stations.geojson',
@@ -279,6 +321,9 @@ const LINES_CONFIG = {
     {
       id: 'clogher-valley-railway',
       name: 'Clogher Valley Railway',
+      company: 'clogher-valley-railway',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#827717',
       file: 'lines/geo-json/clogher-valley-railway.geojson',
       stationFile: 'data/clogher-valley-stations.geojson',
@@ -289,6 +334,9 @@ const LINES_CONFIG = {
     {
       id: 'ballymena-cushendall-redbay',
       name: 'Ballymena, Cushendall & Red Bay Railway',
+      company: 'ballymena-cushendall-redbay',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#7cb342',
       file: 'lines/geo-json/ballymena-cushendall-redbay.geojson',
       stationFile: 'data/ballymena-cushendall-stations.geojson',
@@ -299,6 +347,9 @@ const LINES_CONFIG = {
     {
       id: 'ballymena-larne-doagh',
       name: 'Ballymena & Larne Railway',
+      company: 'ballymena-larne-railway',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#33691e',
       file: 'lines/geo-json/ballymena-larne-doagh.geojson',
       stationFile: 'data/ballymena-larne-stations.geojson',
@@ -309,6 +360,9 @@ const LINES_CONFIG = {
     {
       id: 'ballymena-larne-doagh-branch',
       name: 'Ballymena & Larne Railway (Doagh branch)',
+      company: 'ballymena-larne-railway',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#c0ca33',
       file: 'lines/geo-json/ballymena-larne-doagh-branch.geojson',
       stationFile: 'data/ballymena-larne-doagh-branch-stations.geojson',
@@ -319,6 +373,8 @@ const LINES_CONFIG = {
     {
       id: 'ncc-cookstown-branch',
       name: 'NCC Cookstown Branch',
+      company: 'ncc',
+      regions: ['ni'],
       colour: '#4a148c',
       file: 'lines/geo-json/ncc-cookstown-branch.geojson',
       stationFile: 'data/ncc-cookstown-stations.geojson',
@@ -329,6 +385,8 @@ const LINES_CONFIG = {
     {
       id: 'derry-central-railway',
       name: 'Derry Central Railway',
+      company: 'ncc',
+      regions: ['ni'],
       colour: '#004d40',
       file: 'lines/geo-json/derry-central-railway.geojson',
       stationFile: 'data/derry-central-stations.geojson',
@@ -339,6 +397,8 @@ const LINES_CONFIG = {
     {
       id: 'draperstown-railway',
       name: 'Draperstown Railway',
+      company: 'ncc',
+      regions: ['ni'],
       colour: '#b388ff',
       file: 'lines/geo-json/draperstown-railway.geojson',
       stationFile: 'data/draperstown-stations.geojson',
@@ -349,6 +409,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-knockmore-banbridge',
       name: 'GNR(I) Knockmore–Banbridge',
+      company: 'gnri',
+      regions: ['ni'],
       colour: '#880e4f',
       file: 'lines/geo-json/gnri-knockmore-banbridge.geojson',
       stationFile: 'data/gnri-knockmore-banbridge-stations.geojson',
@@ -359,6 +421,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-scarva-banbridge',
       name: 'GNR(I) Scarva–Banbridge',
+      company: 'gnri',
+      regions: ['ni'],
       colour: '#595131',
       file: 'lines/geo-json/gnri-scarva-banbridge.geojson',
       stationFile: 'data/gnri-scarva-banbridge-stations.geojson',
@@ -369,6 +433,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-banbridge-newcastle',
       name: 'GNR(I) Banbridge–Newcastle',
+      company: 'gnri',
+      regions: ['ni'],
       colour: '#23eaae',
       file: 'lines/geo-json/gnri-banbridge-newcastle.geojson',
       stationFile: 'data/gnri-banbridge-newcastle-stations.geojson',
@@ -379,6 +445,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-goraghwood-warrenpoint',
       name: 'GNR(I) Goraghwood–Warrenpoint',
+      company: 'gnri',
+      regions: ['ni'],
       colour: '#0288d1',
       file: 'lines/geo-json/gnri-goraghwood-warrenpoint.geojson',
       stationFile: 'data/gnri-goraghwood-warrenpoint-stations.geojson',
@@ -389,6 +457,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-goraghwood-armagh',
       name: 'GNR(I) Goraghwood–Markethill–Armagh',
+      company: 'gnri',
+      regions: ['ni'],
       colour: '#afb42b',
       file: 'lines/geo-json/gnri-goraghwood-armagh.geojson',
       stationFile: 'data/gnri-goraghwood-armagh-stations.geojson',
@@ -399,6 +469,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-armagh-keady',
       name: 'GNR(I) Armagh–Keady–Castleblayney',
+      company: 'gnri',
+      regions: ['ni', 'roi'],
       colour: '#e65100',
       border: [{ lat: 54.18370, lng: -6.73536, bearing: 192, to: 'Creaghanroe & Castleblayney' }],
       file: 'lines/geo-json/gnri-armagh-keady.geojson',
@@ -410,6 +482,8 @@ const LINES_CONFIG = {
     {
       id: 'gnri-bundoran-branch',
       name: 'GNR(I) Bundoran Branch',
+      company: 'gnri',
+      regions: ['ni', 'roi'],
       colour: '#3949ab',
       border: [{ lat: 54.48046, lng: -8.09162, bearing: 314, to: 'Ballyshannon & Bundoran' }],
       file: 'lines/geo-json/gnri-bundoran-branch.geojson',
@@ -421,6 +495,8 @@ const LINES_CONFIG = {
     {
       id: 'slncr-enniskillen-sligo',
       name: 'Sligo, Leitrim & Northern Counties Railway',
+      company: 'slncr',
+      regions: ['ni', 'roi'],
       colour: '#43a047',
       border: [{ lat: 54.29145, lng: -7.89017, bearing: 245, to: 'Blacklion, Manorhamilton & Sligo' }],
       file: 'lines/geo-json/slncr-enniskillen-sligo.geojson',
@@ -432,6 +508,8 @@ const LINES_CONFIG = {
     {
       id: 'ncc-limavady-dungiven',
       name: 'NCC Limavady–Dungiven Branch',
+      company: 'ncc',
+      regions: ['ni'],
       colour: '#5e35b1',
       file: 'lines/geo-json/ncc-limavady-dungiven.geojson',
       stationFile: 'data/ncc-limavady-dungiven-stations.geojson',
@@ -442,6 +520,8 @@ const LINES_CONFIG = {
     {
       id: 'ncc-ballyclare-branch',
       name: 'NCC Ballyclare Branch',
+      company: 'ncc',
+      regions: ['ni'],
       colour: '#90a4ae',
       file: 'lines/geo-json/ncc-ballyclare-branch.geojson',
       stationFile: 'data/ncc-ballyclare-branch-stations.geojson',
@@ -452,6 +532,8 @@ const LINES_CONFIG = {
     {
       id: 'dngr-newry-greenore',
       name: 'Dundalk, Newry & Greenore Railway',
+      company: 'dngr',
+      regions: ['ni', 'roi'],
       colour: '#26a69a',
       border: [{ lat: 54.11216, lng: -6.29184, bearing: 135, to: 'Omeath & Greenore' }],
       file: 'lines/geo-json/dngr-newry-greenore.geojson',
@@ -463,6 +545,9 @@ const LINES_CONFIG = {
     {
       id: 'cdr-strabane-derry',
       name: 'County Donegal Railways Strabane–Derry',
+      company: 'cdr',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#c62828',
       file: 'lines/geo-json/cdr-strabane-derry.geojson',
       stationFile: 'data/cdr-strabane-derry-stations.geojson',
@@ -473,6 +558,9 @@ const LINES_CONFIG = {
     {
       id: 'llsr-derry-buncrana',
       name: 'Londonderry & Lough Swilly Railway',
+      company: 'llsr',
+      regions: ['ni', 'roi'],
+      gauge: 'narrow',
       colour: '#1e88e5',
       border: [{ lat: 55.03761, lng: -7.36239, bearing: 310, to: 'Bridge End, Buncrana & Letterkenny' }],
       file: 'lines/geo-json/llsr-derry-buncrana.geojson',
@@ -484,6 +572,8 @@ const LINES_CONFIG = {
     {
       id: 'belfast-central-railway',
       name: 'Belfast Central Railway',
+      company: 'gnri',
+      regions: ['ni'],
       colour: '#616161',
       file: 'lines/geo-json/belfast-central-railway.geojson',
       stationFile: 'data/belfast-central-railway-stations.geojson',
@@ -497,6 +587,9 @@ const LINES_CONFIG = {
     {
       id: 'portstewart-tramway',
       name: 'Portstewart Tramway',
+      company: 'portstewart-tramway',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#f06292',
       file: 'lines/geo-json/portstewart-tramway.geojson',
       stationFile: 'data/portstewart-stations.geojson',
@@ -507,6 +600,9 @@ const LINES_CONFIG = {
     {
       id: 'giantscauseway-bushmills',
       name: "Giant's Causeway Tramway",
+      company: 'giants-causeway-electric-railway',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#f39c12',
       file: 'lines/geo-json/giantscauseway-bushmills.geojson',
       stationFile: 'data/giantscauseway-stations.geojson',
@@ -517,6 +613,8 @@ const LINES_CONFIG = {
     {
       id: 'fintona-horse-tram',
       name: 'Fintona Horse Tram',
+      company: 'gnri',
+      regions: ['ni'],
       colour: '#a1887f',
       file: 'lines/geo-json/fintona-horse-tram.geojson',
       stationFile: 'data/fintona-stations.geojson',
@@ -527,6 +625,9 @@ const LINES_CONFIG = {
     {
       id: 'bessbrook-newry-tramway',
       name: 'Bessbrook & Newry Tramway',
+      company: 'bessbrook-newry-tramway',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#ffb300',
       file: 'lines/geo-json/bessbrook-newry-tramway.geojson',
       stationFile: 'data/bessbrook-newry-tramway-stations.geojson',
@@ -537,6 +638,9 @@ const LINES_CONFIG = {
     {
       id: 'castlederg-victoria-bridge-tramway',
       name: 'Castlederg & Victoria Bridge Tramway',
+      company: 'castlederg-victoria-bridge-tramway',
+      regions: ['ni'],
+      gauge: 'narrow',
       colour: '#9ccc65',
       file: 'lines/geo-json/castlederg-victoria-bridge-tramway.geojson',
       stationFile: 'data/castlederg-victoria-bridge-tramway-stations.geojson',
@@ -546,4 +650,34 @@ const LINES_CONFIG = {
     }
   ]
 
+};
+
+// -------------------------------------------------------
+// LINE_COMPANIES — names for the map sidebar's company groups
+// -------------------------------------------------------
+// Keyed by the company field above. Kept outside LINES_CONFIG
+// because other pages loop over every LINES_CONFIG key.
+const LINE_COMPANIES = {
+  'nir': 'NI Railways',
+  'gnri': 'Great Northern Railway (Ireland)',
+  'ncc': 'Northern Counties Committee',
+  'bcdr': 'Belfast & County Down Railway',
+  'ballymena-larne-railway': 'Ballymena & Larne Railway',
+  'ballycastle-railway': 'Ballycastle Railway',
+  'clogher-valley-railway': 'Clogher Valley Railway',
+  'ballymena-cushendall-redbay': 'Ballymena, Cushendall & Red Bay Railway',
+  'slncr': 'Sligo, Leitrim & Northern Counties Railway',
+  'dngr': 'Dundalk, Newry & Greenore Railway',
+  'cdr': 'County Donegal Railways',
+  'llsr': 'Londonderry & Lough Swilly Railway',
+  'portstewart-tramway': 'Portstewart Tramway',
+  'giants-causeway-electric-railway': "Giant's Causeway Tramway",
+  'bessbrook-newry-tramway': 'Bessbrook & Newry Tramway',
+  'castlederg-victoria-bridge-tramway': 'Castlederg & Victoria Bridge Tramway'
+};
+
+// Region ids used in the regions field, with their display names
+const LINE_REGIONS = {
+  'ni':  'Northern Ireland',
+  'roi': 'Republic of Ireland'
 };
